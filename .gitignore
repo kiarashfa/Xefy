@@ -43,3 +43,5 @@ scratch/
 
 # Image curation scratch — downloaded candidates, reviewed then discarded.
 image-review/
+tests/e2e/.results/
+tests/e2e/.report/
