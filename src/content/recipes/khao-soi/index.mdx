@@ -1,0 +1,221 @@
+---
+title: Khao Soi
+subtitle: Egg noodles in a coconut curry broth from Chiang Mai, topped with crisp fried noodles, pickled mustard greens and shallots, and served with lime.
+label: Chiang Mai
+defaultServings: 4
+difficulty: Medium
+names:
+  searchOnly: ["kao soi", "khao soy", "kow soy"]
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [simmering]
+image:
+  src: images/recipes/khao-soi.webp
+  alt: "Khao soi in a white bowl: orange curry broth with a nest of crisp fried egg noodles on top and a chicken drumstick at the right edge"
+ingredients:
+  - id: chillies
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 15
+    unit: g
+    note: soaked until soft, stems removed and seeds shaken out
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: sliced
+  - id: coriander-root
+    ingredientRef: coriander-root
+    form: root
+    amount: 10
+    unit: g
+    note: scraped and chopped
+  - id: shrimp-paste
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 6
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 4
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: coconut
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+    portions:
+      - { id: coconut-cream, amount: 100, note: thick top layer, to fry the paste }
+      - { id: coconut-thin, amount: 300, note: the rest, to simmer }
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 400
+    unit: ml
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 500
+    unit: g
+    note: cut into bite-sized pieces
+  - id: noodles
+    ingredientRef: egg-noodles
+    form: dried
+    amount: 250
+    unit: g
+    portions:
+      - { id: noodles-boiled, amount: 150, note: boiled, for the soup }
+      - { id: noodles-fried, amount: 100, note: fried, for the crisp garnish }
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 300
+    unit: ml
+    consumedFraction: 0.12
+    consumedFractionNote: "Most of the frying oil stays in the pan; absorption varies with the noodles and the oil temperature. This is an editorial estimate."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1500
+    unit: ml
+    note: for boiling the noodles
+    consumedFraction: 0.05
+    consumedFractionNote: "The boiling water is drained away from the noodles; the share that clings to them is not measured. This is an editorial estimate."
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 20
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated off the block
+  - id: crispy-shallot
+    ingredientRef: shallot
+    form: crispy
+    amount: 20
+    unit: g
+    note: to garnish
+  - id: mustard-greens
+    ingredientRef: pickled-mustard-greens
+    form: sour
+    amount: 40
+    unit: g
+    note: drained and chopped, to garnish
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 70
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.35
+    consumedFractionNote: "The wedges are squeezed and the peel and pith are left on the plate. This is an editorial estimate."
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: finely sliced, to garnish
+  - id: coriander-leaves
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: picked, to garnish
+steps:
+  - { id: make-paste, durationMin: 15, type: active, phase: prep }
+  - { id: prep-chicken, durationMin: 10, type: "parallel-with:make-paste", phase: prep }
+  - { id: boil-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: fry-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: fry-paste, durationMin: 6, type: active, phase: cook }
+  - { id: simmer-soup, durationMin: 20, type: active, phase: cook }
+  - { id: finish, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The paste keeps covered in the fridge for a couple of days. The soup is best made on the day; the fried noodles are made just before serving.
+  freezable: true
+  freezeInstructions: The paste and the soup base freeze well. Do not freeze the fried noodles or the garnishes.
+  reheatInstructions: Reheat the soup gently and add the boiled noodles only for the last minute.
+notes:
+  techniqueRationale:
+    - stepId: fry-paste
+      text: The paste is fried in the thick cream until the oil separates, as in the other Thai curries, so that the turmeric and the spices lose their raw edge before the stock goes in.
+    - stepId: fry-noodles
+      text: Some of the noodles are fried rather than boiled, so that the soup has a soft noodle and the bowl has a crisp one; the two textures are the point of the dish.
+  commonPitfalls:
+    - stepId: fry-noodles
+      text: A nest of noodles dropped into oil that is not hot enough absorbs fat and goes soft. Keep the oil hot and fry the nest only until it is pale gold.
+---
+
+<Step id="make-paste">
+  Pound the <Qty ref="chillies"/>, the <Qty ref="shallot"/>, the <Qty ref="garlic"/>, the
+  <Qty ref="ginger"/>, the <Qty ref="coriander-root"/> and the <Qty ref="shrimp-paste"/>
+  together with the <Qty ref="salt"/>. Work in the <Qty ref="turmeric"/>, the
+  <Qty ref="coriander"/> and the <Qty ref="cumin"/>, and pound to a smooth paste, which takes
+  <Dur step="make-paste"/>.
+</Step>
+
+<Step id="prep-chicken">
+  Cut the <Qty ref="chicken"/> into bite-sized pieces and set them aside with the
+  <Qty ref="stock"/> measured out.
+</Step>
+
+<Step id="boil-noodles">
+  Bring the <Qty ref="water"/> to a boil and cook the <Qty ref="noodles-boiled"/> for
+  <Dur step="boil-noodles"/>, until tender. Drain them and divide between the bowls.
+</Step>
+
+<Step id="fry-noodles">
+  Heat the <Qty ref="frying-oil"/> until a strand of noodle sizzles at once. Lift the
+  <Qty ref="noodles-fried"/> into a nest with a small sieve, lower it into the oil and fry for
+  <Dur step="fry-noodles"/>, until pale gold and crisp. Drain on kitchen paper.
+</Step>
+
+<Step id="fry-paste">
+  Bring the <Qty ref="coconut-cream"/> to a simmer in a heavy pan and fry the paste in it for
+  <Dur step="fry-paste"/>, until the cream splits and the oil shows at the edges.
+</Step>
+
+<Step id="simmer-soup">
+  Add the <Qty ref="chicken"/> and turn it in the paste until sealed. Pour in the
+  <Qty ref="stock"/> and the <Qty ref="coconut-thin"/>, bring to a gentle simmer and cook for
+  <Dur step="simmer-soup"/>, until the chicken is cooked through and the broth is rich.
+</Step>
+
+<Step id="finish">
+  Season the broth with the <Qty ref="fish-sauce"/> and the <Qty ref="palm-sugar"/> for
+  <Dur step="finish"/>, and ladle it over the boiled noodles. Top each bowl with the fried
+  noodle nest, the <Qty ref="crispy-shallot"/>, the <Qty ref="mustard-greens"/>, the
+  <Qty ref="spring-onion"/> and the <Qty ref="coriander-leaves"/>. Serve with the
+  <Qty ref="lime"/>.
+</Step>

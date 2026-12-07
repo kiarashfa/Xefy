@@ -1,0 +1,138 @@
+---
+title: Karahi Gosht
+subtitle: Mutton cooked down in a wok-like karahi with a great deal of tomato, ginger and green chilli until the fat separates and the meat is tender. A serving is a plate with its gravy.
+label: Mutton
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [pakistani]
+  course: [main-course]
+  method: [simmering, stewing]
+image:
+  src: images/recipes/karahi.webp
+  alt: "Mutton karahi in a small yellow-rimmed karahi dish: pieces of mutton in a thick tomato gravy with whole green chillies and julienned ginger"
+ingredients:
+  - id: mutton
+    ingredientRef: mutton
+    form: shoulder
+    amount: 800
+    unit: g
+    note: bone-in, cut into large pieces
+    consumedFraction: 0.8
+    consumedFractionNote: "The bones are left on the plate. Roughly a fifth of the weight is bone, and the rest is eaten."
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 80
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 80
+    unit: g
+    note: finely chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 40
+    unit: g
+    note: grated to a paste, with a little cut into matchsticks for the garnish
+    portions:
+      - { id: ginger-cook, amount: 30 }
+      - { id: ginger-garnish, amount: 10, note: cut into matchsticks }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    note: crushed to a paste
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 400
+    unit: g
+    note: chopped
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 8
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 120
+    unit: g
+    note: whisked smooth
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 15
+    unit: g
+    note: slit lengthwise
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+    consumedFraction: 0.6
+    consumedFractionNote: "Much of the water cooks off into the gravy, and the rest is lost as steam."
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped, to finish
+steps:
+  - { componentRef: garam-masala, multiplier: 0.3 }
+  - { id: sear-mutton, durationMin: 12, type: active, phase: cook }
+  - { id: cook-tomato, durationMin: 20, type: active, phase: cook }
+  - { id: simmer-mutton, durationMin: 80, type: passive }
+  - { id: finish-karahi, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Karahi is better the day after it is made. Chill it, lift off the fat that sets on top, and reheat it gently with a splash of water.
+  freezable: true
+  freezeInstructions: Freeze the karahi without the coriander or ginger garnish for up to three months. Thaw it fully, then reheat it gently in a heavy pan.
+  reheatInstructions: Warm the karahi slowly over a low heat, stirring, with a splash of water if the gravy has thickened too far. Finish with the garnish.
+notes:
+  techniqueRationale:
+    - stepId: cook-tomato
+      text: The tomato is cooked down with the spices in the oil until the oil separates from the paste. That is the point where the flavour is done, and it is why karahi is cooked in a wide, open pan.
+  commonPitfalls:
+    - stepId: simmer-mutton
+      text: Adding water to a karahi too early dilutes the masala and the meat boils rather than braises. Add the water only when the oil has separated, and keep the lid on for the simmer.
+---
+
+<Step id="sear-mutton">
+  Heat the <Qty ref="oil"/> in a karahi or a wide heavy pan over a high heat. Brown the <Qty ref="mutton"/>
+  in batches for <Dur step="sear-mutton"/>, until it is coloured on all sides. Lift it out and keep it aside.
+</Step>
+
+<Step id="cook-tomato">
+  Lower the heat and fry the <Qty ref="onion"/> in the same oil for a few minutes, until soft. Add the
+  <Qty ref="ginger-cook"/> and the <Qty ref="garlic"/> and stir for a minute. Add the <Qty ref="tomato"/>,
+  the <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/>, the garam masala from the step above and the
+  <Qty ref="salt"/>. Cook for <Dur step="cook-tomato"/>, until the tomato has broken down and the oil
+  separates at the edges.
+</Step>
+
+<Step id="simmer-mutton">
+  Return the mutton to the pan with any juices. Whisk the <Qty ref="yoghurt"/> with the
+  <Qty ref="water"/>, stir it in, and cover the pan. Cook on the lowest heat for
+  <Dur step="simmer-mutton"/>, stirring now and then, until the meat is tender and the gravy has thickened
+  to a glossy masala.
+</Step>
+
+<Step id="finish-karahi">
+  Add the <Qty ref="green-chilli"/> and cook uncovered for <Dur step="finish-karahi"/>, to let the gravy
+  reduce. Scatter over the <Qty ref="ginger-garnish"/> and the <Qty ref="coriander"/> to serve.
+</Step>

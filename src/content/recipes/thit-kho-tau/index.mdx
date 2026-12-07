@@ -1,0 +1,126 @@
+---
+title: Thịt Kho Tàu
+subtitle: Pork belly braised in caramel, fish sauce and pepper until sticky, with hard-boiled eggs cooked through the sauce and spring onion to finish.
+label: Southern
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Caramelized pork and eggs
+      region: Vietnam
+      lang: en
+      note: The English name the Wikipedia article uses for the dish.
+  searchOnly: ["thit kho", "thit kho tau", "thit kho trung"]
+tags:
+  cuisine: [vietnamese]
+  course: [main-course]
+  method: [braising]
+image:
+  src: images/recipes/thit-kho-tau.webp
+  alt: "Thịt kho: a block of braised pork belly and a brown braised egg in dark caramel sauce, in a blue-patterned bowl"
+ingredients:
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 500
+    unit: g
+    note: cut into large cubes, with the skin on
+  - id: eggs
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 200
+    unit: g
+    note: shelled, about four eggs
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 60
+    unit: g
+  - id: caramel-water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: for the caramel
+  - id: braise-water
+    ingredientRef: water
+    form: tap
+    amount: 350
+    unit: ml
+    note: for the braise
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 60
+    unit: ml
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: smashed
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced, to finish
+steps:
+  - { id: prep, durationMin: 10, type: active, phase: prep }
+  - { id: make-caramel, durationMin: 6, type: active, phase: cook }
+  - { id: sear-pork, durationMin: 6, type: active, phase: cook }
+  - { id: braise, durationMin: 45, type: passive }
+  - { id: finish, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The braise is better made a day ahead. Chill it, lift off the fat, and reheat gently with the eggs before serving.
+  freezable: true
+  freezeInstructions: The braised pork freezes well in its sauce. The eggs are best added fresh on reheating.
+  reheatInstructions: Reheat gently with a little water, turning the pork in the sauce until hot through.
+notes:
+  techniqueRationale:
+    - stepId: make-caramel
+      text: The sugar is melted with a little water until it turns a deep amber before the pork goes in. The caramel is what gives the dish its colour and its sticky, savoury sweetness; pale caramel makes a thin, sugary sauce.
+    - stepId: braise
+      text: The pork is simmered gently, with the lid on, so the fat softens without the sauce reducing too far. The eggs go in only at the end, so their whites stay firm and the yolks take on the colour of the sauce.
+  commonPitfalls:
+    - stepId: make-caramel
+      text: Caramel left too long turns bitter and black. Take it off the heat as soon as it reaches deep amber.
+---
+
+<Step id="prep">
+  Cut the <Qty ref="pork"/> into large cubes and shell the <Qty ref="eggs"/>. Slice the
+  <Qty ref="shallot"/> and smash the <Qty ref="garlic"/>. This takes <Dur step="prep"/>.
+</Step>
+
+<Step id="make-caramel">
+  Put the <Qty ref="sugar"/> and the <Qty ref="caramel-water"/> in a heavy pan and melt them over a
+  moderate heat for <Dur step="make-caramel"/>, until the syrup is deep amber.
+</Step>
+
+<Step id="sear-pork">
+  Add the <Qty ref="pork"/> and turn it in the caramel for <Dur step="sear-pork"/>, until every
+  cube is coated and browned. Add the <Qty ref="shallot"/> and the <Qty ref="garlic"/> and stir for a
+  moment.
+</Step>
+
+<Step id="braise">
+  Pour in the <Qty ref="braise-water"/>, the <Qty ref="fish-sauce"/> and the <Qty ref="pepper"/>.
+  Bring to a simmer, cover and cook gently for <Dur step="braise"/>, until the pork is tender and
+  the sauce has thickened.
+</Step>
+
+<Step id="finish">
+  Add the <Qty ref="eggs"/> and turn them in the sauce for <Dur step="finish"/>, until they are
+  glossy and coloured. Scatter the <Qty ref="spring-onion"/> over the top and serve.
+</Step>

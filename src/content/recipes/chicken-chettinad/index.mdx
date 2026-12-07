@@ -1,0 +1,195 @@
+---
+title: Chicken Chettinad
+subtitle: Bone-in chicken braised in a dark, peppery sauce of roasted spices, coconut and curry leaves, built on onion and tomato.
+label: Chettinad
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [braising]
+names:
+  notToBeConfusedWith:
+    - name: Chicken tikka masala
+      note: A tomato and cream curry of boneless chicken with a single mild masala. Chicken Chettinad is bone-in chicken in a sauce of many roasted spices, with coconut and no cream.
+      slugRef: chicken-tikka-masala
+image:
+  src: images/recipes/chicken-chettinad.webp
+  alt: "Chicken Chettinad in a hammered steel dish: chicken in a thick brown spiced gravy topped with a dried red chilli and coriander, with a dish of rice behind"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: raw
+    amount: 1000
+    unit: g
+    note: bone-in, skin-on, cut into pieces across the bone
+    consumedFraction: 0.75
+    consumedFractionNote: "The bone is not eaten, and a bone-in chicken portion is roughly a quarter bone by weight. That share is an editorial estimate, not a sourced figure."
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 200
+    unit: g
+    note: chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: crushed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: slit
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 10
+    unit: g
+  - id: coconut
+    ingredientRef: coconut
+    form: fresh
+    amount: 80
+    unit: g
+    note: freshly grated
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 6
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 4
+    unit: g
+  - id: fennel-seed
+    ingredientRef: fennel-seed
+    form: whole
+    amount: 3
+    unit: g
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 2
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: poppy-seed
+    ingredientRef: poppy-seed
+    form: whole
+    amount: 5
+    unit: g
+  - id: dried-chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 4
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 8
+    unit: g
+    note: soaked in a little of the water and strained
+  - id: coconut-oil
+    ingredientRef: coconut-oil
+    form: oil
+    amount: 45
+    unit: ml
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+steps:
+  - { id: roast-spices, durationMin: 6, type: active, phase: prep }
+  - { id: grind-masala, durationMin: 6, type: active, phase: prep }
+  - { id: fry-onion, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-chicken, durationMin: 35, type: passive }
+  - { id: finish-chettinad, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken is better made a day ahead. Its flavour deepens overnight, and the sauce can be lifted of its fat before it is reheated.
+  freezable: true
+  freezeInstructions: Freeze the cooked chicken without the fresh curry leaves for up to three months. Thaw it fully before reheating.
+  reheatInstructions: Reheat gently on the stove with a splash of water, stirring, until the chicken is hot right through.
+notes:
+  techniqueRationale:
+    - stepId: roast-spices
+      text: The spices are roasted dry before they are ground, which wakes up their oils. That is what gives the sauce its depth, and it is why the masala is made fresh rather than bought ground.
+  commonPitfalls:
+    - stepId: grind-masala
+      text: Roasted spices burn quickly once they are off the heat, and burnt seeds turn the whole sauce bitter. Tip them out of the pan as soon as they smell toasty.
+---
+
+<Step id="roast-spices">
+  Dry-roast the <Qty ref="coriander-seed"/>, the <Qty ref="fennel-seed"/>, the <Qty ref="black-pepper"/>,
+  the <Qty ref="star-anise"/>, the <Qty ref="cloves"/>, the <Qty ref="cinnamon"/>, the <Qty ref="poppy-seed"/>
+  and the <Qty ref="dried-chilli"/> in a pan over a low heat for <Dur step="roast-spices"/>, shaking
+  often, until they smell toasted. Tip them out at once to stop them burning.
+</Step>
+
+<Step id="grind-masala">
+  Grind the roasted spices to a fine powder with the <Qty ref="coconut"/>, adding a splash of the
+  <Qty ref="water"/> to make a smooth paste. This takes <Dur step="grind-masala"/>.
+</Step>
+
+<Step id="fry-onion">
+  Heat the <Qty ref="coconut-oil"/> in a heavy pan over a medium heat. Add the <Qty ref="curry-leaves"/>
+  and fry until they crackle, then add the <Qty ref="onion"/> and cook for <Dur step="fry-onion"/>,
+  until deep golden. Stir in the <Qty ref="ginger"/>, the <Qty ref="garlic"/> and the
+  <Qty ref="green-chilli"/>, and cook for a minute more.
+</Step>
+
+<Step id="simmer-chicken">
+  Add the <Qty ref="cumin"/>, the <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/> and the
+  <Qty ref="salt"/>, and fry for a minute. Add the <Qty ref="tomato"/> and cook it down, then put in
+  the <Qty ref="chicken"/> and turn it in the masala. Pour in the <Qty ref="tamarind"/> water and the
+  rest of the water, and simmer, partly covered, for <Dur step="simmer-chicken"/>, until the chicken is
+  cooked through and tender.
+</Step>
+
+<Step id="finish-chettinad">
+  Stir in the ground spice and coconut paste, and simmer uncovered for <Dur step="finish-chettinad"/>,
+  until the sauce is thick, dark and clings to the chicken. Serve at once.
+</Step>

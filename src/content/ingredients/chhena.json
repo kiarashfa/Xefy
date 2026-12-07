@@ -1,0 +1,62 @@
+{
+  "id": "chhena",
+  "name": "Chhena",
+  "proseName": "chhena",
+  "category": "dairy",
+  "animalOrigin": "dairy",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": [
+    "dairy"
+  ],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh curd, drained and unpressed",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170851",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170851/nutrients",
+      "sourceNote": "USDA has no record for chhena, the soft curd of milk curdled with acid and drained without pressing, used for Bengali sweets. This is USDA's record for whole milk ricotta, a fresh unaged curd of similar moisture. Ricotta is made from whey rather than milk, so the figures are a close stand-in rather than a match.",
+      "nutritionPer100g": {
+        "kcal": 150,
+        "protein": 7.54,
+        "fat": 10.18,
+        "carbs": 7.27,
+        "fiber": 0,
+        "sugars": 0.27,
+        "calcium": 206,
+        "iron": 0.13,
+        "magnesium": 20,
+        "phosphorus": 154,
+        "potassium": 219,
+        "sodium": 110,
+        "zinc": 0.53,
+        "copper": 0.018,
+        "manganese": 0.011,
+        "seleniumMcg": 5.9,
+        "vitaminC": 0,
+        "thiamin": 0.013,
+        "riboflavin": 0.298,
+        "niacin": 0.137,
+        "vitaminB6": 0.097,
+        "folateMcg": 4,
+        "choline": 17.5,
+        "vitaminB12Mcg": 0.85,
+        "vitaminAMcg": 120,
+        "vitaminE": 0.11,
+        "vitaminDMcg": 0.2,
+        "vitaminKMcg": 1.1,
+        "saturatedFat": 6.42,
+        "monounsaturatedFat": 2.659,
+        "polyunsaturatedFat": 0.445,
+        "transFat": 0.333,
+        "cholesterol": 49
+      },
+      "density": {
+        "gPerCup": 248,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+---
+label: Salted namkeen
+defaultServings: 3
+difficulty: Easy
+ingredients:
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 400
+    unit: g
+    note: chilled
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    portions:
+      - { id: water-mix, amount: 200, note: to thin the yoghurt }
+      - { id: ice, amount: 100, note: as ice cubes }
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+    note: dry-roasted before grinding
+  - id: black-salt
+    ingredientRef: black-salt
+    form: ground
+    amount: 2.5
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 0.5
+    unit: g
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 6
+    unit: g
+    note: finely chopped
+steps:
+  - { id: roast-cumin, durationMin: 3, type: active, phase: prep }
+  - { id: whisk-lassi, durationMin: 4, type: active, phase: prep }
+  - { id: chill-lassi, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: Salted lassi is best made just before it is drunk. Whisk it again before pouring if it has stood.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="roast-cumin">
+  Dry-roast the <Qty ref="cumin"/> in a small pan over a low heat for <Dur step="roast-cumin"/>, until
+  it smells toasted. Tip it onto a plate to cool, then grind it finely.
+</Step>
+
+<Step id="whisk-lassi">
+  Whisk the <Qty ref="yoghurt"/> with the <Qty ref="water-mix"/> until smooth. Stir in the ground cumin,
+  the <Qty ref="black-salt"/>, the <Qty ref="black-pepper"/> and the <Qty ref="mint"/>, and whisk for
+  <Dur step="whisk-lassi"/>, until frothy.
+</Step>
+
+<Step id="chill-lassi">
+  Pour the lassi over the <Qty ref="ice"/> in tall glasses. Leave it for <Dur step="chill-lassi"/> so
+  the ice chills it, then serve.
+</Step>

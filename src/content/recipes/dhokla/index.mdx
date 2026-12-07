@@ -1,0 +1,150 @@
+---
+title: Khaman Dhokla
+subtitle: A pale, spongy steamed cake of chickpea flour, leavened just before steaming, and finished with a hot tempering of mustard seed and curry leaves. A serving is about a quarter of the cake.
+label: Chickpea flour, steamed
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [snack]
+  method: [steaming]
+image:
+  src: images/recipes/dhokla.webp
+  alt: "Close view of cut squares of yellow steamed besan dhokla topped with grated coconut, curry leaves and mustard seeds"
+ingredients:
+  - id: besan
+    ingredientRef: gram-flour
+    form: besan
+    amount: 200
+    unit: g
+    note: sifted
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 50
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    portions:
+      - { id: water-batter, amount: 300, note: for the batter }
+      - { id: water-tempering, amount: 100, note: for the tempering }
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: finely chopped
+    portions:
+      - { id: chilli-batter, amount: 5 }
+      - { id: chilli-tempering, amount: 5 }
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 20
+    unit: g
+    portions:
+      - { id: sugar-batter, amount: 10 }
+      - { id: sugar-tempering, amount: 10 }
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 15
+    unit: ml
+  - id: bicarbonate
+    ingredientRef: bicarbonate-of-soda
+    form: standard
+    amount: 5
+    unit: g
+    note: for leavening, added just before steaming
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+    portions:
+      - { id: oil-tin, amount: 10, note: to grease the tin }
+      - { id: oil-tempering, amount: 30, note: for the tempering }
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 2
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 8
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { id: make-batter, durationMin: 6, type: active, phase: prep }
+  - { id: add-leavening, durationMin: 2, type: active, phase: prep }
+  - { id: steam-khaman, durationMin: 15, type: passive }
+  - { id: make-tempering, durationMin: 5, type: "parallel-with:steam-khaman", phase: cook }
+  - { id: cut-and-temper, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Khaman is best eaten the day it is made. The batter can be mixed and kept for an hour, but the leavening must go in just before steaming.
+  freezable: true
+  freezeInstructions: Freeze the cut pieces, untempered, in a sealed container for up to a month. Thaw them, then steam them for a few minutes to warm them through before tempering.
+  reheatInstructions: Steam the pieces for a few minutes until soft, then pour over a fresh tempering.
+notes:
+  techniqueRationale:
+    - stepId: add-leavening
+      text: The bicarbonate and lemon juice give off gas the moment they meet, so the batter goes straight into the tin and the steamer. Left to stand, the batter loses that lift.
+  commonPitfalls:
+    - stepId: make-tempering
+      text: Mustard seeds spit and curry leaves scorch in very hot oil. Add the seeds first, wait for them to pop, then add the leaves and chilli and pour quickly.
+---
+
+<Step id="make-batter">
+  Whisk the <Qty ref="besan"/> with the <Qty ref="water-batter"/>, the <Qty ref="yoghurt"/>, the
+  <Qty ref="ginger"/>, the <Qty ref="chilli-batter"/>, the <Qty ref="sugar-batter"/>, the
+  <Qty ref="turmeric"/> and the <Qty ref="salt"/> until smooth and without lumps. This takes
+  <Dur step="make-batter"/>.
+</Step>
+
+<Step id="add-leavening">
+  Grease a steaming tin with the <Qty ref="oil-tin"/>. Stir the <Qty ref="lemon-juice"/> and the
+  <Qty ref="bicarbonate"/> into the batter quickly, until it foams, and pour it into the tin straight
+  away. This takes <Dur step="add-leavening"/>.
+</Step>
+
+<Step id="steam-khaman">
+  Set the tin in a steamer over boiling water, cover, and steam for <Dur step="steam-khaman"/>, until
+  a skewer comes out clean and the cake springs back when pressed.
+</Step>
+
+<Step id="make-tempering">
+  Heat the <Qty ref="oil-tempering"/> in a small pan. Add the <Qty ref="mustard-seed"/> and let them
+  pop, then add the <Qty ref="curry-leaves"/>, the <Qty ref="chilli-tempering"/> and the
+  <Qty ref="sugar-tempering"/>. Pour in the <Qty ref="water-tempering"/> carefully, and take the pan off
+  the heat. This takes <Dur step="make-tempering"/>.
+</Step>
+
+<Step id="cut-and-temper">
+  Cut the cake into pieces, spoon the warm tempering over them, and scatter over the
+  <Qty ref="coriander"/>. This takes <Dur step="cut-and-temper"/>.
+</Step>

@@ -1,0 +1,59 @@
+{
+  "id": "pav",
+  "name": "Pav",
+  "proseName": "pav",
+  "category": "bread",
+  "animalOrigin": "none",
+  "containsGluten": true,
+  "containsDairy": true,
+  "allergenTags": [
+    "gluten",
+    "dairy"
+  ],
+  "forms": [
+    {
+      "id": "soft-roll",
+      "label": "Soft white roll",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172793",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172793/nutrients",
+      "sourceNote": "USDA has no record for pav, the soft, lightly sweet Indian bread roll. This is its record for commercially prepared plain dinner rolls, the closest published soft white roll. Pav is usually enriched with milk and butter, so the dairy flag is set on that basis.",
+      "nutritionPer100g": {
+        "kcal": 310,
+        "protein": 10.86,
+        "fat": 6.47,
+        "carbs": 52.04,
+        "fiber": 2,
+        "sugars": 5.55,
+        "calcium": 178,
+        "iron": 3.72,
+        "magnesium": 26,
+        "phosphorus": 122,
+        "potassium": 139,
+        "sodium": 467,
+        "zinc": 0.99,
+        "copper": 0.135,
+        "manganese": 0.582,
+        "seleniumMcg": 26.8,
+        "vitaminC": 0.2,
+        "thiamin": 0.526,
+        "riboflavin": 0.374,
+        "niacin": 5.367,
+        "vitaminB6": 0.097,
+        "folateMcg": 150,
+        "choline": 14.6,
+        "vitaminB12Mcg": 0.13,
+        "vitaminAMcg": 1,
+        "vitaminE": 0.28,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 10.6,
+        "saturatedFat": 1.375,
+        "monounsaturatedFat": 1.881,
+        "polyunsaturatedFat": 2.509,
+        "transFat": 0,
+        "cholesterol": 4
+      }
+    }
+  ],
+  "image": "images/ingredients/pav-thumb.webp"
+}

@@ -1,0 +1,81 @@
+---
+title: Berbere
+summary: "The Ethiopian and Eritrean red spice blend: dried chilli and paprika with toasted fenugreek, cardamom and cloves and a little warm spice, ground and kept dry."
+batchLabel: About 60 g
+standalonePage: true
+image:
+  src: images/components/berbere.webp
+  alt: "A mound of berbere spice blend, a fine ground brown-orange powder, on a white background"
+ingredients:
+  - id: fenugreek
+    ingredientRef: fenugreek-seed
+    form: whole
+    amount: 4
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 3
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are picked out after toasting and only the black seeds go into the blend."
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: flakes
+    amount: 30
+    unit: g
+    note: ground fine
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 15
+    unit: g
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 1.5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 1
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+steps:
+  - { id: toast-whole, durationMin: 3, type: active, phase: prep }
+  - { id: grind-blend, durationMin: 4, type: active, phase: prep }
+---
+
+<Step id="toast-whole">
+  Put the <Qty ref="fenugreek"/>, <Qty ref="cardamom"/> and <Qty ref="cloves"/> into a
+  dry pan over a low heat and shake them for <Dur step="toast-whole"/>, until they smell
+  warm and the fenugreek deepens a shade. Fenugreek turns bitter the moment it scorches,
+  so tip everything onto a cool plate as soon as the smell sharpens.
+</Step>
+
+<Step id="grind-blend">
+  Split the cardamom pods and discard the husks. Grind the toasted spices to a fine
+  powder, then mix in the <Qty ref="chilli"/>, <Qty ref="paprika"/>,
+  <Qty ref="allspice"/>, <Qty ref="pepper"/>, <Qty ref="cinnamon"/>, <Qty ref="nutmeg"/>
+  and <Qty ref="salt"/> over <Dur step="grind-blend"/>, until the colour is even and deep
+  red. Keep it in a sealed jar away from light; the blend dulls within a few months.
+</Step>

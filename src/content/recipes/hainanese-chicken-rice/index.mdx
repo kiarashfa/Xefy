@@ -1,0 +1,155 @@
+---
+title: Hainanese Chicken Rice
+subtitle: Whole chicken poached gently, with its stock used to cook the rice, served with a ginger and spring onion oil, a sharp chilli sauce and dark soy. A serving is a fifth of the bird and its rice.
+label: Poached
+defaultServings: 5
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - { name: Chicken rice, region: Singapore, note: The common name for the dish in Singapore. }
+  searchOnly: ["hainan chicken rice", "hainanese chicken", "chicken rice"]
+tags:
+  cuisine: [singaporean]
+  course: [main-course]
+  method: [poaching]
+image:
+  src: images/recipes/hainanese-chicken-rice.webp
+  alt: "Hainanese chicken rice on a white rectangular plate: sliced poached chicken with cucumber, a mound of rice, with chilli and ginger sauces and a bowl of broth behind"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: whole
+    amount: 1200
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "The bones and the fat inside the cavity are discarded, and the eaten share is the meat and skin. The share is an editorial estimate, not a sourced figure."
+    note: whole bird with the giblets removed
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+    note: the poaching liquor, kept as the soup
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 60
+    unit: g
+    note: peeled and sliced
+    portions:
+      - { id: ginger-poach, amount: 30 }
+      - { id: ginger-sauce, amount: 30 }
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 60
+    unit: g
+    note: bruised for the poach, then finely sliced for the sauce
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: jasmine
+    amount: 300
+    unit: g
+    note: rinsed and drained
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 20
+    unit: g
+    note: sliced
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 80
+    unit: ml
+    note: the traditional fat is rendered chicken fat, and oil is the everyday substitute
+    portions:
+      - { id: oil-rice, amount: 40 }
+      - { id: oil-sauce, amount: 40 }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 25
+    unit: g
+    note: stalks removed
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 20
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 15
+    unit: ml
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 80
+    unit: g
+    note: sliced, to serve
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: leaves, to garnish
+steps:
+  - { id: poach-chicken, durationMin: 40, type: passive }
+  - { id: fry-rice, durationMin: 4, type: "parallel-with:poach-chicken", phase: prep }
+  - { id: make-sauces, durationMin: 10, type: active, phase: prep }
+  - { id: cook-rice, durationMin: 20, type: passive }
+  - { id: rest-chicken, durationMin: 10, type: "parallel-with:cook-rice", phase: rest }
+  - { id: carve-serve, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken can be poached a day ahead and chilled in its broth. Cook the rice and make the sauces on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: poach-chicken
+      text: The bird is poached at a bare simmer rather than boiled, so the flesh stays tender and the skin does not split. Its stock then cooks the rice, which is why the rice tastes of the chicken.
+  commonPitfalls:
+    - stepId: poach-chicken
+      text: A rolling boil toughens the meat and breaks the skin. Keep the liquid barely moving from the first minute.
+---
+
+<Step id="poach-chicken">
+  Put the <Qty ref="chicken"/> into a pot with the <Qty ref="water"/>, the <Qty ref="ginger-poach"/>, half the <Qty ref="spring-onion"/> and the <Qty ref="salt"/>. Bring it up to the boil, skim the surface, then lower the heat to the gentlest simmer and cook for <Dur step="poach-chicken"/>, until the thickest part of the thigh is cooked through.
+</Step>
+
+<Step id="fry-rice">
+  Fry the <Qty ref="shallot"/> in the <Qty ref="oil-rice"/> until golden, then add the <Qty ref="rice"/> and fry for <Dur step="fry-rice"/>, stirring, until each grain is glossy.
+</Step>
+
+<Step id="make-sauces">
+  Finely slice the rest of the <Qty ref="spring-onion"/>. Heat the <Qty ref="oil-sauce"/> until it is very hot and pour it over the sliced spring onion and the <Qty ref="ginger-sauce"/>, with a pinch of the <Qty ref="salt"/>. For the chilli sauce, pound the <Qty ref="chilli"/> with the <Qty ref="garlic"/> and the <Qty ref="sugar"/>, then stir in the <Qty ref="lime"/> and a spoonful of the poaching liquor.
+</Step>
+
+<Step id="cook-rice">
+  Put the fried rice into a pan and add enough of the poaching liquor to come to the first joint of a finger above the grains. Cover and cook over a low flame for <Dur step="cook-rice"/>, until the liquid is absorbed.
+</Step>
+
+<Step id="rest-chicken">
+  Lift the chicken out of the pot and plunge it into a bowl of cold water for <Dur step="rest-chicken"/>, to firm the skin and stop the cooking.
+</Step>
+
+<Step id="carve-serve">
+  Chop the chicken into bite-sized pieces and arrange them on a platter with the <Qty ref="cucumber"/> and the <Qty ref="coriander"/>. Serve the rice with the ginger sauce, the chilli sauce and the <Qty ref="soy"/>, and the poaching liquor as a soup.
+</Step>

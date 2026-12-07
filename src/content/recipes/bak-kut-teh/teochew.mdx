@@ -1,0 +1,79 @@
+---
+label: Teochew, peppery
+defaultServings: 3
+difficulty: Easy
+ingredients:
+  - id: ribs
+    ingredientRef: pork-spare-ribs
+    form: raw
+    amount: 900
+    unit: g
+    consumedFraction: 0.6
+    consumedFractionNote: "The bones are discarded after the broth is made, so the figure counts the meat and fat that are eaten. The share is an editorial estimate, not a sourced figure."
+    note: cut into pieces of about three ribs
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 80
+    unit: g
+    note: peeled, whole cloves
+    portions:
+      - { id: garlic-fry, amount: 30 }
+      - { id: garlic-broth, amount: 50 }
+  - id: pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 8
+    unit: g
+  - id: light-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 20
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+steps:
+  - { id: blanch-ribs, durationMin: 6, type: active, phase: prep }
+  - { id: fry-garlic, durationMin: 5, type: "parallel-with:braise-ribs", phase: prep }
+  - { id: braise-ribs, durationMin: 90, type: passive }
+  - { id: season-broth, durationMin: 5, type: active, phase: cook }
+  - { id: serve-bowls, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth improves overnight. Chill it, skim the fat and reheat it with the ribs.
+  freezable: true
+  freezeInstructions: Freeze the broth and the ribs together in a sealed container.
+  reheatInstructions: Reheat gently in a covered pot until the broth is steaming and the meat is hot through.
+---
+
+<Step id="blanch-ribs">
+  Put the <Qty ref="ribs"/> into a pot of cold water, bring it to the boil and boil for <Dur step="blanch-ribs"/>. Drain the ribs, rinse off the scum and wash the pot.
+</Step>
+
+<Step id="fry-garlic">
+  Heat the <Qty ref="oil"/> in a small pan and fry the <Qty ref="garlic-fry"/> until golden and sweet. Lift it out and set it aside for the bowls.
+</Step>
+
+<Step id="braise-ribs">
+  Return the ribs to the clean pot with the <Qty ref="water"/> and the <Qty ref="garlic-broth"/>. Bring it to a simmer and cook, skimming now and then, for <Dur step="braise-ribs"/>, until the meat is tender and comes away from the bone.
+</Step>
+
+<Step id="season-broth">
+  Season the broth with the <Qty ref="light-soy"/>, the <Qty ref="salt"/> and most of the <Qty ref="pepper"/>, and simmer for <Dur step="season-broth"/>. The broth stays pale, with its heat from the pepper.
+</Step>
+
+<Step id="serve-bowls">
+  Ladle the ribs and broth into bowls, add the fried garlic, and finish each bowl with a little more of the <Qty ref="pepper"/>. Serve hot.
+</Step>

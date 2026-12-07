@@ -1,0 +1,120 @@
+---
+title: Paneer Tikka
+subtitle: Cubes of paneer and green pepper marinated in spiced yoghurt, threaded on skewers and roasted at high heat until charred at the edges.
+label: Home oven
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [starter]
+  method: [roasting]
+names:
+  notToBeConfusedWith:
+    - name: Chicken tikka
+      note: The same marinade on chicken. This is the vegetarian dish, and the paneer is roasted in the oven rather than seared in a hot pan.
+      slugRef: chicken-tikka
+image:
+  src: images/recipes/paneer-tikka.webp
+  alt: "Charred, marinated paneer tikka cubes stacked on a banana leaf on a white oval plate, with shredded carrot and cabbage salad"
+ingredients:
+  - id: paneer
+    ingredientRef: paneer
+    form: fresh
+    amount: 400
+    unit: g
+    note: cut into large cubes
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 150
+    unit: g
+    note: plain, whisked smooth
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 15
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 6
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: mustard-oil
+    ingredientRef: mustard-oil
+    form: oil
+    amount: 20
+    unit: ml
+    note: for brushing the skewers
+  - id: green-pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 200
+    unit: g
+    note: cut into squares
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: cut into chunks
+steps:
+  - { componentRef: garam-masala, multiplier: 0.3 }
+  - { id: marinate-paneer, durationMin: 60, type: passive }
+  - { id: cut-vegetables, durationMin: 10, type: "parallel-with:marinate-paneer", phase: prep }
+  - { id: skewer-paneer, durationMin: 8, type: active, phase: prep }
+  - { id: roast-paneer, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The paneer can be marinated up to a day ahead, though it should be threaded and roasted just before it is served, since it firms up and loses its charred edges if it waits.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: roast-paneer
+      text: Crowding the skewers leaves the paneer pale and steamed. Give each piece room, and turn the skewers once so that every side catches the heat.
+---
+
+<Step id="marinate-paneer">
+  Mix the <Qty ref="yoghurt"/>, the <Qty ref="lemon-juice"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="garlic"/>, the <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/>, the
+  <Qty ref="salt"/> and the garam masala from the step above. Add the <Qty ref="paneer"/> and turn
+  it gently in the marinade, then leave it covered for <Dur step="marinate-paneer"/>.
+</Step>
+
+<Step id="cut-vegetables">
+  While the paneer marinates, cut the <Qty ref="green-pepper"/> into squares and separate the
+  <Qty ref="onion"/> into chunks, so that each piece is the size of the paneer.
+</Step>
+
+<Step id="skewer-paneer">
+  Thread the marinated paneer on skewers, alternating with the pepper and onion. Brush them all
+  over with the <Qty ref="mustard-oil"/>.
+</Step>
+
+<Step id="roast-paneer">
+  Lay the skewers on a rack over a tray and roast them in an oven heated to
+  <Temp c={230}/> for <Dur step="roast-paneer"/>, turning them once, until the paneer is
+  blistered and charred at the edges and the vegetables are tender.
+</Step>

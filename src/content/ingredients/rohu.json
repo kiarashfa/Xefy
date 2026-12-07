@@ -1,0 +1,57 @@
+{
+  "id": "rohu",
+  "name": "Rohu",
+  "proseName": "rohu",
+  "category": "fish",
+  "animalOrigin": "fish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "fish"
+  ],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "171952",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171952/nutrients",
+      "sourceNote": "USDA has no record for rohu (Labeo rohita), the South Asian freshwater carp. This is its record for raw carp, a related freshwater fish of the carp family and the closest published record.",
+      "nutritionPer100g": {
+        "kcal": 127,
+        "protein": 17.83,
+        "fat": 5.6,
+        "carbs": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 41,
+        "iron": 1.24,
+        "magnesium": 29,
+        "phosphorus": 415,
+        "potassium": 333,
+        "sodium": 49,
+        "zinc": 1.48,
+        "copper": 0.057,
+        "manganese": 0.042,
+        "seleniumMcg": 12.6,
+        "vitaminC": 1.6,
+        "thiamin": 0.115,
+        "riboflavin": 0.055,
+        "niacin": 1.64,
+        "vitaminB6": 0.19,
+        "folateMcg": 15,
+        "choline": 65,
+        "vitaminB12Mcg": 1.53,
+        "vitaminAMcg": 9,
+        "vitaminE": 0.63,
+        "vitaminDMcg": 24.7,
+        "vitaminKMcg": 0.1,
+        "saturatedFat": 1.083,
+        "monounsaturatedFat": 2.328,
+        "polyunsaturatedFat": 1.431,
+        "cholesterol": 66
+      }
+    }
+  ],
+  "image": "images/ingredients/rohu-thumb.webp"
+}

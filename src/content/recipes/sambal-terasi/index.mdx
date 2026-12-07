@@ -1,0 +1,106 @@
+---
+title: Sambal Terasi
+subtitle: Shrimp paste toasted and pounded with chilli, shallot and garlic, then fried in oil and finished with tomato, palm sugar and lime. One serving is one sixth of the batch, a spoonful beside rice or fried fish.
+label: Cooked
+defaultServings: 6
+difficulty: Easy
+names:
+  searchOnly: ["sambal trasi", "terasi sambal"]
+tags:
+  cuisine: [indonesian]
+  course: [condiment]
+  method: [pan-frying]
+image:
+  src: images/recipes/sambal-terasi.webp
+  alt: "Coarse red sambal with chilli seeds served on a stone cobek, with a halved lime and grated pale vegetable beside it"
+ingredients:
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 150
+    unit: g
+    note: stalks removed
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 60
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: peeled
+  - id: terasi
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 10
+    unit: g
+    note: the dried, salted block, toasted before use
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: chopped
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 15
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+steps:
+  - { id: toast-terasi, durationMin: 3, type: active, phase: prep }
+  - { id: pound-paste, durationMin: 12, type: active, phase: prep }
+  - { id: fry-sambal, durationMin: 10, type: active, phase: cook }
+  - { id: add-tomato, durationMin: 8, type: active, phase: cook }
+  - { id: finish-sambal, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Keeps in a sealed jar in the fridge for several days. Let it come to room temperature before serving so the oil loosens.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: fry-sambal
+      text: The paste is fried in oil until the oil separates at the edges. That cooks out the raw taste of the shallot and chilli and gives the sambal its colour and its shine.
+  commonPitfalls:
+    - stepId: toast-terasi
+      text: Toasting the shrimp paste in a hot pan without foil can scorch it, and scorched terasi tastes bitter in the whole sambal. Keep the heat moderate and the foil closed.
+---
+
+<Step id="toast-terasi">
+  Wrap the <Qty ref="terasi"/> in a square of foil and toast it in a dry pan over a medium flame for <Dur step="toast-terasi"/>, turning it once, until it smells strongly savoury. Unwrap it while it is still warm.
+</Step>
+
+<Step id="pound-paste">
+  Pound the <Qty ref="chilli"/>, <Qty ref="shallot"/>, <Qty ref="garlic"/> and <Qty ref="salt"/> in a mortar for <Dur step="pound-paste"/>. Work in the toasted <Qty ref="terasi"/> at the end until the paste is coarse and evenly coloured.
+</Step>
+
+<Step id="fry-sambal">
+  Heat the <Qty ref="oil"/> in a wide pan over a medium flame and fry the paste for <Dur step="fry-sambal"/>, stirring, until the oil separates at the edges and the raw smell has gone.
+</Step>
+
+<Step id="add-tomato">
+  Stir in the <Qty ref="tomato"/> and the <Qty ref="palm-sugar"/> and cook for <Dur step="add-tomato"/>, stirring often, until the tomato has broken down into a thick, glossy paste.
+</Step>
+
+<Step id="finish-sambal">
+  Take the pan off the heat and stir in the <Qty ref="lime"/>. Spoon the sambal into a clean jar while it is still warm.
+</Step>

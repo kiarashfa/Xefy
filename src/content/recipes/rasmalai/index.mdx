@@ -1,0 +1,124 @@
+---
+title: Rasmalai
+subtitle: Flattened discs of chhena, poached until firm and soaked in milk reduced and sweetened with cardamom and saffron. A serving is two discs with their milk.
+label: Thickened milk
+defaultServings: 8
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [dessert]
+  method: [poaching, simmering]
+image:
+  src: images/recipes/rasmalai.webp
+  alt: "Two soft rasmalai discs in thickened pale yellow milk with sliced almonds and pistachio, in a dark clay cup"
+ingredients:
+  - id: chhena
+    ingredientRef: chhena
+    form: fresh
+    amount: 500
+    unit: g
+    note: kneaded until smooth
+  - id: semolina
+    ingredientRef: semolina
+    form: fine
+    amount: 10
+    unit: g
+    note: to bind the chhena
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.2
+    consumedFractionNote: "Most of the poaching water is poured away, and only a little is held by the discs."
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 160
+    unit: g
+    consumedFraction: 0.85
+    consumedFractionNote: "Most of the sugar is eaten in the milk. The small share put into the poaching water is mostly poured away with it."
+    portions:
+      - { id: sugar-poach, amount: 60, note: for the poaching water }
+      - { id: sugar-milk, amount: 100, note: for the milk }
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 1500
+    unit: ml
+    note: reduced by about a third
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 3
+    unit: g
+    note: split and ground
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are discarded after grinding, and only the seeds are eaten."
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.2
+    unit: g
+    note: steeped in a spoonful of warm milk
+  - id: pistachio
+    ingredientRef: pistachio
+    form: raw
+    amount: 30
+    unit: g
+    note: finely chopped
+steps:
+  - { id: knead-chhena, durationMin: 8, type: active, phase: prep }
+  - { id: make-poaching-water, durationMin: 8, type: "parallel-with:knead-chhena", phase: prep }
+  - { id: shape-discs, durationMin: 8, type: active, phase: prep }
+  - { id: poach-discs, durationMin: 12, type: active, phase: cook }
+  - { id: reduce-milk, durationMin: 30, type: "parallel-with:poach-discs", phase: cook }
+  - { id: soak-discs, durationMin: 120, type: passive }
+makeAhead:
+  aheadInstructions: Rasmalai is best made a day ahead. Keep the discs in their milk in the fridge, and bring them to room temperature before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: poach-discs
+      text: The discs are poached in lightly sweetened water rather than syrup, so they firm up and hold their shape before they soak. A heavy syrup would make them tough at the edges while the centre stayed soft.
+  commonPitfalls:
+    - stepId: reduce-milk
+      text: Milk boiled hard against the base scorches and tastes of cooked milk. Keep the milk at a gentle simmer and stir it from the bottom as it thickens.
+---
+
+<Step id="knead-chhena">
+  Knead the <Qty ref="chhena"/> with the heel of the hand until it is smooth and free of grit, then
+  work in the <Qty ref="semolina"/>. This takes <Dur step="knead-chhena"/>.
+</Step>
+
+<Step id="make-poaching-water">
+  Dissolve the <Qty ref="sugar-poach"/> in the <Qty ref="water"/> in a wide pan over a medium heat,
+  and keep it at a bare simmer. The water is lightly sweetened, not syrup. This takes
+  <Dur step="make-poaching-water"/>.
+</Step>
+
+<Step id="shape-discs">
+  Divide the chhena and press each piece between the palms into a smooth, flat disc about the size
+  of a coaster, with no cracks at the edges. This takes <Dur step="shape-discs"/>.
+</Step>
+
+<Step id="poach-discs">
+  Lower the discs into the simmering water and poach them for <Dur step="poach-discs"/>, turning them
+  once, until they are firm and have lost their raw, crumbly texture. Lift them out and press out
+  the excess water gently between the palms.
+</Step>
+
+<Step id="reduce-milk">
+  Simmer the <Qty ref="milk"/> with the <Qty ref="sugar-milk"/> in a heavy pan over a medium heat for
+  <Dur step="reduce-milk"/>, stirring from the base, until it has reduced by about a third. Stir in
+  the <Qty ref="cardamom"/>, the <Qty ref="saffron"/> with its milk and half the
+  <Qty ref="pistachio"/>, and take the pan off the heat.
+</Step>
+
+<Step id="soak-discs">
+  Put the discs into the warm milk and leave them to soak for <Dur step="soak-discs"/>, until they are
+  soft through and have taken on the colour and scent. Chill them, and scatter over the rest of the
+  <Qty ref="pistachio"/> to serve.
+</Step>

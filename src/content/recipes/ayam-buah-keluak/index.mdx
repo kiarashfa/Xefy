@@ -1,0 +1,139 @@
+---
+title: Ayam Buah Keluak
+subtitle: Chicken braised in a paste of candlenut, chilli, shallot, galangal and shrimp paste, thickened with the dark pulp of processed buah keluak nuts. A serving is a quarter of the pot.
+label: Peranakan, chicken
+defaultServings: 4
+difficulty: Medium
+names:
+  searchOnly: ["ayam keluak", "keluak chicken"]
+tags:
+  cuisine: [malaysian]
+  course: [main-course]
+  method: [simmering, braising]
+image:
+  src: images/recipes/ayam-buah-keluak.webp
+  alt: "Ayam buah keluak in a clay pot: chicken pieces and black buah keluak nuts in a deep red-orange sauce, with a spoon and a plate of rice behind"
+ingredients:
+  - id: keluak
+    ingredientRef: buah-keluak
+    form: processed
+    amount: 120
+    unit: g
+    consumedFraction: 0.35
+    consumedFractionNote: "The shell is discarded and the dark pulp is what is eaten. The pulp's share is an editorial estimate, not a sourced figure."
+    note: processed nuts, cracked open, the pulp scooped out
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 600
+    unit: g
+    note: boneless thighs, cut into chunks
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 80
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+  - id: candlenut
+    ingredientRef: candlenut
+    form: raw
+    amount: 20
+    unit: g
+    note: ground into the paste
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 20
+    unit: g
+    note: soaked until soft, stalks removed
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 15
+    unit: g
+    note: sliced
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 20
+    unit: g
+    note: bruised
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: terasi
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 5
+    unit: g
+    note: toasted before use
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 15
+    unit: g
+    note: soaked in a little hot water and strained
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+steps:
+  - { id: scrape-keluak, durationMin: 20, type: active, phase: prep }
+  - { id: grind-paste, durationMin: 12, type: active, phase: prep }
+  - { id: fry-paste, durationMin: 6, type: active, phase: cook }
+  - { id: braise-chicken, durationMin: 40, type: passive }
+  - { id: stir-keluak, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The paste and the braise keep in the fridge for a day. Add the scraped nut pulp in the last few minutes, on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: scrape-keluak
+      text: Raw seeds are poisonous. Use only nuts that have already been processed, and do not cook fresh seeds from the fruit in this dish; the processing is a separate, much longer job.
+---
+
+<Step id="scrape-keluak">
+  Crack the <Qty ref="keluak"/> open and scoop the black pulp out with a teaspoon, keeping it apart from the shell. The nuts must already be processed; raw seeds are poisonous, and the processing is a separate task from cooking. Scrape for <Dur step="scrape-keluak"/>.
+</Step>
+
+<Step id="grind-paste">
+  Grind the <Qty ref="shallot"/>, <Qty ref="garlic"/>, <Qty ref="candlenut"/>, <Qty ref="chilli"/>, <Qty ref="galangal"/>, <Qty ref="lemongrass"/>, <Qty ref="turmeric"/> and the toasted <Qty ref="terasi"/> to a smooth paste for <Dur step="grind-paste"/>.
+</Step>
+
+<Step id="fry-paste">
+  Fry the paste in the <Qty ref="oil"/> over a medium flame for <Dur step="fry-paste"/>, stirring, until the oil separates at the edges.
+</Step>
+
+<Step id="braise-chicken">
+  Add the <Qty ref="chicken"/>, the <Qty ref="tamarind"/>, the <Qty ref="palm-sugar"/>, the <Qty ref="water"/> and the <Qty ref="salt"/>. Cover and simmer for <Dur step="braise-chicken"/>, until the chicken is tender and the sauce has thickened.
+</Step>
+
+<Step id="stir-keluak">
+  Stir in the scraped <Qty ref="keluak"/> pulp and cook, uncovered, for <Dur step="stir-keluak"/>, until the sauce has turned dark and the pulp has coloured it evenly. Serve hot.
+</Step>

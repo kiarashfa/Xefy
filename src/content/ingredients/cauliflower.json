@@ -1,0 +1,60 @@
+{
+  "id": "cauliflower",
+  "name": "Cauliflower",
+  "proseName": "cauliflower",
+  "category": "vegetable",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169986",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169986/nutrients",
+      "sourceNote": "USDA's record for raw cauliflower. The Foundation record of the same vegetable lacks the saturated fat breakdown, so the SR Legacy record is taken.",
+      "nutritionPer100g": {
+        "kcal": 25,
+        "protein": 1.92,
+        "fat": 0.28,
+        "carbs": 4.97,
+        "fiber": 2,
+        "sugars": 1.91,
+        "calcium": 22,
+        "iron": 0.42,
+        "magnesium": 15,
+        "phosphorus": 44,
+        "potassium": 299,
+        "sodium": 30,
+        "zinc": 0.27,
+        "copper": 0.039,
+        "manganese": 0.155,
+        "seleniumMcg": 0.6,
+        "vitaminC": 48.2,
+        "thiamin": 0.05,
+        "riboflavin": 0.06,
+        "niacin": 0.507,
+        "vitaminB6": 0.184,
+        "folateMcg": 57,
+        "choline": 44.3,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.08,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 15.5,
+        "saturatedFat": 0.13,
+        "monounsaturatedFat": 0.034,
+        "polyunsaturatedFat": 0.031,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 107,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/cauliflower-thumb.webp"
+}

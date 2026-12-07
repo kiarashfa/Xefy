@@ -1,0 +1,58 @@
+{
+  "id": "drumstick",
+  "name": "Drumstick",
+  "proseName": "drumstick",
+  "category": "vegetable",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "pods",
+      "label": "Pods, raw",
+      "proseName": "drumstick pods",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170483",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170483/nutrients",
+      "sourceNote": "USDA publishes raw drumstick pods, the long green pods of the moringa tree that are cooked in South Indian stews. The figures are for the whole pod as USDA weighs it; the fibrous skin and pith that go uneaten are declared as a consumed fraction on the recipe line.",
+      "nutritionPer100g": {
+        "kcal": 37,
+        "protein": 2.1,
+        "fat": 0.2,
+        "carbs": 8.53,
+        "fiber": 3.2,
+        "calcium": 30,
+        "iron": 0.36,
+        "magnesium": 45,
+        "phosphorus": 50,
+        "potassium": 461,
+        "sodium": 42,
+        "zinc": 0.45,
+        "copper": 0.084,
+        "manganese": 0.259,
+        "seleniumMcg": 0.7,
+        "vitaminC": 141,
+        "thiamin": 0.053,
+        "riboflavin": 0.074,
+        "niacin": 0.62,
+        "vitaminB6": 0.12,
+        "folateMcg": 44,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 4,
+        "vitaminDMcg": 0,
+        "saturatedFat": 0.033,
+        "monounsaturatedFat": 0.102,
+        "polyunsaturatedFat": 0.003,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 100,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/drumstick-thumb.webp"
+}

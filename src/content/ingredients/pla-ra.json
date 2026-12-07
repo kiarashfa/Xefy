@@ -1,0 +1,32 @@
+{
+  "id": "pla-ra",
+  "name": "Pla Ra",
+  "proseName": "pla ra",
+  "category": "seasoning",
+  "animalOrigin": "fish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "fish"
+  ],
+  "forms": [
+    {
+      "id": "fermented",
+      "label": "Fermented fish paste",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168023",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168023/nutrients",
+      "sourceNote": "USDA has no record for pla ra. This is the record for fermented salmon, the nearest solid fermented fish it publishes. Pla ra is a salted, fermented freshwater fish with its own salt and fat balance, so the figures are an approximation.",
+      "nutritionPer100g": {
+        "kcal": 159,
+        "protein": 15.9,
+        "fat": 10.6,
+        "carbs": 0,
+        "phosphorus": 46,
+        "thiamin": 0.13,
+        "riboflavin": 0.15,
+        "niacin": 1.9
+      }
+    }
+  ]
+}

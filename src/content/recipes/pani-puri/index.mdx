@@ -1,0 +1,180 @@
+---
+title: Pani Puri
+subtitle: Hollow, crisp semolina shells filled with spiced potato and chickpea and dunked in a cold, sour-sweet water of tamarind, mint and cumin. A serving is one plate.
+label: Tamarind and mint pani
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [snack]
+  method: [deep-frying]
+image:
+  src: images/recipes/pani-puri.webp
+  alt: "Six pani puri shells filled with potato, ringed around a glass bowl of green spiced water with coriander, on a glass plate with onion rings, green chilli and a tomato rose"
+ingredients:
+  - id: semolina
+    ingredientRef: semolina
+    form: fine
+    amount: 60
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 20
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 760
+    unit: ml
+    portions:
+      - { id: water-dough, amount: 60, note: for the shell dough }
+      - { id: water-pani, amount: 700, note: for the pani }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+    portions:
+      - { id: salt-shells, amount: 2 }
+      - { id: salt-pani, amount: 3 }
+      - { id: salt-filling, amount: 3 }
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 800
+    unit: ml
+    consumedFraction: 0.06
+    consumedFractionNote: "Most of the oil stays in the pan; a little is absorbed by the shells."
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 30
+    unit: g
+    note: chopped, with the stalks
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped, with the stalks
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 30
+    unit: g
+    note: soaked in a little warm water and strained
+  - id: jaggery
+    ingredientRef: jaggery
+    form: block
+    amount: 20
+    unit: g
+    note: grated
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 5
+    unit: g
+    note: dry-roasted before grinding
+    portions:
+      - { id: cumin-pani, amount: 3 }
+      - { id: cumin-filling, amount: 2 }
+  - id: black-salt
+    ingredientRef: black-salt
+    form: ground
+    amount: 4
+    unit: g
+    portions:
+      - { id: black-salt-pani, amount: 2 }
+      - { id: black-salt-filling, amount: 2 }
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 250
+    unit: g
+    note: peeled and mashed
+  - id: chickpea
+    ingredientRef: chickpea
+    form: dried
+    amount: 100
+    unit: g
+    note: soaked overnight and boiled until soft
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 30
+    unit: g
+    note: finely chopped
+  - id: chilli-powder
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: make-pani, durationMin: 10, type: active, phase: prep }
+  - { id: make-shell-dough, durationMin: 8, type: active, phase: prep }
+  - { id: rest-shells, durationMin: 20, type: passive }
+  - { id: cook-filling, durationMin: 10, type: "parallel-with:rest-shells", phase: prep }
+  - { id: roll-shells, durationMin: 20, type: active, phase: prep }
+  - { id: fry-shells, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The pani keeps for two days in the fridge, and the filling for a day. Make the shells on the day, because they lose their crispness within hours.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rest-shells
+      text: Resting the dough lets the semolina take up the water, so the shells roll thin and puff hollow when fried rather than splitting.
+  commonPitfalls:
+    - stepId: fry-shells
+      text: A shell that is not pressed into a round or is fried in cool oil stays flat and sticks to the pan. Fry in hot oil, and press the air out of each shell as it goes in.
+---
+
+<Step id="make-pani">
+  Put the <Qty ref="mint"/>, the <Qty ref="coriander"/>, the <Qty ref="green-chilli"/>, the
+  <Qty ref="ginger"/> and the <Qty ref="cumin-pani"/> into a blender with the
+  <Qty ref="water-pani"/>. Blend until fine. Strain it into a jug, and stir in the
+  <Qty ref="tamarind"/>, the <Qty ref="jaggery"/>, the <Qty ref="black-salt-pani"/> and the
+  <Qty ref="salt-pani"/>. Chill it. This takes <Dur step="make-pani"/>.
+</Step>
+
+<Step id="make-shell-dough">
+  Mix the <Qty ref="semolina"/>, the <Qty ref="flour"/> and the <Qty ref="salt-shells"/>. Add the
+  <Qty ref="water-dough"/> a little at a time and knead for <Dur step="make-shell-dough"/>, until the
+  dough is firm and smooth. Cover it.
+</Step>
+
+<Step id="rest-shells">
+  Leave the dough, covered, for <Dur step="rest-shells"/>.
+</Step>
+
+<Step id="cook-filling">
+  Mash the <Qty ref="potato"/> and the <Qty ref="chickpea"/> together. Stir in the <Qty ref="onion"/>,
+  the <Qty ref="cumin-filling"/>, the <Qty ref="black-salt-filling"/>, the <Qty ref="chilli-powder"/>
+  and the <Qty ref="salt-filling"/>. This takes <Dur step="cook-filling"/>.
+</Step>
+
+<Step id="roll-shells">
+  Roll the dough thin and cut it into small rounds. Press each round into a thin disc, and keep the
+  shells covered until they are fried. This takes <Dur step="roll-shells"/>.
+</Step>
+
+<Step id="fry-shells">
+  Heat the <Qty ref="frying-oil"/> to a steady medium heat. Fry the shells in batches for
+  <Dur step="fry-shells"/>, pressing each one under the oil with a slotted spoon, until they puff hollow
+  and turn crisp and pale gold. Drain them. To serve, make a small hole in each shell, fill it with the
+  potato and chickpea, and dip it in the cold pani.
+</Step>

@@ -1,0 +1,92 @@
+---
+title: Nước Chấm
+subtitle: A Vietnamese dipping sauce of fish sauce, lime, sugar and water with garlic and chilli, made in one batch to serve a table of six and to dress rolls, rice plates and grills.
+label: Basic
+defaultServings: 6
+difficulty: Easy
+names:
+  searchOnly: ["nuoc cham", "nuoc mam cham", "nuoc mam pha"]
+tags:
+  cuisine: [vietnamese]
+  course: [condiment]
+  method: [no-cook]
+relatedRecipes: [goi-cuon, cha-gio, bun-cha, com-tam, banh-xeo]
+image:
+  src: images/recipes/nuoc-cham.webp
+  alt: "Small white dish of nước chấm: a clear orange dipping sauce with minced garlic and red chilli, set among cucumber strips, carrot and grilled meat on a plate"
+ingredients:
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 90
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 50
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 160
+    unit: ml
+    note: warm, for dissolving the sugar
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 80
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: finely minced
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 10
+    unit: g
+    note: finely sliced
+steps:
+  - { id: dissolve-sugar, durationMin: 4, type: active, phase: cook }
+  - { id: cool-syrup, durationMin: 15, type: passive }
+  - { id: combine, durationMin: 3, type: active, phase: prep }
+  - { id: infuse, durationMin: 30, type: passive }
+makeAhead:
+  aheadInstructions: The sauce is best made a few hours before it is needed, so the garlic and chilli have time to soften in it. It keeps covered in the fridge for a few days.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: dissolve-sugar
+      text: The sugar is dissolved in warm water before anything else goes in. Undissolved sugar sits in the bottom of the bowl and makes the first spoonful sweet and the last one sour.
+    - stepId: combine
+      text: The fish sauce and lime go in after the syrup has cooled, so that the lime keeps its brightness and the fish sauce does not darken in the heat.
+  commonPitfalls:
+    - stepId: infuse
+      text: Garlic left in the sauce for a day turns harsh and sulphurous. Make it within a day of serving, and strain the garlic out if it will stand longer.
+---
+
+<Step id="dissolve-sugar">
+  Warm the <Qty ref="water"/> until it is hot to the touch but not boiling, and stir in the
+  <Qty ref="sugar"/> until it has dissolved to a clear syrup. This takes
+  <Dur step="dissolve-sugar"/>.
+</Step>
+
+<Step id="cool-syrup">
+  Leave the syrup to cool to room temperature for <Dur step="cool-syrup"/>.
+</Step>
+
+<Step id="combine">
+  Stir the <Qty ref="fish-sauce"/>, the <Qty ref="lime"/>, the <Qty ref="garlic"/> and the
+  <Qty ref="chilli"/> into the cooled syrup. Taste it on the back of a spoon, and check that it
+  reads sour, then salty, then sweet, with the sweetness rounding off the other two; this takes
+  <Dur step="combine"/>.
+</Step>
+
+<Step id="infuse">
+  Cover the bowl and leave the sauce for <Dur step="infuse"/>, so that the garlic and chilli
+  soften into it before it is served.
+</Step>

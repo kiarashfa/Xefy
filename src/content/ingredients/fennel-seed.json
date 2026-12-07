@@ -1,0 +1,54 @@
+{
+  "id": "fennel-seed",
+  "name": "Fennel Seed",
+  "proseName": "fennel seed",
+  "category": "spice",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": true,
+  "forms": [
+    {
+      "id": "whole",
+      "label": "Whole seed",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "171323",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171323/nutrients",
+      "sourceNote": "USDA's record for dried fennel seed, used whole. It is a separate record from the fennel bulb, which is the vegetable.",
+      "nutritionPer100g": {
+        "kcal": 345,
+        "protein": 15.8,
+        "fat": 14.87,
+        "carbs": 52.29,
+        "fiber": 39.8,
+        "calcium": 1196,
+        "iron": 18.54,
+        "magnesium": 385,
+        "phosphorus": 487,
+        "potassium": 1694,
+        "sodium": 88,
+        "zinc": 3.7,
+        "copper": 1.067,
+        "manganese": 6.533,
+        "vitaminC": 21,
+        "thiamin": 0.408,
+        "riboflavin": 0.353,
+        "niacin": 6.05,
+        "vitaminB6": 0.47,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 7,
+        "vitaminDMcg": 0,
+        "saturatedFat": 0.48,
+        "monounsaturatedFat": 9.91,
+        "polyunsaturatedFat": 1.69,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerTbsp": 5.8,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/fennel-seed-thumb.webp"
+}

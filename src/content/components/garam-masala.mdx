@@ -1,0 +1,67 @@
+---
+title: Garam Masala
+summary: "The North Indian finishing blend: cumin, cardamom, cloves and cinnamon toasted whole and ground, then mixed with ground coriander, black pepper and nutmeg."
+batchLabel: About 25 g
+standalonePage: true
+image:
+  src: images/components/garam-masala.webp
+  alt: "A steel dish filled with ground garam masala, a fine golden-brown spice powder"
+ingredients:
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 8
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are picked out after toasting and only the black seeds go into the blend."
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1.5
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 3
+    unit: g
+    note: a short piece of cassia bark
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 3
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.5
+    unit: g
+steps:
+  - { id: toast-spices, durationMin: 3, type: active, phase: prep }
+  - { id: grind-spices, durationMin: 3, type: active, phase: prep }
+---
+
+<Step id="toast-spices">
+  Put the <Qty ref="cumin"/>, <Qty ref="cardamom"/>, <Qty ref="cloves"/> and
+  <Qty ref="cinnamon"/> into a dry pan over a low heat. Shake the pan constantly for
+  <Dur step="toast-spices"/>, until the cumin darkens a shade and the kitchen smells
+  sweet and warm. Tip them straight onto a cool plate: left in the pan they keep
+  cooking and turn bitter.
+</Step>
+
+<Step id="grind-spices">
+  Split the cardamom pods and discard the husks. Grind the toasted spices to a fine
+  powder, then stir in the <Qty ref="coriander"/>, <Qty ref="pepper"/> and
+  <Qty ref="nutmeg"/>, over <Dur step="grind-spices"/>. Sieve out any coarse bark.
+  Keep the blend in a sealed jar away from light; it is at its best within a few
+  weeks.
+</Step>

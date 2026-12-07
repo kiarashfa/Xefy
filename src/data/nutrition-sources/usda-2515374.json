@@ -1,0 +1,48 @@
+{
+  "sourceDataset": "USDA FDC Foundation",
+  "sourceId": "2515374",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/2515374/nutrients",
+  "description": "Nuts, cashew nuts, raw",
+  "category": "Nut and Seed Products",
+  "publicationDate": "4/20/2023",
+  "retrieved": "2026-12-07",
+  "nutritionPer100g": {
+    "kcal": 533.478,
+    "protein": 17.442,
+    "fat": 38.86,
+    "carbs": 36.289,
+    "fiber": 4.104,
+    "calcium": 41.95,
+    "iron": 5.988,
+    "magnesium": 250.6,
+    "phosphorus": 532.2,
+    "potassium": 638.3,
+    "sodium": 4.759,
+    "zinc": 5.071,
+    "copper": 2.218,
+    "manganese": 1.949,
+    "seleniumMcg": 20.67
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 4.811,
+      "unit": "g"
+    },
+    {
+      "number": "202",
+      "name": "Nitrogen",
+      "amount": 3.291,
+      "unit": "g"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 2.598,
+      "unit": "g"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": []
+}

@@ -1,0 +1,143 @@
+---
+title: Paneer Makhani
+subtitle: Cubes of paneer, fried until golden, in a smooth tomato gravy enriched with cashew, butter and cream and scented with fenugreek leaves.
+label: Home stovetop
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [pan-frying, simmering]
+names:
+  alsoKnownAs:
+    - { name: Paneer Butter Masala, region: India }
+  notToBeConfusedWith:
+    - name: Butter chicken
+      note: The same butter and tomato family of sauce, made with grilled chicken rather than fried paneer. This dish is the vegetarian one, and its cubes are fried in butter instead of being grilled.
+      slugRef: butter-chicken
+image:
+  src: images/recipes/paneer-makhani.webp
+  alt: "Paneer makhani in an oval glass dish: pieces of paneer in an orange-brown creamy tomato gravy with coriander leaves, on a red cloth"
+ingredients:
+  - id: paneer
+    ingredientRef: paneer
+    form: fresh
+    amount: 400
+    unit: g
+    note: cut into cubes
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 70
+    unit: g
+    portions:
+      - { id: butter-paneer, amount: 20 }
+      - { id: butter-gravy, amount: 30 }
+      - { id: butter-finish, amount: 20 }
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 120
+    unit: g
+    note: finely chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: tinned-tomato
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 400
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 15
+    unit: g
+  - id: cashew
+    ingredientRef: cashew
+    form: raw
+    amount: 30
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: double-cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 100
+    unit: g
+  - id: kasuri-methi
+    ingredientRef: kasuri-methi
+    form: dried-leaves
+    amount: 3
+    unit: g
+    note: rubbed between the palms
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { componentRef: garam-masala, multiplier: 0.3 }
+  - { id: fry-paneer, durationMin: 8, type: active, phase: prep }
+  - { id: cook-onion, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-gravy, durationMin: 15, type: passive }
+  - { id: finish-makhani, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The gravy can be made a day ahead, up to the point where the cream goes in. Fry the paneer just before serving, since it softens if it sits in the sauce.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: finish-makhani
+      text: Letting the gravy boil after the cream goes in can split it. Warm it gently and keep it below a simmer.
+---
+
+<Step id="fry-paneer">
+  Melt the <Qty ref="butter-paneer"/> in a heavy pan over a medium-high heat, and fry the
+  <Qty ref="paneer"/> cubes for <Dur step="fry-paneer"/>, turning them, until golden on every
+  side. Lift them out and set them aside.
+</Step>
+
+<Step id="cook-onion">
+  Melt the <Qty ref="butter-gravy"/> in the same pan over a medium heat, and cook the
+  <Qty ref="onion"/> for <Dur step="cook-onion"/>, until soft and golden. Stir in the
+  <Qty ref="ginger"/>, the <Qty ref="garlic"/> and the <Qty ref="kashmiri-chilli"/>, and cook for
+  a minute more. Add the garam masala from the step above.
+</Step>
+
+<Step id="simmer-gravy">
+  Add the <Qty ref="tinned-tomato"/>, breaking it up, with the <Qty ref="tomato-puree"/>, the
+  <Qty ref="cashew"/>, the <Qty ref="sugar"/> and the <Qty ref="salt"/>. Simmer for
+  <Dur step="simmer-gravy"/>, then blend until smooth and return the gravy to the pan.
+</Step>
+
+<Step id="finish-makhani">
+  Stir in the <Qty ref="butter-finish"/>, the <Qty ref="double-cream"/> and the
+  <Qty ref="kasuri-methi"/>. Add the fried paneer and warm it through for
+  <Dur step="finish-makhani"/>, without letting the gravy boil. Scatter over the
+  <Qty ref="coriander-leaf"/> to serve.
+</Step>

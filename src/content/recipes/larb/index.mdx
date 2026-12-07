@@ -1,0 +1,136 @@
+---
+title: Larb Gai
+subtitle: Minced chicken dressed with lime, fish sauce, dried chilli and toasted rice powder, with shallot, herbs and raw cabbage; the Thai, or Isan, version of the salad.
+label: Isan
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Larb gai
+      region: Thailand
+      lang: th
+      note: The Thai version with chicken, which is the form this page describes.
+  notToBeConfusedWith:
+    - name: Larb
+      slugRef: larb-lao
+      note: The Lao version is a separate dish with its own method and regional character. This page is the Thai, or Isan, version from the north-east of Thailand.
+  searchOnly: ["laap", "laab", "larb kai"]
+tags:
+  cuisine: [thai]
+  course: [salad]
+  method: [no-cook]
+image:
+  src: images/recipes/larb.webp
+  alt: "Minced chicken larb on a white plate with jasmine rice, topped with coriander, chilli flakes and toasted rice powder, with carrot, cucumber and a lettuce leaf"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 400
+    unit: g
+    note: minced finely by hand or in a food processor
+  - id: rice
+    ingredientRef: rice
+    form: jasmine
+    amount: 30
+    unit: g
+    note: dry-fried in a pan until golden, then ground coarsely
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 10
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 60
+    unit: ml
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: flakes
+    amount: 4
+    unit: g
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced thinly
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: sliced
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 10
+    unit: g
+    note: torn
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 100
+    unit: g
+    note: finely shredded, to serve
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 80
+    unit: g
+    note: sliced, to serve
+steps:
+  - { id: cook-chicken, durationMin: 6, type: active, phase: cook }
+  - { id: toast-rice, durationMin: 5, type: "parallel-with:cook-chicken", phase: cook }
+  - { id: dress, durationMin: 5, type: active, phase: prep }
+  - { id: assemble, durationMin: 4, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The toasted rice powder keeps for several days in a jar. The salad itself is dressed and eaten at once.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: toast-rice
+      text: The rice is toasted dry until golden and then ground coarsely, because it gives the salad its nutty roasted note and a texture that the chicken alone cannot provide.
+    - stepId: dress
+      text: The chicken is dressed while still warm, so the lime and fish sauce are absorbed into the meat rather than sitting on top of it.
+  commonPitfalls:
+    - stepId: cook-chicken
+      text: Minced chicken cooked too hard dries out and turns crumbly. Cook it gently in a little oil until it has just turned white, and stop there.
+---
+
+<Step id="cook-chicken">
+  Heat the <Qty ref="oil"/> in a pan and cook the <Qty ref="chicken"/>, breaking it up, over a
+  moderate heat for <Dur step="cook-chicken"/>, until it has just turned white and no pink
+  remains.
+</Step>
+
+<Step id="toast-rice">
+  Dry-fry the <Qty ref="rice"/> in a pan over a moderate heat for <Dur step="toast-rice"/>,
+  until it is golden, then grind it coarsely in a mortar.
+</Step>
+
+<Step id="dress">
+  Take the chicken off the heat and, while it is still warm, stir in the <Qty ref="lime"/>, the
+  <Qty ref="fish-sauce"/> and the <Qty ref="chilli"/>. The dressing should be sour and salty
+  and hot, and it should sit for <Dur step="dress"/> to take into the meat.
+</Step>
+
+<Step id="assemble">
+  Toss the <Qty ref="shallot"/>, the <Qty ref="spring-onion"/>, the <Qty ref="coriander"/>, the
+  <Qty ref="mint"/> and the ground rice through the chicken, and mound it on a plate. Serve with
+  the <Qty ref="cabbage"/> and the <Qty ref="cucumber"/> alongside.
+</Step>

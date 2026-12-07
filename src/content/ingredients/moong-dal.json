@@ -1,0 +1,63 @@
+{
+  "id": "moong-dal",
+  "name": "Moong Dal",
+  "proseName": "moong dal",
+  "category": "pulse",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "yellow-split",
+      "label": "Yellow, split and husked",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174256",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174256/nutrients",
+      "sourceNote": "USDA has no record for moong dal, which is split and husked yellow mung beans. This is USDA's record for whole raw mung beans, the same bean before splitting. The density is a class estimate for dried pulses, not the whole bean's measure.",
+      "nutritionCaveat": "Cited against whole raw mung beans. Splitting and husking remove most of the seed coat, which carries most of the fibre, so the fibre figure overstates what the dal provides.",
+      "nutritionPer100g": {
+        "kcal": 347,
+        "protein": 23.86,
+        "fat": 1.15,
+        "carbs": 62.62,
+        "fiber": 16.3,
+        "sugars": 6.6,
+        "calcium": 132,
+        "iron": 6.74,
+        "magnesium": 189,
+        "phosphorus": 367,
+        "potassium": 1246,
+        "sodium": 15,
+        "zinc": 2.68,
+        "copper": 0.941,
+        "manganese": 1.035,
+        "seleniumMcg": 8.2,
+        "vitaminC": 4.8,
+        "thiamin": 0.621,
+        "riboflavin": 0.233,
+        "niacin": 2.251,
+        "vitaminB6": 0.382,
+        "folateMcg": 625,
+        "choline": 97.9,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 6,
+        "vitaminE": 0.51,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 9,
+        "saturatedFat": 0.348,
+        "monounsaturatedFat": 0.161,
+        "polyunsaturatedFat": 0.384,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 192,
+        "gPerTbsp": 12,
+        "densitySource": "estimated",
+        "densityClass": "legume-dried"
+      }
+    }
+  ],
+  "image": "images/ingredients/moong-dal-thumb.webp"
+}

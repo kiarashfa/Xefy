@@ -1,0 +1,59 @@
+{
+  "id": "mango",
+  "name": "Mango",
+  "proseName": "mango",
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, ripe",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169910",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169910/nutrients",
+      "nutritionPer100g": {
+        "kcal": 60,
+        "protein": 0.82,
+        "fat": 0.38,
+        "carbs": 14.98,
+        "fiber": 1.6,
+        "sugars": 13.66,
+        "calcium": 11,
+        "iron": 0.16,
+        "magnesium": 10,
+        "phosphorus": 14,
+        "potassium": 168,
+        "sodium": 1,
+        "zinc": 0.09,
+        "copper": 0.111,
+        "manganese": 0.063,
+        "seleniumMcg": 0.6,
+        "vitaminC": 36.4,
+        "thiamin": 0.028,
+        "riboflavin": 0.038,
+        "niacin": 0.669,
+        "vitaminB6": 0.119,
+        "folateMcg": 43,
+        "choline": 7.6,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 54,
+        "vitaminE": 0.9,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 4.2,
+        "saturatedFat": 0.092,
+        "monounsaturatedFat": 0.14,
+        "polyunsaturatedFat": 0.071,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 165,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/mango-thumb.webp"
+}

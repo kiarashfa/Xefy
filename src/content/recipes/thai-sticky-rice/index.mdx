@@ -1,0 +1,50 @@
+---
+title: Khao Niaw
+subtitle: Glutinous rice soaked for several hours, steamed in a bamboo basket and kneaded while hot until tender and separate, served warm in a small woven basket. A serving is one portion of the batch.
+label: Steamed in a basket
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - { name: Sticky rice, region: Thailand, note: The English name for khao niaw. }
+  notToBeConfusedWith:
+    - name: Mango sticky rice
+      note: Khao niao mamuang, the dessert of this rice with coconut sauce and mango. It is a separate dish on its own page.
+      slugRef: mango-sticky-rice
+  searchOnly: ["khao niaw", "khao nieow", "khao niao", "glutinous rice"]
+tags:
+  cuisine: [thai]
+  course: [side]
+  method: [steaming]
+image:
+  src: images/recipes/thai-sticky-rice.webp
+  alt: "Steamed sticky rice turned out in a small woven bamboo basket lined with a plastic bag"
+ingredients:
+  - id: rice
+    ingredientRef: glutinous-rice
+    form: raw
+    amount: 400
+    unit: g
+    note: rinsed until the water runs clear
+steps:
+  - { id: soak-rice, durationMin: 240, type: passive }
+  - { id: steam-rice, durationMin: 25, type: passive }
+  - { id: knead-rice, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Sticky rice is best eaten the day it is steamed. It keeps covered at room temperature for a few hours.
+  freezable: true
+  freezeInstructions: Cool the steamed rice, then freeze it in a sealed bag.
+  reheatInstructions: Steam from frozen for several minutes, until it is soft and hot.
+---
+
+<Step id="soak-rice">
+  Cover the <Qty ref="rice"/> with plenty of water and leave it to soak for <Dur step="soak-rice"/>, until each grain is soft enough to bite through. Drain it well.
+</Step>
+
+<Step id="steam-rice">
+  Spread the drained rice over a cloth in a bamboo steamer set over boiling water. Cover and steam for <Dur step="steam-rice"/>, until the grains are translucent and tender through.
+</Step>
+
+<Step id="knead-rice">
+  Tip the hot rice into a bowl and press and turn it with a wooden spoon or your hand for <Dur step="knead-rice"/>. This releases the steam and separates the grains, and it keeps the rice from clumping as it cools.
+</Step>

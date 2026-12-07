@@ -1,0 +1,104 @@
+---
+title: Chicken Tikka
+subtitle: Boneless chicken thigh marinated in spiced yoghurt and grilled over high heat until charred at the edges and juicy within.
+label: Home grill
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [starter]
+  method: [grilling]
+names:
+  notToBeConfusedWith:
+    - name: Chicken tikka masala
+      note: The tomato and cream curry made from tikka pieces. This recipe is the grilled chicken alone, with no sauce.
+      slugRef: chicken-tikka-masala
+    - name: Tandoori chicken
+      note: Bone-in thighs roasted whole as a main course. Chicken tikka is boneless pieces, marinated and grilled as a starter.
+      slugRef: tandoori-chicken
+image:
+  src: images/recipes/chicken-tikka.webp
+  alt: "Chargrilled chicken tikka pieces heaped on a white oval plate with cucumber and onion slices"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 700
+    unit: g
+    note: boneless and skinless, cut into large cubes
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 150
+    unit: g
+    note: plain, whisked smooth
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 15
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 6
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+  - id: vegetable-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 20
+    unit: ml
+    note: for brushing
+steps:
+  - { componentRef: garam-masala, multiplier: 0.3 }
+  - { id: marinate-chicken, durationMin: 180, type: passive }
+  - { id: thread-skewers, durationMin: 8, type: active, phase: prep }
+  - { id: grill-chicken, durationMin: 14, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken can be marinated overnight in the fridge. Thread and grill it just before serving, since the edges lose their char as the pieces stand.
+  freezable: true
+  freezeInstructions: Freeze the marinated, uncooked chicken for up to a month, and thaw it fully in the fridge before cooking.
+  reheatInstructions: Reheat cooked pieces under a hot grill for a few minutes, until they are heated through and the edges crisp again.
+notes:
+  commonPitfalls:
+    - stepId: grill-chicken
+      text: A cool grill steams the chicken pale and dry. Heat it until it is smoking hot, and give the pieces space so that they char rather than steam.
+---
+
+<Step id="marinate-chicken">
+  Mix the <Qty ref="yoghurt"/>, the <Qty ref="lemon-juice"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="garlic"/>, the <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/>, the
+  <Qty ref="salt"/> and the garam masala from the step above. Add the <Qty ref="chicken"/> and turn
+  it to coat, then cover it and leave it for <Dur step="marinate-chicken"/>.
+</Step>
+
+<Step id="thread-skewers">
+  Thread the chicken onto skewers, leaving a little space between the pieces, and brush them with
+  the <Qty ref="vegetable-oil"/>.
+</Step>
+
+<Step id="grill-chicken">
+  Grill the skewers over the hottest heat you can make for <Dur step="grill-chicken"/>, turning them
+  once or twice, until the chicken is charred at the edges and cooked right through.
+</Step>

@@ -1,0 +1,146 @@
+---
+title: Pad See Ew
+subtitle: Fresh wide rice noodles stir-fried over fierce heat with pork, egg and Chinese greens in dark soy, until they char at the edges.
+label: Dark soy
+defaultServings: 2
+difficulty: Medium
+names:
+  searchOnly: ["phat see ew", "pad see yew", "pad si ew"]
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [stir-frying]
+image:
+  src: images/recipes/pad-see-ew.webp
+  alt: "Close view of pad see ew on a white plate: wide flat rice noodles stir-fried dark with minced pork and gai lan stems and leaves"
+ingredients:
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: fresh
+    amount: 300
+    unit: g
+    note: separated gently by hand
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 150
+    unit: g
+    note: sliced thinly
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: chopped
+  - id: greens
+    ingredientRef: bok-choy
+    form: raw
+    amount: 100
+    unit: g
+    note: stems and leaves cut into short pieces; the traditional green is Chinese broccoli, and bok choy is the nearest
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: dark-soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 25
+    unit: ml
+  - id: light-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 10
+    unit: ml
+  - id: oyster-sauce
+    ingredientRef: oyster-sauce
+    form: standard
+    amount: 15
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated off the block
+  - id: pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 25
+    unit: ml
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 10
+    unit: g
+    note: sliced and soaked in the vinegar, to serve
+  - id: vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 15
+    unit: ml
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 50
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.35
+    consumedFractionNote: "The wedges are squeezed and the peel and pith are left on the plate. This is an editorial estimate."
+steps:
+  - { id: prep, durationMin: 8, type: active, phase: prep }
+  - { id: fry-pork, durationMin: 3, type: active, phase: cook }
+  - { id: fry-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: add-egg, durationMin: 2, type: active, phase: cook }
+  - { id: add-greens, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chilli can be soaked in the vinegar an hour ahead. The noodles have to be fried at the last minute, and the dish does not keep.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: fry-noodles
+      text: The noodles are fried with the sauce over high heat so that the dark soy catches on the wide sheets and they char in places, which is the flavour the dish is known for.
+    - stepId: add-egg
+      text: The egg is set in a clear space in the wok before it is folded through, so it is scrambled into the noodles rather than left in pieces.
+  commonPitfalls:
+    - stepId: fry-noodles
+      text: Wide noodles that are stirred too much break into shreds. Lift and turn them with the spatula and let them sit in the hot wok between turns.
+---
+
+<Step id="prep">
+  Cut the <Qty ref="pork"/> into thin slices and chop the <Qty ref="garlic"/>. Cut the
+  <Qty ref="greens"/> into short pieces and separate the <Qty ref="noodles"/> gently. Soak the
+  <Qty ref="chilli"/> in the <Qty ref="vinegar"/> at the side of the stove. This takes
+  <Dur step="prep"/>.
+</Step>
+
+<Step id="fry-pork">
+  Heat the <Qty ref="oil"/> in a wok until it shimmers. Fry the <Qty ref="pork"/> and the
+  <Qty ref="garlic"/> for <Dur step="fry-pork"/>, until the pork is crisp at the edges.
+</Step>
+
+<Step id="fry-noodles">
+  Add the <Qty ref="noodles"/>, the <Qty ref="dark-soy"/>, the <Qty ref="light-soy"/>, the
+  <Qty ref="oyster-sauce"/>, the <Qty ref="palm-sugar"/> and the <Qty ref="pepper"/>. Toss and lift
+  over high heat for <Dur step="fry-noodles"/>, until the sheets have taken up the colour and
+  are charred in places.
+</Step>
+
+<Step id="add-egg">
+  Push the noodles to one side, pour the <Qty ref="egg"/> into the clear space and let it set
+  for a moment. Break it up and fold it through over <Dur step="add-egg"/>.
+</Step>
+
+<Step id="add-greens">
+  Add the <Qty ref="greens"/> and toss for <Dur step="add-greens"/>, until just wilted. Turn
+  out onto plates and serve with the soaked <Qty ref="chilli"/> and the <Qty ref="lime"/>.
+</Step>

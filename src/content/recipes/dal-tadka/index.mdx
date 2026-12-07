@@ -1,0 +1,150 @@
+---
+title: Dal Tadka
+subtitle: Split pigeon peas and yellow moong dal simmered soft, then finished with a tadka of cumin, dried chilli, garlic and tomato fried in ghee.
+label: Home stovetop
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [simmering]
+names:
+  notToBeConfusedWith:
+    - name: Dal makhani
+      note: Whole black urad dal, slow-simmered and enriched with butter and cream. Dal tadka uses split pulses cooked quickly and finished with a spiced fat, and has no cream.
+      slugRef: dal-makhani
+image:
+  src: images/recipes/dal-tadka.webp
+  alt: "Dal tadka in a white bowl: yellow lentils topped with two dried red chillies and chopped coriander, with a lime half and red onions beside"
+ingredients:
+  - id: toor-dal
+    ingredientRef: pigeon-peas
+    form: split-dried
+    amount: 150
+    unit: g
+    note: rinsed until the water runs clear
+  - id: moong-dal
+    ingredientRef: moong-dal
+    form: yellow-split
+    amount: 50
+    unit: g
+    note: rinsed until the water runs clear
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 800
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 80
+    unit: g
+    note: finely chopped
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: sliced
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: slit lengthwise
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 30
+    unit: g
+    portions:
+      - { id: ghee-onion, amount: 6 }
+      - { id: ghee-tadka, amount: 24 }
+  - id: cumin-seed
+    ingredientRef: cumin
+    form: whole
+    amount: 3
+    unit: g
+  - id: dried-chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 2
+    unit: g
+    note: broken in half
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: g
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped
+steps:
+  - { id: cook-dal, durationMin: 30, type: passive }
+  - { id: fry-onion, durationMin: 8, type: "parallel-with:cook-dal", phase: prep }
+  - { id: make-tadka, durationMin: 4, type: active, phase: cook }
+  - { id: combine-dal, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dal can be cooked a day ahead. It thickens as it stands, so loosen it with hot water when reheating, and make the tadka fresh just before serving.
+  freezable: true
+  freezeInstructions: Freeze the cooked dal, without the tadka, for up to three months. Thaw it fully before reheating.
+  reheatInstructions: Warm the dal gently with a splash of hot water, stirring until hot right through, then make the tadka and pour it over.
+notes:
+  techniqueRationale:
+    - stepId: make-tadka
+      text: The spices are fried in hot fat and poured over the dal at the end. Their oils are released into the fat and carried through the whole dish, which is what the word tadka describes.
+  commonPitfalls:
+    - stepId: make-tadka
+      text: Burnt garlic or cumin turns the whole tadka bitter. Keep the heat moderate, and pour the tadka over the dal as soon as the garlic has taken colour.
+---
+
+<Step id="cook-dal">
+  Put the <Qty ref="toor-dal"/> and the <Qty ref="moong-dal"/> into a heavy pan with the
+  <Qty ref="water"/>, and bring it to the boil. Skim the scum, add the <Qty ref="turmeric"/> and
+  the <Qty ref="salt"/>, and simmer, partly covered, for <Dur step="cook-dal"/>, until the dal is soft
+  enough to crush between the fingers.
+</Step>
+
+<Step id="fry-onion">
+  While the dal cooks, fry the <Qty ref="onion"/> in the <Qty ref="ghee-onion"/> over a medium
+  heat for <Dur step="fry-onion"/>, until golden at the edges.
+</Step>
+
+<Step id="make-tadka">
+  Heat the <Qty ref="ghee-tadka"/> in a small pan over a medium heat. Add the
+  <Qty ref="cumin-seed"/>, and when it sizzles, add the <Qty ref="dried-chilli"/>, the
+  <Qty ref="garlic"/>, the <Qty ref="ginger"/> and the <Qty ref="green-chilli"/>. Fry for
+  <Dur step="make-tadka"/>, then add the <Qty ref="tomato"/> and cook until it breaks down.
+</Step>
+
+<Step id="combine-dal">
+  Whisk the cooked dal until it is smooth and loose, and stir the fried onion into it. Pour the
+  hot tadka over the dal, stand back for the sizzle, and stir it through for
+  <Dur step="combine-dal"/>. Finish with the <Qty ref="lemon-juice"/> and the
+  <Qty ref="coriander-leaf"/>.
+</Step>

@@ -1,0 +1,138 @@
+---
+title: Pad Krapow Moo
+subtitle: Minced pork stir-fried hard with holy basil, garlic and bird's eye chilli, served over rice with a fried egg.
+label: Holy basil
+defaultServings: 2
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Phat kaphrao
+      region: Thailand
+      lang: th
+      note: The Thai name, which means stir-fried holy basil.
+  searchOnly: ["pad krapao", "pad kra pao", "phat krapao"]
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [stir-frying]
+image:
+  src: images/recipes/pad-krapow.webp
+  alt: "Pad krapow on rice: stir-fried minced pork with holy basil leaves and red chilli, topped with a fried egg with a runny yolk and sliced green chilli"
+ingredients:
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 300
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: chopped
+  - id: chillies
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 20
+    unit: g
+    note: finely sliced
+  - id: beans
+    ingredientRef: long-beans
+    form: raw
+    amount: 60
+    unit: g
+    note: cut into short lengths
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 20
+    unit: ml
+  - id: oyster-sauce
+    ingredientRef: oyster-sauce
+    form: standard
+    amount: 15
+    unit: ml
+  - id: soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 5
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated off the block
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: basil
+    ingredientRef: holy-basil
+    form: fresh
+    amount: 40
+    unit: g
+    note: picked, the stalks left on
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: for two fried eggs, to serve
+steps:
+  - { id: prep, durationMin: 8, type: active, phase: prep }
+  - { id: fry-egg, durationMin: 4, type: "parallel-with:fry-pork", phase: cook }
+  - { id: fry-aromatics, durationMin: 2, type: active, phase: cook }
+  - { id: fry-pork, durationMin: 5, type: active, phase: cook }
+  - { id: season, durationMin: 1, type: active, phase: cook }
+  - { id: add-basil, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Everything has to happen at the last minute. The pork can be minced and the aromatics prepared in advance, but the stir-fry itself is made to order.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: fry-pork
+      text: The pork is fried over fierce heat without stirring for a moment at a time, so that it browns in places rather than steaming grey. The sauce goes in only once the meat has coloured.
+    - stepId: add-basil
+      text: The basil is added at the very end and only just wilted; holy basil wilts and loses its aroma quickly under heat.
+  commonPitfalls:
+    - stepId: fry-pork
+      text: A small wok or a cool pan steams the mince and makes it wet. Cook it in two batches if the pan is crowded.
+---
+
+<Step id="prep">
+  Chop the <Qty ref="garlic"/>, slice the <Qty ref="chillies"/> finely, cut the
+  <Qty ref="beans"/> into short lengths and pick the <Qty ref="basil"/> from its stalks.
+  Keep each apart beside the stove; this takes <Dur step="prep"/>.
+</Step>
+
+<Step id="fry-egg">
+  Heat a little of the <Qty ref="oil"/> in a small frying pan and fry the <Qty ref="egg"/> in
+  two, with crisp edges and a runny yolk, for <Dur step="fry-egg"/>.
+</Step>
+
+<Step id="fry-aromatics">
+  Heat the rest of the <Qty ref="oil"/> in a wok until it smokes lightly. Fry the
+  <Qty ref="garlic"/> and the <Qty ref="chillies"/> for <Dur step="fry-aromatics"/>, until the
+  garlic is golden and the chilli smells sweet.
+</Step>
+
+<Step id="fry-pork">
+  Add the <Qty ref="pork"/> and break it up with a spatula. Leave it to brown for a moment at
+  a time, then keep it moving for <Dur step="fry-pork"/>, until it is cooked through and crisp
+  at the edges.
+</Step>
+
+<Step id="season">
+  Add the <Qty ref="fish-sauce"/>, the <Qty ref="oyster-sauce"/>, the <Qty ref="soy"/> and the
+  <Qty ref="palm-sugar"/>, and toss for <Dur step="season"/>. Add the <Qty ref="beans"/> and
+  toss once more.
+</Step>
+
+<Step id="add-basil">
+  Throw in the <Qty ref="basil"/> and toss for <Dur step="add-basil"/>, just until it
+  wilts. Turn out over rice and top with the fried eggs.
+</Step>

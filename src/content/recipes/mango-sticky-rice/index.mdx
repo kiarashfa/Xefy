@@ -1,0 +1,96 @@
+---
+title: Mango Sticky Rice
+subtitle: Glutinous rice steamed, then soaked in sweetened coconut milk, served with ripe mango slices and a spoon of thick coconut cream. A serving is a sixth of the plate.
+label: Ripe mango
+defaultServings: 6
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - { name: Khao niao mamuang, region: Thailand, lang: th, note: The Thai name for the dish. }
+  notToBeConfusedWith:
+    - name: Sticky rice
+      note: Plain steamed glutinous rice, khao niaw, without the coconut sauce or the mango. That is a separate page.
+      slugRef: thai-sticky-rice
+  searchOnly: ["khao niao mamuang", "khao niaw mamuang", "mango sticky rice"]
+tags:
+  cuisine: [thai]
+  course: [dessert]
+  method: [steaming]
+image:
+  src: images/recipes/mango-sticky-rice.webp
+  alt: "Mango sticky rice on a steel tray lined with banana leaf: a mound of sticky rice sprinkled with sesame seeds, sliced ripe mango and a small cup of coconut cream"
+ingredients:
+  - id: rice
+    ingredientRef: glutinous-rice
+    form: raw
+    amount: 300
+    unit: g
+    note: rinsed until the water runs clear
+  - id: coconut-milk
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 300
+    unit: ml
+    portions:
+      - { id: milk-rice, amount: 180 }
+      - { id: milk-sauce, amount: 120 }
+  - id: cream
+    ingredientRef: coconut-milk
+    form: cream
+    amount: 100
+    unit: ml
+    note: thick cream from the top of the tin, to finish
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 60
+    unit: g
+    note: grated
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 2
+    unit: g
+  - id: mango
+    ingredientRef: mango
+    form: raw
+    amount: 600
+    unit: g
+    note: two ripe yellow mangoes, peeled and sliced from the stone
+steps:
+  - { id: soak-rice, durationMin: 120, type: passive }
+  - { id: steam-rice, durationMin: 25, type: passive }
+  - { id: slice-mango, durationMin: 6, type: "parallel-with:soak-rice", phase: prep }
+  - { id: make-sauce, durationMin: 6, type: active, phase: prep }
+  - { id: dress-rice, durationMin: 15, type: passive }
+  - { id: serve, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The rice keeps covered for a few hours once it has been dressed. Slice the mango and make the cream on the day it is served.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="soak-rice">
+  Cover the <Qty ref="rice"/> with water and soak for <Dur step="soak-rice"/>, then drain it.
+</Step>
+
+<Step id="steam-rice">
+  Spread the drained rice in a steamer lined with muslin and steam for <Dur step="steam-rice"/>, until soft and translucent all the way through.
+</Step>
+
+<Step id="slice-mango">
+  Peel the <Qty ref="mango"/> and slice the flesh from the stone in thick strips while the rice soaks.
+</Step>
+
+<Step id="make-sauce">
+  Heat the <Qty ref="milk-sauce"/> with the <Qty ref="palm-sugar"/> and the <Qty ref="salt"/> over a low flame until the sugar has dissolved. Heat it without letting it boil, and keep it warm.
+</Step>
+
+<Step id="dress-rice">
+  Tip the hot rice into a bowl, pour over the <Qty ref="milk-rice"/> and the warm sauce, and fold them through. Cover and leave for <Dur step="dress-rice"/>, so the rice takes up the coconut milk.
+</Step>
+
+<Step id="serve">
+  Spoon the rice onto plates, lay the mango slices alongside, and spoon over the <Qty ref="cream"/>.
+</Step>

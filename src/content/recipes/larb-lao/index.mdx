@@ -1,0 +1,115 @@
+---
+title: Larb Lao
+subtitle: Minced pork cooked and dressed with padaek, lime, toasted glutinous rice powder, shallot, mint and chilli, served with raw cabbage and sticky rice. A serving is a quarter of the bowl and its rice.
+label: Pork, with padaek
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - { name: Laab, region: Laos, note: The same dish under another common transliteration. }
+  notToBeConfusedWith:
+    - name: Larb gai
+      note: The Thai, or Isan, larb of north-eastern Thailand. It is a separate dish with its own seasoning, and this Lao version is built on padaek and toasted sticky rice.
+      slugRef: larb
+  searchOnly: ["laap", "larb lao", "laab"]
+tags:
+  cuisine: [laotian]
+  course: [salad]
+  method: [pan-frying]
+ingredients:
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 500
+    unit: g
+    note: cooked in a dry pan until no longer pink
+  - id: padaek
+    ingredientRef: padaek
+    form: fermented
+    amount: 30
+    unit: g
+  - id: rice
+    ingredientRef: glutinous-rice
+    form: raw
+    amount: 230
+    unit: g
+    note: glutinous rice, split between the toasting and the serving
+    portions:
+      - { id: rice-toast, amount: 30 }
+      - { id: rice-serve, amount: 200 }
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 60
+    unit: ml
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced thinly
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: sliced
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 20
+    unit: g
+    note: leaves, torn
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: flakes
+    amount: 4
+    unit: g
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 150
+    unit: g
+    note: shredded, to serve
+steps:
+  - { id: soak-rice, durationMin: 120, type: passive }
+  - { id: steam-rice, durationMin: 25, type: "parallel-with:cook-pork", phase: cook }
+  - { id: toast-rice, durationMin: 8, type: active, phase: prep }
+  - { id: cook-pork, durationMin: 8, type: active, phase: cook }
+  - { id: dress-larb, durationMin: 6, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The pork can be cooked and the rice toasted a day ahead. Dress the larb with the lime and herbs just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: dress-larb
+      text: Lime and padaek added to hot pork cook off their brightness. Let the pork cool a little before the dressing goes in.
+---
+
+<Step id="soak-rice">
+  Cover the <Qty ref="rice-serve"/> with water and soak for <Dur step="soak-rice"/>, then drain it.
+</Step>
+
+<Step id="steam-rice">
+  Steam the drained <Qty ref="rice-serve"/> in a bamboo basket until tender and translucent, for <Dur step="steam-rice"/>. Keep it covered until it goes to the table.
+</Step>
+
+<Step id="toast-rice">
+  Dry-fry the <Qty ref="rice-toast"/> in a pan over a medium flame, shaking often, until golden. Grind it coarsely in a mortar; this is the toasted rice powder that gives larb its texture.
+</Step>
+
+<Step id="cook-pork">
+  Put the <Qty ref="pork"/> into a dry pan over a medium flame and break it up as it cooks, for <Dur step="cook-pork"/>, until it is cooked through. Pour off the excess fat, but keep a spoonful.
+</Step>
+
+<Step id="dress-larb">
+  Off the heat, stir in the <Qty ref="padaek"/>, the <Qty ref="lime"/>, the <Qty ref="chilli"/>, the <Qty ref="shallot"/>, the <Qty ref="spring-onion"/>, most of the <Qty ref="mint"/> and the <Qty ref="coriander"/>, then the ground rice. Serve in a bowl with the <Qty ref="cabbage"/>, the rest of the mint and the sticky rice alongside.
+</Step>

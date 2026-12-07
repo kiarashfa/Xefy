@@ -1,0 +1,183 @@
+---
+title: Curry Laksa
+subtitle: Rice noodles in a rich coconut-milk broth of dried shrimp and chilli paste, with prawns, cockles, fried tofu puffs, long beans and a halved egg. A serving is a quarter of the pot.
+label: Coconut, cockles and tofu puffs
+defaultServings: 4
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - { name: Laksa lemak, region: Malaysia, lang: ms, note: The coconut-milk laksa, which is also called curry laksa. }
+  searchOnly: ["curry laksa", "laksa lemak", "curry mee"]
+tags:
+  cuisine: [malaysian, singaporean]
+  course: [main-course]
+  method: [simmering]
+image:
+  src: images/recipes/curry-laksa.webp
+  alt: "Curry laksa in a white bowl: yellow egg noodles in an orange coconut curry broth with fish cake slices, a dark tofu puff, fried shallots and chopped mint"
+ingredients:
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 25
+    unit: g
+    note: soaked until soft, stalks removed
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 80
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 20
+    unit: g
+    note: bruised
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 15
+    unit: g
+    note: sliced
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: candlenut
+    ingredientRef: candlenut
+    form: raw
+    amount: 25
+    unit: g
+    note: ground into the paste
+  - id: terasi
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 5
+    unit: g
+    note: toasted before use
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 4
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: dried-shrimp
+    ingredientRef: dried-shrimp
+    form: dried
+    amount: 15
+    unit: g
+    note: soaked, then pounded into the paste
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 800
+    unit: ml
+  - id: coconut-milk
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: shrimp
+    ingredientRef: shrimp
+    form: raw
+    amount: 200
+    unit: g
+    note: peeled, heads and shells kept for the broth
+  - id: cockles
+    ingredientRef: cockles
+    form: raw
+    amount: 150
+    unit: g
+    note: shelled
+  - id: tofu
+    ingredientRef: tofu
+    form: fried
+    amount: 150
+    unit: g
+    note: cut into halves
+  - id: long-beans
+    ingredientRef: long-beans
+    form: raw
+    amount: 60
+    unit: g
+    note: cut into short lengths, blanched
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 10
+    unit: g
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: fresh-round
+    amount: 300
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 100
+    unit: g
+    note: halved
+steps:
+  - { id: grind-paste, durationMin: 15, type: active, phase: prep }
+  - { id: fry-paste, durationMin: 8, type: active, phase: cook }
+  - { id: simmer-broth, durationMin: 20, type: passive }
+  - { id: fry-tofu, durationMin: 6, type: "parallel-with:simmer-broth", phase: prep }
+  - { id: cook-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: assemble-laksa, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The paste and the broth keep for a day in the fridge. Add the seafood and the coconut milk on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="grind-paste">
+  Grind the <Qty ref="chilli"/>, <Qty ref="shallot"/>, <Qty ref="garlic"/>, <Qty ref="lemongrass"/>, <Qty ref="galangal"/>, <Qty ref="turmeric"/>, <Qty ref="candlenut"/>, the toasted <Qty ref="terasi"/>, the <Qty ref="coriander-seed"/> and the <Qty ref="cumin"/> with the soaked <Qty ref="dried-shrimp"/> to a smooth paste, for <Dur step="grind-paste"/>.
+</Step>
+
+<Step id="fry-paste">
+  Fry the paste in the <Qty ref="oil"/> over a medium flame for <Dur step="fry-paste"/>, until the oil separates. Add the <Qty ref="palm-sugar"/> and the <Qty ref="salt"/>.
+</Step>
+
+<Step id="simmer-broth">
+  Add the <Qty ref="water"/> and the <Qty ref="coconut-milk"/> and bring to a gentle simmer. Add the <Qty ref="shrimp"/> and the <Qty ref="cockles"/> and cook for <Dur step="simmer-broth"/>, until the prawns are pink and the cockles are cooked through.
+</Step>
+
+<Step id="fry-tofu">
+  Fry the <Qty ref="tofu"/> in a dry pan until golden and puffed, for <Dur step="fry-tofu"/>, and add to the broth to soak up its flavour.
+</Step>
+
+<Step id="cook-noodles">
+  Blanch the <Qty ref="long-beans"/> in boiling water, then cook the <Qty ref="noodles"/> in the same water until just tender. Drain them.
+</Step>
+
+<Step id="assemble-laksa">
+  Divide the noodles and the long beans between the bowls. Ladle over the broth with the prawns, cockles and tofu, and add the <Qty ref="egg"/> halves and the <Qty ref="mint"/> on top.
+</Step>

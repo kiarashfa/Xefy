@@ -1,0 +1,34 @@
+{
+  "id": "cockles",
+  "name": "Cockles",
+  "proseName": "cockles",
+  "category": "shellfish",
+  "animalOrigin": "shellfish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "molluscs"
+  ],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169803",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169803/nutrients",
+      "sourceNote": "USDA's cockle record is for a North Pacific species, not the cockles sold in Malaysian and Singaporean markets, which belong to a different family and genus. It is a stand-in for the mollusc, and the figures are approximate.",
+      "nutritionPer100g": {
+        "kcal": 79,
+        "protein": 13.5,
+        "fat": 0.7,
+        "carbs": 4.7,
+        "calcium": 30,
+        "iron": 16.2,
+        "thiamin": 0.01,
+        "riboflavin": 0.2,
+        "niacin": 3.2
+      }
+    }
+  ],
+  "image": "images/ingredients/cockles-thumb.webp"
+}

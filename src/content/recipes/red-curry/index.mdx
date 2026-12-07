@@ -1,0 +1,178 @@
+---
+title: Gaeng Phet
+subtitle: A Thai curry of dried red chillies pounded with the same aromatics as the green curry, cooked in coconut milk with pork and kaffir lime leaves.
+label: Central Thai
+defaultServings: 4
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - name: Red curry
+      region: Thailand
+      lang: en
+      note: The common English name for the dish.
+    - name: Kaeng phet
+      region: Thailand
+      lang: th
+      note: The Thai name, which translates as spicy curry.
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [simmering]
+image:
+  src: images/recipes/red-curry.webp
+  alt: "Thai red curry in a stoneware bowl: sliced pork in an orange coconut sauce with basil leaves and a slice of red chilli"
+ingredients:
+  - id: chillies
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 20
+    unit: g
+    note: soaked until soft, stems removed and seeds shaken out
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 30
+    unit: g
+    note: tough outer layers removed, sliced thinly
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced
+  - id: coriander-root
+    ingredientRef: coriander-root
+    form: root
+    amount: 15
+    unit: g
+    note: scraped and chopped
+  - id: lime-zest
+    ingredientRef: makrut-lime
+    form: zest
+    amount: 3
+    unit: g
+  - id: shrimp-paste
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 8
+    unit: g
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 5
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: white-pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: coconut
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+    portions:
+      - { id: coconut-cream, amount: 100, note: thick top layer, to fry the paste }
+      - { id: coconut-thin, amount: 300, note: the rest, to simmer }
+  - id: pork
+    ingredientRef: pork-shoulder
+    form: raw
+    amount: 500
+    unit: g
+    note: sliced into thin strips
+  - id: leaves
+    ingredientRef: makrut-lime
+    form: leaf
+    amount: 8
+    unit: g
+    note: torn
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 15
+    unit: g
+    note: grated off the block
+  - id: basil
+    ingredientRef: holy-basil
+    form: fresh
+    amount: 15
+    unit: g
+    note: picked, to finish
+steps:
+  - { id: make-paste, durationMin: 15, type: active, phase: prep }
+  - { id: prep-pork, durationMin: 8, type: "parallel-with:make-paste", phase: prep }
+  - { id: fry-paste, durationMin: 6, type: active, phase: cook }
+  - { id: simmer-curry, durationMin: 25, type: active, phase: cook }
+  - { id: finish, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The paste keeps covered in the fridge for a couple of days. The curry is best made on the day it is eaten.
+  freezable: true
+  freezeInstructions: The paste freezes well in small portions. Freeze the finished curry without the basil.
+  reheatInstructions: Reheat gently over a low heat and add the basil at the end.
+notes:
+  techniqueRationale:
+    - stepId: make-paste
+      text: The paste uses the same aromatics and the same ratio as the green curry paste, so the two differ only in their chillies. The dried red chilli gives the colour and the heat that the fresh green chilli gives in the other.
+    - stepId: fry-paste
+      text: Frying the paste in the thick cream until the oil separates is what gives a red curry its depth. A paste added straight to the thin milk stays raw and dusty.
+  commonPitfalls:
+    - stepId: simmer-curry
+      text: Pork shoulder left at a hard boil toughens and shreds. Keep the pan at a slow simmer until the strips are tender when pierced.
+---
+
+<Step id="make-paste">
+  Pound the <Qty ref="chillies"/>, the <Qty ref="shallot"/>, the <Qty ref="garlic"/>, the
+  <Qty ref="lemongrass"/>, the <Qty ref="galangal"/>, the <Qty ref="coriander-root"/>, the
+  <Qty ref="lime-zest"/> and the <Qty ref="shrimp-paste"/> together in a mortar, with a pinch
+  of the <Qty ref="salt"/>. Work in the <Qty ref="coriander"/>, the <Qty ref="cumin"/> and the
+  <Qty ref="white-pepper"/> last, and pound until smooth, which takes
+  <Dur step="make-paste"/>.
+</Step>
+
+<Step id="prep-pork">
+  Slice the <Qty ref="pork"/> into thin strips and tear the <Qty ref="leaves"/>. Keep them
+  apart on the board.
+</Step>
+
+<Step id="fry-paste">
+  Bring the <Qty ref="coconut-cream"/> to a simmer in a heavy pan and stir in the paste. Fry it
+  for <Dur step="fry-paste"/>, until the cream splits and the oil shows at the edges.
+</Step>
+
+<Step id="simmer-curry">
+  Add the <Qty ref="pork"/> and turn it in the paste until the strips are sealed. Pour in the
+  <Qty ref="coconut-thin"/>, bring it to a gentle simmer and cook for
+  <Dur step="simmer-curry"/>, until the pork is tender.
+</Step>
+
+<Step id="finish">
+  Add the <Qty ref="leaves"/>, the <Qty ref="fish-sauce"/> and the <Qty ref="palm-sugar"/>, and
+  simmer for <Dur step="finish"/> more. The curry should taste salty first, then hot, then
+  faintly sweet. Scatter the <Qty ref="basil"/> over the top and serve with rice.
+</Step>

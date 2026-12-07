@@ -1,0 +1,142 @@
+---
+title: Samosa
+subtitle: Crisp, flaky triangles of wheat pastry, fried and filled with spiced potato and green peas. A serving is three samosas.
+label: Potato and pea
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [snack]
+  method: [deep-frying]
+names:
+  notToBeConfusedWith:
+    - name: Samsa
+      note: The baked, meat-filled pastry of Central Asia, which is the samosa's older relative. This recipe is the fried Indian triangle, filled with potato and peas.
+image:
+  src: images/recipes/samosa.webp
+  alt: "Four fried triangular samosas on a black plate with a small bowl of green coriander chutney"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 250
+    unit: g
+    note: sifted
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 30
+    unit: g
+    note: rubbed into the flour
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 120
+    unit: ml
+    note: added a little at a time
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: salt-pastry, amount: 2 }
+      - { id: salt-filling, amount: 4 }
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 400
+    unit: g
+    note: peeled and roughly mashed
+  - id: peas
+    ingredientRef: peas
+    form: garden
+    amount: 100
+    unit: g
+    note: frozen, thawed
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+    note: dry-fried until it smells toasted
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 8
+    unit: g
+    note: finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: ml
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.06
+    consumedFractionNote: "Most of the oil stays in the pan; a little is absorbed by the pastry and filling."
+steps:
+  - { componentRef: garam-masala, multiplier: 0.5 }
+  - { id: make-dough, durationMin: 10, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: cook-filling, durationMin: 12, type: "parallel-with:rest-dough", phase: prep }
+  - { id: shape-samosas, durationMin: 20, type: active, phase: prep }
+  - { id: fry-samosas, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The filling can be made a day ahead and kept covered in the fridge. Shape the samosas and fry them just before serving.
+  freezable: true
+  freezeInstructions: Freeze shaped, unfried samosas on a tray and then in a sealed bag for up to a month. Fry them from frozen, over a slightly lower heat.
+  reheatInstructions: Reheat fried samosas in a hot oven for a few minutes until crisp. Microwaving softens the pastry.
+notes:
+  techniqueRationale:
+    - stepId: rest-dough
+      text: Resting the dough lets the gluten relax, so the pastry rolls thin without springing back and it stays crisp rather than tough when fried.
+  commonPitfalls:
+    - stepId: fry-samosas
+      text: Frying in oil that is too hot browns the pastry before the filling is hot, and the samosas burst. Keep the oil at a steady medium heat and turn them as they colour.
+---
+
+<Step id="make-dough">
+  Rub the <Qty ref="ghee"/> into the <Qty ref="flour"/> with the <Qty ref="salt-pastry"/> until the
+  mixture looks like fine crumbs. Add the <Qty ref="water"/> a little at a time and knead for
+  <Dur step="make-dough"/>, until the dough is stiff and smooth. Wrap it and let it rest.
+</Step>
+
+<Step id="rest-dough">
+  Leave the dough, covered, for <Dur step="rest-dough"/>.
+</Step>
+
+<Step id="cook-filling">
+  Dry-fry the <Qty ref="cumin"/> in a small dry pan until it smells toasted. Add the
+  <Qty ref="ginger"/> and the <Qty ref="green-chilli"/> with the <Qty ref="potato"/>, the
+  <Qty ref="peas"/>, the <Qty ref="salt-filling"/> and the garam masala from the step above. Stir over
+  a low heat for <Dur step="cook-filling"/>, until the potato is dry and the spices have bloomed. Stir in
+  the <Qty ref="lemon-juice"/> and the <Qty ref="coriander"/>, and let the filling cool.
+</Step>
+
+<Step id="shape-samosas">
+  Divide the dough and roll each piece into a thin round. Cut it in half, and form each half into a
+  cone, sealing the straight edge with a little water. Fill the cones with the cooled filling, then
+  seal the top. Keep the shaped samosas covered until they go into the oil.
+</Step>
+
+<Step id="fry-samosas">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pan to a steady medium heat. Lower in the samosas
+  and fry for <Dur step="fry-samosas"/>, turning them as they colour, until they are crisp and golden.
+  Drain them on paper towel.
+</Step>

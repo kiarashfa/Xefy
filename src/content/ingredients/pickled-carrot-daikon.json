@@ -1,0 +1,69 @@
+{
+  "id": "pickled-carrot-daikon",
+  "name": "Pickled Carrot and Daikon",
+  "proseName": "pickled carrot and daikon",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Đồ chua",
+        "region": "Vietnam",
+        "lang": "vi",
+        "note": "The Vietnamese name for pickles of this kind."
+      }
+    ]
+  },
+  "category": "vegetable",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "pickled",
+      "label": "Pickled in sweet vinegar",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169889",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169889/nutrients",
+      "sourceNote": "USDA has no record for the carrot and daikon pickles of bánh mì. This is its record for pickled radish in a sweet-sour brine, the closest published pickle. Carrot is not in the record, so the figures are a stand-in for the radish.",
+      "nutritionPer100g": {
+        "kcal": 28,
+        "protein": 1.1,
+        "fat": 0.3,
+        "carbs": 5.2,
+        "fiber": 2.2,
+        "sugars": 2,
+        "calcium": 28,
+        "iron": 0.23,
+        "magnesium": 8,
+        "phosphorus": 31,
+        "potassium": 333,
+        "sodium": 789,
+        "zinc": 0.22,
+        "copper": 0.171,
+        "manganese": 0.057,
+        "seleniumMcg": 0.7,
+        "vitaminC": 0,
+        "thiamin": 0.02,
+        "riboflavin": 0.03,
+        "niacin": 0.31,
+        "vitaminB6": 0.1,
+        "folateMcg": 9,
+        "choline": 11.6,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.5,
+        "saturatedFat": 0.092,
+        "monounsaturatedFat": 0.05,
+        "polyunsaturatedFat": 0.135,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 150,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

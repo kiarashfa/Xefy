@@ -1,0 +1,189 @@
+---
+title: Gỏi Cuốn
+subtitle: Fresh rice-paper rolls of poached prawn, boiled pork belly, rice vermicelli and herbs, eaten at room temperature with a sweet and sour dipping sauce.
+label: Southern
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Summer roll
+      region: United States
+      lang: en
+      note: The name popularised by some Vietnamese American restaurants, which the Wikipedia article also records.
+    - name: Salad roll
+      region: Vietnam
+      lang: en
+      note: The literal sense of gỏi cuốn, salad and roll, used in the south.
+  notToBeConfusedWith:
+    - name: Spring roll
+      note: The fried spring roll of Chinese and Vietnamese cooking, made with a wheat or rice wrapper and fried. Gỏi cuốn is raw or poached and is not cooked after it is rolled.
+  searchOnly: ["goi cuon", "nem cuon", "summer rolls"]
+tags:
+  cuisine: [vietnamese]
+  course: [starter]
+  method: [no-cook]
+image:
+  src: images/recipes/goi-cuon.webp
+  alt: "Fresh gỏi cuốn rice-paper rolls on a white plate: transparent wrappers showing prawn, lettuce and rice vermicelli, with cooked prawns in front"
+ingredients:
+  - id: rice-paper
+    ingredientRef: rice-paper
+    form: dried
+    amount: 96
+    unit: g
+    note: eight sheets, 22 cm across
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: dried-thin
+    amount: 60
+    unit: g
+    note: dry weight, cooked to package time
+  - id: prawns
+    ingredientRef: shrimp
+    form: raw
+    amount: 200
+    unit: g
+    note: peeled, poached and halved lengthwise
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 200
+    unit: g
+    note: boiled whole and sliced thinly once cool
+  - id: lettuce
+    ingredientRef: romaine-lettuce
+    form: raw
+    amount: 100
+    unit: g
+    note: torn into large leaves
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 20
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+  - id: perilla
+    ingredientRef: perilla
+    form: fresh
+    amount: 15
+    unit: g
+  - id: rau-ram
+    ingredientRef: rau-ram
+    form: fresh
+    amount: 15
+    unit: g
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 80
+    unit: g
+    note: blanched for a few seconds
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 80
+    unit: g
+    note: cut into matchsticks
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+    note: for the dipping sauce
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 17
+    unit: g
+    note: for the dipping sauce
+  - id: sauce-water
+    ingredientRef: water
+    form: tap
+    amount: 53
+    unit: ml
+    note: for the dipping sauce
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 27
+    unit: ml
+    note: for the dipping sauce
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 3
+    unit: g
+    note: finely minced, for the dipping sauce
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 3
+    unit: g
+    note: finely sliced, for the dipping sauce
+steps:
+  - { id: boil-pork, durationMin: 25, type: passive }
+  - { id: poach-prawns, durationMin: 3, type: "parallel-with:boil-pork", phase: cook }
+  - { id: cook-noodles, durationMin: 4, type: "parallel-with:boil-pork", phase: cook }
+  - { id: prep-greens, durationMin: 12, type: "parallel-with:boil-pork", phase: prep }
+  - { id: make-sauce, durationMin: 4, type: "parallel-with:boil-pork", phase: prep }
+  - { id: slice-pork, durationMin: 6, type: active, phase: prep }
+  - { id: assemble, durationMin: 15, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The pork can be boiled and chilled a day ahead, and the sauce made the same day. The rolls are best made and eaten within a few hours, because the rice paper goes tough as it dries.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: assemble
+      text: Each sheet is dipped only briefly in warm water and laid on a damp board, so it is soft enough to roll but still firm; a fully soaked sheet tears and sticks to the next one.
+    - stepId: prep-greens
+      text: The herbs and lettuce go in whole and at room temperature, so the rolls keep their colour and fragrance until they are eaten.
+  commonPitfalls:
+    - stepId: assemble
+      text: Rice paper that has been soaked too long tears under the filling. Keep the sheets moving in the water and roll each one straight away.
+---
+
+<Step id="boil-pork">
+  Put the <Qty ref="pork"/> in a pan of water, bring it to a boil, reduce to a simmer and cook
+  for <Dur step="boil-pork"/>, until tender right through. Lift it out and leave it to cool.
+</Step>
+
+<Step id="poach-prawns">
+  Poach the <Qty ref="prawns"/> in simmering water for <Dur step="poach-prawns"/>, until just
+  opaque. Halve each one lengthwise and set aside.
+</Step>
+
+<Step id="cook-noodles">
+  Cook the <Qty ref="noodles"/> in boiling water until tender, then drain and rinse them under
+  cold water.
+</Step>
+
+<Step id="prep-greens">
+  Tear the <Qty ref="lettuce"/> into large leaves, pick the <Qty ref="mint"/>, the
+  <Qty ref="coriander"/>, the <Qty ref="perilla"/> and the <Qty ref="rau-ram"/>, and blanch the
+  <Qty ref="sprouts"/> briefly. Cut the <Qty ref="cucumber"/> into matchsticks. Lay everything
+  out in the order it will be rolled; this takes <Dur step="prep-greens"/>.
+</Step>
+
+<Step id="make-sauce">
+  Stir the <Qty ref="sugar"/> into the <Qty ref="sauce-water"/> until dissolved, then add the
+  <Qty ref="fish-sauce"/>, the <Qty ref="lime"/>, the <Qty ref="garlic"/> and the
+  <Qty ref="chilli"/>. Set aside for <Dur step="make-sauce"/>.
+</Step>
+
+<Step id="slice-pork">
+  Slice the cooled <Qty ref="pork"/> thinly across the grain for <Dur step="slice-pork"/>.
+</Step>
+
+<Step id="assemble">
+  Dip one <Qty ref="rice-paper"/> sheet briefly in warm water, lay it on a damp board and place
+  a little <Qty ref="noodles"/>, a few <Qty ref="lettuce"/> and herbs, a little
+  <Qty ref="sprouts"/> and <Qty ref="cucumber"/>, two halves of the <Qty ref="prawns"/> and a few
+  slices of the <Qty ref="pork"/> across the lower third. Roll it tightly, folding in the sides
+  as you go, for <Dur step="assemble"/> across all the rolls. Serve with the sauce.
+</Step>

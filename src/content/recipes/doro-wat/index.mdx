@@ -1,0 +1,95 @@
+---
+title: Doro Wat
+subtitle: A chicken stew cooked down in berbere and spiced clarified butter until the sauce is deep red and thick, with hard-boiled eggs laid through it. A serving is a plateful with its sauce, eaten on injera.
+label: Chicken with hard-boiled eggs
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [ethiopian]
+  course: [main-course]
+  method: [stewing, simmering]
+image:
+  src: images/recipes/doro-wat.webp
+  alt: "Close view of doro wat on injera: a chicken thigh coated in dark spiced sauce next to a boiled egg"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: thigh
+    amount: 1000
+    unit: g
+    note: bone-in, skin removed, cut into large pieces
+    consumedFraction: 0.75
+    consumedFractionNote: "The bones are left on the plate. About a quarter of the weight is bone, and the rest is eaten."
+  - id: yellow-onion
+    ingredientRef: onion
+    form: yellow
+    amount: 600
+    unit: g
+    note: finely chopped
+  - id: garlic-paste
+    ingredientRef: garlic
+    form: crushed
+    amount: 30
+    unit: g
+  - id: ginger-paste
+    ingredientRef: ginger
+    form: grated
+    amount: 20
+    unit: g
+  - id: eggs
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 300
+    unit: g
+    note: shelled and lightly scored with a knife
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    consumedFraction: 0.85
+    consumedFractionNote: "A little of the water boils off during the long braise, and the rest is absorbed into the sauce."
+steps:
+  - { componentRef: berbere, multiplier: 1 }
+  - { componentRef: niter-kibbeh, multiplier: 0.6 }
+  - { id: cook-onion, durationMin: 45, type: active, phase: cook }
+  - { id: add-spices, durationMin: 6, type: active, phase: cook }
+  - { id: braise-chicken, durationMin: 50, type: passive }
+  - { id: add-eggs, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Doro wat is better made a day ahead, once the sauce has rested and the fat has set on top. Lift the fat off, then reheat the stew gently.
+  freezable: true
+  freezeInstructions: Freeze the stew without the eggs for up to three months. Thaw it fully, reheat it gently and add the eggs to warm through in the sauce.
+  reheatInstructions: Warm the stew slowly in a heavy pot with a splash of water, stirring, and add the eggs to warm through.
+notes:
+  techniqueRationale:
+    - stepId: cook-onion
+      text: The onion is cooked dry, with no fat, for a long time, until it has lost its water and turned dark. That is where the sweetness and the colour of the sauce come from, and adding fat too early stops the onion from browning.
+  commonPitfalls:
+    - stepId: add-spices
+      text: Berbere burns in a dry pan in seconds and turns the stew bitter. Add a splash of water with it, and keep the heat low as soon as it goes in.
+---
+
+<Step id="cook-onion">
+  Put the <Qty ref="yellow-onion"/> into a heavy, dry pot over a low heat, cover, and cook for
+  <Dur step="cook-onion"/>, stirring often, until the onion has collapsed and turned a deep brown. Once it
+  is dark, stir in the niter kibbeh from the step above, a spoonful at a time, until it is absorbed.
+</Step>
+
+<Step id="add-spices">
+  Stir in the <Qty ref="garlic-paste"/> and the <Qty ref="ginger-paste"/>, then the berbere from the step
+  above, with a splash of the <Qty ref="water"/> so that it does not catch. Add the
+  <Qty ref="chicken"/> and turn it in the spiced onion. Cook for <Dur step="add-spices"/>, until the spice
+  smells cooked through and the oil shows at the edges.
+</Step>
+
+<Step id="braise-chicken">
+  Pour in the rest of the water, cover the pot, and braise on the lowest heat for
+  <Dur step="braise-chicken"/>, turning the pieces once, until the chicken is tender and the sauce has
+  thickened to a deep, glossy red.
+</Step>
+
+<Step id="add-eggs">
+  Lay the <Qty ref="eggs"/> into the sauce, spooning it over them, and simmer gently for
+  <Dur step="add-eggs"/>, until they have taken on the colour of the sauce. Serve on injera.
+</Step>

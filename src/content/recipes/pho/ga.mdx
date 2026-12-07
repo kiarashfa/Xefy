@@ -1,0 +1,174 @@
+---
+label: Chicken (gà)
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: whole
+    amount: 1600
+    unit: g
+    note: rinsed, excess fat removed
+    consumedFraction: 0.6
+    consumedFractionNote: "The carcass is discarded once the stock is made. The edible share of a poached bird is an editorial estimate, not a sourced figure."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 3500
+    unit: ml
+    note: for the stock
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: halved and charred
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 40
+    unit: g
+    note: sliced and charred
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 3
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 4
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 2
+    unit: g
+    note: pods lightly crushed
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 45
+    unit: ml
+  - id: rock-sugar
+    ingredientRef: rock-sugar
+    form: standard
+    amount: 15
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: fresh
+    amount: 500
+    unit: g
+    note: fresh flat rice noodles, loosened in hot water
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: sliced, to serve
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: picked, to serve
+  - id: culantro
+    ingredientRef: saw-tooth-coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: picked, to serve
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 100
+    unit: g
+    note: blanched briefly, to serve
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: sliced, to serve
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 70
+    unit: g
+    note: cut into wedges, to serve
+    consumedFraction: 0.35
+    consumedFractionNote: "The wedges are squeezed and the peel and pith are left on the plate. This is an editorial estimate."
+steps:
+  - { id: char-aromatics, durationMin: 10, type: active, phase: prep }
+  - { id: poach-chicken, durationMin: 60, type: passive }
+  - { id: cool-overnight, durationMin: 720, type: passive }
+  - { id: skim-reheat, durationMin: 20, type: active, phase: cook }
+  - { id: shred-chicken, durationMin: 12, type: "parallel-with:skim-reheat", phase: prep }
+  - { id: cook-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: assemble, durationMin: 6, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The stock can be made the day before, cooled overnight in its pot and skimmed on the day. Shred the chicken and prepare the garnishes on the day.
+  freezable: true
+  freezeInstructions: The strained stock freezes well, without the noodles or the garnishes.
+  reheatInstructions: Bring the stock to a gentle simmer, season it again if needed, and cook the noodles in the bowls.
+notes:
+  techniqueRationale:
+    - stepId: poach-chicken
+      text: The bird is simmered rather than boiled, so that the stock stays clear and the meat stays tender enough to shred. A hard boil toughens the flesh and clouds the broth.
+    - stepId: cool-overnight
+      text: The stock is left to cool overnight in its pot so that the fat sets and can be lifted off, as in the beef version.
+  commonPitfalls:
+    - stepId: skim-reheat
+      text: Fat left on the surface makes the chicken broth greasy. Lift it off once it has set, and only then reheat and season.
+---
+
+<Step id="char-aromatics">
+  Char the <Qty ref="onion"/> and the <Qty ref="ginger"/> over a flame until blackened in patches,
+  and toast the <Qty ref="star-anise"/>, the <Qty ref="cinnamon"/>, the <Qty ref="cloves"/> and the
+  <Qty ref="cardamom"/> in a dry pan until fragrant. This takes <Dur step="char-aromatics"/>.
+</Step>
+
+<Step id="poach-chicken">
+  Put the <Qty ref="chicken"/> in the <Qty ref="water"/> with the charred aromatics and the toasted
+  spices. Bring to the lowest simmer and poach for <Dur step="poach-chicken"/>, skimming now and then,
+  until the thigh is cooked through.
+</Step>
+
+<Step id="cool-overnight">
+  Lift the bird out, reserve it, and leave the stock to cool in its pot overnight for
+  <Dur step="cool-overnight"/>.
+</Step>
+
+<Step id="skim-reheat">
+  Lift off the set fat and strain the stock. Bring it back to a simmer and season it with the
+  <Qty ref="fish-sauce"/>, the <Qty ref="rock-sugar"/> and the <Qty ref="salt"/>, and keep it hot for
+  <Dur step="skim-reheat"/>.
+</Step>
+
+<Step id="shred-chicken">
+  Pull the meat from the reserved bird into shreds, discarding the skin and the bones, and prepare
+  the <Qty ref="spring-onion"/>, the <Qty ref="coriander"/>, the <Qty ref="culantro"/>, the
+  <Qty ref="sprouts"/> and the <Qty ref="lime"/>. This takes <Dur step="shred-chicken"/>.
+</Step>
+
+<Step id="cook-noodles">
+  Loosen the <Qty ref="noodles"/> in boiling water for <Dur step="cook-noodles"/>, then drain and
+  divide between the bowls.
+</Step>
+
+<Step id="assemble">
+  Top the noodles with the shredded chicken and ladle the hot stock over them. Serve with the
+  herbs, the <Qty ref="sprouts"/>, the <Qty ref="chilli"/> and the <Qty ref="lime"/>. Serve within
+  <Dur step="assemble"/>.
+</Step>

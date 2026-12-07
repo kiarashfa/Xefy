@@ -1,0 +1,142 @@
+---
+label: Lamb keema
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 250
+    unit: g
+    note: sifted
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 50
+    unit: g
+    portions:
+      - { id: ghee-pastry, amount: 30, note: rubbed into the flour }
+      - { id: ghee-keema, amount: 20, note: for browning the mince }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 120
+    unit: ml
+    note: added a little at a time
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+    portions:
+      - { id: salt-pastry, amount: 2 }
+      - { id: salt-filling, amount: 6 }
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 300
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: peas
+    ingredientRef: peas
+    form: garden
+    amount: 80
+    unit: g
+    note: frozen, thawed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 8
+    unit: g
+    note: finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: ml
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.06
+    consumedFractionNote: "Most of the oil stays in the pan; a little is absorbed by the pastry and filling."
+steps:
+  - { componentRef: garam-masala, multiplier: 0.5 }
+  - { id: make-dough, durationMin: 10, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: cook-keema, durationMin: 25, type: "parallel-with:rest-dough", phase: prep }
+  - { id: shape-samosas, durationMin: 20, type: active, phase: prep }
+  - { id: fry-samosas, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The keema can be cooked a day ahead and kept covered in the fridge. Shape the samosas and fry them just before serving.
+  freezable: true
+  freezeInstructions: Freeze shaped, unfried samosas on a tray and then in a sealed bag for up to a month. Fry them from frozen, over a slightly lower heat.
+  reheatInstructions: Reheat fried samosas in a hot oven for a few minutes until crisp. Microwaving softens the pastry.
+notes:
+  techniqueRationale:
+    - stepId: cook-keema
+      text: The mince is cooked until its water has gone and it is dry and browned. A wet filling steams the pastry from inside and leaves it soggy after frying.
+  commonPitfalls:
+    - stepId: fry-samosas
+      text: Frying in oil that is too hot browns the pastry before the lamb is hot through, and the samosas burst. Keep the oil at a steady medium heat and turn them as they colour.
+---
+
+<Step id="make-dough">
+  Rub the <Qty ref="ghee-pastry"/> into the <Qty ref="flour"/> with the <Qty ref="salt-pastry"/> until the
+  mixture looks like fine crumbs. Add the <Qty ref="water"/> a little at a time and knead for
+  <Dur step="make-dough"/>, until the dough is stiff and smooth. Wrap it and let it rest.
+</Step>
+
+<Step id="rest-dough">
+  Leave the dough, covered, for <Dur step="rest-dough"/>.
+</Step>
+
+<Step id="cook-keema">
+  Melt the <Qty ref="ghee-keema"/> in a wide pan over a medium heat and cook the <Qty ref="onion"/> until
+  soft and golden. Add the <Qty ref="garlic"/>, the <Qty ref="ginger"/> and the <Qty ref="cumin"/>, and
+  stir for a minute. Add the <Qty ref="lamb"/> and break it up with a spoon, browning it well for
+  a few minutes. Stir in the <Qty ref="salt-filling"/>, the garam masala from the step above, the
+  <Qty ref="peas"/> and the <Qty ref="green-chilli"/>. Cook for <Dur step="cook-keema"/>, until the
+  mince is dry, then stir in the <Qty ref="lemon-juice"/> and the <Qty ref="coriander"/> and let it cool.
+</Step>
+
+<Step id="shape-samosas">
+  Divide the dough and roll each piece into a thin round. Cut it in half, and form each half into a
+  cone, sealing the straight edge with a little water. Fill the cones with the cooled keema, then seal
+  the top. Keep the shaped samosas covered until they go into the oil.
+</Step>
+
+<Step id="fry-samosas">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pan to a steady medium heat. Lower in the samosas
+  and fry for <Dur step="fry-samosas"/>, turning them as they colour, until they are crisp and golden.
+  Drain them on paper towel.
+</Step>

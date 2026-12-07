@@ -1,0 +1,105 @@
+---
+title: Tam Mak Hoong
+subtitle: Shredded green papaya pounded with garlic, dried shrimp and chilli, then tossed with tomato, long beans, padaek, lime and crushed peanuts. A serving is a quarter of the bowl.
+label: Lao, with padaek
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - { name: Tam mak hung, region: Thailand, note: The Isan name for the papaya version of som tam, as the Michelin Guide describes it. }
+  notToBeConfusedWith:
+    - name: Som tam
+      note: The Thai papaya salad, usually sweeter and less fermented. This Lao version is saltier and relies on padaek.
+      slugRef: som-tam
+  searchOnly: ["tam mak hoong", "tam mak hung", "lao papaya salad"]
+tags:
+  cuisine: [laotian]
+  course: [salad]
+  method: [no-cook]
+image:
+  src: images/recipes/tam-mak-hoong.webp
+  alt: "Close view of tam lao on a white plate: shredded green papaya with long beans, tomato wedge and crab in a dark brown padaek dressing"
+ingredients:
+  - id: papaya
+    ingredientRef: green-papaya
+    form: raw
+    amount: 400
+    unit: g
+    note: unripe, peeled and shredded
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 80
+    unit: g
+    note: cut into wedges
+  - id: long-beans
+    ingredientRef: long-beans
+    form: raw
+    amount: 60
+    unit: g
+    note: cut into short lengths
+  - id: dried-shrimp
+    ingredientRef: dried-shrimp
+    form: dried
+    amount: 10
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 20
+    unit: g
+    note: sliced
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 5
+    unit: g
+    note: grated
+  - id: padaek
+    ingredientRef: padaek
+    form: fermented
+    amount: 20
+    unit: g
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 45
+    unit: ml
+  - id: peanuts
+    ingredientRef: peanut
+    form: roasted
+    amount: 30
+    unit: g
+    note: crushed
+steps:
+  - { id: shred-papaya, durationMin: 10, type: active, phase: prep }
+  - { id: pound-base, durationMin: 8, type: active, phase: prep }
+  - { id: add-vegetables, durationMin: 4, type: active, phase: prep }
+  - { id: dress-salad, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Best made and eaten within the hour, as the papaya softens and weeps as it stands.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="shred-papaya">
+  Peel the <Qty ref="papaya"/> and shred it into long thin strands, rinse them briefly in cold water and drain well.
+</Step>
+
+<Step id="pound-base">
+  In a large mortar, pound the <Qty ref="garlic"/>, the <Qty ref="chilli"/>, the <Qty ref="dried-shrimp"/> and the <Qty ref="palm-sugar"/> to a rough paste for <Dur step="pound-base"/>.
+</Step>
+
+<Step id="add-vegetables">
+  Add the <Qty ref="tomato"/> and the <Qty ref="long-beans"/> and bruise them gently with the pestle for <Dur step="add-vegetables"/>, so they give up some of their juice.
+</Step>
+
+<Step id="dress-salad">
+  Add the shredded papaya and toss it with the base, then the <Qty ref="padaek"/> and the <Qty ref="lime"/>. Finish with the <Qty ref="peanuts"/> and serve.
+</Step>

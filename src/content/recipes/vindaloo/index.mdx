@@ -1,0 +1,143 @@
+---
+title: Pork Vindaloo
+subtitle: Pork shoulder marinated overnight in garlic, vinegar and chilli, then braised in a sharp, dark sauce sweetened with a little jaggery.
+label: Goan
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian, portuguese]
+  course: [main-course]
+  method: [braising]
+names:
+  searchOnly: ["vindaloo", "pork vindaloo", "goan vindaloo"]
+ingredients:
+  - id: pork
+    ingredientRef: pork-shoulder
+    form: raw
+    amount: 700
+    unit: g
+    note: boneless, cut into large cubes, with some fat left on
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 25
+    unit: g
+    note: crushed to a paste
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: vinegar
+    ingredientRef: white-vinegar
+    form: distilled
+    amount: 120
+    unit: ml
+    note: palm vinegar is the Goan original where it can be found
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 8
+    unit: g
+  - id: cayenne
+    ingredientRef: cayenne-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 4
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 3
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 2
+    unit: g
+    note: ground to a powder before use
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: jaggery
+    ingredientRef: jaggery
+    form: block
+    amount: 15
+    unit: g
+    note: grated
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: vegetable-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+steps:
+  - { id: grind-paste, durationMin: 8, type: active, phase: prep }
+  - { id: marinate-pork, durationMin: 480, type: passive }
+  - { id: brown-pork, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-vindaloo, durationMin: 75, type: passive }
+  - { id: reduce-sauce, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The pork can be marinated for up to two days, and the braise is better made a day ahead and reheated. The flavour deepens as it stands, so a day in the fridge is an advantage.
+  freezable: true
+  freezeInstructions: Freeze the cooked vindaloo for up to three months. Thaw it fully in the fridge before reheating.
+  reheatInstructions: Warm the vindaloo gently with a splash of water, stirring until the sauce is hot all the way through.
+notes:
+  techniqueRationale:
+    - stepId: marinate-pork
+      text: The vinegar, garlic and spices work into the pork over a long rest, so the marinade is cooked with the meat rather than wiped off before it goes into the pan.
+  commonPitfalls:
+    - stepId: simmer-vindaloo
+      text: Simmering too hard breaks the pork down before it becomes tender, and reduces the sauce to a film. Keep it at a slow simmer with the lid partly on.
+---
+
+<Step id="grind-paste">
+  Grind the <Qty ref="garlic"/> and the <Qty ref="ginger"/> to a paste with a splash of the
+  <Qty ref="vinegar"/>. Work in the <Qty ref="kashmiri-chilli"/>, the <Qty ref="cayenne"/>, the
+  <Qty ref="cumin"/>, the <Qty ref="black-pepper"/>, the <Qty ref="cinnamon"/>, the <Qty ref="cloves"/>
+  and the <Qty ref="turmeric"/>, with the rest of the vinegar, until the mixture is a smooth, thick
+  paste. This takes <Dur step="grind-paste"/>.
+</Step>
+
+<Step id="marinate-pork">
+  Rub the <Qty ref="pork"/> all over with the paste and the <Qty ref="salt"/>. Cover it and leave it
+  for <Dur step="marinate-pork"/>, ideally overnight in the fridge.
+</Step>
+
+<Step id="brown-pork">
+  Heat the <Qty ref="vegetable-oil"/> in a heavy pan over a medium-high heat. Lift the pork from its
+  marinade, keeping the paste, and brown the pieces in batches for <Dur step="brown-pork"/>, until
+  coloured on the outside.
+</Step>
+
+<Step id="simmer-vindaloo">
+  Return all the pork to the pan with the marinade and the <Qty ref="water"/>. Add the
+  <Qty ref="jaggery"/> and bring it to a simmer. Cook gently, with the lid partly on, for
+  <Dur step="simmer-vindaloo"/>, until the pork is tender.
+</Step>
+
+<Step id="reduce-sauce">
+  Take the lid off and let the sauce reduce for <Dur step="reduce-sauce"/>, stirring, until it
+  clings to the meat and is sharp, dark and glossy. Serve at once.
+</Step>

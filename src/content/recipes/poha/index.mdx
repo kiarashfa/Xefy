@@ -1,0 +1,150 @@
+---
+title: Kanda Poha
+subtitle: Flattened rice tempered with mustard seed and curry leaves, cooked with onion and finished with lemon and coriander.
+label: Maharashtrian
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [breakfast]
+  method: [sauteing]
+names:
+  alsoKnownAs:
+    - { name: Kanda Pohe, region: Maharashtra, lang: mr }
+  notToBeConfusedWith:
+    - name: Indori poha
+      note: Indore's street version, served with sev and jalebi and a masala of its own. This recipe is the plain onion poha, with no sev, jalebi or Indore masala.
+  searchOnly: ["poha", "pohe", "onion poha"]
+image:
+  src: images/recipes/poha.webp
+  alt: "Poha in a steel bowl: yellow turmeric-tinted flattened rice with peanuts and curry leaves, with a spiral of red tomato sauce on top"
+ingredients:
+  - id: poha
+    ingredientRef: poha
+    form: flattened
+    amount: 250
+    unit: g
+    note: thick flattened rice, not the thin kind
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 100
+    unit: ml
+    consumedFraction: 0.8
+    consumedFractionNote: "Most of the rinsing water drains away through the sieve, and only the little that the flakes keep is eaten."
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: finely sliced
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 5
+    unit: g
+    note: grated
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 8
+    unit: g
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 3
+    unit: g
+  - id: peanut-oil
+    ingredientRef: peanut-oil
+    form: refined
+    amount: 25
+    unit: ml
+  - id: peanuts
+    ingredientRef: peanut
+    form: roasted
+    amount: 40
+    unit: g
+    note: unsalted, dry-roasted
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 20
+    unit: g
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+steps:
+  - { id: rinse-poha, durationMin: 5, type: active, phase: prep }
+  - { id: slice-onion, durationMin: 6, type: "parallel-with:rinse-poha", phase: prep }
+  - { id: temper, durationMin: 3, type: active, phase: cook }
+  - { id: cook-onion, durationMin: 6, type: active, phase: cook }
+  - { id: combine-poha, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rinse-poha
+      text: Rinsing softens the flakes without cooking them. Cooking them in the pan from dry would leave them hard in the middle, and soaking them in water would make them mush.
+  commonPitfalls:
+    - stepId: combine-poha
+      text: Stirring the poha hard breaks the flakes into a paste. Fold it through the onion with a gentle hand, and keep the heat low enough that nothing sticks.
+---
+
+<Step id="rinse-poha">
+  Put the <Qty ref="poha"/> into a sieve and rinse it under the <Qty ref="water"/>, turning
+  it with your fingers for <Dur step="rinse-poha"/>, until the flakes have softened but still
+  hold their shape. Drain them thoroughly and leave them in the sieve.
+</Step>
+
+<Step id="slice-onion">
+  While the poha drains, prepare the <Qty ref="onion"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="green-chilli"/> and the <Qty ref="coriander-leaf"/>, and set them out separately.
+</Step>
+
+<Step id="temper">
+  Heat the <Qty ref="peanut-oil"/> in a wide pan over a medium heat. Add the
+  <Qty ref="mustard-seed"/>, and when they start to pop, add the <Qty ref="curry-leaves"/>, the
+  <Qty ref="green-chilli"/> and the <Qty ref="peanuts"/>. Fry for <Dur step="temper"/>, until
+  the peanuts are golden and the curry leaves have stopped spitting.
+</Step>
+
+<Step id="cook-onion">
+  Add the <Qty ref="onion"/> and the <Qty ref="ginger"/> to the pan, and cook over a medium
+  heat for <Dur step="cook-onion"/>, stirring now and then, until the onion is soft and just
+  beginning to colour.
+</Step>
+
+<Step id="combine-poha">
+  Tip in the drained <Qty ref="poha"/> with the <Qty ref="turmeric"/>, the <Qty ref="salt"/>
+  and the <Qty ref="sugar"/>. Fold everything together over a low heat for
+  <Dur step="combine-poha"/>, until the flakes are hot and evenly yellow. Take the pan off the
+  heat, squeeze over the <Qty ref="lemon-juice"/> and scatter on the
+  <Qty ref="coriander-leaf"/> to serve.
+</Step>

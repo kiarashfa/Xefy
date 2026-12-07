@@ -1,0 +1,142 @@
+---
+title: Aloo Paratha
+subtitle: Wheat flatbreads folded round a spiced mashed potato filling and cooked on a griddle in ghee.
+label: Punjabi
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [breakfast]
+  method: [pan-frying]
+image:
+  src: images/recipes/aloo-paratha.webp
+  alt: "Four wedges of griddled aloo paratha on a white compartment plate with dal, a spoonful of curd and a dab of pickle"
+ingredients:
+  - id: atta
+    ingredientRef: wheat-flour
+    form: atta
+    amount: 310
+    unit: g
+    note: wholewheat, for the dough and for dusting
+    portions:
+      - { id: atta-dough, amount: 290 }
+      - { id: atta-dusting, amount: 20, note: for rolling }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 170
+    unit: ml
+    note: lukewarm
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+    portions:
+      - { id: salt-dough, amount: 3 }
+      - { id: salt-filling, amount: 4 }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+    note: for the dough
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 500
+    unit: g
+    note: boiled in their skins, peeled and mashed while warm
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 2
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 40
+    unit: g
+    consumedFraction: 0.9
+    consumedFractionNote: "Most of the ghee is eaten on the bread; a little stays in the pan and is not counted."
+steps:
+  - { id: knead-dough, durationMin: 8, type: active, phase: prep }
+  - { componentRef: garam-masala, multiplier: 0.2 }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: mash-filling, durationMin: 10, type: "parallel-with:rest-dough", phase: prep }
+  - { id: shape-parathas, durationMin: 20, type: active, phase: prep }
+  - { id: cook-parathas, durationMin: 16, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dough keeps, covered and refrigerated, for up to a day, and the filling can be made a day ahead and kept cold. Shape and cook the parathas just before they are needed.
+  freezable: true
+  freezeInstructions: Cool the cooked parathas completely, stack them with baking parchment between each, and freeze them for up to a month.
+  reheatInstructions: Warm the parathas on a dry griddle, turning once, until hot through. Frozen ones can go straight onto the griddle, with a little more time on each side.
+notes:
+  techniqueRationale:
+    - stepId: rest-dough
+      text: Resting lets the flour take up the water fully, so the dough rolls out without springing back and tearing over the filling.
+  commonPitfalls:
+    - stepId: shape-parathas
+      text: Overfilling splits the dough on the griddle. Keep the filling in the centre, gather the edges over it and seal them well before rolling.
+---
+
+<Step id="knead-dough">
+  Put the <Qty ref="atta-dough"/>, the <Qty ref="salt-dough"/> and the <Qty ref="oil"/>
+  into a bowl, and add the <Qty ref="water"/> a little at a time. Knead for
+  <Dur step="knead-dough"/>, until the dough is soft, smooth and springs back when pressed.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough and leave it for <Dur step="rest-dough"/>, so that the flour takes up the
+  water fully and the dough rolls out without shrinking back.
+</Step>
+
+<Step id="mash-filling">
+  While the dough rests, mash the <Qty ref="potato"/> with the <Qty ref="ginger"/>, the
+  <Qty ref="green-chilli"/>, the <Qty ref="cumin"/>, the <Qty ref="kashmiri-chilli"/> and the
+  <Qty ref="salt-filling"/>. Stir in the garam masala from the step above, the
+  <Qty ref="coriander-leaf"/> and the <Qty ref="lemon-juice"/>. Leave the filling to cool
+  while you shape the bread.
+</Step>
+
+<Step id="shape-parathas">
+  Divide the dough into equal pieces and flatten each one into a disc. Spoon in the
+  filling, gather the edges over it and seal them, then roll the parathas out gently on a
+  surface dusted with the <Qty ref="atta-dusting"/>, until they are an even round of
+  moderate thickness.
+</Step>
+
+<Step id="cook-parathas">
+  Heat a flat griddle over a medium-high heat and cook each paratha for
+  <Dur step="cook-parathas"/> in total, turning it when the underside has brown spots. Brush
+  each side with <Qty ref="ghee"/> as it cooks, and press the bread gently with a spatula
+  so that it puffs. Serve hot.
+</Step>

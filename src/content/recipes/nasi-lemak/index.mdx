@@ -1,0 +1,148 @@
+---
+title: Nasi Lemak
+subtitle: Coconut rice cooked with pandan, served with a dried-chilli sambal, crisp fried anchovies, roasted peanuts, cucumber and a boiled egg. One serving is a quarter of the batch, a plate for one person.
+label: Sambal and anchovy
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [malaysian]
+  course: [breakfast]
+  method: [boiling, stir-frying]
+image:
+  src: images/recipes/nasi-lemak.webp
+  alt: "Nasi lemak on a white plate: a dome of coconut rice with fried anchovies, red sambal, roasted peanuts, cucumber, half a boiled egg and a piece of braised meat"
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: rinsed until the water runs clear
+  - id: coconut-milk
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 300
+    unit: ml
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+  - id: pandan
+    ingredientRef: pandan
+    form: leaf
+    amount: 10
+    unit: g
+    note: two leaves, knotted
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 20
+    unit: g
+    note: soaked until soft, stalks removed
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 60
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+  - id: terasi
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 5
+    unit: g
+    note: toasted before use
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 10
+    unit: g
+    note: soaked in a little hot water and strained
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated
+  - id: anchovy
+    ingredientRef: anchovy
+    form: fillets
+    amount: 40
+    unit: g
+    note: small anchovies, rinsed and patted dry
+  - id: peanuts
+    ingredientRef: peanut
+    form: roasted
+    amount: 30
+    unit: g
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 60
+    unit: g
+    note: sliced
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: raw, boiled for the table
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 60
+    unit: ml
+    portions:
+      - { id: oil-sambal, amount: 25 }
+      - { id: oil-anchovy, amount: 35 }
+steps:
+  - { id: cook-rice, durationMin: 20, type: passive }
+  - { id: soak-chilli, durationMin: 15, type: "parallel-with:cook-rice", phase: prep }
+  - { id: boil-egg, durationMin: 10, type: "parallel-with:cook-rice", phase: prep }
+  - { id: make-sambal, durationMin: 15, type: active, phase: cook }
+  - { id: fry-anchovy, durationMin: 4, type: active, phase: cook }
+  - { id: plate, durationMin: 4, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The sambal keeps for several days in a sealed jar in the fridge. Cook the rice and fry the anchovies on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: cook-rice
+      text: Coconut milk scorches on the base of the pan. Keep the lid on and the flame low, and fluff the rice only after it has rested.
+---
+
+<Step id="cook-rice">
+  Put the <Qty ref="rice"/> into a heavy pan with the <Qty ref="coconut-milk"/>, the <Qty ref="water"/>, the <Qty ref="salt"/> and the knotted <Qty ref="pandan"/>. Bring it to a boil, then lower the heat, cover and cook for <Dur step="cook-rice"/>, until the liquid is absorbed. Rest it covered for a few minutes and fluff it with a fork.
+</Step>
+
+<Step id="soak-chilli">
+  Soak the <Qty ref="chilli"/> in hot water until soft, then drain it.
+</Step>
+
+<Step id="boil-egg">
+  Lower the <Qty ref="egg"/> into boiling water and cook it for <Dur step="boil-egg"/>. Cool it, shell it and cut it in halves.
+</Step>
+
+<Step id="make-sambal">
+  Pound the soaked <Qty ref="chilli"/>, the <Qty ref="shallot"/>, the <Qty ref="garlic"/> and the <Qty ref="terasi"/> to a paste. Fry the paste in the <Qty ref="oil-sambal"/> with the <Qty ref="tamarind"/> and the <Qty ref="palm-sugar"/> for <Dur step="make-sambal"/>, until the oil separates and the sambal is thick and glossy.
+</Step>
+
+<Step id="fry-anchovy">
+  Fry the <Qty ref="anchovy"/> in the <Qty ref="oil-anchovy"/> over a medium flame for <Dur step="fry-anchovy"/>, until crisp and golden. Drain them on kitchen paper.
+</Step>
+
+<Step id="plate">
+  Spoon the rice onto each plate with a portion of the sambal, a handful of the anchovies and the <Qty ref="peanuts"/>. Add the <Qty ref="cucumber"/> and a half of the <Qty ref="egg"/> at the side.
+</Step>

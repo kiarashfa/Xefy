@@ -1,0 +1,49 @@
+{
+  "id": "beef-shank",
+  "name": "Beef Shank",
+  "proseName": "beef shank",
+  "category": "meat",
+  "animalOrigin": "meat",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, crosscut, lean",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169441",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169441/nutrients",
+      "sourceNote": "USDA's record for raw beef shank crosscuts, separable lean only. The bone, marrow and sinew are not in the figures. Bone-in shank is handled by the line's consumedFraction where a recipe uses it on the bone.",
+      "nutritionPer100g": {
+        "kcal": 128,
+        "protein": 21.75,
+        "fat": 3.85,
+        "carbs": 0,
+        "fiber": 0,
+        "calcium": 20,
+        "iron": 2.32,
+        "magnesium": 14,
+        "phosphorus": 204,
+        "potassium": 387,
+        "sodium": 63,
+        "zinc": 6.94,
+        "copper": 0.071,
+        "manganese": 0.014,
+        "seleniumMcg": 17.7,
+        "vitaminC": 0,
+        "thiamin": 0.1,
+        "riboflavin": 0.22,
+        "niacin": 5.74,
+        "vitaminB6": 0.47,
+        "folateMcg": 8,
+        "vitaminB12Mcg": 3.33,
+        "vitaminAMcg": 0,
+        "saturatedFat": 1.28,
+        "monounsaturatedFat": 1.76,
+        "polyunsaturatedFat": 0.15,
+        "cholesterol": 39
+      }
+    }
+  ]
+}

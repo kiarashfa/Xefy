@@ -1,0 +1,208 @@
+---
+title: Massaman Curry
+subtitle: A slow, mild curry of beef, potato and roasted peanuts in coconut milk, built on a paste of dried spices and tamarind that has Persian and Indian roots.
+label: Central Thai
+defaultServings: 6
+difficulty: Medium
+names:
+  searchOnly: ["masaman"]
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [stewing]
+image:
+  src: images/recipes/massaman-curry.webp
+  alt: "Massaman curry in a white handled dish: chicken pieces and a wedge of potato in a thick orange-brown sauce, sprinkled with dried herbs"
+ingredients:
+  - id: chillies
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 15
+    unit: g
+    note: soaked until soft, stems removed and seeds shaken out
+  - id: paste-shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 150
+    unit: g
+    portions:
+      - { id: shallot-paste, amount: 50, note: sliced, for the paste }
+      - { id: shallot-curry, amount: 100, note: peeled and left whole, for the curry }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 20
+    unit: g
+    note: tough outer layers removed, sliced thinly
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 15
+    unit: g
+    note: sliced
+  - id: shrimp-paste
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 8
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 4
+    unit: g
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 6
+    unit: g
+  - id: cinnamon-ground
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 1
+    unit: g
+  - id: cinnamon-stick
+    ingredientRef: cinnamon
+    form: stick
+    amount: 6
+    unit: g
+    note: broken in two
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    note: pods lightly crushed
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 2
+    unit: g
+  - id: beef
+    ingredientRef: beef-chuck
+    form: raw
+    amount: 600
+    unit: g
+    note: cut into large cubes
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and cut into large chunks
+  - id: peanuts
+    ingredientRef: peanut
+    form: roasted
+    amount: 40
+    unit: g
+    note: roasted, lightly crushed
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 40
+    unit: g
+  - id: tamarind-water
+    ingredientRef: water
+    form: tap
+    amount: 100
+    unit: ml
+    note: hot, for soaking the tamarind
+  - id: coconut
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+    portions:
+      - { id: coconut-cream, amount: 100, note: thick top layer, to fry the paste }
+      - { id: coconut-thin, amount: 300, note: the rest, to braise }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 20
+    unit: ml
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 30
+    unit: g
+    note: grated off the block
+steps:
+  - { id: make-paste, durationMin: 20, type: active, phase: prep }
+  - { id: prep-beef, durationMin: 15, type: "parallel-with:make-paste", phase: prep }
+  - { id: fry-paste, durationMin: 6, type: active, phase: cook }
+  - { id: braise, durationMin: 100, type: passive }
+  - { id: finish, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The beef is better for a day in its sauce. Braise it the day before, chill it, then skim the fat and reheat gently with the potatoes and peanuts added.
+  freezable: true
+  freezeInstructions: Freeze the braised beef in its sauce, without the potatoes, which go grainy.
+  reheatInstructions: Reheat gently over a low heat, adding the potatoes and peanuts for the last part of the time.
+notes:
+  techniqueRationale:
+    - stepId: make-paste
+      text: The whole spices are ground together with the paste rather than added whole, so their flavour reaches the sauce evenly; the dried chilli is kept mild by using the flesh and not the seeds.
+    - stepId: braise
+      text: Massaman is cooked slowly, so that the beef softens and the spices and tamarind have time to settle into the coconut milk.
+  commonPitfalls:
+    - stepId: braise
+      text: A rapid boil breaks the coconut milk and leaves the beef stringy. Keep the pan at the lowest simmer, and check that the meat is tender before the potatoes go in.
+---
+
+<Step id="make-paste">
+  Pound the <Qty ref="chillies"/>, the <Qty ref="shallot-paste"/>, the <Qty ref="garlic"/>, the
+  <Qty ref="lemongrass"/>, the <Qty ref="galangal"/> and the <Qty ref="shrimp-paste"/> with a
+  pinch of the <Qty ref="salt"/>. Work in the <Qty ref="cumin"/>, the <Qty ref="coriander"/>,
+  the <Qty ref="cinnamon-ground"/> and the <Qty ref="nutmeg"/>, and pound to a smooth paste,
+  which takes <Dur step="make-paste"/>.
+</Step>
+
+<Step id="prep-beef">
+  Pat the <Qty ref="beef"/> dry and cut it into cubes. Soak the <Qty ref="tamarind"/> in the
+  <Qty ref="tamarind-water"/>, work it apart with your fingers and strain it through a sieve,
+  discarding the fibre. Peel the <Qty ref="potato"/> and the <Qty ref="shallot-curry"/>.
+</Step>
+
+<Step id="fry-paste">
+  Heat the <Qty ref="oil"/> in a heavy pan and fry the <Qty ref="coconut-cream"/> with the
+  paste until the cream splits and the oil shows at the edges. Add the
+  <Qty ref="cinnamon-stick"/>, the <Qty ref="cardamom"/>, the <Qty ref="cloves"/> and the
+  <Qty ref="star-anise"/> and stir for <Dur step="fry-paste"/>, until they smell warm.
+</Step>
+
+<Step id="braise">
+  Add the <Qty ref="beef"/> and turn it in the paste until sealed. Pour in the
+  <Qty ref="coconut-thin"/>, the strained tamarind, the <Qty ref="fish-sauce"/> and the
+  <Qty ref="palm-sugar"/>. Bring it to the lowest simmer and cook for <Dur step="braise"/>,
+  until the beef is tender.
+</Step>
+
+<Step id="finish">
+  Add the <Qty ref="potato"/>, the <Qty ref="shallot-curry"/> and the <Qty ref="peanuts"/>, and
+  simmer for <Dur step="finish"/>, until the potatoes are soft and the sauce has thickened
+  enough to coat a spoon. It should taste sour and salty, with a sweetness from the sugar that
+  stays in the background.
+</Step>

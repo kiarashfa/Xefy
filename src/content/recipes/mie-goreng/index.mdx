@@ -1,0 +1,132 @@
+---
+title: Mie Goreng
+subtitle: Yellow wheat noodles stir-fried over high heat with shallot, garlic, chilli, chicken, prawns and white cabbage, finished with sweet soy and crisp fried shallot. A serving is one of two portions of a main meal.
+label: Chicken and prawn
+defaultServings: 2
+difficulty: Easy
+names:
+  searchOnly: ["bakmi goreng", "mi goreng"]
+tags:
+  cuisine: [indonesian]
+  course: [main-course]
+  method: [boiling, stir-frying]
+image:
+  src: images/recipes/mie-goreng.webp
+  alt: "Mie goreng on a grey plate: fried yellow noodles with shredded chicken, topped with a fried egg and fried shallots, with prawn crackers and tomato and cucumber slices"
+ingredients:
+  - id: noodles
+    ingredientRef: egg-noodles
+    form: dried
+    amount: 200
+    unit: g
+    note: thin yellow wheat noodles
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 120
+    unit: g
+    note: sliced thinly across the grain
+  - id: prawns
+    ingredientRef: shrimp
+    form: raw
+    amount: 80
+    unit: g
+    note: peeled and deveined
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 80
+    unit: g
+    note: shredded
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: sliced
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: chopped
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 10
+    unit: g
+    note: sliced
+  - id: kecap
+    ingredientRef: kecap-manis
+    form: standard
+    amount: 45
+    unit: ml
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 15
+    unit: ml
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 60
+    unit: g
+    note: cut into wedges
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 45
+    unit: ml
+    portions:
+      - { id: oil-aromatics, amount: 25 }
+      - { id: oil-toss, amount: 20 }
+  - id: crisp-shallot
+    ingredientRef: shallot
+    form: crispy
+    amount: 15
+    unit: g
+    note: to finish
+steps:
+  - { id: boil-noodles, durationMin: 4, type: active, phase: prep }
+  - { id: fry-aromatics, durationMin: 3, type: active, phase: cook }
+  - { id: cook-chicken-prawn, durationMin: 5, type: active, phase: cook }
+  - { id: scramble-egg, durationMin: 2, type: active, phase: cook }
+  - { id: toss-noodles, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="boil-noodles">
+  Boil the <Qty ref="noodles"/> in plenty of water for <Dur step="boil-noodles"/>, until just tender, then drain them well.
+</Step>
+
+<Step id="fry-aromatics">
+  Heat the <Qty ref="oil-aromatics"/> in a wok over a high flame. Fry the <Qty ref="shallot"/>, <Qty ref="garlic"/> and <Qty ref="chilli"/> for <Dur step="fry-aromatics"/>, until the shallot turns golden at the edges.
+</Step>
+
+<Step id="cook-chicken-prawn">
+  Add the <Qty ref="chicken"/> and fry it for a minute, until it turns white. Add the <Qty ref="prawns"/> and the <Qty ref="cabbage"/> and keep the wok moving for <Dur step="cook-chicken-prawn"/>, until the prawns curl and turn pink.
+</Step>
+
+<Step id="scramble-egg">
+  Push everything to one side of the wok, pour in the <Qty ref="egg"/> and scramble it in the oil for <Dur step="scramble-egg"/>, until just set into soft curds.
+</Step>
+
+<Step id="toss-noodles">
+  Add the <Qty ref="noodles"/>, the <Qty ref="kecap"/>, the <Qty ref="soy"/> and the <Qty ref="tomato"/> with the <Qty ref="oil-toss"/>, and toss over a high flame for <Dur step="toss-noodles"/>, until the noodles are coloured and glossy. Serve with the <Qty ref="spring-onion"/> and the <Qty ref="crisp-shallot"/> scattered on top.
+</Step>

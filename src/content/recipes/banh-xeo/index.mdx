@@ -1,0 +1,212 @@
+---
+title: Bánh Xèo
+subtitle: A large, thin crepe of turmeric-yellow rice batter with coconut milk, folded around pork, prawn and a heap of bean sprouts, eaten in lettuce with herbs and nước chấm.
+label: Southern
+defaultServings: 4
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - name: Vietnamese crepe
+      region: Vietnam
+      lang: en
+      note: The common English description of the pancake.
+  searchOnly: ["banh xeo", "banh xeo vietnamese", "sizzling pancake"]
+tags:
+  cuisine: [vietnamese]
+  course: [main-course]
+  method: [pan-frying]
+relatedRecipes: [nuoc-cham]
+image:
+  src: images/recipes/banh-xeo.webp
+  alt: "Two folded crisp yellow bánh xèo pancakes on a blue-rimmed plate with lettuce, herbs, shredded carrot and a bowl of nuoc cham"
+ingredients:
+  - id: rice-flour
+    ingredientRef: rice-flour
+    form: white
+    amount: 150
+    unit: g
+  - id: tapioca
+    ingredientRef: tapioca-starch
+    form: starch
+    amount: 50
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: coconut
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 200
+    unit: ml
+  - id: batter-water
+    ingredientRef: water
+    form: tap
+    amount: 250
+    unit: ml
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+    note: beaten into the batter
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 150
+    unit: g
+    note: sliced very thinly
+  - id: prawns
+    ingredientRef: shrimp
+    form: raw
+    amount: 150
+    unit: g
+    note: peeled and halved
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 40
+    unit: g
+    note: sliced thinly
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 200
+    unit: g
+    note: rinsed and drained
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 60
+    unit: ml
+  - id: lettuce
+    ingredientRef: romaine-lettuce
+    form: raw
+    amount: 150
+    unit: g
+    note: to serve, in leaves
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 20
+    unit: g
+    note: to serve
+  - id: rau-ram
+    ingredientRef: rau-ram
+    form: fresh
+    amount: 15
+    unit: g
+    note: to serve
+  - id: sauce-fish
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+    note: for the dipping sauce
+  - id: sauce-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 17
+    unit: g
+    note: for the dipping sauce
+  - id: sauce-water
+    ingredientRef: water
+    form: tap
+    amount: 53
+    unit: ml
+    note: for the dipping sauce
+  - id: sauce-lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 27
+    unit: ml
+    note: for the dipping sauce
+  - id: sauce-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 3
+    unit: g
+    note: finely minced, for the dipping sauce
+  - id: sauce-chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 3
+    unit: g
+    note: finely sliced, for the dipping sauce
+steps:
+  - { id: make-batter, durationMin: 8, type: active, phase: prep }
+  - { id: rest-batter, durationMin: 30, type: passive }
+  - { id: prep-filling, durationMin: 12, type: "parallel-with:rest-batter", phase: prep }
+  - { id: make-sauce, durationMin: 4, type: "parallel-with:rest-batter", phase: prep }
+  - { id: fry-pancakes, durationMin: 20, type: active, phase: cook }
+  - { id: serve, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The batter can be mixed and rested a few hours ahead and kept cold; whisk it again before use. The pancakes are fried just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rest-batter
+      text: The batter rests so that the rice flour and the tapioca starch take up the liquid and the batter settles. Without the rest the pancake is thinner and breaks when it is folded.
+    - stepId: fry-pancakes
+      text: The pan is hot and oiled before the batter goes in, and the pancake is covered for a moment so the top steams through while the base crisps. The edge should be lacy and gold.
+  commonPitfalls:
+    - stepId: fry-pancakes
+      text: A pan that is not hot enough makes a pale, soggy pancake that tears. Heat it until the oil shimmers before each pour.
+---
+
+<Step id="make-batter">
+  Whisk the <Qty ref="rice-flour"/>, the <Qty ref="tapioca"/>, the <Qty ref="turmeric"/>, the
+  <Qty ref="salt"/> and the <Qty ref="sugar"/> together in a bowl. Stir in the
+  <Qty ref="coconut"/>, the <Qty ref="batter-water"/> and the <Qty ref="egg"/> until smooth; this
+  takes <Dur step="make-batter"/>.
+</Step>
+
+<Step id="rest-batter">
+  Leave the batter to rest for <Dur step="rest-batter"/>, then whisk it again before use.
+</Step>
+
+<Step id="prep-filling">
+  Slice the <Qty ref="pork"/> very thinly and peel the <Qty ref="prawns"/>. Slice the
+  <Qty ref="onion"/> and the <Qty ref="spring-onion"/>, and rinse and drain the
+  <Qty ref="sprouts"/>. Tear the <Qty ref="lettuce"/> into leaves and pick the
+  <Qty ref="mint"/> and the <Qty ref="rau-ram"/>. This takes <Dur step="prep-filling"/>.
+</Step>
+
+<Step id="make-sauce">
+  Stir the <Qty ref="sauce-sugar"/> into the <Qty ref="sauce-water"/> until dissolved, then add
+  the <Qty ref="sauce-fish"/>, the <Qty ref="sauce-lime"/>, the <Qty ref="sauce-garlic"/> and the
+  <Qty ref="sauce-chilli"/>. Set aside for <Dur step="make-sauce"/>.
+</Step>
+
+<Step id="fry-pancakes">
+  Heat a wide pan with a little of the <Qty ref="oil"/> until the oil shimmers. Pour in a thin
+  layer of batter, scatter over slices of <Qty ref="pork"/>, <Qty ref="prawns"/>, <Qty ref="onion"/>
+  and <Qty ref="spring-onion"/>, and cover for a moment. Uncover, add a handful of
+  <Qty ref="sprouts"/>, and fold the pancake in half when the edge is lacy and gold. Cook for
+  <Dur step="fry-pancakes"/> across all the pancakes, adding oil as needed.
+</Step>
+
+<Step id="serve">
+  Plate the pancakes within <Dur step="serve"/>, while they are still crisp. Each diner tears a
+  piece of <Qty ref="lettuce"/>, wraps a piece of pancake with the <Qty ref="mint"/> and the
+  <Qty ref="rau-ram"/>, and dips it in the sauce.
+</Step>

@@ -1,0 +1,135 @@
+---
+title: Machher Jhol
+subtitle: Rohu steaks in a thin, turmeric-yellow gravy of potato and tomato, seasoned with ginger and garlic and finished in mustard oil.
+label: Bengali
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [pan-frying, simmering]
+image:
+  src: images/recipes/machher-jhol.webp
+  alt: "A whole fish in a thin turmeric-yellow Bengali gravy on a steel plate, with potato wedges, onion and a green chilli"
+ingredients:
+  - id: rohu
+    ingredientRef: rohu
+    form: raw
+    amount: 800
+    unit: g
+    note: cut into steaks on the bone
+    consumedFraction: 0.8
+    consumedFractionNote: "The bones and skin left on the plate are part of the fish's weight. That share is an editorial estimate for bone-in steaks, not a sourced figure."
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 200
+    unit: g
+    note: cut into thick chunks
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: chopped
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: ground to a paste
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: slit
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 4
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 3
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: mustard-oil
+    ingredientRef: mustard-oil
+    form: oil
+    amount: 40
+    unit: ml
+    portions:
+      - { id: mustard-oil-fry, amount: 20 }
+      - { id: mustard-oil-finish, amount: 20 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 800
+    unit: ml
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { id: marinate-rohu, durationMin: 15, type: passive }
+  - { id: make-paste, durationMin: 6, type: "parallel-with:marinate-rohu", phase: prep }
+  - { id: fry-rohu, durationMin: 6, type: active, phase: cook }
+  - { id: simmer-jhol, durationMin: 20, type: passive }
+  - { id: finish-jhol, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The gravy can be made a day ahead without the fish. Reheat it and add the fried fish just before serving, so that the steaks stay in one piece.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: simmer-jhol
+      text: A hard boil breaks up the fish and makes the gravy cloudy. Keep the jhol at a quiet simmer, and let the potatoes cook through before the fish goes back in.
+---
+
+<Step id="marinate-rohu">
+  Rub the <Qty ref="rohu"/> with the <Qty ref="turmeric"/> and the <Qty ref="salt"/>, and leave it for
+  <Dur step="marinate-rohu"/>.
+</Step>
+
+<Step id="make-paste">
+  While the fish marinates, grind the <Qty ref="onion"/> with the <Qty ref="ginger"/>, the
+  <Qty ref="garlic"/>, the <Qty ref="kashmiri-chilli"/> and a splash of the <Qty ref="water"/> to a smooth
+  paste, taking <Dur step="make-paste"/>.
+</Step>
+
+<Step id="fry-rohu">
+  Heat the <Qty ref="mustard-oil-fry"/> in a wide pan until it begins to smoke faintly, then let it cool a
+  little. Fry the steaks for <Dur step="fry-rohu"/>, turning once, until lightly coloured. Lift them out.
+</Step>
+
+<Step id="simmer-jhol">
+  Fry the paste in the oil left in the pan for a minute, then add the <Qty ref="tomato"/>, the
+  <Qty ref="potato"/>, the <Qty ref="green-chilli"/> and the rest of the <Qty ref="water"/>. Bring to a
+  gentle simmer and cook for <Dur step="simmer-jhol"/>, until the potatoes are nearly tender.
+</Step>
+
+<Step id="finish-jhol">
+  Slide the fish into the gravy and simmer for <Dur step="finish-jhol"/>, until just cooked through. Stir
+  in the <Qty ref="mustard-oil-finish"/> off the heat and scatter over the <Qty ref="coriander-leaf"/>.
+</Step>

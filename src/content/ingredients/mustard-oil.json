@@ -1,0 +1,55 @@
+{
+  "id": "mustard-oil",
+  "name": "Mustard Oil",
+  "proseName": "mustard oil",
+  "category": "oil",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "mustard"
+  ],
+  "forms": [
+    {
+      "id": "oil",
+      "label": "Oil",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172337",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172337/nutrients",
+      "sourceNote": "USDA's own record for mustard oil, so no stand-in is involved.",
+      "nutritionPer100g": {
+        "kcal": 884,
+        "protein": 0,
+        "fat": 100,
+        "carbs": 0,
+        "fiber": 0,
+        "calcium": 0,
+        "iron": 0,
+        "magnesium": 0,
+        "phosphorus": 0,
+        "potassium": 0,
+        "sodium": 0,
+        "zinc": 0,
+        "copper": 0,
+        "manganese": 0,
+        "seleniumMcg": 0,
+        "vitaminC": 0,
+        "thiamin": 0,
+        "riboflavin": 0,
+        "niacin": 0,
+        "vitaminB6": 0,
+        "folateMcg": 0,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "saturatedFat": 11.582,
+        "monounsaturatedFat": 59.187,
+        "polyunsaturatedFat": 21.23
+      },
+      "density": {
+        "gPerTsp": 4.5,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/mustard-oil-thumb.webp"
+}

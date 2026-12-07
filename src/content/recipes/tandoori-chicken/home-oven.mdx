@@ -1,0 +1,96 @@
+---
+label: Home oven or grill
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: thigh
+    amount: 1000
+    unit: g
+    note: bone-in thighs and drumsticks, skin removed, with two or three slits cut in each piece
+    consumedFraction: 0.8
+    consumedFractionNote: "The bone is not eaten, and it is about a fifth of a bone-in thigh by weight. That share is an editorial estimate, not a sourced figure."
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 200
+    unit: g
+    note: plain, whisked smooth
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 20
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 20
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: crushed
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 8
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: mustard-oil
+    ingredientRef: mustard-oil
+    form: oil
+    amount: 20
+    unit: ml
+steps:
+  - { id: score-chicken, durationMin: 5, type: active, phase: prep }
+  - { componentRef: garam-masala, multiplier: 0.4 }
+  - { id: marinate-chicken, durationMin: 240, type: passive }
+  - { id: preheat-oven, durationMin: 15, type: "parallel-with:marinate-chicken", phase: rest }
+  - { id: roast-chicken, durationMin: 35, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken marinates best overnight in the fridge. Roast it on the day, or roast it a day ahead and reheat it in a hot oven until the edges crisp again.
+  freezable: true
+  freezeInstructions: Freeze the marinated, uncooked chicken for up to a month, and thaw it fully in the fridge before roasting.
+  reheatInstructions: Warm cooked pieces in a hot oven for a few minutes, until heated through and the edges crisp again.
+notes:
+  commonPitfalls:
+    - stepId: roast-chicken
+      text: Roasting on a flat tray with no air beneath leaves the underside pale and soft. Set the pieces on a rack over the tray so that the heat reaches all sides.
+---
+
+<Step id="score-chicken">
+  Cut two or three shallow slits into each piece of <Qty ref="chicken"/>, so that the marinade
+  can reach the meat under the skin.
+</Step>
+
+<Step id="marinate-chicken">
+  Mix the <Qty ref="yoghurt"/>, the <Qty ref="lemon-juice"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="garlic"/>, the <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/>, the
+  <Qty ref="salt"/>, the <Qty ref="mustard-oil"/> and the garam masala from the step above. Rub the
+  marinade well into the chicken, cover it and leave it for <Dur step="marinate-chicken"/>, ideally
+  in the fridge.
+</Step>
+
+<Step id="preheat-oven">
+  Heat the oven to <Temp c={230}/> and set a rack in the upper third, so that the chicken can
+  be finished close to the heat.
+</Step>
+
+<Step id="roast-chicken">
+  Lay the pieces on a rack over a foil-lined tray and roast them for <Dur step="roast-chicken"/>,
+  turning once, until the meat is cooked right to the bone. Finish them under a very hot grill
+  for a few minutes, until the surface is blistered and charred in places.
+</Step>

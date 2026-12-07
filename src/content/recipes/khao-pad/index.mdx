@@ -1,0 +1,149 @@
+---
+title: Khao Pad
+subtitle: Thai fried rice with chicken and egg, stir-fried hot in a wok with fish sauce and soy, and served with cucumber, spring onion and lime.
+label: Chicken and egg
+defaultServings: 3
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Khao phat
+      region: Thailand
+      lang: th
+      note: The Thai spelling of the dish, which translates as stir-fried rice.
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [stir-frying]
+image:
+  src: images/recipes/khao-pad.webp
+  alt: "Thai chicken fried rice piled on a white square plate, with pieces of chicken, egg and spring onion, and a glass of water behind"
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: jasmine
+    amount: 200
+    unit: g
+    note: raw weight; cooked the day before and chilled, so the grains are dry
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 200
+    unit: g
+    note: cut into small dice
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: chopped
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 30
+    unit: g
+    note: sliced
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 20
+    unit: ml
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 10
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: cut into short lengths
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 60
+    unit: g
+    note: cut into wedges, to serve
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 10
+    unit: g
+    note: sliced, to serve
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 70
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.35
+    consumedFractionNote: "The wedges are squeezed and the peel and pith are left on the plate. This is an editorial estimate."
+steps:
+  - { id: prep-everything, durationMin: 10, type: active, phase: prep }
+  - { id: fry-chicken, durationMin: 5, type: active, phase: cook }
+  - { id: scramble-egg, durationMin: 2, type: active, phase: cook }
+  - { id: fry-rice, durationMin: 5, type: active, phase: cook }
+  - { id: finish, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The rice is cooked a day ahead and chilled, which is what the dish needs. Everything else has to happen at the last minute.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: prep-everything
+      text: Cold, day-old rice is used because freshly cooked rice is wet and clumps in the wok; the grains separate and fry rather than steam when they are dry.
+    - stepId: fry-rice
+      text: The wok has to be very hot before the rice goes in. Spread the rice and leave it for a few seconds to pick up colour before tossing, so it fries rather than stews.
+  commonPitfalls:
+    - stepId: fry-rice
+      text: A crowded wok steams the rice and turns it grey. Cook in two batches if the wok is small.
+---
+
+<Step id="prep-everything">
+  Break up the <Qty ref="rice"/> with your fingers until no clumps remain. Have the
+  <Qty ref="chicken"/>, the <Qty ref="garlic"/>, the <Qty ref="shallot"/>, the
+  <Qty ref="egg"/>, the <Qty ref="spring-onion"/> and the <Qty ref="sugar"/> ready beside the
+  stove, and the <Qty ref="fish-sauce"/> and <Qty ref="soy"/> measured out. This takes
+  <Dur step="prep-everything"/>.
+</Step>
+
+<Step id="fry-chicken">
+  Heat a wok until it smokes lightly and add half the <Qty ref="oil"/>. Fry the
+  <Qty ref="chicken"/> hard for <Dur step="fry-chicken"/>, until it is cooked through and
+  golden at the edges. Add the <Qty ref="garlic"/> and the <Qty ref="shallot"/> and stir until
+  they smell sweet.
+</Step>
+
+<Step id="scramble-egg">
+  Push everything to one side of the wok, add the rest of the oil and pour in the
+  <Qty ref="egg"/>. Scramble it over <Dur step="scramble-egg"/>, until just set, and break it
+  up into the rest of the pan.
+</Step>
+
+<Step id="fry-rice">
+  Add the <Qty ref="rice"/>, pressing and turning it against the hot metal. Season with the
+  <Qty ref="fish-sauce"/>, the <Qty ref="soy"/> and the <Qty ref="sugar"/>, and keep the rice
+  moving for <Dur step="fry-rice"/>, until every grain is hot and lightly coloured.
+</Step>
+
+<Step id="finish">
+  Toss in the <Qty ref="spring-onion"/> for <Dur step="finish"/>, then turn out onto plates. Serve
+  with the <Qty ref="cucumber"/>, the <Qty ref="chilli"/> and the <Qty ref="lime"/> alongside.
+</Step>

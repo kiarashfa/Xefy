@@ -1,0 +1,108 @@
+---
+title: Bak Kut Teh
+subtitle: Pork spare ribs simmered for an hour and a half in a dark, garlicky broth of star anise, cinnamon, cloves and dark soy, served hot with fried garlic. A serving is a third of the pot.
+label: Hokkien, dark
+defaultServings: 3
+difficulty: Easy
+tags:
+  cuisine: [malaysian, singaporean]
+  course: [soup]
+  method: [simmering, braising]
+image:
+  src: images/recipes/bak-kut-teh.webp
+  alt: "Bak kut teh in a clay pot: pork ribs in a dark herbal broth with a piece of lettuce at the front and a white spoon in the pot"
+ingredients:
+  - id: ribs
+    ingredientRef: pork-spare-ribs
+    form: raw
+    amount: 900
+    unit: g
+    consumedFraction: 0.6
+    consumedFractionNote: "The bones are discarded after the broth is made, so the figure counts the meat and fat that are eaten. The share is an editorial estimate, not a sourced figure."
+    note: cut into pieces of about three ribs
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 60
+    unit: g
+    note: peeled, whole cloves
+    portions:
+      - { id: garlic-fry, amount: 20 }
+      - { id: garlic-broth, amount: 40 }
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 6
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 2
+    unit: g
+  - id: dark-soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 40
+    unit: ml
+  - id: light-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 30
+    unit: ml
+  - id: rock-sugar
+    ingredientRef: rock-sugar
+    form: standard
+    amount: 10
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+steps:
+  - { id: blanch-ribs, durationMin: 6, type: active, phase: prep }
+  - { id: fry-garlic, durationMin: 5, type: "parallel-with:braise-ribs", phase: prep }
+  - { id: braise-ribs, durationMin: 90, type: passive }
+  - { id: season-broth, durationMin: 5, type: active, phase: cook }
+  - { id: serve-bowls, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth improves overnight. Chill it, skim the fat and reheat it with the ribs.
+  freezable: true
+  freezeInstructions: Freeze the broth and the ribs together in a sealed container.
+  reheatInstructions: Reheat gently in a covered pot until the broth is steaming and the meat is hot through.
+---
+
+<Step id="blanch-ribs">
+  Put the <Qty ref="ribs"/> into a pot of cold water, bring it to the boil and boil for <Dur step="blanch-ribs"/>. Drain the ribs, rinse off the scum and wash the pot.
+</Step>
+
+<Step id="fry-garlic">
+  Heat the <Qty ref="oil"/> in a small pan and fry the <Qty ref="garlic-fry"/> until golden. Lift it out and keep it for the bowls, and keep the oil for the broth.
+</Step>
+
+<Step id="braise-ribs">
+  Return the ribs to the clean pot with the <Qty ref="water"/>, the <Qty ref="garlic-broth"/>, the <Qty ref="star-anise"/>, the <Qty ref="cinnamon"/> and the <Qty ref="cloves"/>. Bring it to a simmer and cook, skimming now and then, for <Dur step="braise-ribs"/>, until the meat is tender and comes away from the bone.
+</Step>
+
+<Step id="season-broth">
+  Add the <Qty ref="dark-soy"/>, the <Qty ref="light-soy"/>, the <Qty ref="rock-sugar"/> and the <Qty ref="salt"/>, and simmer for <Dur step="season-broth"/>, until the broth is dark and balanced.
+</Step>
+
+<Step id="serve-bowls">
+  Ladle the ribs and broth into bowls, with the fried garlic on top. Serve hot.
+</Step>

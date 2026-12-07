@@ -1,0 +1,104 @@
+---
+title: Khichdi
+subtitle: Rice and split moong dal cooked together into a soft, savoury porridge, finished with a tempering of cumin and ghee.
+label: Home stovetop
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [simmering]
+image:
+  src: images/recipes/khichdi.webp
+  alt: "Close view of khichdi in a steel pot: soft yellow rice and lentils cooked together with green peas and cauliflower, flecked with black seeds"
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 150
+    unit: g
+    note: long-grain white rice, such as basmati, rinsed
+  - id: moong-dal
+    ingredientRef: moong-dal
+    form: yellow-split
+    amount: 100
+    unit: g
+    note: rinsed until the water runs clear
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 900
+    unit: ml
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 40
+    unit: g
+    portions:
+      - { id: ghee-cook, amount: 25 }
+      - { id: ghee-tadka, amount: 15 }
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: cumin-seed
+    ingredientRef: cumin
+    form: whole
+    amount: 3
+    unit: g
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { id: rinse-rice, durationMin: 4, type: active, phase: prep }
+  - { id: cook-khichdi, durationMin: 30, type: passive }
+  - { id: temper-khichdi, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The khichdi can be cooked a day ahead. It thickens as it stands, so loosen it with hot water when reheating and make the tempering fresh.
+  freezable: true
+  freezeInstructions: Freeze the cooked khichdi, without the tempering or the coriander, for up to three months. Thaw it fully before reheating.
+  reheatInstructions: Warm the khichdi gently with a splash of hot water, stirring until it is hot right through, then finish it with the tempering.
+notes:
+  commonPitfalls:
+    - stepId: cook-khichdi
+      text: Stopping the stirring lets the rice catch on the base and burn. Stir every few minutes, and add hot water if it thickens too far before the grains are soft.
+---
+
+<Step id="rinse-rice">
+  Rinse the <Qty ref="rice"/> and the <Qty ref="moong-dal"/> together in several changes of cold water
+  for <Dur step="rinse-rice"/>, until the water runs nearly clear. Drain them well.
+</Step>
+
+<Step id="cook-khichdi">
+  Put the rice and dal into a heavy pan with the <Qty ref="water"/>, the <Qty ref="turmeric"/>, the
+  <Qty ref="salt"/>, the <Qty ref="ginger"/>, the <Qty ref="green-chilli"/> and the
+  <Qty ref="ghee-cook"/>. Bring to the boil, then lower the heat and cook, stirring every few minutes,
+  for <Dur step="cook-khichdi"/>, until the grains and dal are soft and the mixture is a loose porridge.
+</Step>
+
+<Step id="temper-khichdi">
+  Heat the <Qty ref="ghee-tadka"/> in a small pan over a medium heat, and add the <Qty ref="cumin-seed"/>.
+  When it sizzles and darkens a shade, pour the hot ghee and cumin over the khichdi and stir it through
+  for <Dur step="temper-khichdi"/>. Scatter the <Qty ref="coriander-leaf"/> over to serve.
+</Step>

@@ -1,0 +1,56 @@
+{
+  "id": "kasuri-methi",
+  "name": "Kasuri Methi",
+  "proseName": "kasuri methi",
+  "category": "herb",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "dried-leaves",
+      "label": "Dried leaves",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "171324",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171324/nutrients",
+      "sourceNote": "USDA has no record for kasuri methi, the dried leaves of fenugreek. This is its record for fenugreek seed, the same plant, which has a different balance of protein and fibre from the leaf. It is used here in a few grams per dish, so its effect on any serving is small. The density is a class estimate for dried leafy herbs, not the seed's measure.",
+      "nutritionPer100g": {
+        "kcal": 323,
+        "protein": 23,
+        "fat": 6.41,
+        "carbs": 58.35,
+        "fiber": 24.6,
+        "calcium": 176,
+        "iron": 33.53,
+        "magnesium": 191,
+        "phosphorus": 296,
+        "potassium": 770,
+        "sodium": 67,
+        "zinc": 2.5,
+        "copper": 1.11,
+        "manganese": 1.228,
+        "seleniumMcg": 6.3,
+        "vitaminC": 3,
+        "thiamin": 0.322,
+        "riboflavin": 0.366,
+        "niacin": 1.64,
+        "vitaminB6": 0.6,
+        "folateMcg": 57,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 3,
+        "vitaminDMcg": 0,
+        "saturatedFat": 1.46,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerTsp": 0.7,
+        "gPerTbsp": 2.1,
+        "densitySource": "estimated",
+        "densityClass": "leafy-dried-herb"
+      }
+    }
+  ],
+  "image": "images/ingredients/kasuri-methi-thumb.webp"
+}

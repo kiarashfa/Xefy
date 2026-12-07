@@ -157,6 +157,76 @@
         "gPerCup": 195,
         "densitySource": "measured"
       }
+    },
+    {
+      "id": "jasmine",
+      "label": "Jasmine, raw",
+      "proseQualifier": "jasmine",
+      "sourceDataset": "USDA FDC Foundation",
+      "sourceId": "2512381",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/2512381/nutrients",
+      "sourceNote": "USDA publishes no cultivar-specific record for jasmine rice. It is a long-grain white rice, so this is the same raw long-grain record used for the plain form. The two are nutritionally interchangeable; jasmine differs in aroma and in the way it cooks.",
+      "nutritionPer100g": {
+        "kcal": 369.637,
+        "protein": 7.039,
+        "fat": 1.033,
+        "carbs": 80.313,
+        "fiber": 0.149,
+        "calcium": 4.46,
+        "iron": 0.141,
+        "magnesium": 26.53,
+        "phosphorus": 108.2,
+        "potassium": 82.26,
+        "sodium": 0.463,
+        "zinc": 1.354,
+        "copper": 0.214,
+        "manganese": 0.981,
+        "seleniumMcg": 6.6,
+        "thiamin": 0.065,
+        "riboflavin": 0.08,
+        "niacin": 1.434,
+        "vitaminB6": 0.058
+      },
+      "density": {
+        "gPerCup": 185,
+        "densitySource": "estimated",
+        "densityClass": "grain-uncooked"
+      }
+    },
+    {
+      "id": "broken",
+      "label": "Broken grains, raw",
+      "proseName": "broken rice",
+      "sourceDataset": "USDA FDC Foundation",
+      "sourceId": "2512381",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/2512381/nutrients",
+      "sourceNote": "Broken grains of long-grain white rice. USDA publishes no record for broken rice, so this is the raw long-grain record used for the plain form. The composition is the same; broken grains cook faster and dry out more quickly.",
+      "nutritionPer100g": {
+        "kcal": 369.637,
+        "protein": 7.039,
+        "fat": 1.033,
+        "carbs": 80.313,
+        "fiber": 0.149,
+        "calcium": 4.46,
+        "iron": 0.141,
+        "magnesium": 26.53,
+        "phosphorus": 108.2,
+        "potassium": 82.26,
+        "sodium": 0.463,
+        "zinc": 1.354,
+        "copper": 0.214,
+        "manganese": 0.981,
+        "seleniumMcg": 6.6,
+        "thiamin": 0.065,
+        "riboflavin": 0.08,
+        "niacin": 1.434,
+        "vitaminB6": 0.058
+      },
+      "density": {
+        "gPerCup": 185,
+        "densitySource": "estimated",
+        "densityClass": "grain-uncooked"
+      }
     }
   ],
   "image": "images/ingredients/rice-thumb.webp"

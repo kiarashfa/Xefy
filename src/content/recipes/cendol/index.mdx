@@ -1,0 +1,120 @@
+---
+title: Cendol
+subtitle: Strands of green pandan rice-flour jelly pressed into iced water, served over shaved ice with coconut milk, palm sugar syrup and red beans. A serving is a sixth of the bowl.
+label: Pandan jelly
+defaultServings: 6
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - { name: Chendul, region: Malaysia, lang: ms, note: The older spelling, used in colonial-era records of the dessert. }
+tags:
+  cuisine: [malaysian]
+  course: [dessert]
+  method: [boiling, simmering]
+image:
+  src: images/recipes/cendol.webp
+  alt: "A blue bowl of cendol held in hands: green pandan jelly strands and red beans in coconut milk with shaved ice and palm sugar"
+ingredients:
+  - id: pandan
+    ingredientRef: pandan
+    form: leaf
+    amount: 30
+    unit: g
+    note: chopped, to make the juice
+  - id: juice-water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    note: for the pandan juice
+  - id: mochiko
+    ingredientRef: glutinous-rice-flour
+    form: mochiko
+    amount: 100
+    unit: g
+  - id: ice-strand
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: g
+    note: ice, for the cold bath the strands set in
+  - id: ice-serve
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: g
+    note: ice, shaved, for the bowls
+  - id: syrup-water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+    note: for the syrup
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 150
+    unit: g
+    note: grated
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 1
+    unit: g
+  - id: azuki
+    ingredientRef: azuki-beans
+    form: dried
+    amount: 80
+    unit: g
+    note: soaked overnight in water
+  - id: coconut-milk
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+steps:
+  - { id: cook-beans, durationMin: 45, type: passive }
+  - { id: pandan-juice, durationMin: 5, type: active, phase: prep }
+  - { id: make-dough, durationMin: 10, type: active, phase: prep }
+  - { id: press-strands, durationMin: 6, type: active, phase: prep }
+  - { id: chill-strands, durationMin: 30, type: passive }
+  - { id: make-syrup, durationMin: 10, type: "parallel-with:chill-strands", phase: cook }
+  - { id: assemble-bowls, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The jelly strands keep for a day in a sealed container in the fridge, and the syrup and beans keep longer. Shave the ice and assemble on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: make-dough
+      text: The dough must be cooked until it is glossy and pulls away from the pan. If it is still loose, the strands spread out in the cold water instead of holding their shape.
+---
+
+<Step id="cook-beans">
+  Simmer the soaked <Qty ref="azuki"/> in fresh water for <Dur step="cook-beans"/>, until soft, then drain them.
+</Step>
+
+<Step id="pandan-juice">
+  Blend the <Qty ref="pandan"/> with the <Qty ref="juice-water"/> until very green, then strain the liquid through a fine sieve, pressing the leaves to get all of the juice.
+</Step>
+
+<Step id="make-dough">
+  Whisk the <Qty ref="mochiko"/> into the strained pandan juice to a smooth batter. Cook it over a low flame, stirring constantly, for <Dur step="make-dough"/>, until it thickens into a soft, glossy dough that pulls away from the pan.
+</Step>
+
+<Step id="press-strands">
+  While the dough is still warm, press it through a sieve or a cendol mould into a bowl of the <Qty ref="ice-strand"/> and the water it has melted into. The strands drop into the cold water and curl as they set.
+</Step>
+
+<Step id="chill-strands">
+  Leave the strands in the cold water for <Dur step="chill-strands"/>, until they are firm. Drain them and rinse them under cold water.
+</Step>
+
+<Step id="make-syrup">
+  Dissolve the <Qty ref="palm-sugar"/> in the <Qty ref="syrup-water"/> with the <Qty ref="salt"/> over a low flame for <Dur step="make-syrup"/>, until it is a syrup. Let it cool.
+</Step>
+
+<Step id="assemble-bowls">
+  Fill each glass with the shaved <Qty ref="ice-serve"/>. Add the strands and the beans, then pour over the <Qty ref="coconut-milk"/> and the palm sugar syrup.
+</Step>

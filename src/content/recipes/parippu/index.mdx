@@ -1,0 +1,114 @@
+---
+title: Parippu
+subtitle: Red lentils simmered soft with turmeric, then finished with coconut milk and a tempering of mustard seed, cumin and curry leaves. A serving is a portion with rice.
+label: Red lentils and coconut milk
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [sri-lankan]
+  course: [side]
+  method: [simmering]
+ingredients:
+  - id: lentils
+    ingredientRef: lentils
+    form: red
+    amount: 250
+    unit: g
+    note: rinsed well
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 700
+    unit: ml
+    consumedFraction: 0.6
+    consumedFractionNote: "Much of the water is absorbed into the lentils and some boils off, and the rest is eaten in the dal."
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: red-onion
+    ingredientRef: onion
+    form: red
+    amount: 60
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+    note: crushed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 8
+    unit: g
+    note: sliced
+  - id: coconut-milk
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 300
+    unit: ml
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 3
+    unit: g
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 2
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 8
+    unit: g
+  - id: coconut-oil
+    ingredientRef: coconut-oil
+    form: oil
+    amount: 15
+    unit: ml
+    note: for the tempering
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+steps:
+  - { id: simmer-lentils, durationMin: 25, type: passive }
+  - { id: fry-tempering, durationMin: 4, type: active, phase: cook }
+  - { id: add-coconut-milk, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Parippu keeps for two days in the fridge and reheats well. Add a splash of water when reheating, since the lentils thicken as they stand.
+  freezable: true
+  freezeInstructions: Freeze the parippu, without the tempering, for up to three months. Thaw it, reheat it gently with a little water, and temper fresh if you wish.
+  reheatInstructions: Warm the parippu gently in a pan over a low heat, adding water as needed, and do not let the coconut milk boil.
+notes:
+  techniqueRationale:
+    - stepId: simmer-lentils
+      text: Red lentils break down quickly, so they simmer with turmeric until they are soft and creamy. Coconut milk goes in only at the end, since it splits and turns grainy if it boils for long.
+  commonPitfalls:
+    - stepId: fry-tempering
+      text: Mustard seeds spit in hot oil and the cumin scorches fast. Add the seeds first, wait for them to pop, then the cumin, the garlic and the leaves, and take the pan off the heat before the garlic colours.
+---
+
+<Step id="simmer-lentils">
+  Put the <Qty ref="lentils"/>, the <Qty ref="turmeric"/>, the <Qty ref="red-onion"/>, the
+  <Qty ref="green-chilli"/> and the <Qty ref="water"/> into a heavy pan. Bring to a boil, skim, then cover and
+  simmer for <Dur step="simmer-lentils"/>, stirring now and then, until the lentils are soft and beginning
+  to break up.
+</Step>
+
+<Step id="fry-tempering">
+  Heat the <Qty ref="coconut-oil"/> in a small pan. Add the <Qty ref="mustard-seed"/> and let them pop, then
+  add the <Qty ref="cumin"/>, the <Qty ref="garlic"/> and the <Qty ref="curry-leaves"/>. Fry for
+  <Dur step="fry-tempering"/>, until the garlic turns pale gold and the leaves crisp.
+</Step>
+
+<Step id="add-coconut-milk">
+  Stir the <Qty ref="coconut-milk"/> and the <Qty ref="salt"/> into the lentils and bring them to a gentle
+  simmer. Pour the tempering over the top and simmer for <Dur step="add-coconut-milk"/>, stirring, until the
+  dal is creamy and smooth. Serve with rice.
+</Step>

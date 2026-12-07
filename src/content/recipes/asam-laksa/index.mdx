@@ -1,0 +1,158 @@
+---
+title: Asam Laksa
+subtitle: Rice noodles in a hot, sour fish broth of mackerel and tamarind, finished with pineapple, cucumber, onion, mint and laksa leaves. A serving is a third of the pot.
+label: Penang
+defaultServings: 3
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - { name: Penang laksa, region: Malaysia }
+  searchOnly: ["assam laksa", "laksa penang"]
+tags:
+  cuisine: [malaysian]
+  course: [main-course]
+  method: [simmering]
+image:
+  src: images/recipes/asam-laksa.webp
+  alt: "Asam laksa in an orange bowl: flaked fish and sliced ginger flower and cucumber in a sour tamarind broth with mint leaves and a green spoon"
+ingredients:
+  - id: mackerel
+    ingredientRef: mackerel
+    form: raw
+    amount: 300
+    unit: g
+    note: skin-on fillets
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1500
+    unit: ml
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 25
+    unit: g
+    note: soaked in hot water and strained into the broth
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 30
+    unit: g
+    note: bruised
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 15
+    unit: g
+    note: sliced
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 60
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 10
+    unit: g
+    note: soaked until soft
+  - id: terasi
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 5
+    unit: g
+    note: toasted before use
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 15
+    unit: g
+    note: grated
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: fresh-round
+    amount: 400
+    unit: g
+    note: thick round rice noodles, laksa noodles
+  - id: onion
+    ingredientRef: onion
+    form: red
+    amount: 40
+    unit: g
+    note: thinly sliced
+  - id: pineapple
+    ingredientRef: pineapple
+    form: fresh
+    amount: 60
+    unit: g
+    note: cut into thin slices
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 60
+    unit: g
+    note: cut into matchsticks
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 10
+    unit: g
+  - id: laksa-leaves
+    ingredientRef: rau-ram
+    form: fresh
+    amount: 15
+    unit: g
+    note: whole leaves
+steps:
+  - { id: simmer-fish, durationMin: 20, type: passive }
+  - { id: blend-paste, durationMin: 12, type: active, phase: prep }
+  - { id: fry-paste, durationMin: 5, type: active, phase: cook }
+  - { id: flake-fish, durationMin: 6, type: active, phase: prep }
+  - { id: cook-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: assemble-laksa, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth keeps in the fridge for a day and reheats well. Cook the noodles and garnish on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="simmer-fish">
+  Bring the <Qty ref="water"/> to a gentle simmer with the <Qty ref="tamarind"/>, the <Qty ref="mackerel"/> and the <Qty ref="lemongrass"/>. Simmer for <Dur step="simmer-fish"/>, until the fish is cooked, then lift the fish out and strain the broth.
+</Step>
+
+<Step id="blend-paste">
+  Pound or blend the <Qty ref="shallot"/>, <Qty ref="garlic"/>, <Qty ref="galangal"/>, <Qty ref="chilli"/> and the toasted <Qty ref="terasi"/> to a paste for <Dur step="blend-paste"/>.
+</Step>
+
+<Step id="fry-paste">
+  Fry the paste in the <Qty ref="oil"/> for <Dur step="fry-paste"/>, until fragrant. Stir it into the strained broth with the <Qty ref="palm-sugar"/> and the <Qty ref="salt"/>.
+</Step>
+
+<Step id="flake-fish">
+  Remove the skin and bones from the cooked fish and flake the flesh into the broth, where it breaks up further.
+</Step>
+
+<Step id="cook-noodles">
+  Cook the <Qty ref="noodles"/> in boiling water for <Dur step="cook-noodles"/>, until just tender. Drain them well.
+</Step>
+
+<Step id="assemble-laksa">
+  Divide the noodles between the bowls and pour the hot broth and fish over them. Top with the <Qty ref="onion"/>, <Qty ref="pineapple"/>, <Qty ref="cucumber"/>, <Qty ref="mint"/> and <Qty ref="laksa-leaves"/>.
+</Step>

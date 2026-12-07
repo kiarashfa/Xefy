@@ -1,0 +1,129 @@
+---
+title: Char Kway Teow
+subtitle: Flat rice noodles stir-fried over the highest heat with lard, dark soy, cockles, prawns, Chinese sausage, egg and bean sprouts. A serving is half the wok.
+label: Lard and cockles
+defaultServings: 2
+difficulty: Medium
+names:
+  searchOnly: ["char kuay teow", "kway teow", "fried kway teow"]
+tags:
+  cuisine: [malaysian, singaporean]
+  course: [main-course]
+  method: [stir-frying]
+image:
+  src: images/recipes/char-kway-teow.webp
+  alt: "Char kway teow on a banana leaf over a wooden plate: stir-fried flat rice noodles with prawns, chicken, bean sprouts and chives, topped with herbs and sliced red chilli"
+ingredients:
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: fresh
+    amount: 300
+    unit: g
+    note: fresh flat rice noodles, loosened by hand
+  - id: shrimp
+    ingredientRef: shrimp
+    form: raw
+    amount: 120
+    unit: g
+    note: peeled and deveined
+  - id: cockles
+    ingredientRef: cockles
+    form: raw
+    amount: 100
+    unit: g
+    note: shelled
+  - id: sausage
+    ingredientRef: lap-cheong
+    form: cured
+    amount: 60
+    unit: g
+    note: thinly sliced
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 80
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: chopped
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 15
+    unit: g
+    note: sliced
+  - id: lard
+    ingredientRef: lard
+    form: standard
+    amount: 40
+    unit: g
+  - id: dark-soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 30
+    unit: ml
+  - id: light-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 10
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+  - id: oyster
+    ingredientRef: oyster-sauce
+    form: standard
+    amount: 15
+    unit: ml
+  - id: pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: loosen-noodles, durationMin: 2, type: active, phase: prep }
+  - { id: fry-lard, durationMin: 2, type: active, phase: cook }
+  - { id: cook-seafood, durationMin: 3, type: active, phase: cook }
+  - { id: scramble-egg, durationMin: 2, type: active, phase: cook }
+  - { id: stir-fry-noodles, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: stir-fry-noodles
+      text: The noodles go into the wok last and are tossed over the highest heat so the sauces caramelise on the edges rather than steam in the pan.
+---
+
+<Step id="loosen-noodles">
+  Separate the <Qty ref="noodles"/> by hand so that the sheets do not stick together.
+</Step>
+
+<Step id="fry-lard">
+  Heat the <Qty ref="lard"/> in a very hot wok until it runs and begins to smoke lightly. Fry the <Qty ref="garlic"/> and the <Qty ref="chilli"/> for <Dur step="fry-lard"/>, until fragrant.
+</Step>
+
+<Step id="cook-seafood">
+  Add the <Qty ref="shrimp"/>, the <Qty ref="cockles"/> and the <Qty ref="sausage"/> and toss for <Dur step="cook-seafood"/>, until the prawns have turned pink and the cockles are hot through.
+</Step>
+
+<Step id="scramble-egg">
+  Push everything to one side of the wok, pour in the <Qty ref="egg"/> and let it set for <Dur step="scramble-egg"/>, then break it into pieces and mix it in.
+</Step>
+
+<Step id="stir-fry-noodles">
+  Add the <Qty ref="noodles"/>, the <Qty ref="sprouts"/>, the <Qty ref="dark-soy"/>, the <Qty ref="light-soy"/>, the <Qty ref="sugar"/>, the <Qty ref="oyster"/> and the <Qty ref="pepper"/>. Toss over the highest flame for <Dur step="stir-fry-noodles"/>, lifting and turning, until the noodles are glossy and charred at the edges.
+</Step>

@@ -1,0 +1,68 @@
+{
+  "id": "candlenut",
+  "name": "Candlenut",
+  "proseName": "candlenut",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Kemiri",
+        "region": "Indonesia",
+        "lang": "id"
+      }
+    ]
+  },
+  "category": "nut and seed",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "nuts"
+  ],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, shelled",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170178",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170178/nutrients",
+      "sourceNote": "USDA has no record for candlenut (Aleurites moluccanus). This is its record for raw macadamia nuts, the closest published oily nut: both are very rich in fat and low in carbohydrate. The figures are a stand-in, not a candlenut analysis.",
+      "nutritionPer100g": {
+        "kcal": 718,
+        "protein": 7.91,
+        "fat": 75.77,
+        "carbs": 13.82,
+        "fiber": 8.6,
+        "sugars": 4.57,
+        "calcium": 85,
+        "iron": 3.69,
+        "magnesium": 130,
+        "phosphorus": 188,
+        "potassium": 368,
+        "sodium": 5,
+        "zinc": 1.3,
+        "copper": 0.756,
+        "manganese": 4.131,
+        "seleniumMcg": 3.6,
+        "vitaminC": 1.2,
+        "thiamin": 1.195,
+        "riboflavin": 0.162,
+        "niacin": 2.473,
+        "vitaminB6": 0.275,
+        "folateMcg": 11,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.54,
+        "vitaminDMcg": 0,
+        "saturatedFat": 12.061,
+        "monounsaturatedFat": 58.877,
+        "polyunsaturatedFat": 1.502,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 134,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/candlenut-thumb.webp"
+}

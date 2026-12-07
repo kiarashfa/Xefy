@@ -1,0 +1,128 @@
+---
+title: Bakso
+subtitle: Hand-shaped beef meatballs poached until firm and served in a clear beef broth with noodles, vermicelli and bean sprouts. A serving is a third of the batch, with the meatballs and noodles in the bowl.
+label: Beef and broth
+defaultServings: 3
+difficulty: Medium
+names:
+  searchOnly: ["bakso daging", "meatball soup"]
+tags:
+  cuisine: [indonesian]
+  course: [soup]
+  method: [boiling, simmering]
+image:
+  src: images/recipes/bakso.webp
+  alt: "Bakso in a white bowl: round and sliced beef meatballs in clear broth with a piece of fried tofu, celery leaf and mustard greens"
+ingredients:
+  - id: beef
+    ingredientRef: beef-mince
+    form: raw
+    amount: 400
+    unit: g
+    note: finely minced, ideally put through the mincer twice
+  - id: starch
+    ingredientRef: tapioca-starch
+    form: starch
+    amount: 40
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: grated
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: ice
+    ingredientRef: water
+    form: tap
+    amount: 80
+    unit: ml
+    note: iced, from the fridge
+  - id: stock
+    ingredientRef: stock
+    form: beef
+    amount: 1000
+    unit: ml
+    note: clear, lightly seasoned
+  - id: egg-noodles
+    ingredientRef: egg-noodles
+    form: dried
+    amount: 150
+    unit: g
+    note: cooked until just tender and drained
+  - id: vermicelli
+    ingredientRef: rice-noodles
+    form: dried-thin
+    amount: 60
+    unit: g
+    note: soaked until soft
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 80
+    unit: g
+    note: blanched briefly
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: sliced
+  - id: crisp-shallot
+    ingredientRef: shallot
+    form: crispy
+    amount: 15
+    unit: g
+    note: to finish
+  - id: kecap
+    ingredientRef: kecap-manis
+    form: standard
+    amount: 15
+    unit: ml
+    note: to serve, for the table
+  - id: pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: mix-meat, durationMin: 6, type: active, phase: prep }
+  - { id: shape-balls, durationMin: 12, type: active, phase: prep }
+  - { id: poach-balls, durationMin: 10, type: passive }
+  - { id: heat-broth, durationMin: 10, type: "parallel-with:poach-balls", phase: cook }
+  - { id: cook-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: assemble-bowls, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The meatballs can be shaped and kept covered in the fridge for a day. Poach them on the day.
+  freezable: true
+  freezeInstructions: Freeze the shaped, uncooked balls on a tray, then bag them.
+  reheatInstructions: Poach the frozen balls straight from frozen, a few minutes longer than fresh.
+---
+
+<Step id="mix-meat">
+  Put the <Qty ref="beef"/>, the <Qty ref="starch"/>, the <Qty ref="garlic"/> and the <Qty ref="salt"/> into a bowl. Work in the <Qty ref="ice"/> a little at a time, kneading for <Dur step="mix-meat"/>, until the mixture turns smooth, sticky and holds together.
+</Step>
+
+<Step id="shape-balls">
+  Roll the mixture between wet palms into balls about the size of a walnut, keeping them smooth on the outside. Set them on a tray.
+</Step>
+
+<Step id="poach-balls">
+  Lower the balls into a pan of gently simmering water and poach them for <Dur step="poach-balls"/>, until they float and are firm all the way through. Lift them out with a slotted spoon.
+</Step>
+
+<Step id="heat-broth">
+  Bring the <Qty ref="stock"/> to a simmer with the <Qty ref="pepper"/> and keep it hot for <Dur step="heat-broth"/> while the balls poach.
+</Step>
+
+<Step id="cook-noodles">
+  Divide the <Qty ref="egg-noodles"/> and the <Qty ref="vermicelli"/> between the bowls, then add the <Qty ref="sprouts"/> and the <Qty ref="spring-onion"/> on top.
+</Step>
+
+<Step id="assemble-bowls">
+  Add the poached balls to each bowl and pour over the hot broth. Finish with the <Qty ref="crisp-shallot"/> and serve the <Qty ref="kecap"/> at the table.
+</Step>

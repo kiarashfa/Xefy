@@ -1,0 +1,96 @@
+---
+label: Pu pla ra
+defaultServings: 2
+difficulty: Medium
+ingredients:
+  - id: papaya
+    ingredientRef: green-papaya
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled, seeded and shredded into fine strips
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 15
+    unit: g
+    note: pounded whole
+  - id: beans
+    ingredientRef: long-beans
+    form: raw
+    amount: 60
+    unit: g
+    note: cut into short lengths
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: cut into wedges
+  - id: crab
+    ingredientRef: crab
+    form: cooked
+    amount: 100
+    unit: g
+    note: picked meat, with any roe and the soft fat from the shell
+  - id: pla-ra
+    ingredientRef: pla-ra
+    form: fermented
+    amount: 30
+    unit: g
+    note: spooned out of its liquid
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated off the block
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 30
+    unit: ml
+steps:
+  - { id: shred-papaya, durationMin: 12, type: active, phase: prep }
+  - { id: pound-crab, durationMin: 8, type: active, phase: prep }
+  - { id: add-papaya, durationMin: 3, type: active, phase: prep }
+  - { id: add-tomato, durationMin: 2, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The crab and the pla ra can be prepared a few hours ahead and kept cold. The papaya is shredded and pounded at the last minute.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: pound-crab
+      text: The crab and the pla ra are pounded into the garlic and chilli before the papaya goes in, so that the fermented fish and the crab lend their savour to the dressing as a paste rather than as pieces.
+  commonPitfalls:
+    - stepId: add-papaya
+      text: The fermented fish is strong and salty, and too much of it overwhelms the papaya. Add it a spoonful at a time and taste the dressing before the papaya goes in.
+---
+
+<Step id="shred-papaya">
+  Peel the <Qty ref="papaya"/>, cut it in half, scrape out the seeds and shred it into fine
+  strips. The strips should be crisp and thin; this takes <Dur step="shred-papaya"/>.
+</Step>
+
+<Step id="pound-crab">
+  In a mortar, pound the <Qty ref="garlic"/>, the <Qty ref="chilli"/>, the <Qty ref="beans"/>, the
+  <Qty ref="palm-sugar"/>, the <Qty ref="pla-ra"/> and the <Qty ref="crab"/> together for
+  <Dur step="pound-crab"/>, until the crab is broken into the paste and the beans are bruised.
+  Work in the <Qty ref="lime"/>.
+</Step>
+
+<Step id="add-papaya">
+  Add the <Qty ref="papaya"/> and pound very gently for <Dur step="add-papaya"/>, turning the
+  salad with a spoon so that it is coated but not mashed.
+</Step>
+
+<Step id="add-tomato">
+  Fold in the <Qty ref="tomato"/> for <Dur step="add-tomato"/>, then turn out and serve at once.
+</Step>

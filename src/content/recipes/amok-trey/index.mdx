@@ -1,0 +1,69 @@
+---
+title: Amok Trey
+subtitle: Fish fillets marinated in kroeung, bound with coconut milk, egg and palm sugar, and steamed in banana leaf cups until set to a soft, spoonable custard. A serving is one cup.
+label: Banana leaf cups
+defaultServings: 4
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - { name: Fish amok, region: Cambodia, note: The English name for the same dish. }
+  searchOnly: ["fish amok", "amok", "amok trei"]
+tags:
+  cuisine: [cambodian]
+  course: [main-course]
+  method: [steaming]
+image:
+  src: images/recipes/amok-trey.webp
+  alt: "Fish amok in a banana-leaf cup: pieces of fish in a thick yellow coconut curry topped with strips of red chilli, with a mound of steamed rice beside it"
+ingredients:
+  - id: fish
+    ingredientRef: catfish
+    form: raw
+    amount: 500
+    unit: g
+    note: skinned and cut into chunks; snakehead is the traditional fish where it can be found
+  - id: coconut-milk
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+    note: beaten
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 15
+    unit: g
+    note: grated
+steps:
+  - { componentRef: kroeung, multiplier: 0.5 }
+  - { id: mix-custard, durationMin: 8, type: active, phase: prep }
+  - { id: fill-cups, durationMin: 10, type: active, phase: prep }
+  - { id: steam-cups, durationMin: 25, type: passive }
+makeAhead:
+  aheadInstructions: The fish can be marinated in the paste and kept chilled for a few hours before the custard goes in. Steam on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="mix-custard">
+  Put the <Qty ref="fish"/> into a bowl with the paste from the kroeung and turn it to coat. In another bowl, beat the <Qty ref="egg"/> with the <Qty ref="coconut-milk"/>, the <Qty ref="palm-sugar"/> and the <Qty ref="fish-sauce"/> until smooth. Fold the fish and the custard together for <Dur step="mix-custard"/>.
+</Step>
+
+<Step id="fill-cups">
+  Fold banana leaf into small cups, lining the base of each one, and spoon in the fish mixture, leaving room at the top for it to rise.
+</Step>
+
+<Step id="steam-cups">
+  Steam the cups in a steamer, covered, for <Dur step="steam-cups"/>, until the custard has set to a soft mousse and the fish flakes. Serve hot, in the leaf, with steamed rice.
+</Step>

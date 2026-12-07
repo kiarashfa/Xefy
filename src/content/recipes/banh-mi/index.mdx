@@ -1,0 +1,122 @@
+---
+title: Bánh Mì
+subtitle: A baguette split and filled with lemongrass pork grilled over charcoal, with pickled carrot and daikon, cucumber, coriander and chilli, dressed with mayonnaise. A serving is one portion of the loaf.
+label: Grilled pork
+defaultServings: 2
+difficulty: Easy
+names:
+  searchOnly: ["banh mi", "bánh mi", "banh mi thit nuong", "vietnamese sandwich"]
+tags:
+  cuisine: [vietnamese]
+  course: [snack]
+  method: [grilling]
+image:
+  src: images/recipes/banh-mi.webp
+  alt: "Bánh mì baguette filled with pork sausage slices, cold cuts, pickled carrot, chilli, spring onion and a spray of coriander, on paper wrapping"
+ingredients:
+  - id: baguette
+    ingredientRef: baguette
+    form: french
+    amount: 240
+    unit: g
+    note: a fresh baguette, split lengthwise
+  - id: pork
+    ingredientRef: pork-shoulder
+    form: raw
+    amount: 200
+    unit: g
+    note: sliced thinly, then marinated
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 15
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: chopped
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 20
+    unit: g
+    note: chopped
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 15
+    unit: g
+    note: the lower stalk, finely chopped
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+  - id: pickle
+    ingredientRef: pickled-carrot-daikon
+    form: pickled
+    amount: 120
+    unit: g
+    note: drained
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 60
+    unit: g
+    note: sliced lengthwise
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: leaves and stems
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 10
+    unit: g
+    note: sliced
+  - id: mayo
+    ingredientRef: mayonnaise
+    form: regular
+    amount: 30
+    unit: g
+steps:
+  - { id: marinate-pork, durationMin: 60, type: passive }
+  - { id: grill-pork, durationMin: 12, type: active, phase: cook }
+  - { id: warm-bread, durationMin: 4, type: active, phase: cook }
+  - { id: assemble-banh-mi, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The pork can be marinated a day ahead. Pickles keep chilled for several days. Grill and assemble on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="marinate-pork">
+  Mix the <Qty ref="fish-sauce"/>, the <Qty ref="sugar"/>, the <Qty ref="garlic"/>, the <Qty ref="shallot"/>, the <Qty ref="lemongrass"/>, the <Qty ref="pepper"/> and the <Qty ref="oil"/>. Toss the <Qty ref="pork"/> in the marinade and leave it for <Dur step="marinate-pork"/>.
+</Step>
+
+<Step id="grill-pork">
+  Grill the pork over charcoal, or in a very hot pan, turning it, for <Dur step="grill-pork"/>, until it is charred at the edges and cooked through.
+</Step>
+
+<Step id="warm-bread">
+  Warm the <Qty ref="baguette"/> in a hot oven until the crust is crisp, then split it lengthwise without cutting right through.
+</Step>
+
+<Step id="assemble-banh-mi">
+  Spread the <Qty ref="mayo"/> inside the loaf, then add the grilled pork, the <Qty ref="pickle"/>, the <Qty ref="cucumber"/>, the <Qty ref="coriander"/> and the <Qty ref="chilli"/>. Cut into portions and serve at once.
+</Step>

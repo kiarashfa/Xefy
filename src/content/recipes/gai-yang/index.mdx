@@ -1,0 +1,119 @@
+---
+title: Gai Yang
+subtitle: A whole chicken marinated in garlic, coriander root and white pepper, then grilled slowly over charcoal until the skin blisters.
+label: Isan
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Kai yang
+      region: Thailand
+      lang: th
+      note: The Thai spelling of the same grilled chicken.
+    - name: Ping kai
+      region: Laos
+      lang: lo
+      note: The Lao name for the dish, of which the Thai name is a rendering.
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [grilling]
+image:
+  src: images/recipes/gai-yang.webp
+  alt: "Grilled whole chicken cut into pieces on a blue plate, with a brown dipping sauce and a red sweet chilli sauce in small bowls"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: whole
+    amount: 1600
+    unit: g
+    note: spatchcocked and cut into pieces
+    consumedFraction: 0.6
+    consumedFractionNote: "The carcass and bones are left on the plate. The edible share of a bird cut for grilling is an editorial estimate, not a sourced figure."
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    note: peeled and pounded
+  - id: coriander-root
+    ingredientRef: coriander-root
+    form: root
+    amount: 20
+    unit: g
+    note: scraped and pounded
+  - id: white-pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 20
+    unit: g
+    note: grated off the block
+  - id: soy-sauce
+    ingredientRef: soy-sauce
+    form: light
+    amount: 15
+    unit: ml
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 20
+    unit: ml
+steps:
+  - { id: prep-chicken, durationMin: 10, type: active, phase: prep }
+  - { id: make-marinade, durationMin: 10, type: "parallel-with:prep-chicken", phase: prep }
+  - { id: marinate, durationMin: 720, type: passive }
+  - { id: grill, durationMin: 40, type: active, phase: cook }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The chicken can be marinated the day before and kept covered in the fridge. Grill it on the day it is to be eaten.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: make-marinade
+      text: The garlic, coriander root and pepper are pounded rather than chopped so that their oils are released into the paste, which is what carries the flavour into the meat.
+    - stepId: marinate
+      text: The fish sauce and palm sugar need the whole of the marinating time to reach the centre of the bone-in pieces; a short marinade leaves the flavour on the skin alone.
+  commonPitfalls:
+    - stepId: grill
+      text: Over fierce flames the sugar in the marinade blackens before the thickest part of the chicken is cooked. Keep the fire moderate and move the pieces to a cooler part of the grill if the skin darkens too fast.
+---
+
+<Step id="prep-chicken">
+  Lay the <Qty ref="chicken"/> breast side down on a board, cut out the backbone with
+  poultry shears and press the bird flat. Cut it into pieces, each with a share of skin.
+</Step>
+
+<Step id="make-marinade">
+  Pound the <Qty ref="garlic"/>, the <Qty ref="coriander-root"/> and the
+  <Qty ref="white-pepper"/> in a mortar to a rough paste. Work in the
+  <Qty ref="fish-sauce"/>, the <Qty ref="palm-sugar"/>, the <Qty ref="soy-sauce"/> and
+  the <Qty ref="oil"/> until the sugar has dissolved.
+</Step>
+
+<Step id="marinate">
+  Rub the marinade into the chicken, cover and leave it in the fridge for
+  <Dur step="marinate"/>, so that the seasoning reaches the bone.
+</Step>
+
+<Step id="grill">
+  Bring the charcoal to a moderate heat and grill the pieces skin side down first, turning
+  them every few minutes for <Dur step="grill"/>, until the skin is blistered and the thickest
+  piece reads <Temp c={74}/> at the bone.
+</Step>
+
+<Step id="rest">
+  Move the chicken to a board and leave it for <Dur step="rest"/> before cutting, so the juices
+  settle back into the meat. Serve with sticky rice and a fiery dipping sauce.
+</Step>

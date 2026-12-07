@@ -1,0 +1,53 @@
+{
+  "id": "beef-bones",
+  "name": "Beef Bones",
+  "proseName": "beef bones",
+  "category": "meat",
+  "animalOrigin": "meat",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, bone-in, marrow bones",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172169",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172169/nutrients",
+      "sourceNote": "USDA publishes no record for marrow bones for stock. This is the record for raw beef back ribs, bone-in, lean and fat, the nearest bone-in beef it carries. The bones are discarded once the stock is strained, so the line's consumedFraction carries the difference.",
+      "nutritionPer100g": {
+        "kcal": 324,
+        "protein": 16.15,
+        "fat": 28.42,
+        "carbs": 0.78,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 10,
+        "iron": 1.63,
+        "magnesium": 17,
+        "phosphorus": 120,
+        "potassium": 218,
+        "sodium": 53,
+        "zinc": 3.85,
+        "copper": 0.06,
+        "seleniumMcg": 17.1,
+        "vitaminC": 0,
+        "thiamin": 0.075,
+        "riboflavin": 0.21,
+        "niacin": 3.807,
+        "vitaminB6": 0.368,
+        "folateMcg": 3,
+        "vitaminB12Mcg": 1.55,
+        "vitaminAMcg": 6,
+        "vitaminDMcg": 0.2,
+        "vitaminKMcg": 1.5,
+        "saturatedFat": 12.643,
+        "monounsaturatedFat": 13.811,
+        "polyunsaturatedFat": 1.171,
+        "transFat": 1.881,
+        "cholesterol": 75
+      }
+    }
+  ],
+  "image": "images/ingredients/beef-bones-thumb.webp"
+}

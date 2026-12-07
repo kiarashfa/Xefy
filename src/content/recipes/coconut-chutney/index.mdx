@@ -1,0 +1,109 @@
+---
+title: Thengai Chutney
+subtitle: Fresh coconut ground with green chilli, ginger and tamarind, and finished with a tempering of mustard seed and curry leaves in coconut oil.
+label: Tamil
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [condiment]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: Coconut Chutney, region: South India }
+image:
+  src: images/recipes/coconut-chutney.webp
+  alt: "Close view of coconut chutney in a steel pot: a creamy white coconut chutney with black mustard seeds and pieces of dried red chilli from the tempering, with a steel spoon"
+ingredients:
+  - id: coconut
+    ingredientRef: coconut
+    form: fresh
+    amount: 150
+    unit: g
+    note: freshly grated flesh
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: finely chopped, seeds left in for heat
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: peeled and chopped
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 5
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 80
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: coconut-oil
+    ingredientRef: coconut-oil
+    form: oil
+    amount: 15
+    unit: ml
+    note: for the tempering
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 3
+    unit: g
+  - id: urad-dal
+    ingredientRef: urad-dal
+    form: dried
+    amount: 8
+    unit: g
+    note: split and skinned black gram
+  - id: dried-chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 2
+    unit: g
+    note: broken in half
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 8
+    unit: g
+steps:
+  - { id: grind-chutney, durationMin: 5, type: active, phase: prep }
+  - { id: temper-chutney, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chutney keeps covered in the fridge for a day. Pour the tempering over just before serving, so that the curry leaves stay crisp.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: temper-chutney
+      text: The tempering is made in hot oil and poured over the cold paste, so the mustard seed and curry leaves give their flavour to the oil and the oil carries it through the chutney.
+  commonPitfalls:
+    - stepId: grind-chutney
+      text: Blending for too long warms the coconut and turns the chutney oily and dense. Blend in short bursts, scraping down the sides, and leave a little texture.
+---
+
+<Step id="grind-chutney">
+  Put the <Qty ref="coconut"/>, the <Qty ref="green-chilli"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="tamarind"/> and the <Qty ref="salt"/> into a blender with the <Qty ref="water"/>.
+  Blend in short bursts for <Dur step="grind-chutney"/>, scraping down the sides between them,
+  until the paste is smooth but still has a little texture. Scrape it into a serving bowl.
+</Step>
+
+<Step id="temper-chutney">
+  Heat the <Qty ref="coconut-oil"/> in a small pan over a medium heat. Add the
+  <Qty ref="mustard-seed"/>, and when they start to pop, add the <Qty ref="urad-dal"/>, the
+  <Qty ref="dried-chilli"/> and the <Qty ref="curry-leaves"/>. Fry for <Dur step="temper-chutney"/>,
+  until the dal turns golden and the leaves stop spitting. Pour the hot tempering over the
+  chutney and stir it through once.
+</Step>

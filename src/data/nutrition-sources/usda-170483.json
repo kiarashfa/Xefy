@@ -1,0 +1,116 @@
+{
+  "sourceDataset": "USDA FDC SR Legacy",
+  "sourceId": "170483",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/170483/nutrients",
+  "description": "Drumstick pods, raw",
+  "category": "Vegetables and Vegetable Products",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-07",
+  "nutritionPer100g": {
+    "kcal": 37,
+    "protein": 2.1,
+    "fat": 0.2,
+    "carbs": 8.53,
+    "fiber": 3.2,
+    "calcium": 30,
+    "iron": 0.36,
+    "magnesium": 45,
+    "phosphorus": 50,
+    "potassium": 461,
+    "sodium": 42,
+    "zinc": 0.45,
+    "copper": 0.084,
+    "manganese": 0.259,
+    "seleniumMcg": 0.7,
+    "vitaminC": 141,
+    "thiamin": 0.053,
+    "riboflavin": 0.074,
+    "niacin": 0.62,
+    "vitaminB6": 0.12,
+    "folateMcg": 44,
+    "vitaminB12Mcg": 0,
+    "vitaminAMcg": 4,
+    "vitaminDMcg": 0,
+    "saturatedFat": 0.033,
+    "monounsaturatedFat": 0.102,
+    "polyunsaturatedFat": 0.003,
+    "transFat": 0,
+    "cholesterol": 0
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 88.2,
+      "unit": "g"
+    },
+    {
+      "number": "268",
+      "name": "Energy",
+      "amount": 155,
+      "unit": "kJ"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 0.97,
+      "unit": "g"
+    },
+    {
+      "number": "410",
+      "name": "Pantothenic acid",
+      "amount": 0.794,
+      "unit": "mg"
+    },
+    {
+      "number": "417",
+      "name": "Folate, total",
+      "amount": 44,
+      "unit": "µg"
+    },
+    {
+      "number": "431",
+      "name": "Folic acid",
+      "amount": 0,
+      "unit": "µg"
+    },
+    {
+      "number": "432",
+      "name": "Folate, food",
+      "amount": 44,
+      "unit": "µg"
+    },
+    {
+      "number": "319",
+      "name": "Retinol",
+      "amount": 0,
+      "unit": "µg"
+    },
+    {
+      "number": "318",
+      "name": "Vitamin A, IU",
+      "amount": 74,
+      "unit": "IU"
+    },
+    {
+      "number": "324",
+      "name": "Vitamin D (D2 + D3), International Units",
+      "amount": 0,
+      "unit": "IU"
+    },
+    {
+      "number": "221",
+      "name": "Alcohol, ethyl",
+      "amount": 0,
+      "unit": "g"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": [
+    {
+      "measure": "gPerCup",
+      "value": 100,
+      "from": "1 cup slices"
+    }
+  ]
+}

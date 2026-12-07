@@ -1,0 +1,75 @@
+---
+title: Roti Canai
+subtitle: A laminated flatbread of flour, ghee and water, stretched thin, folded into layers and fried on a hot griddle until flaky, served with dhal or curry. A serving is one flatbread.
+label: Pulled and folded
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [malaysian]
+  course: [bread]
+  method: [pan-frying]
+image:
+  src: images/recipes/roti-canai.webp
+  alt: "Folded, flaky roti canai on a white oval plate with a small bowl of orange curry sauce"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 400
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 100
+    unit: g
+    portions:
+      - { id: ghee-dough, amount: 50 }
+      - { id: ghee-pan, amount: 50 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 220
+    unit: ml
+    note: lukewarm
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+steps:
+  - { id: knead-dough, durationMin: 10, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 60, type: passive }
+  - { id: divide-stretch, durationMin: 12, type: active, phase: prep }
+  - { id: rest-spirals, durationMin: 15, type: passive }
+  - { id: cook-breads, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dough can be made a day ahead and kept chilled. Bring it back to room temperature before stretching.
+  freezable: true
+  freezeInstructions: Freeze the shaped spirals separately, with a little ghee between them.
+  reheatInstructions: Cook from frozen in a dry pan with a little ghee, a minute longer each side.
+---
+
+<Step id="knead-dough">
+  Mix the <Qty ref="flour"/>, the <Qty ref="salt"/> and the <Qty ref="sugar"/> in a bowl. Add the <Qty ref="water"/> and the <Qty ref="ghee-dough"/> and knead for <Dur step="knead-dough"/>, until the dough is smooth and elastic. Cover it.
+</Step>
+
+<Step id="rest-dough">
+  Leave the dough covered for <Dur step="rest-dough"/>, so the gluten relaxes and it stretches without tearing.
+</Step>
+
+<Step id="divide-stretch">
+  Divide the dough into four balls and brush each with a little of the <Qty ref="ghee-pan"/>. Stretch one ball between the fingertips, turning it as you go, until it is thin enough to see light through. Fold it into a square, stretch it again and fold it in layers, then coil it into a spiral. Repeat for each ball over <Dur step="divide-stretch"/>.
+</Step>
+
+<Step id="rest-spirals">
+  Cover the spirals and let them rest for <Dur step="rest-spirals"/>.
+</Step>
+
+<Step id="cook-breads">
+  Press each spiral flat on a hot, lightly greased griddle. Fry it for <Dur step="cook-breads"/>, turning once, pressing the sides in and clapping the bread between the palms to open the layers, until golden and flaky on both faces.
+</Step>

@@ -1,0 +1,103 @@
+---
+title: Kulfi
+subtitle: Dense, slow-set milk ice cream, cooked down until it is rich, then frozen in moulds and flavoured with cardamom, saffron and pistachio. A serving is one mould's worth, about a hundred grams.
+label: Reduced milk and khoya
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [dessert]
+  method: [simmering]
+image:
+  src: images/recipes/kulfi.webp
+  alt: "Pistachio kulfi turned out of a mould onto a grey plate, dusted with shredded coconut and chilli flakes, with two spoons beside it"
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 1000
+    unit: ml
+    note: reduced by about two-thirds
+  - id: khoya
+    ingredientRef: khoya
+    form: reduced
+    amount: 100
+    unit: g
+    note: crumbled
+  - id: condensed-milk
+    ingredientRef: condensed-milk
+    form: sweetened
+    amount: 200
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 3
+    unit: g
+    note: split and ground
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are discarded after grinding, and only the seeds are eaten."
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.2
+    unit: g
+    note: steeped in a spoonful of warm milk
+  - id: pistachio
+    ingredientRef: pistachio
+    form: raw
+    amount: 30
+    unit: g
+    note: finely chopped
+  - id: double-cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 100
+    unit: g
+steps:
+  - { id: reduce-milk, durationMin: 50, type: active, phase: cook }
+  - { id: cool-base, durationMin: 30, type: passive }
+  - { id: mix-base, durationMin: 5, type: active, phase: prep }
+  - { id: freeze-kulfi, durationMin: 360, type: passive }
+  - { id: unmould-kulfi, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Kulfi is made a day or more ahead. Keep it frozen in its moulds until the moment it is served.
+  freezable: true
+  freezeInstructions: Freeze the kulfi in its moulds for up to a month. Keep it away from strong-smelling foods, which it picks up.
+  reheatInstructions: Kulfi is not reheated. Dip the moulds briefly in warm water to loosen it, and serve it straight from the freezer.
+notes:
+  techniqueRationale:
+    - stepId: reduce-milk
+      text: Reducing the milk concentrates its sugars and solids, so the frozen kulfi is dense and slow to melt. Milk frozen as it is turns icy, with large crystals.
+  commonPitfalls:
+    - stepId: reduce-milk
+      text: Milk that is reduced too fast scorches on the base, and the taste of cooked milk marks the kulfi. Stir from the bottom of the pan, and turn the heat down as the milk thickens.
+---
+
+<Step id="reduce-milk">
+  Put the <Qty ref="milk"/> into a heavy, wide pan over a medium heat. Simmer it gently, stirring
+  often from the base, for <Dur step="reduce-milk"/>, until it has reduced by about two-thirds and
+  coats the spoon.
+</Step>
+
+<Step id="cool-base">
+  Take the pan off the heat and leave the milk to cool for <Dur step="cool-base"/>, until it is no
+  longer hot to the touch.
+</Step>
+
+<Step id="mix-base">
+  Stir the <Qty ref="khoya"/> into the cooled milk until it dissolves. Add the
+  <Qty ref="condensed-milk"/>, the <Qty ref="double-cream"/>, the <Qty ref="cardamom"/>, the
+  <Qty ref="saffron"/> with its milk and half the <Qty ref="pistachio"/>. Pour the mixture into
+  moulds, leaving a little room at the top. This takes <Dur step="mix-base"/>.
+</Step>
+
+<Step id="freeze-kulfi">
+  Freeze the moulds for <Dur step="freeze-kulfi"/>, until the kulfi is firm all the way through.
+</Step>
+
+<Step id="unmould-kulfi">
+  Dip each mould briefly in warm water and ease the kulfi out. Scatter the rest of the
+  <Qty ref="pistachio"/> over to serve, and eat it at once while it is still cold.
+  This takes <Dur step="unmould-kulfi"/>.
+</Step>

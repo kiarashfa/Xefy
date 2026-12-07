@@ -1,0 +1,58 @@
+{
+  "id": "hilsa",
+  "name": "Hilsa",
+  "proseName": "hilsa",
+  "category": "fish",
+  "animalOrigin": "fish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "fish"
+  ],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173696",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173696/nutrients",
+      "sourceNote": "USDA has no record for hilsa (Tenualosa ilisha). This is its record for raw American shad, a fish of the same subfamily and the closest relative USDA publishes. Hilsa is generally described as a fattier fish, so its fat and energy are likely understated here.",
+      "nutritionCaveat": "Cited against American shad, the nearest relative USDA publishes. Hilsa is generally described as fattier than this record, so its fat and energy are likely understated.",
+      "nutritionPer100g": {
+        "kcal": 197,
+        "protein": 16.93,
+        "fat": 13.77,
+        "carbs": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 47,
+        "iron": 0.97,
+        "magnesium": 30,
+        "phosphorus": 272,
+        "potassium": 384,
+        "sodium": 51,
+        "zinc": 0.37,
+        "copper": 0.064,
+        "manganese": 0.042,
+        "seleniumMcg": 36.5,
+        "vitaminC": 0,
+        "thiamin": 0.15,
+        "riboflavin": 0.24,
+        "niacin": 8.4,
+        "vitaminB6": 0.4,
+        "folateMcg": 15,
+        "choline": 74,
+        "vitaminB12Mcg": 0.15,
+        "vitaminAMcg": 32,
+        "vitaminE": 1.22,
+        "vitaminDMcg": 4.8,
+        "vitaminKMcg": 0.1,
+        "saturatedFat": 3.126,
+        "monounsaturatedFat": 5.724,
+        "polyunsaturatedFat": 3.268,
+        "cholesterol": 75
+      }
+    }
+  ],
+  "image": "images/ingredients/hilsa-thumb.webp"
+}

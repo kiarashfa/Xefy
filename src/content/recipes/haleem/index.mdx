@@ -1,0 +1,171 @@
+---
+title: Haleem
+subtitle: Shelled wheat, lentils and mutton cooked for hours until they break down into a thick, savoury porridge, served with fried onion, ginger and lemon. A serving is a bowl.
+label: Shelled wheat and lentils
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [pakistani]
+  course: [main-course]
+  method: [simmering, slow-cooking]
+image:
+  src: images/recipes/haleem.webp
+  alt: "Haleem in a white bowl with a green rim: a thick golden-brown lentil and meat porridge topped with coriander, spring onion and fried onion, with a spoon"
+ingredients:
+  - id: wheat
+    ingredientRef: shelled-wheat
+    form: whole-berry
+    amount: 250
+    unit: g
+    note: soaked overnight in plenty of water
+  - id: red-lentils
+    ingredientRef: lentils
+    form: red
+    amount: 60
+    unit: g
+  - id: moong-dal
+    ingredientRef: moong-dal
+    form: yellow-split
+    amount: 60
+    unit: g
+  - id: urad-dal
+    ingredientRef: urad-dal
+    form: dried
+    amount: 30
+    unit: g
+  - id: mutton
+    ingredientRef: mutton
+    form: shoulder
+    amount: 800
+    unit: g
+    note: bone-in, cut into large pieces
+    consumedFraction: 0.8
+    consumedFractionNote: "The bones are left on the plate. Roughly a fifth of the weight is bone, and the rest is eaten."
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 100
+    unit: g
+    portions:
+      - { id: ghee-onion, amount: 60, note: for frying the onion }
+      - { id: ghee-haleem, amount: 40, note: for the pot }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: thinly sliced and fried until deep brown
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 30
+    unit: g
+    note: grated to a paste
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    note: crushed to a paste
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2500
+    unit: ml
+    consumedFraction: 0.5
+    consumedFractionNote: "Much of the water boils off over the long cooking, and the rest is absorbed into the porridge."
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: ml
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: finely sliced
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped, to finish
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { componentRef: garam-masala, multiplier: 0.5 }
+  - { id: soak-grains, durationMin: 480, type: passive }
+  - { id: fry-onion, durationMin: 20, type: active, phase: prep }
+  - { id: brown-mutton, durationMin: 10, type: active, phase: cook }
+  - { id: cook-haleem, durationMin: 180, type: passive }
+  - { id: pound-haleem, durationMin: 20, type: active, phase: cook }
+  - { id: finish-haleem, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Haleem is made a day ahead in many homes, since it improves overnight. Chill it, then reheat it gently with a splash of water, stirring until smooth.
+  freezable: true
+  freezeInstructions: Freeze the haleem without the fried onion, lemon, herbs or green chilli for up to three months. Thaw it fully, reheat it gently, and finish with fresh garnish.
+  reheatInstructions: Warm the haleem slowly in a heavy pan, stirring and adding water as it thickens. Finish with the garnish.
+notes:
+  techniqueRationale:
+    - stepId: cook-haleem
+      text: The grains and lentils must be cooked until they lose their shape, and that takes hours on a low simmer. A fast boil leaves them grainy, and the porridge never smooths into the texture the dish depends on.
+  commonPitfalls:
+    - stepId: pound-haleem
+      text: A porridge pounded too little stays grainy, and pounded too hard turns to paste. Mash it by hand with a heavy whisk or pestle until it is thick, smooth and still textured in places.
+---
+
+<Step id="soak-grains">
+  Put the <Qty ref="wheat"/> into a bowl, cover it well with water, and leave it to soak for
+  <Dur step="soak-grains"/>. Drain it before cooking.
+</Step>
+
+<Step id="fry-onion">
+  Heat the <Qty ref="ghee-onion"/> in a wide pan over a medium heat, and fry the <Qty ref="onion"/> for
+  <Dur step="fry-onion"/>, stirring, until deep brown and crisp at the edges. Lift out about half of it
+  to garnish, and keep the rest in the pan.
+</Step>
+
+<Step id="brown-mutton">
+  Add the <Qty ref="ghee-haleem"/> to the pan and brown the <Qty ref="mutton"/> well for
+  <Dur step="brown-mutton"/>. Stir in the <Qty ref="ginger"/>, the <Qty ref="garlic"/>, the
+  <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/> and the garam masala from the step above, and
+  cook for a minute more.
+</Step>
+
+<Step id="cook-haleem">
+  Add the drained <Qty ref="wheat"/>, the <Qty ref="red-lentils"/>, the <Qty ref="moong-dal"/>, the
+  <Qty ref="urad-dal"/>, the <Qty ref="water"/> and the <Qty ref="salt"/>. Bring to a boil, skim, then
+  cover and simmer on the lowest heat for <Dur step="cook-haleem"/>, stirring every so often, until the
+  meat falls from the bone and the grains have lost their shape.
+</Step>
+
+<Step id="pound-haleem">
+  Lift out the bones and any loose fat. Mash the mixture with a heavy whisk or a pestle for
+  <Dur step="pound-haleem"/>, until it is thick, smooth and still textured in places.
+</Step>
+
+<Step id="finish-haleem">
+  Stir the <Qty ref="lemon-juice"/> into the haleem and serve in bowls, topped with the fried onion, the
+  <Qty ref="green-chilli"/>, the <Qty ref="coriander"/> and the <Qty ref="mint"/>. This takes
+  <Dur step="finish-haleem"/>.
+</Step>

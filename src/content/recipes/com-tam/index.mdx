@@ -1,0 +1,239 @@
+---
+title: Cơm Tấm
+subtitle: Broken rice with a grilled, caramelised pork chop, a steamed egg and pork loaf, pickled daikon and carrot and a plate of cucumber, served with nước chấm.
+label: Saigon
+defaultServings: 3
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - name: Broken rice
+      region: Vietnam
+      lang: en
+      note: The English name for the dish, from the broken grains it is made with.
+  searchOnly: ["com tam", "com tam saigon", "com tam suon bi cha"]
+tags:
+  cuisine: [vietnamese]
+  course: [main-course]
+  method: [grilling]
+relatedRecipes: [nuoc-cham]
+image:
+  src: images/recipes/com-tam.webp
+  alt: "Cơm tấm on an orange floral plate: broken rice with grilled pork chop, a slice of steamed egg meatloaf, shredded pickles, tomato and cucumber slices, and spring onion oil"
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: broken
+    amount: 200
+    unit: g
+    note: raw weight, rinsed until the water runs clear
+  - id: rice-water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    note: for cooking the rice
+  - id: chop
+    ingredientRef: pork-loin
+    form: boneless
+    amount: 300
+    unit: g
+    note: cut into chops about a finger thick
+  - id: pork-fish
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 20
+    unit: ml
+    note: for the marinade
+  - id: pork-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 15
+    unit: g
+    note: for the marinade
+  - id: pork-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: finely minced, for the marinade
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 15
+    unit: g
+    note: finely chopped, for the marinade
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 20
+    unit: g
+    note: finely minced, for the marinade
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+  - id: loaf-pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 100
+    unit: g
+    note: for the steamed loaf
+  - id: loaf-egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten, for the steamed loaf
+  - id: loaf-fish
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 5
+    unit: ml
+    note: for the steamed loaf
+  - id: loaf-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: daikon
+    ingredientRef: daikon
+    form: raw
+    amount: 100
+    unit: g
+    note: cut into matchsticks, for the pickles
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 50
+    unit: g
+    note: cut into matchsticks, for the pickles
+  - id: pickle-vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 40
+    unit: ml
+    note: for the pickles
+  - id: pickle-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 20
+    unit: g
+    note: for the pickles
+  - id: pickle-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+    note: for the pickles
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 120
+    unit: g
+    note: sliced, to serve
+  - id: crispy-shallot
+    ingredientRef: shallot
+    form: crispy
+    amount: 10
+    unit: g
+    note: scattered over the rice
+  - id: sauce-fish
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+    note: for the nước chấm
+  - id: sauce-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 17
+    unit: g
+    note: for the nước chấm
+  - id: sauce-water
+    ingredientRef: water
+    form: tap
+    amount: 53
+    unit: ml
+    note: for the nước chấm
+  - id: sauce-lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 27
+    unit: ml
+    note: for the nước chấm
+  - id: sauce-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 3
+    unit: g
+    note: finely minced, for the nước chấm
+  - id: sauce-chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 3
+    unit: g
+    note: finely sliced, for the nước chấm
+steps:
+  - { id: marinate, durationMin: 30, type: passive }
+  - { id: cook-rice, durationMin: 20, type: "parallel-with:marinate", phase: cook }
+  - { id: steam-loaf, durationMin: 20, type: "parallel-with:marinate", phase: cook }
+  - { id: make-pickles, durationMin: 10, type: "parallel-with:marinate", phase: prep }
+  - { id: make-sauce, durationMin: 4, type: "parallel-with:marinate", phase: prep }
+  - { id: grill-chops, durationMin: 12, type: active, phase: cook }
+  - { id: serve, durationMin: 4, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The pickles and the nước chấm keep covered in the fridge for a day. The pork can be marinated the day before. The rice and the steamed loaf are best made on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: marinate
+      text: The chops are marinated in fish sauce, sugar, garlic, lemongrass and shallot, and the sugar is what caramelises on the grill and gives the pork its dark, sticky edge.
+    - stepId: steam-loaf
+      text: The egg and pork are steamed in a shallow dish until just set, so the loaf is soft and smooth rather than rubbery; it is sliced to serve.
+  commonPitfalls:
+    - stepId: grill-chops
+      text: The sugar in the marinade burns over fierce heat before the middle of the chop is cooked. Keep the grill moderate, and turn the chops often.
+---
+
+<Step id="marinate">
+  Mix the <Qty ref="chop"/> with the <Qty ref="pork-fish"/>, the <Qty ref="pork-sugar"/>,
+  the <Qty ref="pork-garlic"/>, the <Qty ref="lemongrass"/>, the <Qty ref="shallot"/> and the
+  <Qty ref="oil"/>, and leave for <Dur step="marinate"/>.
+</Step>
+
+<Step id="cook-rice">
+  Rinse the <Qty ref="rice"/> well and cook it with the <Qty ref="rice-water"/> in a covered pan
+  over a low heat, for <Dur step="cook-rice"/>, until the grains are tender and dry.
+</Step>
+
+<Step id="steam-loaf">
+  Mix the <Qty ref="loaf-pork"/>, the <Qty ref="loaf-egg"/>, the <Qty ref="loaf-fish"/> and the
+  <Qty ref="loaf-pepper"/>, and pour into a shallow dish. Steam for <Dur step="steam-loaf"/>, until
+  just set, then leave to cool and slice.
+</Step>
+
+<Step id="make-pickles">
+  Toss the <Qty ref="daikon"/> and the <Qty ref="carrot"/> with the <Qty ref="pickle-vinegar"/>, the
+  <Qty ref="pickle-sugar"/> and the <Qty ref="pickle-salt"/>, and leave them to soften for
+  <Dur step="make-pickles"/>.
+</Step>
+
+<Step id="make-sauce">
+  Stir the <Qty ref="sauce-sugar"/> into the <Qty ref="sauce-water"/> until dissolved, then add the
+  <Qty ref="sauce-fish"/>, the <Qty ref="sauce-lime"/>, the <Qty ref="sauce-garlic"/> and the
+  <Qty ref="sauce-chilli"/>. Set aside for <Dur step="make-sauce"/>.
+</Step>
+
+<Step id="grill-chops">
+  Grill the marinated <Qty ref="chop"/> over a moderate charcoal fire for
+  <Dur step="grill-chops"/>, turning often, until caramelised and cooked through.
+</Step>
+
+<Step id="serve">
+  Heap the rice on each plate and top it with a chop and a slice of the steamed loaf. Add the
+  pickles, the <Qty ref="cucumber"/> and the <Qty ref="crispy-shallot"/>, and serve with the sauce
+  within <Dur step="serve"/>.
+</Step>

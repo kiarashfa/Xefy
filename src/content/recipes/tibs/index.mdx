@@ -1,0 +1,79 @@
+---
+title: Tibs
+subtitle: Cubes of lamb seared fast in a hot pan with onion, tomato and chilli, finished with spiced butter and berbere, and served sizzling. A serving is a generous plateful.
+label: Lamb, pan-fried
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [ethiopian]
+  course: [main-course]
+  method: [pan-frying]
+image:
+  src: images/recipes/tibs.webp
+  alt: "Beef tibs on injera: dark, sautéed pieces of meat with potato and green chilli, with folded injera at the back"
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-leg
+    form: raw
+    amount: 600
+    unit: g
+    note: trimmed and cut into bite-sized cubes
+  - id: yellow-onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: thickly sliced
+  - id: garlic-paste
+    ingredientRef: garlic
+    form: crushed
+    amount: 15
+    unit: g
+  - id: serrano
+    ingredientRef: serrano-chilli
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: chopped
+steps:
+  - { componentRef: berbere, multiplier: 0.2 }
+  - { componentRef: niter-kibbeh, multiplier: 0.4 }
+  - { id: sear-lamb, durationMin: 10, type: active, phase: cook }
+  - { id: add-vegetables, durationMin: 8, type: active, phase: cook }
+  - { id: finish-tibs, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Tibs is cooked to order and does not keep well. Prepare the lamb, onion and tomato ahead, and cook them just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: sear-lamb
+      text: The lamb goes into a very hot pan in a single layer, so it browns on the outside before it can release its juices. Crowded or cool, it steams and turns grey.
+  commonPitfalls:
+    - stepId: finish-tibs
+      text: Berbere burns within seconds in a hot pan with no liquid. Stir it in on a lower heat, with the tomato to cool the pan, and take the tibs off the heat as soon as the spice smells cooked.
+---
+
+<Step id="sear-lamb">
+  Heat a heavy pan until it is very hot, and put in the <Qty ref="lamb"/> in a single layer. Sear it for
+  <Dur step="sear-lamb"/>, turning the pieces, until browned on the outside. Lift the meat out and keep it warm.
+</Step>
+
+<Step id="add-vegetables">
+  Melt the niter kibbeh from the step above in the pan, and fry the <Qty ref="yellow-onion"/> until soft and
+  just coloured. Add the <Qty ref="garlic-paste"/>, the <Qty ref="serrano"/> and the <Qty ref="tomato"/>, and
+  cook for <Dur step="add-vegetables"/>, until the tomato has softened into the fat.
+</Step>
+
+<Step id="finish-tibs">
+  Return the lamb to the pan with the berbere from the step above, which also seasons the dish. Toss for
+  <Dur step="finish-tibs"/>, until the meat is glossy and cooked to your liking. Serve at once, sizzling,
+  with injera.
+</Step>

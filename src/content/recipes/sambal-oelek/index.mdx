@@ -1,0 +1,62 @@
+---
+title: Sambal Oelek
+subtitle: Fresh red chillies pounded with salt and a little vinegar into the plain, bright paste that Indonesian tables keep for the rest of the meal. One serving is one eighth of the batch, a spoonful alongside rice or fried food.
+label: Raw, pounded
+defaultServings: 8
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - { name: Sambal ulek, region: Indonesia, lang: id }
+tags:
+  cuisine: [indonesian]
+  course: [condiment]
+  method: [no-cook]
+image:
+  src: images/recipes/sambal-oelek.webp
+  alt: "Sambal oelek in a blue-and-white patterned dish: a coarse, bright red chilli paste with visible seeds, seen from above"
+ingredients:
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 300
+    unit: g
+    note: stalks removed, roughly chopped, seeds left in
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: vinegar
+    ingredientRef: white-vinegar
+    form: distilled
+    amount: 30
+    unit: ml
+steps:
+  - { id: stem-chillies, durationMin: 6, type: active, phase: prep }
+  - { id: pound-chillies, durationMin: 15, type: active, phase: prep }
+  - { id: finish-sambal, durationMin: 2, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Keeps in a sealed jar in the fridge for several days. The colour dulls a little after that.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: pound-chillies
+      text: The salt goes in with the chillies from the start. It draws out their juice, which becomes the body of the paste, and it breaks the flesh so the pounding can work.
+  commonPitfalls:
+    - stepId: pound-chillies
+      text: A food processor makes a smooth purée with no grain. Pounding by hand leaves small pieces of chilli in the paste, which is the texture the sambal is meant to have.
+---
+
+<Step id="stem-chillies">
+  Pull the stalks off the <Qty ref="chilli"/> and chop the pods roughly. Leave the seeds in; they are part of the heat and of the body of the paste.
+</Step>
+
+<Step id="pound-chillies">
+  Put the chillies into a stone mortar with the <Qty ref="salt"/> and pound them, in small batches if the mortar is small, for <Dur step="pound-chillies"/>. Work until the paste is coarse, evenly red and free of whole pieces of skin.
+</Step>
+
+<Step id="finish-sambal">
+  Stir in the <Qty ref="vinegar"/> until the paste loosens to a spoonable texture, then spoon it into a clean, dry jar and seal it.
+</Step>

@@ -1,0 +1,102 @@
+---
+title: Shorshe Ilish
+subtitle: Hilsa steaks cooked in a sauce of ground mustard seed and mustard oil, sharpened with green chilli and set off with turmeric.
+label: Bengali
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [pan-frying, steaming]
+image:
+  src: images/recipes/shorshe-ilish.webp
+  alt: "Three hilsa steaks coated in a thick yellow-brown mustard paste gravy on a white oval plate, seen from above"
+ingredients:
+  - id: hilsa
+    ingredientRef: hilsa
+    form: raw
+    amount: 800
+    unit: g
+    note: cut into steaks on the bone, with the skin on
+    consumedFraction: 0.85
+    consumedFractionNote: "The bones and the small amount of skin and waste left on the plate make up part of the fish's weight. That share is an editorial estimate for a bone-in steak, not a sourced figure."
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 15
+    unit: g
+    note: soaked and ground to a paste
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: ground into the paste
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+    note: for grinding the paste and for the sauce
+  - id: mustard-oil
+    ingredientRef: mustard-oil
+    form: oil
+    amount: 50
+    unit: ml
+steps:
+  - { id: soak-mustard, durationMin: 10, type: passive }
+  - { id: grind-paste, durationMin: 6, type: active, phase: prep }
+  - { id: marinate-hilsa, durationMin: 15, type: "parallel-with:soak-mustard", phase: rest }
+  - { id: fry-hilsa, durationMin: 6, type: active, phase: cook }
+  - { id: simmer-sauce, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: grind-paste
+      text: Soaking the mustard softens it, and grinding it wet is what lets the sauce turn smooth. Dry mustard that is simply pounded stays gritty and sharp.
+  commonPitfalls:
+    - stepId: simmer-sauce
+      text: Boiling the sauce hard once the hilsa is in breaks the steaks. Keep it at a gentle simmer, with the lid on, and spoon the sauce over the fish rather than stirring it.
+---
+
+<Step id="soak-mustard">
+  Soak the <Qty ref="mustard-seed"/> in a little of the <Qty ref="water"/> for
+  <Dur step="soak-mustard"/>, until the seeds have softened.
+</Step>
+
+<Step id="grind-paste">
+  Drain the mustard and grind it with the <Qty ref="green-chilli"/> and a splash of the water to a
+  smooth, pourable paste. Add the water a little at a time, taking <Dur step="grind-paste"/>, until
+  the paste is smooth and not gritty.
+</Step>
+
+<Step id="marinate-hilsa">
+  Rub the <Qty ref="hilsa"/> with the <Qty ref="turmeric"/> and the <Qty ref="salt"/>, and leave it
+  for <Dur step="marinate-hilsa"/> while the paste finishes.
+</Step>
+
+<Step id="fry-hilsa">
+  Heat the <Qty ref="mustard-oil"/> in a wide pan until it begins to smoke faintly, then let it cool
+  a little. Fry the steaks for <Dur step="fry-hilsa"/>, turning once, until they are lightly coloured.
+  Lift them out.
+</Step>
+
+<Step id="simmer-sauce">
+  Stir the mustard paste into the oil left in the pan, with the rest of the water, and bring it to a
+  gentle simmer. Return the fish to the pan, spoon the sauce over it, and cook for
+  <Dur step="simmer-sauce"/>, with the lid on, until the flesh is just cooked through.
+</Step>

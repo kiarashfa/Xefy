@@ -1,0 +1,184 @@
+---
+title: Sambar
+subtitle: Toor dal cooked soft and simmered with drumstick, aubergine, okra and carrot in a tamarind broth scented with a roasted spice powder. A serving is a generous bowl with rice or idli.
+label: Tamarind and toor dal
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [soup]
+  method: [simmering]
+image:
+  src: images/recipes/sambar.webp
+  alt: "Kerala sambar in a white bowl: a brown lentil stew with chunks of drumstick, aubergine, tomato, yellow pumpkin, beans and potato, with black mustard seeds and coriander"
+ingredients:
+  - id: toor-dal
+    ingredientRef: pigeon-peas
+    form: split-dried
+    amount: 120
+    unit: g
+    note: rinsed well, and soaked for half an hour
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 25
+    unit: g
+    note: soaked in warm water and strained
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    portions:
+      - { id: water-tamarind, amount: 200, note: to soak the tamarind }
+      - { id: water-dal, amount: 800, note: for cooking the dal and vegetables }
+  - id: drumstick
+    ingredientRef: drumstick
+    form: pods
+    amount: 150
+    unit: g
+    note: cut into short lengths
+    consumedFraction: 0.4
+    consumedFractionNote: "The fibrous skin and pith are not eaten, and the flesh is only partly scraped from the pod."
+  - id: aubergine
+    ingredientRef: aubergine
+    form: raw
+    amount: 150
+    unit: g
+    note: cut into chunks
+  - id: okra
+    ingredientRef: okra
+    form: raw
+    amount: 80
+    unit: g
+    note: topped and cut into pieces
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: cut into batons
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 80
+    unit: g
+    note: finely chopped
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: chopped
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 8
+    unit: g
+    note: dry-roasted
+  - id: dried-chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 4
+    unit: g
+    note: dry-roasted
+  - id: fenugreek
+    ingredientRef: fenugreek-seed
+    form: whole
+    amount: 1
+    unit: g
+    note: dry-roasted
+  - id: urad-dal
+    ingredientRef: urad-dal
+    form: dried
+    amount: 4
+    unit: g
+    note: dry-roasted
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: jaggery
+    ingredientRef: jaggery
+    form: block
+    amount: 5
+    unit: g
+    note: grated
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: coconut-oil
+    ingredientRef: coconut-oil
+    form: oil
+    amount: 20
+    unit: ml
+    note: for the tempering
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 2
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 10
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { id: cook-dal, durationMin: 25, type: passive }
+  - { id: roast-sambar-powder, durationMin: 5, type: "parallel-with:cook-dal", phase: prep }
+  - { id: cook-vegetables, durationMin: 15, type: active, phase: cook }
+  - { id: combine-sambar, durationMin: 10, type: active, phase: cook }
+  - { id: temper-sambar, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Sambar is better the next day, once the flavours have settled. Keep it in the fridge and reheat it gently, adding a little water if it has thickened.
+  freezable: true
+  freezeInstructions: Freeze the sambar without the tempering or coriander for up to two months. Thaw it, reheat it gently and finish with a fresh tempering.
+  reheatInstructions: Warm the sambar gently in a pan over a low heat, adding water as needed, and do not let it boil hard.
+notes:
+  techniqueRationale:
+    - stepId: roast-sambar-powder
+      text: The spices are roasted dry before they are ground, which brings out their nuttiness. Roasted too hard, the fenugreek turns bitter and the whole powder tastes burnt.
+  commonPitfalls:
+    - stepId: combine-sambar
+      text: Tamarind added to a broth that has not been simmered long enough tastes raw and sharp. Let the vegetables and tamarind cook together until the sourness softens.
+---
+
+<Step id="cook-dal">
+  Put the <Qty ref="toor-dal"/> into a heavy pan with the <Qty ref="water-dal"/> and the <Qty ref="turmeric"/>.
+  Bring it to the boil, skim, and cook the dal until it is soft enough to mash, for <Dur step="cook-dal"/>.
+  Mash it smooth with the back of a spoon.
+</Step>
+
+<Step id="roast-sambar-powder">
+  Dry-roast the <Qty ref="coriander-seed"/>, the <Qty ref="urad-dal"/>, the <Qty ref="dried-chilli"/> and the
+  <Qty ref="fenugreek"/> in a dry pan over a low heat until they darken a shade and smell toasted. Grind
+  them to a fine powder. This takes <Dur step="roast-sambar-powder"/>.
+</Step>
+
+<Step id="cook-vegetables">
+  Simmer the <Qty ref="drumstick"/>, the <Qty ref="aubergine"/>, the <Qty ref="okra"/>, the
+  <Qty ref="carrot"/>, the <Qty ref="onion"/> and the <Qty ref="tomato"/> in the <Qty ref="water-tamarind"/>
+  and the tamarind pulp made with the <Qty ref="tamarind"/> until they are tender, for
+  <Dur step="cook-vegetables"/>.
+</Step>
+
+<Step id="combine-sambar">
+  Stir the mashed dal into the vegetables, then add the roasted powder, the <Qty ref="jaggery"/> and
+  the <Qty ref="salt"/>. Simmer for <Dur step="combine-sambar"/>, stirring, until the broth is smooth and
+  the vegetables are soft.
+</Step>
+
+<Step id="temper-sambar">
+  Heat the <Qty ref="coconut-oil"/> in a small pan. Add the <Qty ref="mustard-seed"/> and let them pop,
+  then add the <Qty ref="curry-leaves"/>. Pour the tempering over the sambar, scatter over the
+  <Qty ref="coriander"/>, and serve. This takes <Dur step="temper-sambar"/>.
+</Step>

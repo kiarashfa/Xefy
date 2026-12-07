@@ -1,0 +1,150 @@
+---
+title: Sri Lankan Chicken Curry
+subtitle: Chicken thighs braised in a roasted-spice gravy of onion, curry leaves and coconut milk until the sauce is thick and the meat is tender. A serving is a portion of curry with rice.
+label: Curry powder and coconut milk
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [sri-lankan]
+  course: [main-course]
+  method: [simmering, stewing]
+image:
+  src: images/recipes/sri-lankan-rice-and-curry.webp
+  alt: "Close view of Sri Lankan chicken curry in a white bowl: pieces of chicken in a thick, smooth dark brown roasted-spice gravy"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 800
+    unit: g
+    note: cut into large pieces
+  - id: red-onion
+    ingredientRef: onion
+    form: red
+    amount: 150
+    unit: g
+    note: finely sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: curry-powder
+    ingredientRef: curry-powder
+    form: ground
+    amount: 15
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: "The cinnamon sticks are picked out of the curry before it is served."
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: "The whole cloves are picked out of the curry before it is served."
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 2
+    unit: g
+    note: split
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are picked out, and only the seeds are eaten."
+  - id: fenugreek
+    ingredientRef: fenugreek-seed
+    form: whole
+    amount: 1
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 15
+    unit: g
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: chopped
+  - id: coconut-milk
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+    consumedFraction: 0.6
+    consumedFractionNote: "Part of the water cooks off into the gravy, and the rest is lost as steam over the simmer."
+  - id: coconut-oil
+    ingredientRef: coconut-oil
+    form: oil
+    amount: 20
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+steps:
+  - { id: fry-spices, durationMin: 6, type: active, phase: cook }
+  - { id: fry-onion, durationMin: 12, type: active, phase: cook }
+  - { id: braise-chicken, durationMin: 30, type: passive }
+  - { id: finish-curry, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The curry is better made a day ahead. Chill it, lift off any set fat from the top, and reheat it gently.
+  freezable: true
+  freezeInstructions: Freeze the curry for up to two months. Coconut milk can separate on thawing, so reheat it gently and stir it back together.
+  reheatInstructions: Warm the curry slowly in a heavy pan, stirring, and do not let it boil hard, which can split the coconut milk.
+notes:
+  techniqueRationale:
+    - stepId: fry-spices
+      text: The whole spices and the curry leaves are fried in the oil before anything else goes in, so their oils release into the fat and carry through the gravy.
+  commonPitfalls:
+    - stepId: finish-curry
+      text: Coconut milk boiled hard splits and turns oily. Once it goes in, keep the curry at a gentle simmer and stir it only as much as is needed.
+---
+
+<Step id="fry-spices">
+  Heat the <Qty ref="coconut-oil"/> in a heavy pan over a medium heat. Fry the <Qty ref="cinnamon"/>, the
+  <Qty ref="cloves"/>, the <Qty ref="cardamom"/>, the <Qty ref="fenugreek"/> and the <Qty ref="curry-leaves"/>
+  for <Dur step="fry-spices"/>, until the leaves crisp and the spices smell warm.
+</Step>
+
+<Step id="fry-onion">
+  Add the <Qty ref="red-onion"/> to the pan and cook for <Dur step="fry-onion"/>, stirring, until soft and
+  golden. Stir in the <Qty ref="garlic"/>, the <Qty ref="ginger"/>, the <Qty ref="curry-powder"/>, the
+  <Qty ref="turmeric"/> and the <Qty ref="tomato"/>, and cook until the tomato breaks down.
+</Step>
+
+<Step id="braise-chicken">
+  Add the <Qty ref="chicken"/>, turning it in the spiced onion, then pour in the <Qty ref="water"/> and the
+  <Qty ref="salt"/>. Cover and simmer for <Dur step="braise-chicken"/>, stirring now and then, until the
+  chicken is tender.
+</Step>
+
+<Step id="finish-curry">
+  Pour in the <Qty ref="coconut-milk"/> and bring the curry to a gentle simmer. Cook uncovered for
+  <Dur step="finish-curry"/>, stirring, until the gravy is thick and clings to the chicken. Pick out the
+  cinnamon and the cloves before serving with rice.
+</Step>

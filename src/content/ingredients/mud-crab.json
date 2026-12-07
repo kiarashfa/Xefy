@@ -1,0 +1,51 @@
+{
+  "id": "mud-crab",
+  "name": "Mud Crab",
+  "proseName": "mud crab",
+  "category": "shellfish",
+  "animalOrigin": "shellfish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "shellfish"
+  ],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174204",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174204/nutrients",
+      "sourceNote": "USDA has no record for mud crab (Scylla serrata). This is its record for raw blue crab, the closest published large swimming crab. The figures are a stand-in, not a mud crab analysis.",
+      "nutritionPer100g": {
+        "kcal": 87,
+        "protein": 18.06,
+        "fat": 1.08,
+        "carbs": 0.04,
+        "fiber": 0,
+        "calcium": 89,
+        "iron": 0.74,
+        "magnesium": 34,
+        "phosphorus": 229,
+        "potassium": 329,
+        "sodium": 293,
+        "zinc": 3.54,
+        "copper": 0.669,
+        "manganese": 0.15,
+        "seleniumMcg": 37.4,
+        "vitaminC": 3,
+        "thiamin": 0.08,
+        "riboflavin": 0.04,
+        "niacin": 2.7,
+        "vitaminB6": 0.15,
+        "folateMcg": 44,
+        "vitaminB12Mcg": 9,
+        "vitaminAMcg": 2,
+        "saturatedFat": 0.222,
+        "monounsaturatedFat": 0.192,
+        "polyunsaturatedFat": 0.387,
+        "cholesterol": 78
+      }
+    }
+  ]
+}

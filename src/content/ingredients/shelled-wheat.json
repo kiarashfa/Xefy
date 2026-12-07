@@ -1,0 +1,61 @@
+{
+  "id": "shelled-wheat",
+  "name": "Shelled Wheat",
+  "proseName": "shelled wheat",
+  "category": "grain",
+  "animalOrigin": "none",
+  "containsGluten": true,
+  "containsDairy": false,
+  "allergenTags": [
+    "gluten"
+  ],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "whole-berry",
+      "label": "Whole kernels, shelled",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168890",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168890/nutrients",
+      "sourceNote": "USDA publishes hard red winter wheat as whole grain kernels, which is what shelled wheat is before it is cracked or ground. The figures are for the dry grain, which is soaked before it is cooked, so the cooked weight is higher and the calories per gram are lower than these figures.",
+      "nutritionPer100g": {
+        "kcal": 327,
+        "protein": 12.61,
+        "fat": 1.54,
+        "carbs": 71.18,
+        "fiber": 12.2,
+        "sugars": 0.41,
+        "calcium": 29,
+        "iron": 3.19,
+        "magnesium": 126,
+        "phosphorus": 288,
+        "potassium": 363,
+        "sodium": 2,
+        "zinc": 2.65,
+        "copper": 0.434,
+        "manganese": 3.985,
+        "seleniumMcg": 70.7,
+        "vitaminC": 0,
+        "thiamin": 0.383,
+        "riboflavin": 0.115,
+        "niacin": 5.464,
+        "vitaminB6": 0.3,
+        "folateMcg": 38,
+        "choline": 31.2,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 1.01,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 1.9,
+        "saturatedFat": 0.269,
+        "monounsaturatedFat": 0.2,
+        "polyunsaturatedFat": 0.627,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 192,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

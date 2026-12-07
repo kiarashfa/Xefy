@@ -1,0 +1,117 @@
+---
+title: Boondi Raita
+subtitle: Whisked yoghurt with softened fried gram-flour pearls, roasted cumin and a little chilli.
+label: Boondi
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [side]
+  method: [deep-frying, no-cook]
+image:
+  src: images/recipes/raita.webp
+  alt: "Close view of onion raita: yoghurt mixed with chopped red onion, cucumber and coriander, with a spoon in the bowl"
+ingredients:
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 500
+    unit: g
+    note: plain, whisked smooth
+  - id: gram-flour
+    ingredientRef: gram-flour
+    form: besan
+    amount: 60
+    unit: g
+    note: sifted
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 210
+    unit: ml
+    consumedFraction: 0.8
+    consumedFractionNote: "The softening water is squeezed out of the boondi and poured away. The batter water is absorbed into the gram flour and carries no energy, so the blended fraction is a rough allowance."
+    portions:
+      - { id: batter-water, amount: 60, note: for the batter }
+      - { id: soak-water, amount: 150, note: warm, for softening the boondi }
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 400
+    unit: ml
+    consumedFraction: 0.12
+    consumedFractionNote: "Most of the frying oil stays in the pan; absorption varies with the batter and the oil temperature."
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 2
+    unit: g
+    note: toasted and ground
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 1
+    unit: g
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped
+steps:
+  - { id: make-batter, durationMin: 4, type: active, phase: prep }
+  - { id: fry-boondi, durationMin: 8, type: active, phase: cook }
+  - { id: soak-boondi, durationMin: 10, type: passive }
+  - { id: whisk-yoghurt, durationMin: 4, type: "parallel-with:soak-boondi", phase: prep }
+  - { id: toast-cumin, durationMin: 2, type: active, phase: prep }
+  - { id: combine-raita, durationMin: 2, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The boondi keep for a day in an airtight tin, and the yoghurt can be whisked and chilled ahead. Soften the boondi and stir them in only when the raita is about to be served, or they go soft and lose their bite.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: soak-boondi
+      text: Leaving the boondi in the water too long turns them to mush. They need only to soften, so squeeze them out and check them after the time given.
+---
+
+<Step id="make-batter">
+  Whisk the <Qty ref="gram-flour"/> with the <Qty ref="batter-water"/> to a smooth batter with
+  the thickness of double cream, with no lumps. Leave it to stand while the oil heats.
+</Step>
+
+<Step id="fry-boondi">
+  Heat the <Qty ref="frying-oil"/> in a deep pan to <Temp c={180}/>. Hold a perforated spoon
+  over the oil and press the batter through it in a single layer, so that small drops fall
+  in. Fry them for <Dur step="fry-boondi"/> in batches, turning them until they are crisp and
+  pale gold, then lift them out and drain them on kitchen paper.
+</Step>
+
+<Step id="soak-boondi">
+  Put the fried pearls into the <Qty ref="soak-water"/> and leave them for
+  <Dur step="soak-boondi"/>, until they have softened all the way through. Drain them and squeeze
+  out the water gently.
+</Step>
+
+<Step id="whisk-yoghurt">
+  While the boondi soften, whisk the <Qty ref="yoghurt"/> in a bowl with the
+  <Qty ref="salt"/> until it is smooth and loose.
+</Step>
+
+<Step id="toast-cumin">
+  Toast the <Qty ref="cumin"/> in a dry pan over a low heat until it smells nutty, then grind
+  it. This takes <Dur step="toast-cumin"/>, and the pan should not be left unattended.
+</Step>
+
+<Step id="combine-raita">
+  Stir the softened boondi into the yoghurt, along with the <Qty ref="kashmiri-chilli"/> and
+  most of the toasted cumin. Scatter the <Qty ref="coriander-leaf"/> and the rest of the cumin
+  over the top. Stir gently for <Dur step="combine-raita"/>, then serve at once, so the
+  boondi keep their bite.
+</Step>

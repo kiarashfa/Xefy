@@ -1,0 +1,149 @@
+---
+title: Rasam
+subtitle: A thin, sharp broth of tomato and tamarind, sharpened with crushed black pepper and finished with a tempering of mustard seed and curry leaves. A serving is a bowl, about two hundred millilitres.
+label: Tomato and pepper
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [soup]
+  method: [simmering]
+image:
+  src: images/recipes/rasam.webp
+  alt: "Rasam in a floral porcelain bowl: a thin tamarind-red broth with mustard seeds, a coriander leaf, a green chilli and a dried chilli, with a matching spoon"
+ingredients:
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    note: chopped
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 15
+    unit: g
+    note: soaked in warm water and strained
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 800
+    unit: ml
+    portions:
+      - { id: water-tamarind, amount: 200, note: to soak the tamarind }
+      - { id: water-rasam, amount: 600, note: for the broth }
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 4
+    unit: g
+    note: freshly crushed
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 3
+    unit: g
+    note: crushed
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 3
+    unit: g
+  - id: dried-chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 2
+    unit: g
+    note: broken into pieces
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+    note: crushed
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 5
+    unit: g
+    note: grated
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 1
+    unit: g
+  - id: jaggery
+    ingredientRef: jaggery
+    form: block
+    amount: 5
+    unit: g
+    note: grated
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 15
+    unit: g
+    note: for the tempering
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 2
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 6
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { id: crush-spices, durationMin: 4, type: active, phase: prep }
+  - { id: simmer-rasam, durationMin: 15, type: active, phase: cook }
+  - { id: make-tempering, durationMin: 4, type: active, phase: cook }
+  - { id: finish-rasam, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Rasam is best made the same day, though it keeps for a day in the fridge. Reheat it gently and do not let it boil, which dulls the pepper and the tamarind.
+  freezable: true
+  freezeInstructions: Freeze the broth without the tempering for up to two months. Add a fresh tempering after thawing and reheating.
+  reheatInstructions: Warm the rasam gently in a pan over a low heat, stirring, and pour over a fresh tempering just before serving.
+notes:
+  techniqueRationale:
+    - stepId: simmer-rasam
+      text: The tomato and the tamarind are cooked until they break down, and the pepper goes in only at the end of the simmer. Pepper boiled for a long time loses its sharpness and turns the broth dull.
+  commonPitfalls:
+    - stepId: make-tempering
+      text: Mustard seeds spit in hot ghee and curry leaves scorch. Add the seeds first, wait for them to pop, then add the leaves and the broken chilli and pour the tempering straight into the broth.
+---
+
+<Step id="crush-spices">
+  Pound the <Qty ref="black-pepper"/>, the <Qty ref="cumin"/> and the <Qty ref="dried-chilli"/> together
+  in a mortar until coarse. This takes <Dur step="crush-spices"/>.
+</Step>
+
+<Step id="simmer-rasam">
+  Put the <Qty ref="tomato"/>, the <Qty ref="garlic"/>, the <Qty ref="ginger"/> and the
+  <Qty ref="turmeric"/> into a heavy pan with the <Qty ref="water-rasam"/>. Soak the <Qty ref="tamarind"/>
+  in the <Qty ref="water-tamarind"/>, strain it, and add the liquid to the pan. Simmer for
+  <Dur step="simmer-rasam"/>, until the tomato has
+  broken down. Stir in the crushed spices, the <Qty ref="coriander-seed"/>, the <Qty ref="jaggery"/>
+  and the <Qty ref="salt"/>, and simmer for a few minutes more without letting the broth boil hard.
+</Step>
+
+<Step id="make-tempering">
+  Heat the <Qty ref="ghee"/> in a small pan. Add the <Qty ref="mustard-seed"/> and let them pop, then add
+  the <Qty ref="curry-leaves"/>. Take the pan off the heat. This takes <Dur step="make-tempering"/>.
+</Step>
+
+<Step id="finish-rasam">
+  Pour the tempering into the broth and stir. Scatter over the <Qty ref="coriander"/> and serve hot.
+  This takes <Dur step="finish-rasam"/>.
+</Step>

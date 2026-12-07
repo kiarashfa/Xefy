@@ -1,0 +1,218 @@
+---
+title: Phở
+subtitle: Rice noodles in a clear beef broth of charred onion, ginger and warm spice, simmered for hours and left overnight, with thin raw beef cooked in the bowl.
+label: Beef (bò)
+defaultServings: 4
+difficulty: Hard
+names:
+  alsoKnownAs:
+    - name: Phở bò
+      region: Vietnam
+      lang: vi
+      note: The beef version of the dish, which is the one this page describes.
+  searchOnly: ["pho", "pho bo", "beef pho"]
+tags:
+  cuisine: [vietnamese]
+  course: [soup]
+  method: [simmering]
+relatedRecipes: [nuoc-cham]
+image:
+  src: images/recipes/pho.webp
+  alt: "Beef pho in a white bowl on a red tray, with sliced beef, rice noodles, red onion, chopped spring onion and herbs, and red chilli slices"
+ingredients:
+  - id: bones
+    ingredientRef: beef-bones
+    form: raw
+    amount: 1000
+    unit: g
+    note: bone-in, cracked and blanched
+    consumedFraction: 0.2
+    consumedFractionNote: "The bones are simmered for the stock and discarded. The share of meat and marrow that is eaten is an editorial estimate, not a sourced figure."
+  - id: brisket
+    ingredientRef: beef-brisket
+    form: raw
+    amount: 400
+    unit: g
+    note: whole piece, for the stock, then sliced to serve
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 4000
+    unit: ml
+    note: for the stock
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: halved and charred
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 40
+    unit: g
+    note: sliced and charred
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 3
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 4
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 2
+    unit: g
+    note: pods lightly crushed
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 45
+    unit: ml
+  - id: rock-sugar
+    ingredientRef: rock-sugar
+    form: standard
+    amount: 20
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+  - id: topside
+    ingredientRef: beef-topside
+    form: raw
+    amount: 200
+    unit: g
+    note: sliced paper-thin across the grain, to cook in the bowl
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: fresh
+    amount: 500
+    unit: g
+    note: fresh flat rice noodles, loosened in hot water
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: sliced, to serve
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: picked, to serve
+  - id: culantro
+    ingredientRef: saw-tooth-coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: picked, to serve
+  - id: basil
+    ingredientRef: thai-basil
+    form: fresh
+    amount: 15
+    unit: g
+    note: picked, to serve
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 100
+    unit: g
+    note: blanched briefly, to serve
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 10
+    unit: g
+    note: sliced, to serve
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 70
+    unit: g
+    note: cut into wedges, to serve
+    consumedFraction: 0.35
+    consumedFractionNote: "The wedges are squeezed and the peel and pith are left on the plate. This is an editorial estimate."
+steps:
+  - { id: char-aromatics, durationMin: 10, type: active, phase: prep }
+  - { id: blanch-bones, durationMin: 15, type: active, phase: prep }
+  - { id: simmer-stock, durationMin: 240, type: passive }
+  - { id: cool-overnight, durationMin: 720, type: passive }
+  - { id: skim-reheat, durationMin: 25, type: active, phase: cook }
+  - { id: prep-garnish, durationMin: 15, type: "parallel-with:skim-reheat", phase: prep }
+  - { id: cook-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: assemble, durationMin: 6, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The stock is the point of making pho ahead. Simmer it on the first day, leave it to cool in the pot overnight, then skim and reheat it on the day it is eaten. The garnishes are prepared on the day.
+  freezable: true
+  freezeInstructions: The strained stock freezes well, without the noodles, the raw beef or the garnishes.
+  reheatInstructions: Bring the stock to a gentle simmer, season it again if needed, and cook the noodles and the raw beef in the bowls.
+notes:
+  techniqueRationale:
+    - stepId: cool-overnight
+      text: The stock is left to cool overnight in its pot, so the fat sets on top and can be lifted off in one piece. The flavour also settles, which a stock eaten the same afternoon does not have.
+    - stepId: simmer-stock
+      text: The stock is held at the lowest simmer for hours. A rolling boil clouds it, and the bones release their fat into the broth rather than leaving it on the surface to be skimmed.
+  commonPitfalls:
+    - stepId: skim-reheat
+      text: Fat that is not lifted off before reheating makes the broth greasy and dull. Skim it cold, and taste the stock only after it has been reheated and seasoned.
+---
+
+<Step id="char-aromatics">
+  Char the <Qty ref="onion"/> and the <Qty ref="ginger"/> directly over a flame or under a hot grill,
+  turning until blackened in patches; this takes <Dur step="char-aromatics"/>. Toast the
+  <Qty ref="star-anise"/>, the <Qty ref="cinnamon"/>, the <Qty ref="cloves"/> and the
+  <Qty ref="cardamom"/> in a dry pan until fragrant.
+</Step>
+
+<Step id="blanch-bones">
+  Cover the <Qty ref="bones"/> with cold water, bring to a boil and boil hard for
+  <Dur step="blanch-bones"/>. Drain, rinse off the scum and scrub the bones clean.
+</Step>
+
+<Step id="simmer-stock">
+  Put the bones and the <Qty ref="brisket"/> in the <Qty ref="water"/> with the charred aromatics
+  and the toasted spices, and bring it to the lowest simmer. Simmer for <Dur step="simmer-stock"/>,
+  skimming now and then, until the brisket is tender. Lift the brisket out and refrigerate it.
+</Step>
+
+<Step id="cool-overnight">
+  Turn off the heat and leave the stock in its pot to cool overnight, for <Dur step="cool-overnight"/>,
+  with the lid partly on.
+</Step>
+
+<Step id="skim-reheat">
+  Lift off the set fat, strain the stock and bring it back to a simmer. Season with the
+  <Qty ref="fish-sauce"/>, the <Qty ref="rock-sugar"/> and the <Qty ref="salt"/>, and keep it hot for
+  <Dur step="skim-reheat"/>.
+</Step>
+
+<Step id="prep-garnish">
+  Slice the cooled brisket thinly and the <Qty ref="topside"/> paper-thin across the grain. Pick the
+  <Qty ref="coriander"/>, the <Qty ref="culantro"/> and the <Qty ref="basil"/>, and slice the
+  <Qty ref="spring-onion"/>. Cut the <Qty ref="lime"/> into wedges and blanch the <Qty ref="sprouts"/>
+  briefly. This takes <Dur step="prep-garnish"/>.
+</Step>
+
+<Step id="cook-noodles">
+  Loosen the <Qty ref="noodles"/> in boiling water for <Dur step="cook-noodles"/>, then drain and
+  divide between the bowls.
+</Step>
+
+<Step id="assemble">
+  Lay the raw <Qty ref="topside"/> and the sliced brisket over the noodles, and ladle the boiling
+  stock over them so the raw beef cooks in the bowl. Serve with the herbs, the <Qty ref="sprouts"/>,
+  the <Qty ref="chilli"/> and the <Qty ref="lime"/>. Serve within <Dur step="assemble"/>, before the
+  raw beef overcooks.
+</Step>

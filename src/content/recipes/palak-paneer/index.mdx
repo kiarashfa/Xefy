@@ -1,0 +1,138 @@
+---
+title: Palak Paneer
+subtitle: Cubes of paneer, fried until golden, in a spiced sauce of puréed spinach with onion, tomato and ginger, finished with cream.
+label: Home stovetop
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [blanching, simmering]
+names:
+  notToBeConfusedWith:
+    - name: Saag paneer
+      note: The related dish made with mustard greens and other leafy greens. Palak paneer is made with spinach alone.
+image:
+  src: images/recipes/palak-paneer.webp
+  alt: "Palak paneer in a white bowl: pieces of white paneer in a thick dark green spinach gravy"
+ingredients:
+  - id: spinach
+    ingredientRef: spinach
+    form: raw
+    amount: 500
+    unit: g
+    note: stems removed
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 500
+    unit: ml
+    consumedFraction: 0.9
+    consumedFractionNote: "The spinach is blanched in this water, which is poured away. Only the little that clings to the leaves is eaten."
+    note: for blanching
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 30
+    unit: g
+    portions:
+      - { id: ghee-paneer, amount: 15 }
+      - { id: ghee-base, amount: 15 }
+  - id: paneer
+    ingredientRef: paneer
+    form: fresh
+    amount: 250
+    unit: g
+    note: cut into cubes
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: finely chopped
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: double-cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 50
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+steps:
+  - { id: blanch-spinach, durationMin: 4, type: active, phase: prep }
+  - { id: blend-spinach, durationMin: 4, type: active, phase: prep }
+  - { id: fry-paneer, durationMin: 6, type: active, phase: prep }
+  - { componentRef: garam-masala, multiplier: 0.25 }
+  - { id: cook-base, durationMin: 12, type: active, phase: cook }
+  - { id: finish-palak, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The spinach sauce can be made a day ahead and kept cold. Fry the paneer just before serving and add it to the reheated sauce, since it hardens in the fridge.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: blanch-spinach
+      text: Spinach left too long in boiling water turns dull and bitter. Blanch it only until it wilts, then plunge it into cold water so that it keeps its colour.
+---
+
+<Step id="blanch-spinach">
+  Bring the <Qty ref="water"/> to the boil, and drop in the <Qty ref="spinach"/> for
+  <Dur step="blanch-spinach"/>, until it has wilted. Lift it out into cold water to stop the
+  cooking, and pour the blanching water away.
+</Step>
+
+<Step id="blend-spinach">
+  Drain the spinach and squeeze out the excess water. Blend it to a smooth purée with a
+  splash of fresh water, taking <Dur step="blend-spinach"/>, and set it aside.
+</Step>
+
+<Step id="fry-paneer">
+  Heat the <Qty ref="ghee-paneer"/> in a heavy pan over a medium-high heat, and fry the
+  <Qty ref="paneer"/> cubes for <Dur step="fry-paneer"/>, turning them, until golden on the
+  outside. Lift them out and set them aside.
+</Step>
+
+<Step id="cook-base">
+  Melt the <Qty ref="ghee-base"/> in the same pan, and cook the <Qty ref="onion"/> over a medium
+  heat until soft. Stir in the <Qty ref="ginger"/>, the <Qty ref="garlic"/>, the
+  <Qty ref="green-chilli"/>, the <Qty ref="cumin"/> and the garam masala from the step above,
+  then add the <Qty ref="tomato"/> and cook for <Dur step="cook-base"/> until it has broken down.
+</Step>
+
+<Step id="finish-palak">
+  Stir in the spinach purée and the <Qty ref="salt"/>, and simmer gently for a few minutes. Stir
+  in the <Qty ref="double-cream"/>, add the fried paneer and warm it through for
+  <Dur step="finish-palak"/>, without letting the sauce boil.
+</Step>

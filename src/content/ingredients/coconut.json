@@ -1,0 +1,59 @@
+{
+  "id": "coconut",
+  "name": "Coconut",
+  "proseName": "coconut",
+  "category": "nut and seed",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh flesh",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170169",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170169/nutrients",
+      "sourceNote": "USDA's record for raw coconut meat, the fresh white flesh. The density is taken from its shredded measure.",
+      "nutritionPer100g": {
+        "kcal": 354,
+        "protein": 3.33,
+        "fat": 33.49,
+        "carbs": 15.23,
+        "fiber": 9,
+        "sugars": 6.23,
+        "calcium": 14,
+        "iron": 2.43,
+        "magnesium": 32,
+        "phosphorus": 113,
+        "potassium": 356,
+        "sodium": 20,
+        "zinc": 1.1,
+        "copper": 0.435,
+        "manganese": 1.5,
+        "seleniumMcg": 10.1,
+        "vitaminC": 3.3,
+        "thiamin": 0.066,
+        "riboflavin": 0.02,
+        "niacin": 0.54,
+        "vitaminB6": 0.054,
+        "folateMcg": 26,
+        "choline": 12.1,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.24,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.2,
+        "saturatedFat": 29.698,
+        "monounsaturatedFat": 1.425,
+        "polyunsaturatedFat": 0.366,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 80,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/coconut-thumb.webp"
+}

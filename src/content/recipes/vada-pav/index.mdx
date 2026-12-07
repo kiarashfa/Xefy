@@ -1,0 +1,153 @@
+---
+title: Vada Pav
+subtitle: A spiced potato fritter in a dense chickpea batter, set in a soft roll with dry garlic chutney. A serving is one vada pav.
+label: Mumbai street style
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [snack]
+  method: [deep-frying]
+image:
+  src: images/recipes/vada-pav.webp
+  alt: "Two battered potato vada and a soft pav bun on a red divided dish, with a bowl of dry red chilli garlic chutney and a green chilli"
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 200
+    unit: g
+    note: peeled and mashed
+  - id: besan
+    ingredientRef: gram-flour
+    form: besan
+    amount: 60
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 60
+    unit: ml
+    note: for the batter
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: salt-batter, amount: 2 }
+      - { id: salt-potato, amount: 2 }
+      - { id: salt-chutney, amount: 2 }
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 3
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 8
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    note: crushed
+    portions:
+      - { id: garlic-vada, amount: 10, note: for the potato }
+      - { id: garlic-chutney, amount: 20, note: for the chutney }
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: dried-chilli
+    ingredientRef: dried-chilli
+    form: flakes
+    amount: 4
+    unit: g
+    note: for the chutney
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+  - id: pav
+    ingredientRef: pav
+    form: soft-roll
+    amount: 200
+    unit: g
+    note: split and lightly toasted
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.06
+    consumedFractionNote: "Most of the oil stays in the pan; a little is absorbed by the fritters. The tempering oil is part of this figure."
+    portions:
+      - { id: oil-temper, amount: 15, note: for the tempering }
+      - { id: oil-fry, amount: 985, note: for deep-frying }
+steps:
+  - { id: make-chutney, durationMin: 8, type: active, phase: prep }
+  - { id: temper-potato, durationMin: 6, type: active, phase: prep }
+  - { id: shape-vadas, durationMin: 10, type: active, phase: prep }
+  - { id: fry-vadas, durationMin: 15, type: active, phase: cook }
+  - { id: assemble-pav, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chutney keeps for a month in a sealed jar. The potato mixture can be shaped a few hours ahead and kept covered in the fridge.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: fry-vadas
+      text: The fritter is dipped in batter just before it goes into the oil, so the coating sets into a crisp shell that stays dry in the soft roll.
+  commonPitfalls:
+    - stepId: temper-potato
+      text: Garlic and chilli scorch quickly in hot oil and turn the tempering bitter. Add them after the mustard seeds have popped, and take the pan off the heat as soon as the garlic turns pale gold.
+---
+
+<Step id="make-chutney">
+  Dry-fry the <Qty ref="garlic-chutney"/> in a small pan until pale gold, then pound it with the
+  <Qty ref="dried-chilli"/> and the <Qty ref="salt-chutney"/> to a coarse, dry paste. This takes
+  <Dur step="make-chutney"/>.
+</Step>
+
+<Step id="temper-potato">
+  Heat the <Qty ref="oil-temper"/> in a small pan. Add the <Qty ref="mustard-seed"/> and let them pop,
+  then add the <Qty ref="curry-leaves"/>, the <Qty ref="garlic-vada"/>, the <Qty ref="ginger"/> and the
+  <Qty ref="green-chilli"/>. Stir in the <Qty ref="potato"/>, the <Qty ref="salt-potato"/>, the
+  <Qty ref="turmeric"/> and the <Qty ref="coriander"/>. Mash together and let it cool. This takes
+  <Dur step="temper-potato"/>.
+</Step>
+
+<Step id="shape-vadas">
+  Roll the potato mixture into smooth balls about the size of a small lime, and press each one into a
+  flat round. This takes <Dur step="shape-vadas"/>.
+</Step>
+
+<Step id="fry-vadas">
+  Whisk the <Qty ref="besan"/>, the <Qty ref="water"/> and the <Qty ref="salt-batter"/> into a thick,
+  smooth batter. Dip each potato round in the batter and lower it into the <Qty ref="oil-fry"/>, heated
+  to a steady medium heat. Fry for <Dur step="fry-vadas"/>, turning once, until crisp and golden.
+</Step>
+
+<Step id="assemble-pav">
+  Split the <Qty ref="pav"/> and spread the warm chutney inside. Put a hot vada in each roll and serve
+  straight away. This takes <Dur step="assemble-pav"/>.
+</Step>

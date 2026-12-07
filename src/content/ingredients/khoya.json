@@ -1,0 +1,63 @@
+{
+  "id": "khoya",
+  "name": "Khoya",
+  "proseName": "khoya",
+  "category": "dairy",
+  "animalOrigin": "dairy",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": [
+    "dairy"
+  ],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "reduced",
+      "label": "Whole milk reduced to a solid (khoya, mawa)",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173454",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173454/nutrients",
+      "sourceNote": "USDA has no record for khoya, also called khoa or mawa, the milk reduced slowly in a pan until it forms a soft, crumbly solid. This is USDA's record for dried whole milk, the closest published profile for whole milk solids. The volume figure is that record's own.",
+      "nutritionCaveat": "Khoya keeps part of its water after the milk is reduced, so it is less concentrated than these figures, which are for dried milk with almost no water left. Read the calorie and protein figures as higher than the dish's true values.",
+      "nutritionPer100g": {
+        "kcal": 496,
+        "protein": 26.32,
+        "fat": 26.71,
+        "carbs": 38.42,
+        "fiber": 0,
+        "sugars": 38.42,
+        "calcium": 912,
+        "iron": 0.47,
+        "magnesium": 85,
+        "phosphorus": 776,
+        "potassium": 1330,
+        "sodium": 371,
+        "zinc": 3.34,
+        "copper": 0.08,
+        "manganese": 0.04,
+        "seleniumMcg": 16.3,
+        "vitaminC": 8.6,
+        "thiamin": 0.283,
+        "riboflavin": 1.205,
+        "niacin": 0.646,
+        "vitaminB6": 0.302,
+        "folateMcg": 37,
+        "choline": 117.4,
+        "vitaminB12Mcg": 3.25,
+        "vitaminAMcg": 258,
+        "vitaminE": 0.58,
+        "vitaminDMcg": 0.5,
+        "vitaminKMcg": 2.2,
+        "saturatedFat": 16.742,
+        "monounsaturatedFat": 7.924,
+        "polyunsaturatedFat": 0.665,
+        "cholesterol": 97
+      },
+      "density": {
+        "gPerCup": 128,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/khoya-thumb.webp"
+}

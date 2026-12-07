@@ -1,0 +1,206 @@
+---
+title: Chole Bhature
+subtitle: A spiced chickpea curry with bhature, leavened wheat bread fried until it puffs, served together as one plate.
+label: Home stovetop
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [simmering, deep-frying]
+names:
+  notToBeConfusedWith:
+    - name: Chana masala
+      note: The chickpea curry alone, without the fried bread. The chole here is the same curry, with bhature made to go with it.
+      slugRef: chana-masala
+image:
+  src: images/recipes/chole-bhature.webp
+  alt: "Chole bhature on a green compartment tray: two puffed fried bhature, dark chickpea chole, sliced red onion, lime and green chillies"
+ingredients:
+  - id: chickpeas
+    ingredientRef: chickpea
+    form: dried
+    amount: 250
+    unit: g
+    note: soaked overnight and drained
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1080
+    unit: ml
+    consumedFraction: 0.8
+    consumedFractionNote: "The soaking water is poured away, and some of the cooking water is left in the pan. The water carries no energy, so the fraction is an allowance."
+    portions:
+      - { id: water-cook, amount: 900 }
+      - { id: water-soak, amount: 100, note: for the soaking }
+      - { id: water-dough, amount: 80, note: warm, for the dough }
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: tinned-tomato
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 400
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 15
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+    portions:
+      - { id: salt-chole, amount: 6 }
+      - { id: salt-bhature, amount: 2 }
+  - id: vegetable-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 60
+    unit: ml
+    portions:
+      - { id: oil-chole, amount: 40 }
+      - { id: oil-dough, amount: 20, note: for the dough }
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 15
+    unit: g
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped, to finish
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 250
+    unit: g
+    note: plain white flour for the bhature
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 60
+    unit: g
+  - id: baking-powder
+    ingredientRef: baking-powder
+    form: double-acting
+    amount: 4
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+  - id: peanut-oil
+    ingredientRef: peanut-oil
+    form: refined
+    amount: 500
+    unit: ml
+    consumedFraction: 0.12
+    consumedFractionNote: "Most of the frying oil stays in the pan; absorption varies with the batter and the oil temperature."
+steps:
+  - { id: soak-chickpeas, durationMin: 480, type: passive }
+  - { id: simmer-chickpeas, durationMin: 60, type: passive }
+  - { componentRef: garam-masala, multiplier: 0.3 }
+  - { id: fry-onion, durationMin: 12, type: "parallel-with:simmer-chickpeas", phase: prep }
+  - { id: make-gravy, durationMin: 10, type: active, phase: cook }
+  - { id: knead-dough, durationMin: 8, type: "parallel-with:simmer-chickpeas", phase: prep }
+  - { id: rest-dough, durationMin: 60, type: passive }
+  - { id: fry-bhature, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chole keeps for a day and is better for it. The bhature are best fried just before serving, since they soften as they cool.
+  freezable: true
+  freezeInstructions: Freeze the chole without the coriander for up to three months. The fried bhature are not freezer-friendly, so freeze only the cooked chole.
+  reheatInstructions: Warm the chole gently on the stove with a splash of hot water. Fry fresh bhature in hot oil just before serving.
+notes:
+  techniqueRationale:
+    - stepId: rest-dough
+      text: The rest lets the gluten relax, so that each bhatura can be stretched thin and will puff in the hot oil rather than springing back.
+  commonPitfalls:
+    - stepId: fry-bhature
+      text: Oil that is not hot enough makes the bhature heavy and greasy. Test it with a scrap of dough, which should rise to the surface at once.
+---
+
+<Step id="soak-chickpeas">
+  Put the <Qty ref="chickpeas"/> into a bowl with the <Qty ref="water-soak"/> and leave them to soak
+  for <Dur step="soak-chickpeas"/>. Drain and rinse them.
+</Step>
+
+<Step id="simmer-chickpeas">
+  Put the drained chickpeas into a heavy pan with the <Qty ref="water-cook"/>, and bring them to the
+  boil. Skim, lower the heat, and simmer, partly covered, for <Dur step="simmer-chickpeas"/>, until
+  they are soft right through. Add the <Qty ref="salt-chole"/> once they are soft.
+</Step>
+
+<Step id="fry-onion">
+  Heat the <Qty ref="oil-chole"/> in a wide pan over a medium heat, and cook the <Qty ref="onion"/>
+  for <Dur step="fry-onion"/>, until soft and golden. Stir in the <Qty ref="ginger"/>, the
+  <Qty ref="garlic"/> and the <Qty ref="green-chilli"/>, and cook for a minute more.
+</Step>
+
+<Step id="make-gravy">
+  Add the <Qty ref="cumin"/>, the <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/> and the garam
+  masala from the step above, and fry for a minute. Add the <Qty ref="tinned-tomato"/>, breaking it
+  up, with the <Qty ref="tomato-puree"/>, and cook for <Dur step="make-gravy"/>, until the gravy is
+  thick. Stir in the drained chickpeas with some of their cooking liquid, and simmer until the sauce
+  has coated them. Finish with the <Qty ref="lemon-juice"/> and the <Qty ref="coriander-leaf"/>.
+</Step>
+
+<Step id="knead-dough">
+  Mix the <Qty ref="flour"/> with the <Qty ref="baking-powder"/>, the <Qty ref="sugar"/> and the
+  <Qty ref="salt-bhature"/>. Stir in the <Qty ref="yoghurt"/> and the <Qty ref="oil-dough"/>, add the
+  <Qty ref="water-dough"/> a little at a time, and knead for <Dur step="knead-dough"/>, until the dough
+  is soft and smooth.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough and leave it for <Dur step="rest-dough"/>, so that it relaxes and can be stretched
+  thin.
+</Step>
+
+<Step id="fry-bhature">
+  Heat the <Qty ref="peanut-oil"/> in a deep, heavy pan until it is hot enough for a scrap of dough to
+  rise to the surface at once. Divide the dough into balls, roll each into a thin oval, and fry them
+  one at a time for <Dur step="fry-bhature"/> in total, pressing them under the oil with a slotted
+  spoon until they puff. Serve hot with the chole.
+</Step>

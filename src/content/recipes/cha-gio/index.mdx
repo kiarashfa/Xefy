@@ -1,0 +1,207 @@
+---
+title: Chả Giò
+subtitle: Deep-fried rice-paper rolls of pork, wood ear, glass noodle and carrot, crisp and blistered, served in lettuce leaves with herbs and a sweet, sour dipping sauce.
+label: Rice paper
+defaultServings: 4
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - name: Nem rán
+      region: Northern Vietnam
+      lang: vi
+      note: The northern name for the same fried roll.
+    - name: Imperial roll
+      region: Vietnam
+      lang: en
+      note: The English name listed beside chả giò in the Wikipedia article.
+  notToBeConfusedWith:
+    - name: Egg roll
+      note: The Chinese-style roll with a wheat-flour wrapper, which is often sold under the name egg roll abroad. Chả giò is wrapped in rice paper and is a Vietnamese dish.
+  searchOnly: ["cha gio", "nem ran", "fried spring rolls"]
+tags:
+  cuisine: [vietnamese]
+  course: [starter]
+  method: [deep-frying]
+image:
+  src: images/recipes/cha-gio.webp
+  alt: "Fried chả giò rolls with a blistered rice-paper wrapper on a white plate, with two small bowls of nuoc cham dipping sauce"
+ingredients:
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 250
+    unit: g
+  - id: wood-ear
+    ingredientRef: wood-ear
+    form: dried
+    amount: 10
+    unit: g
+    note: soaked until soft, then finely chopped
+  - id: noodles
+    ingredientRef: bean-thread-noodles
+    form: dried
+    amount: 30
+    unit: g
+    note: soaked until soft and cut short
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 50
+    unit: g
+    note: grated
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 60
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: finely minced
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+    note: beaten
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 15
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: rice-paper
+    ingredientRef: rice-paper
+    form: dried
+    amount: 192
+    unit: g
+    note: sixteen sheets
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 500
+    unit: ml
+    consumedFraction: 0.12
+    consumedFractionNote: "Most of the frying oil stays in the pan; absorption varies with the rolls and the oil temperature. This is an editorial estimate."
+  - id: lettuce
+    ingredientRef: romaine-lettuce
+    form: raw
+    amount: 150
+    unit: g
+    note: to serve, in leaves
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 20
+    unit: g
+    note: to serve
+  - id: perilla
+    ingredientRef: perilla
+    form: fresh
+    amount: 10
+    unit: g
+    note: to serve
+  - id: sauce-fish
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+    note: for the dipping sauce
+  - id: sauce-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 17
+    unit: g
+    note: for the dipping sauce
+  - id: sauce-water
+    ingredientRef: water
+    form: tap
+    amount: 53
+    unit: ml
+    note: for the dipping sauce
+  - id: sauce-lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 27
+    unit: ml
+    note: for the dipping sauce
+  - id: sauce-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 3
+    unit: g
+    note: finely minced, for the dipping sauce
+  - id: sauce-chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 3
+    unit: g
+    note: finely sliced, for the dipping sauce
+steps:
+  - { id: soak-filling, durationMin: 20, type: passive }
+  - { id: make-sauce, durationMin: 4, type: "parallel-with:soak-filling", phase: prep }
+  - { id: mix-filling, durationMin: 10, type: active, phase: prep }
+  - { id: roll, durationMin: 25, type: active, phase: prep }
+  - { id: fry, durationMin: 12, type: active, phase: cook }
+  - { id: serve, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The filling can be mixed a day ahead and kept cold. The rolls can be made a few hours ahead and kept covered, but they are fried just before serving, because they soften as they wait.
+  freezable: true
+  freezeInstructions: The rolled, uncooked rolls freeze well on a tray and can go straight into the oil from frozen; fry them a little longer.
+  reheatInstructions: Fried rolls are best eaten at once. Reheat any leftovers in a hot oven until crisp again.
+notes:
+  techniqueRationale:
+    - stepId: roll
+      text: The filling is kept cool and drier than a dumpling filling, and each roll is wrapped tightly with the sides folded in, so that the rice paper seals in the steam and the filling cooks through in the hot oil.
+    - stepId: fry
+      text: The oil has to be hot enough that the rolls sink, then rise and blister, without greasing. Fry in small batches so the oil stays hot.
+  commonPitfalls:
+    - stepId: fry
+      text: Rolls put into cool oil absorb fat and go limp, and a crowded pan drops the temperature in the same way. Fry in batches and drain the rolls on a rack, not on paper, so they stay crisp.
+---
+
+<Step id="soak-filling">
+  Soak the <Qty ref="wood-ear"/> and the <Qty ref="noodles"/> separately in warm water until
+  soft, for <Dur step="soak-filling"/>. Drain both and chop them as the ingredient notes direct.
+</Step>
+
+<Step id="make-sauce">
+  Stir the <Qty ref="sauce-sugar"/> into the <Qty ref="sauce-water"/> until dissolved, then add
+  the <Qty ref="sauce-fish"/>, the <Qty ref="sauce-lime"/>, the <Qty ref="sauce-garlic"/> and the
+  <Qty ref="sauce-chilli"/>. Set aside for <Dur step="make-sauce"/>.
+</Step>
+
+<Step id="mix-filling">
+  Mix the <Qty ref="pork"/>, the <Qty ref="wood-ear"/>, the <Qty ref="noodles"/>, the
+  <Qty ref="carrot"/>, the <Qty ref="onion"/>, the <Qty ref="garlic"/>, the <Qty ref="egg"/>, the
+  <Qty ref="fish-sauce"/>, the <Qty ref="sugar"/> and the <Qty ref="pepper"/> together by hand
+  for <Dur step="mix-filling"/>, until the filling holds together.
+</Step>
+
+<Step id="roll">
+  Dip one <Qty ref="rice-paper"/> sheet briefly in warm water, lay it on a damp board and place
+  a spoonful of the filling across the lower third. Fold in the sides, then roll it up tightly,
+  and repeat until all the filling is used; this takes <Dur step="roll"/>.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="frying-oil"/> to a steady frying heat and lower the rolls in batches. Fry
+  them for <Dur step="fry"/>, turning them, until they are deep gold and crisp all over.
+</Step>
+
+<Step id="serve">
+  Drain the rolls on a rack for <Dur step="serve"/>. Serve hot, with the <Qty ref="lettuce"/>,
+  the <Qty ref="mint"/> and the <Qty ref="perilla"/> for wrapping, and the dipping sauce.
+</Step>

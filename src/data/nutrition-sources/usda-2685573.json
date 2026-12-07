@@ -1,0 +1,60 @@
+{
+  "sourceDataset": "USDA FDC Foundation",
+  "sourceId": "2685573",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/2685573/nutrients",
+  "description": "Cauliflower, raw",
+  "category": "Vegetables and Vegetable Products",
+  "publicationDate": "4/18/2024",
+  "retrieved": "2026-12-07",
+  "nutritionPer100g": {
+    "kcal": 22.852,
+    "protein": 1.641,
+    "fat": 0.238,
+    "carbs": 4.723,
+    "fiber": 1.948,
+    "calcium": 20.35,
+    "iron": 0.334,
+    "magnesium": 14.2,
+    "phosphorus": 39.69,
+    "potassium": 274.4,
+    "sodium": 20,
+    "zinc": 0.234,
+    "copper": 0.024,
+    "manganese": 0.141,
+    "vitaminC": 67.1
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 92.72,
+      "unit": "g"
+    },
+    {
+      "number": "202",
+      "name": "Nitrogen",
+      "amount": 0.2625,
+      "unit": "g"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 0.6788,
+      "unit": "g"
+    },
+    {
+      "number": "417",
+      "name": "Folate, total",
+      "amount": 97,
+      "unit": "µg"
+    },
+    {
+      "number": "433",
+      "name": "5-methyl tetrahydrofolate (5-MTHF)",
+      "amount": 73,
+      "unit": "µg"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": []
+}

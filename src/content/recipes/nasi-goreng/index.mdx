@@ -1,0 +1,125 @@
+---
+title: Nasi Goreng
+subtitle: Cold cooked rice stir-fried in a wok with a paste of shallot, garlic, chilli and shrimp paste, sweet soy and chicken and prawn, topped with a fried egg. A serving is half the batch, with cucumber and tomato on the side.
+label: Home-style
+defaultServings: 2
+difficulty: Easy
+names:
+  searchOnly: ["nasi goreng ayam", "indonesian fried rice"]
+tags:
+  cuisine: [indonesian]
+  course: [main-course]
+  method: [stir-frying]
+image:
+  src: images/recipes/nasi-goreng.webp
+  alt: "Nasi goreng on paper in a woven basket: brown fried rice with a fried egg, a slice of cucumber and prawn crackers"
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: cooked the day before and chilled
+  - id: kecap
+    ingredientRef: kecap-manis
+    form: standard
+    amount: 30
+    unit: ml
+  - id: terasi
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 5
+    unit: g
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 60
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 20
+    unit: g
+    note: stalks removed
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 150
+    unit: g
+    note: thinly sliced
+  - id: prawns
+    ingredientRef: shrimp
+    form: raw
+    amount: 100
+    unit: g
+    note: peeled and deveined
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: one fried egg per serving
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 60
+    unit: g
+    note: sliced, to serve
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 60
+    unit: g
+    note: cut into wedges, to serve
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 2
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+    portions:
+      - { id: oil-protein, amount: 20 }
+      - { id: oil-rice, amount: 15 }
+      - { id: oil-egg, amount: 5 }
+steps:
+  - { id: cook-rice, durationMin: 20, type: passive }
+  - { id: pound-paste, durationMin: 8, type: active, phase: prep }
+  - { id: fry-protein, durationMin: 6, type: active, phase: cook }
+  - { id: fry-rice, durationMin: 6, type: active, phase: cook }
+  - { id: fry-eggs, durationMin: 4, type: "parallel-with:fry-rice", phase: cook }
+makeAhead:
+  aheadInstructions: Cook the rice a day ahead and chill it uncovered. Fry the dish on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="cook-rice">
+  Cook the <Qty ref="rice"/> the day before. Spread it out to cool, then chill it uncovered so the grains dry on the surface. Cold rice fries into separate grains; freshly cooked rice clumps into a mass.
+</Step>
+
+<Step id="pound-paste">
+  Pound the <Qty ref="shallot"/>, <Qty ref="garlic"/>, <Qty ref="chilli"/>, <Qty ref="terasi"/> and <Qty ref="salt"/> in a mortar until smooth.
+</Step>
+
+<Step id="fry-protein">
+  Heat the <Qty ref="oil-protein"/> in a wok over a high flame and fry the paste for a minute. Add the <Qty ref="chicken"/> and the <Qty ref="prawns"/> and fry for <Dur step="fry-protein"/>, until the chicken is cooked through and the prawns have turned pink.
+</Step>
+
+<Step id="fry-rice">
+  Add the <Qty ref="oil-rice"/> and the cold <Qty ref="rice"/>, breaking up any clumps with a spatula. Pour over the <Qty ref="kecap"/> and fry for <Dur step="fry-rice"/>, turning the rice over constantly, until the grains are hot through and the sweet soy has coloured them.
+</Step>
+
+<Step id="fry-eggs">
+  In a separate pan, fry the <Qty ref="egg"/> in the <Qty ref="oil-egg"/>, one egg for each serving, until the white is set and the yolk is still soft. Divide the rice between the plates and lay an egg on each, with the <Qty ref="cucumber"/> and <Qty ref="tomato"/> at the side.
+</Step>

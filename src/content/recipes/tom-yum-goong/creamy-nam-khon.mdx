@@ -1,0 +1,141 @@
+---
+label: Creamy nam khon
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: shrimp
+    ingredientRef: shrimp
+    form: raw
+    amount: 600
+    unit: g
+    note: weighed with the heads and shells
+    consumedFraction: 0.67
+    consumedFractionNote: "About a third of the weight is heads and shells, which are simmered for the broth and strained away. The eaten share is an editorial estimate."
+    portions:
+      - { id: shrimp-broth, amount: 200, note: heads and shells, for the broth }
+      - { id: shrimp-bowl, amount: 400, note: peeled, tails left on, for the soup }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1200
+    unit: ml
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 40
+    unit: g
+    note: bruised and cut into lengths
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced
+  - id: leaves
+    ingredientRef: makrut-lime
+    form: leaf
+    amount: 6
+    unit: g
+    note: torn
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 15
+    unit: g
+    note: bruised
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 30
+    unit: g
+    note: quartered
+  - id: mushrooms
+    ingredientRef: mushroom
+    form: raw
+    amount: 100
+    unit: g
+    note: sliced
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: cut into wedges
+  - id: milk
+    ingredientRef: evaporated-milk
+    form: standard
+    amount: 150
+    unit: ml
+    note: stirred in off the heat
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 50
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated off the block
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: picked, to finish
+steps:
+  - { id: prep, durationMin: 12, type: active, phase: prep }
+  - { id: make-broth, durationMin: 15, type: active, phase: cook }
+  - { id: add-shrimp, durationMin: 3, type: active, phase: cook }
+  - { id: add-milk, durationMin: 2, type: active, phase: cook }
+  - { id: season, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth can be made a day ahead and strained. The evaporated milk, the shrimp and the lime are added on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: add-milk
+      text: The evaporated milk goes in once the heat is low, because a boiling soup curdles milk and the richness of the broth depends on it staying smooth.
+  commonPitfalls:
+    - stepId: season
+      text: Lime juice added to a milky soup can curdle it. Add the lime last, after the milk, and stir gently.
+---
+
+<Step id="prep">
+  Peel the <Qty ref="shrimp-bowl"/> and keep the tails on, and keep the <Qty ref="shrimp-broth"/> for the
+  broth. Bruise the <Qty ref="lemongrass"/>, slice the <Qty ref="galangal"/>, tear the
+  <Qty ref="leaves"/>, bruise the <Qty ref="chilli"/> and quarter the <Qty ref="shallot"/>.
+  Slice the <Qty ref="mushrooms"/> and cut the <Qty ref="tomato"/> into wedges. This takes
+  <Dur step="prep"/>.
+</Step>
+
+<Step id="make-broth">
+  Bring the <Qty ref="water"/> to a boil with the <Qty ref="shrimp-broth"/>, the <Qty ref="lemongrass"/>,
+  the <Qty ref="galangal"/>, the <Qty ref="leaves"/> and the <Qty ref="shallot"/>. Simmer for
+  <Dur step="make-broth"/>, then strain out the shells and aromatics and return the broth to a
+  gentle simmer with the <Qty ref="mushrooms"/> and the <Qty ref="tomato"/>.
+</Step>
+
+<Step id="add-shrimp">
+  Add the <Qty ref="shrimp-bowl"/> and the <Qty ref="chilli"/> and cook for <Dur step="add-shrimp"/>,
+  until the shrimp have turned opaque.
+</Step>
+
+<Step id="add-milk">
+  Lower the heat and stir in the <Qty ref="milk"/> until the broth is smooth and pale, for
+  <Dur step="add-milk"/>. Do not let it boil.
+</Step>
+
+<Step id="season">
+  Take the pan off the heat and stir in the <Qty ref="fish-sauce"/>, the <Qty ref="palm-sugar"/>
+  and the <Qty ref="lime"/> for <Dur step="season"/>. Ladle into bowls and scatter the
+  <Qty ref="coriander"/> over the top.
+</Step>

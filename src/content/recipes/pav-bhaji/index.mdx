@@ -1,0 +1,154 @@
+---
+title: Pav Bhaji
+subtitle: A thick, spiced mash of potato and vegetables cooked in tomato and butter, served with soft rolls toasted in butter.
+label: Mumbai street-style
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [sauteing, simmering]
+image:
+  src: images/recipes/pav-bhaji.webp
+  alt: "Pav bhaji on a steel compartment tray: orange mashed vegetable bhaji, two buttered pav rolls, chopped raw onion and lime halves"
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 300
+    unit: g
+    note: boiled in their skins, peeled and mashed
+  - id: cauliflower
+    ingredientRef: cauliflower
+    form: raw
+    amount: 150
+    unit: g
+    note: cut into small florets
+  - id: peas
+    ingredientRef: peas
+    form: garden
+    amount: 100
+    unit: g
+  - id: green-pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 100
+    unit: g
+    note: finely chopped
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: chopped
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: cumin-ground
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 15
+    unit: g
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped, to finish
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 80
+    unit: g
+    portions:
+      - { id: butter-bhaji, amount: 50 }
+      - { id: butter-pav, amount: 30 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+  - id: pav
+    ingredientRef: pav
+    form: soft-roll
+    amount: 300
+    unit: g
+    note: soft white rolls, split
+steps:
+  - { componentRef: garam-masala, multiplier: 0.3 }
+  - { id: steam-vegetables, durationMin: 10, type: passive }
+  - { id: cook-base, durationMin: 14, type: active, phase: cook }
+  - { id: mash-bhaji, durationMin: 8, type: active, phase: cook }
+  - { id: toast-pav, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The bhaji is best made the same day, but it keeps covered in the fridge for a day. Reheat it with a splash of water, and toast the rolls only when it is served.
+  freezable: true
+  freezeInstructions: Freeze the cooked bhaji, without the lemon and coriander, for up to three months. The rolls are best bought fresh.
+  reheatInstructions: Warm the bhaji gently on the stove with a little water, mashing as it heats, until smooth and hot right through.
+notes:
+  commonPitfalls:
+    - stepId: mash-bhaji
+      text: Mashing the vegetables while they are still cold leaves lumps. Mash them into the hot base while it is simmering, so that everything breaks down together.
+---
+
+<Step id="steam-vegetables">
+  Put the <Qty ref="cauliflower"/>, the <Qty ref="peas"/> and the <Qty ref="green-pepper"/> into a pan
+  with a little of the <Qty ref="water"/>. Cover and cook them for <Dur step="steam-vegetables"/>,
+  until the cauliflower is tender.
+</Step>
+
+<Step id="cook-base">
+  Melt the <Qty ref="butter-bhaji"/> in a wide, heavy pan over a medium heat, and cook the
+  <Qty ref="onion"/> until soft and golden. Stir in the <Qty ref="ginger"/>, the <Qty ref="garlic"/> and
+  the <Qty ref="green-chilli"/>, then the <Qty ref="kashmiri-chilli"/>, the <Qty ref="cumin-ground"/> and
+  the garam masala from the step above. Add the <Qty ref="tomato"/> and cook for <Dur step="cook-base"/>,
+  until it has broken down into a thick gravy.
+</Step>
+
+<Step id="mash-bhaji">
+  Add the <Qty ref="potato"/>, the steamed vegetables, the <Qty ref="salt"/> and the rest of the water
+  to the base. Mash everything together with a masher, and simmer for <Dur step="mash-bhaji"/>, until
+  the bhaji is thick and smooth. Stir in the <Qty ref="lemon-juice"/> and the <Qty ref="coriander-leaf"/>.
+</Step>
+
+<Step id="toast-pav">
+  Split the <Qty ref="pav"/> and toast them cut side down in the <Qty ref="butter-pav"/> over a medium
+  heat for <Dur step="toast-pav"/>, until golden and crisp at the edges. Serve the bhaji hot, with the
+  rolls alongside.
+</Step>

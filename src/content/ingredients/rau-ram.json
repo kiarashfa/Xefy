@@ -1,0 +1,79 @@
+{
+  "id": "rau-ram",
+  "name": "Rau Ram",
+  "proseName": "rau răm",
+  "category": "herb",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh leaves",
+      "proseQualifier": "fresh",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169997",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+      "sourceNote": "USDA publishes no record for rau răm (Persicaria odorata), which is a knotweed rather than a coriander. This is the record for fresh coriander leaves, the nearest herb leaf it publishes. The peppery, sour character of the leaf is not represented, and it is used in small amounts.",
+      "nutritionPer100g": {
+        "kcal": 23,
+        "protein": 2.13,
+        "fat": 0.52,
+        "carbs": 3.67,
+        "fiber": 2.8,
+        "sugars": 0.87,
+        "calcium": 67,
+        "iron": 1.77,
+        "magnesium": 26,
+        "phosphorus": 48,
+        "potassium": 521,
+        "sodium": 46,
+        "zinc": 0.5,
+        "copper": 0.225,
+        "manganese": 0.426,
+        "seleniumMcg": 0.9,
+        "vitaminC": 27,
+        "thiamin": 0.067,
+        "riboflavin": 0.162,
+        "niacin": 1.114,
+        "vitaminB6": 0.149,
+        "folateMcg": 62,
+        "choline": 12.8,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 337,
+        "vitaminE": 2.5,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 310,
+        "saturatedFat": 0.014,
+        "monounsaturatedFat": 0.275,
+        "polyunsaturatedFat": 0.04,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 16,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Vietnamese coriander",
+        "region": "Southeast Asia",
+        "lang": "en"
+      },
+      {
+        "name": "Vietnamese mint",
+        "region": "Southeast Asia",
+        "lang": "en"
+      }
+    ],
+    "notToBeConfusedWith": [],
+    "searchOnly": [
+      "rau ram"
+    ]
+  },
+  "image": "images/ingredients/rau-ram-thumb.webp"
+}

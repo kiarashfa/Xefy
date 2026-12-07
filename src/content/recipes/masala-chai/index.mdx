@@ -1,0 +1,106 @@
+---
+title: Masala Chai
+subtitle: Black Assam tea boiled with milk, fresh ginger and whole spices, then sweetened and strained. A serving is one cup.
+label: Milk-boiled, with ginger
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [drink]
+  method: [simmering, boiling]
+image:
+  src: images/recipes/masala-chai.webp
+  alt: "A white cup of milky masala chai seen from above, on a dark patterned tabletop"
+ingredients:
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+    consumedFraction: 0.95
+    consumedFractionNote: "A little is lost as steam while the spices simmer."
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 200
+    unit: ml
+  - id: tea
+    ingredientRef: assam-tea
+    form: leaves
+    amount: 5
+    unit: g
+    note: loose black leaves
+    consumedFraction: 0.05
+    consumedFractionNote: "The leaves are strained out with the spices and discarded."
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 8
+    unit: g
+    note: grated
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 2
+    unit: g
+    note: lightly crushed
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are strained out, and only the seeds are eaten."
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 2
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: "The stick is strained out and discarded."
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 0.5
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: "The cloves are strained out and discarded."
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 0.3
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 15
+    unit: g
+steps:
+  - { id: simmer-spices, durationMin: 4, type: active, phase: cook }
+  - { id: add-milk-tea, durationMin: 5, type: active, phase: cook }
+  - { id: strain-chai, durationMin: 1, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Masala chai is made fresh. It can be kept warm for an hour, but it separates and tastes flat if left longer.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: simmer-spices
+      text: The spices and ginger are simmered in the water before the milk goes in, so their oils come out into the liquid, which the milk then carries.
+  commonPitfalls:
+    - stepId: add-milk-tea
+      text: Tea left to stew in boiling milk for too long turns bitter and tannic. Take the pan off the heat as soon as the milk rises, and let the leaves steep for a minute only.
+---
+
+<Step id="simmer-spices">
+  Put the <Qty ref="water"/>, the <Qty ref="ginger"/>, the <Qty ref="cardamom"/>, the
+  <Qty ref="cinnamon"/>, the <Qty ref="cloves"/> and the <Qty ref="black-pepper"/> into a small heavy
+  pan. Bring to a simmer and cook for <Dur step="simmer-spices"/>, until the water smells strongly of
+  the spices.
+</Step>
+
+<Step id="add-milk-tea">
+  Pour in the <Qty ref="milk"/> and bring it back to the boil. Add the <Qty ref="tea"/> and the
+  <Qty ref="sugar"/>, take the pan off the heat, and let the leaves steep for <Dur step="add-milk-tea"/>.
+</Step>
+
+<Step id="strain-chai">
+  Strain the chai through a fine sieve into a warm cup, pressing the spices and leaves to get the last
+  of the flavour out. This takes <Dur step="strain-chai"/>.
+</Step>

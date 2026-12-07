@@ -1,0 +1,67 @@
+---
+title: Kroeung
+summary: "The Cambodian aromatic paste: lemongrass, galangal, turmeric, makrut lime, garlic and shallot pounded together, the base of amok and many soups and grills."
+batchLabel: About 150 g
+standalonePage: true
+image:
+  src: images/components/kroeung.webp
+  alt: "A spoonful of kroeung, a coarse yellow-green Khmer paste of ground lemongrass, galangal and aromatics, on a metal spoon"
+ingredients:
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 60
+    unit: g
+    note: outer leaves removed, the lower stalk thinly sliced
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 30
+    unit: g
+    note: peeled and thinly sliced
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: lime-leaf
+    ingredientRef: makrut-lime
+    form: leaf
+    amount: 3
+    unit: g
+    note: central rib removed, shredded
+  - id: lime-zest
+    ingredientRef: makrut-lime
+    form: zest
+    amount: 3
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced
+steps:
+  - { id: prepare-aromatics, durationMin: 10, type: active, phase: prep }
+  - { id: pound-paste, durationMin: 15, type: active, phase: prep }
+---
+
+<Step id="prepare-aromatics">
+  Slice the <Qty ref="lemongrass"/> and <Qty ref="galangal"/> as thin as the knife will
+  go, and shred the <Qty ref="lime-leaf"/>, over <Dur step="prepare-aromatics"/>.
+  Lemongrass is fibrous and the pounding that follows only works if the pieces are small.
+</Step>
+
+<Step id="pound-paste">
+  Pound the lemongrass and galangal in a large mortar, working in the <Qty ref="lime-zest"/>,
+  then the <Qty ref="garlic"/>, <Qty ref="shallot"/> and <Qty ref="turmeric"/> one at a
+  time, for <Dur step="pound-paste"/>, until it forms a fine, fragrant, yellow-green
+  paste with no stringy pieces. A food processor will do it, but the paste is coarser and
+  smells greener. Use the same day, or keep it in a jar under a film of oil in the fridge
+  for a few days.
+</Step>

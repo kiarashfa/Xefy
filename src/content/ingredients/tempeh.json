@@ -1,0 +1,56 @@
+{
+  "id": "tempeh",
+  "name": "Tempeh",
+  "proseName": "tempeh",
+  "category": "pulse",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "soy"
+  ],
+  "forms": [
+    {
+      "id": "block",
+      "label": "Block",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174272",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174272/nutrients",
+      "nutritionPer100g": {
+        "kcal": 192,
+        "protein": 20.29,
+        "fat": 10.8,
+        "carbs": 7.64,
+        "calcium": 111,
+        "iron": 2.7,
+        "magnesium": 81,
+        "phosphorus": 266,
+        "potassium": 412,
+        "sodium": 9,
+        "zinc": 1.14,
+        "copper": 0.56,
+        "manganese": 1.3,
+        "seleniumMcg": 0,
+        "vitaminC": 0,
+        "thiamin": 0.078,
+        "riboflavin": 0.358,
+        "niacin": 2.64,
+        "vitaminB6": 0.215,
+        "folateMcg": 24,
+        "vitaminB12Mcg": 0.08,
+        "vitaminAMcg": 0,
+        "vitaminDMcg": 0,
+        "saturatedFat": 2.539,
+        "monounsaturatedFat": 3.205,
+        "polyunsaturatedFat": 4.3,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 166,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/tempeh-thumb.webp"
+}

@@ -1,0 +1,79 @@
+---
+title: Shiro Wat
+subtitle: Ground chickpea flour whisked into a spiced onion broth, simmered to a thick, smooth, deep-red stew scented with berbere and spiced butter. A serving is a bowl with its sauce, on injera.
+label: Chickpea flour stew
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [ethiopian]
+  course: [main-course]
+  method: [simmering, stewing]
+image:
+  src: images/recipes/shiro.webp
+  alt: "Shiro wat served in a small black clay pot with a handle, thick red-brown chickpea stew, on a steel tray with folded injera"
+ingredients:
+  - id: besan
+    ingredientRef: gram-flour
+    form: besan
+    amount: 120
+    unit: g
+    note: sifted
+  - id: yellow-onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: garlic-paste
+    ingredientRef: garlic
+    form: crushed
+    amount: 15
+    unit: g
+  - id: ginger-paste
+    ingredientRef: ginger
+    form: grated
+    amount: 8
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 900
+    unit: ml
+    consumedFraction: 0.9
+    consumedFractionNote: "A little water is lost as steam over the simmer, and the rest is eaten in the stew."
+steps:
+  - { componentRef: berbere, multiplier: 0.4 }
+  - { componentRef: niter-kibbeh, multiplier: 0.3 }
+  - { id: cook-onion, durationMin: 20, type: active, phase: cook }
+  - { id: whisk-shiro, durationMin: 5, type: active, phase: cook }
+  - { id: simmer-shiro, durationMin: 20, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Shiro is best eaten the day it is made, but it keeps for a day in the fridge. It thickens as it stands, so loosen it with water when reheating.
+  freezable: true
+  freezeInstructions: Freeze the shiro in a sealed container for up to three months. Thaw it fully, then reheat gently, stirring in water until smooth.
+  reheatInstructions: Warm the shiro slowly in a heavy pan, stirring in a little water as it thickens. Do not let it catch on the base.
+notes:
+  techniqueRationale:
+    - stepId: whisk-shiro
+      text: The flour goes into the liquid already simmering, and it is whisked in gradually. Added all at once, the chickpea flour sets in lumps that never smooth out.
+  commonPitfalls:
+    - stepId: simmer-shiro
+      text: Shiro left unstirred scorches on the base within minutes. Keep the heat low and stir from the bottom through the whole simmer.
+---
+
+<Step id="cook-onion">
+  Cook the <Qty ref="yellow-onion"/> in a heavy pot over a medium heat with the niter kibbeh from the step
+  above, for <Dur step="cook-onion"/>, until soft and golden. Stir in the <Qty ref="garlic-paste"/>, the
+  <Qty ref="ginger-paste"/> and the berbere from the step above, and cook for a minute until fragrant.
+</Step>
+
+<Step id="whisk-shiro">
+  Pour the <Qty ref="water"/> into the pot and bring it to a simmer. Whisk the <Qty ref="besan"/> with a
+  cupful of the hot liquid until smooth, then pour it back in, whisking, over <Dur step="whisk-shiro"/>.
+</Step>
+
+<Step id="simmer-shiro">
+  Reduce the heat and simmer the shiro for <Dur step="simmer-shiro"/>, stirring from the base, until it is
+  thick, smooth and no longer tastes of raw flour. Add more water if it tightens too much, and serve on
+  injera.
+</Step>

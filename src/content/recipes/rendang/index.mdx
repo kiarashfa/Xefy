@@ -1,0 +1,136 @@
+---
+title: Rendang
+subtitle: Beef cooked slowly in coconut milk and a paste of chilli, shallot, galangal, turmeric and candlenut, until the liquid is gone and the meat has fried dark in its own oil. A serving is a fifth of the pan, a portion of meat for one person.
+label: Minangkabau
+defaultServings: 5
+difficulty: Hard
+names:
+  searchOnly: ["randang", "beef rendang"]
+tags:
+  cuisine: [indonesian]
+  course: [main-course]
+  method: [simmering, stewing]
+image:
+  src: images/recipes/rendang.webp
+  alt: "Dry-cooked beef rendang piled on a white plate with a lettuce leaf, a tomato slice and a lemon wedge"
+ingredients:
+  - id: beef
+    ingredientRef: beef-chuck
+    form: raw
+    amount: 800
+    unit: g
+    note: cut into cubes about four centimetres across
+  - id: coconut-milk
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+  - id: coconut
+    ingredientRef: coconut
+    form: fresh
+    amount: 100
+    unit: g
+    note: finely grated
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 120
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 25
+    unit: g
+    note: peeled
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 20
+    unit: g
+    note: peeled and sliced
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 20
+    unit: g
+    note: peeled and sliced
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 40
+    unit: g
+    note: outer leaves removed, bruised
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 15
+    unit: g
+    note: soaked until soft, stalks removed and seeds shaken out
+  - id: candlenut
+    ingredientRef: candlenut
+    form: raw
+    amount: 20
+    unit: g
+    note: ground into the paste
+  - id: lime-leaf
+    ingredientRef: makrut-lime
+    form: leaf
+    amount: 4
+    unit: g
+    note: central rib removed, torn
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 15
+    unit: g
+    note: grated
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+steps:
+  - { id: grind-paste, durationMin: 15, type: active, phase: prep }
+  - { id: simmer-beef, durationMin: 90, type: passive }
+  - { id: fry-coconut, durationMin: 12, type: "parallel-with:simmer-beef", phase: cook }
+  - { id: dry-sauce, durationMin: 60, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Rendang keeps well for several days in the fridge, and it is often made a day ahead. Reheat it gently with a splash of water.
+  freezable: true
+  freezeInstructions: Cool completely, then freeze in a sealed container.
+  reheatInstructions: Thaw in the fridge, then warm slowly in a pan over a low flame.
+notes:
+  techniqueRationale:
+    - stepId: dry-sauce
+      text: The dish is the reduction. The coconut milk has to thicken and release its oil before the beef can fry in it; a pan taken off the heat earlier gives a wet curry, not rendang.
+  commonPitfalls:
+    - stepId: dry-sauce
+      text: A high flame at this stage burns the coconut and the palm sugar, and the whole pan turns bitter. Keep the heat low and the spoon moving.
+---
+
+<Step id="grind-paste">
+  Soak the <Qty ref="chilli"/> until soft. Grind it with the <Qty ref="shallot"/>, <Qty ref="garlic"/>, <Qty ref="ginger"/>, <Qty ref="galangal"/>, <Qty ref="turmeric"/> and <Qty ref="candlenut"/> to a smooth paste, for <Dur step="grind-paste"/>, adding a splash of water if the blades stop.
+</Step>
+
+<Step id="simmer-beef">
+  Put the <Qty ref="beef"/>, the paste, the <Qty ref="coconut-milk"/>, the <Qty ref="lemongrass"/>, the <Qty ref="lime-leaf"/>, the <Qty ref="palm-sugar"/> and the <Qty ref="salt"/> into a heavy pan and bring it to a simmer. Cook it for <Dur step="simmer-beef"/>, stirring now and then, until the coconut milk has reduced to a thick, spiced sauce around the meat.
+</Step>
+
+<Step id="fry-coconut">
+  While the beef simmers, toast the <Qty ref="coconut"/> in a dry pan over a medium flame for <Dur step="fry-coconut"/>, stirring, until it is deep golden. Set it aside for the next step.
+</Step>
+
+<Step id="dry-sauce">
+  Stir in the toasted coconut and the <Qty ref="oil"/>. Keep the heat low and stir almost constantly for <Dur step="dry-sauce"/>, while the sauce dries and the beef fries in its own oil, until it darkens and is coated in a thick, dark paste.
+</Step>

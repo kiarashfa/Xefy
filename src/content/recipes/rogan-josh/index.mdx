@@ -1,0 +1,146 @@
+---
+title: Rogan Josh
+subtitle: Lamb simmered in ghee and a deep red sauce of Kashmiri chilli and yoghurt, scented with cardamom, cinnamon and bay and finished with saffron.
+label: Kashmiri
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [braising]
+image:
+  src: images/recipes/rogan-josh.webp
+  alt: "Rogan josh in a white bowl: bone-in lamb in a deep red-brown gravy, scattered with flaked almonds and a coriander leaf"
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-leg
+    form: raw
+    amount: 700
+    unit: g
+    note: boneless, cut into large pieces, with some fat left on
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 150
+    unit: g
+    note: whisked smooth
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 50
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 200
+    unit: g
+    note: finely sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 10
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    note: pods lightly crushed
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 4
+    unit: g
+    note: a short piece of bark
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 2
+    unit: g
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 2
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.2
+    unit: g
+    note: steeped in a spoonful of warm water
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { id: marinate-lamb, durationMin: 240, type: passive }
+  - { id: fry-onion, durationMin: 15, type: "parallel-with:marinate-lamb", phase: prep }
+  - { id: brown-spices, durationMin: 4, type: active, phase: cook }
+  - { id: simmer-lamb, durationMin: 90, type: passive }
+  - { id: finish-rogan, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Rogan josh is better made a day ahead. The flavour settles overnight, and the fat can be lifted off the top before the curry is reheated.
+  freezable: true
+  freezeInstructions: Freeze the cooked curry for up to three months, without the fresh coriander. Thaw it fully in the fridge before reheating.
+  reheatInstructions: Warm the curry gently on the stove with a splash of water, stirring, until it is hot right through.
+notes:
+  techniqueRationale:
+    - stepId: brown-spices
+      text: The chilli is cooked briefly in the hot fat before the liquid goes in. That draws out its colour and scent, and it is what gives the curry its red without much heat.
+  commonPitfalls:
+    - stepId: fry-onion
+      text: Onion browned too fast turns bitter before it is sweet. Keep the heat moderate and stir often, so that the colour comes slowly.
+---
+
+<Step id="marinate-lamb">
+  Whisk the <Qty ref="yoghurt"/> smooth, then stir in the <Qty ref="lamb"/> and leave it covered
+  for <Dur step="marinate-lamb"/>, so that the meat takes on the yoghurt.
+</Step>
+
+<Step id="fry-onion">
+  Heat the <Qty ref="ghee"/> in a heavy pan over a medium heat, and fry the <Qty ref="onion"/> for
+  <Dur step="fry-onion"/>, stirring, until it is deep golden and sweet.
+</Step>
+
+<Step id="brown-spices">
+  Stir the <Qty ref="garlic"/> and the <Qty ref="ginger"/> into the onion, and cook for a minute. Add
+  the <Qty ref="kashmiri-chilli"/>, the <Qty ref="cardamom"/>, the <Qty ref="cinnamon"/>, the
+  <Qty ref="cloves"/> and the <Qty ref="bay-leaf"/>, and fry for <Dur step="brown-spices"/>, until the
+  chilli darkens and the kitchen smells of the whole spices.
+</Step>
+
+<Step id="simmer-lamb">
+  Lift the lamb from its yoghurt, shake off the excess, and add it to the pan with the
+  <Qty ref="water"/> and the <Qty ref="salt"/>. Bring the pan to a gentle simmer and cook,
+  covered, for <Dur step="simmer-lamb"/>, until the lamb is tender.
+</Step>
+
+<Step id="finish-rogan">
+  Stir the <Qty ref="saffron"/>, with its steeping water, through the sauce. Simmer uncovered for
+  <Dur step="finish-rogan"/>, until the fat rises to the top and the sauce is thick and red. Scatter
+  over the <Qty ref="coriander-leaf"/> to serve.
+</Step>

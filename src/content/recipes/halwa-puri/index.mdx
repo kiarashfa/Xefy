@@ -1,0 +1,202 @@
+---
+title: Halwa Puri
+subtitle: Crisp, puffed wheat puris, a soft sweet semolina halwa scented with cardamom and saffron, and a spiced chickpea curry, eaten together for breakfast. A serving is one plate.
+label: Sooji halwa and chana
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [pakistani]
+  course: [breakfast]
+  method: [deep-frying, simmering]
+ingredients:
+  - id: chickpea
+    ingredientRef: chickpea
+    form: dried
+    amount: 120
+    unit: g
+    note: soaked overnight and drained
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 900
+    unit: ml
+    consumedFraction: 0.7
+    consumedFractionNote: "The cooking water for the chickpeas is drained off. Most of the water in the halwa and the puri dough is absorbed into the food."
+    portions:
+      - { id: water-halwa, amount: 300, note: for the halwa }
+      - { id: water-puri, amount: 100, note: for the dough }
+      - { id: water-chana, amount: 500, note: for cooking the chickpeas }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 12
+    unit: g
+    portions:
+      - { id: salt-puri, amount: 4 }
+      - { id: salt-chana, amount: 8 }
+  - id: atta
+    ingredientRef: wheat-flour
+    form: atta
+    amount: 240
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 800
+    unit: ml
+    consumedFraction: 0.06
+    consumedFractionNote: "Most of the oil stays in the pan; a little is absorbed by the puris."
+  - id: semolina
+    ingredientRef: semolina
+    form: fine
+    amount: 120
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 60
+    unit: g
+    note: for roasting the semolina
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 90
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 2
+    unit: g
+    note: split and ground
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are discarded after grinding, and only the seeds are eaten."
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.1
+    unit: g
+    note: steeped in a little of the hot water
+  - id: mustard-oil
+    ingredientRef: mustard-oil
+    form: oil
+    amount: 30
+    unit: ml
+    note: for the chana
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: finely chopped
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+    note: crushed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 4
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 3
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 1
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped, to finish
+steps:
+  - { id: cook-chickpea, durationMin: 40, type: passive }
+  - { id: roast-semolina, durationMin: 10, type: "parallel-with:cook-chickpea", phase: prep }
+  - { id: make-chana, durationMin: 12, type: active, phase: cook }
+  - { id: finish-halwa, durationMin: 12, type: active, phase: cook }
+  - { id: knead-puri, durationMin: 8, type: active, phase: prep }
+  - { id: rest-puri, durationMin: 20, type: "parallel-with:cook-chickpea", phase: prep }
+  - { id: fry-puri, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chana and the halwa keep for a day in the fridge and reheat well. Make the puris on the day, since they lose their puff within an hour.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Warm the chana and the halwa gently, adding water as needed. Re-fry the puris briefly in hot oil to crisp them.
+notes:
+  techniqueRationale:
+    - stepId: fry-puri
+      text: A puri puffs when the air trapped in the dough heats fast and the oil is hot enough to set the outside at once. Cool oil lets the dough soak it up and the puri stays flat.
+  commonPitfalls:
+    - stepId: finish-halwa
+      text: Semolina halwa scorches in the base of the pan if the water goes in too fast and the heat is too high. Add the water and sugar gradually, and keep stirring until the halwa leaves the sides of the pan.
+---
+
+<Step id="cook-chickpea">
+  Put the <Qty ref="chickpea"/> into a pan with the <Qty ref="water-chana"/> and simmer for
+  <Dur step="cook-chickpea"/>, until the chickpeas are soft right through. Drain them, keeping a little
+  of the liquid.
+</Step>
+
+<Step id="roast-semolina">
+  Melt the <Qty ref="ghee"/> in a heavy pan over a medium heat and roast the <Qty ref="semolina"/> for
+  <Dur step="roast-semolina"/>, stirring, until it is pale gold and smells nutty. Keep it warm.
+</Step>
+
+<Step id="make-chana">
+  Heat the <Qty ref="mustard-oil"/> in a pan and fry the <Qty ref="onion"/> until golden. Add the
+  <Qty ref="ginger"/>, the <Qty ref="garlic"/> and the <Qty ref="green-chilli"/>, then the <Qty ref="cumin"/>,
+  the <Qty ref="coriander-seed"/>, the <Qty ref="kashmiri-chilli"/> and the <Qty ref="turmeric"/>. Stir in the
+  <Qty ref="tomato"/> and cook until it breaks down. Add the drained chickpeas and the
+  <Qty ref="salt-chana"/>, and simmer for <Dur step="make-chana"/>, until the spices cling to the chickpeas.
+  Scatter over the <Qty ref="coriander"/>.
+</Step>
+
+<Step id="finish-halwa">
+  Bring the <Qty ref="water-halwa"/> to the boil with the <Qty ref="sugar"/>, the <Qty ref="cardamom"/> and
+  the <Qty ref="saffron"/>. Stir the syrup into the roasted semolina a little at a time, stirring hard, and
+  cook for <Dur step="finish-halwa"/>, until the halwa is glossy and leaves the sides of the pan.
+</Step>
+
+<Step id="knead-puri">
+  Mix the <Qty ref="atta"/> with the <Qty ref="salt-puri"/> and the <Qty ref="water-puri"/>, and knead for
+  <Dur step="knead-puri"/>, until the dough is smooth and firm. Cover it.
+</Step>
+
+<Step id="rest-puri">
+  Leave the dough, covered, for <Dur step="rest-puri"/>, then divide it and roll each piece into a thin round.
+</Step>
+
+<Step id="fry-puri">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pan. Lower in each round and press it gently under the oil
+  with a slotted spoon, so it puffs. Fry for <Dur step="fry-puri"/>, turning once, until crisp and pale gold.
+  Drain them and serve with the halwa and the chana.
+</Step>

@@ -1,0 +1,66 @@
+---
+title: Lassi
+subtitle: Chilled yoghurt whisked with sugar, cardamom and rose water. A serving is one tall glass.
+label: Sweet
+defaultServings: 3
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [drink]
+  method: [no-cook]
+image:
+  src: images/recipes/sweet-lassi.webp
+  alt: "A glass mug of sweet lassi, creamy and white with a frothy top sprinkled with chopped nuts, with a yellow straw"
+ingredients:
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 400
+    unit: g
+    note: chilled
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    portions:
+      - { id: water-mix, amount: 200, note: to thin the yoghurt }
+      - { id: ice, amount: 100, note: as ice cubes }
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 40
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 1
+    unit: g
+    note: split and ground
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are discarded after grinding, and only the seeds are eaten."
+  - id: rose-water
+    ingredientRef: rose-water
+    form: distilled
+    amount: 5
+    unit: ml
+steps:
+  - { id: whisk-lassi, durationMin: 4, type: active, phase: prep }
+  - { id: chill-lassi, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: Lassi is best made just before it is drunk. The yoghurt separates if it stands for long, so whisk it again before pouring.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="whisk-lassi">
+  Whisk the <Qty ref="yoghurt"/> with the <Qty ref="water-mix"/> until smooth. Add the <Qty ref="sugar"/>,
+  the <Qty ref="cardamom"/> and the <Qty ref="rose-water"/>, and whisk for <Dur step="whisk-lassi"/>,
+  until the sugar has dissolved and the drink is frothy.
+</Step>
+
+<Step id="chill-lassi">
+  Pour the lassi over the <Qty ref="ice"/> in tall glasses. Leave it for <Dur step="chill-lassi"/>
+  so the ice chills it, then serve.
+</Step>

@@ -1,0 +1,139 @@
+---
+title: Gulab Jamun
+subtitle: Soft balls of milk-solid dough, fried to a deep gold and soaked in a syrup of cardamom and rose. A serving is two balls with their syrup.
+label: Khoya dough
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [dessert]
+  method: [deep-frying, simmering]
+image:
+  src: images/recipes/gulab-jamun.webp
+  alt: "Two glossy brown gulab jamun in golden syrup on a small white plate, with a steel spoon and fork across the front"
+ingredients:
+  - id: khoya
+    ingredientRef: khoya
+    form: reduced
+    amount: 200
+    unit: g
+    note: crumbled and mashed smooth
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 30
+    unit: g
+    note: sifted
+  - id: bicarbonate
+    ingredientRef: bicarbonate-of-soda
+    form: standard
+    amount: 1
+    unit: g
+    note: a pinch
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 20
+    unit: g
+    note: for kneading
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 30
+    unit: ml
+    note: added a spoonful at a time, to bind
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 400
+    unit: g
+    consumedFraction: 0.85
+    consumedFractionNote: "Most of the syrup is eaten with the balls. A little stays in the pan."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 500
+    unit: ml
+    consumedFraction: 0.8
+    consumedFractionNote: "Part of the water is lost as steam while the syrup reduces; the rest is eaten in the syrup."
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 2
+    unit: g
+    note: lightly crushed
+    consumedFraction: 0.5
+    consumedFractionNote: "The pods are strained out of the syrup rather than eaten."
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.1
+    unit: g
+    note: steeped in a spoonful of the warm syrup
+  - id: rose-water
+    ingredientRef: rose-water
+    form: distilled
+    amount: 10
+    unit: ml
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 500
+    unit: ml
+    consumedFraction: 0.06
+    consumedFractionNote: "Most of the oil stays in the pan; a little is absorbed by the balls."
+steps:
+  - { id: knead-dough, durationMin: 8, type: active, phase: prep }
+  - { id: make-syrup, durationMin: 12, type: "parallel-with:knead-dough", phase: prep }
+  - { id: shape-balls, durationMin: 6, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 20, type: passive }
+  - { id: fry-balls, durationMin: 15, type: active, phase: cook }
+  - { id: soak-balls, durationMin: 30, type: passive }
+makeAhead:
+  aheadInstructions: The balls keep for a day in their syrup, covered in the fridge. Bring them back to room temperature before serving so the syrup soaks in again.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: fry-balls
+      text: Frying on a low heat cooks the middle through before the outside colours, so each ball swells evenly and does not crack open in the syrup.
+  commonPitfalls:
+    - stepId: shape-balls
+      text: A dough that has dried at the edges cracks in the oil. Keep the bowl covered while you shape the balls, and smooth any split with wet palms before they go in.
+---
+
+<Step id="knead-dough">
+  Crumble the <Qty ref="khoya"/> into a bowl and mash it until it is smooth. Work in the
+  <Qty ref="flour"/>, the <Qty ref="bicarbonate"/> and the <Qty ref="ghee"/> with your fingertips,
+  then add the <Qty ref="milk"/> a spoonful at a time until the dough holds together without sticking.
+  Knead gently for <Dur step="knead-dough"/>.
+</Step>
+
+<Step id="make-syrup">
+  Dissolve the <Qty ref="sugar"/> in the <Qty ref="water"/> over a medium heat, add the
+  <Qty ref="cardamom"/>, and bring it to a boil. Simmer for <Dur step="make-syrup"/> until it
+  coats the back of a spoon. Take the pan off the heat and stir in the <Qty ref="saffron"/> and
+  the <Qty ref="rose-water"/>. Keep the syrup warm.
+</Step>
+
+<Step id="shape-balls">
+  Divide the dough and roll each piece between the palms into a smooth ball about the size of a
+  walnut, with no cracks. Keep the balls covered so they do not dry.
+</Step>
+
+<Step id="rest-dough">
+  Leave the balls, covered, for <Dur step="rest-dough"/> so the dough relaxes and the balls hold
+  their shape in the oil.
+</Step>
+
+<Step id="fry-balls">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pan to <Temp c={150}/>. Lower the balls in
+  gently and fry them over a low heat, turning them slowly, for <Dur step="fry-balls"/>, until they
+  are an even golden brown all over. Drain them on paper towel.
+</Step>
+
+<Step id="soak-balls">
+  Lower the hot balls into the warm syrup and leave them to soak for <Dur step="soak-balls"/>,
+  turning them once, until the syrup has gone right through. Serve them warm or at room temperature.
+</Step>

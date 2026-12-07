@@ -1,0 +1,149 @@
+---
+title: Soto Ayam
+subtitle: Chicken poached in a turmeric-yellow broth scented with lemongrass, galangal and candlenut, served with glass noodles, egg, bean sprouts and lime. A serving is a quarter of the pot.
+label: Turmeric broth
+defaultServings: 4
+difficulty: Medium
+names:
+  searchOnly: ["chicken soto"]
+tags:
+  cuisine: [indonesian]
+  course: [soup]
+  method: [simmering]
+image:
+  src: images/recipes/soto-ayam.webp
+  alt: "Soto ayam in a white bowl: yellow turmeric broth with rice, vermicelli, half a boiled egg, a lime half and herbs, with a spoon and fork resting on top"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: raw
+    amount: 1000
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "The bones are discarded after simmering, so the figure counts the meat and skin that are eaten. This is an editorial estimate of the eaten share, not a sourced figure."
+    note: bone-in pieces, skin on
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 40
+    unit: g
+    note: bruised, two stalks
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 15
+    unit: g
+    note: sliced
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 4
+    unit: g
+  - id: candlenut
+    ingredientRef: candlenut
+    form: raw
+    amount: 15
+    unit: g
+    note: ground into the paste
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 80
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 3
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 20
+    unit: ml
+  - id: noodles
+    ingredientRef: bean-thread-noodles
+    form: dried
+    amount: 80
+    unit: g
+    note: soaked in hot water until soft
+  - id: egg
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 100
+    unit: g
+    note: halved
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 80
+    unit: g
+    note: blanched briefly
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced, to garnish
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 15
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+steps:
+  - { id: blend-paste, durationMin: 12, type: active, phase: prep }
+  - { id: fry-paste, durationMin: 5, type: active, phase: cook }
+  - { id: simmer-chicken, durationMin: 45, type: passive }
+  - { id: shred-chicken, durationMin: 8, type: "parallel-with:simmer-chicken", phase: prep }
+  - { id: soak-noodles, durationMin: 10, type: "parallel-with:simmer-chicken", phase: prep }
+  - { id: assemble-soto, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth can be made a day ahead and chilled, then skimmed of its fat. Add the noodles and garnish on the day.
+  freezable: true
+  freezeInstructions: Freeze the strained broth on its own, without the noodles or egg.
+  reheatInstructions: Warm the broth gently and add the noodles, egg and garnish just before serving.
+---
+
+<Step id="blend-paste">
+  Grind the <Qty ref="shallot"/>, <Qty ref="garlic"/>, <Qty ref="candlenut"/>, <Qty ref="turmeric"/>, <Qty ref="coriander"/> and <Qty ref="cumin"/> with the <Qty ref="lemongrass"/> and <Qty ref="galangal"/> to a smooth paste, for <Dur step="blend-paste"/>.
+</Step>
+
+<Step id="fry-paste">
+  Heat the <Qty ref="oil"/> in a large pot and fry the paste for <Dur step="fry-paste"/>, stirring, until it smells cooked and the oil shows at the edges.
+</Step>
+
+<Step id="simmer-chicken">
+  Add the <Qty ref="chicken"/> and the <Qty ref="water"/> with the <Qty ref="salt"/>. Bring it up to a gentle simmer and cook for <Dur step="simmer-chicken"/>, skimming the surface now and then, until the chicken is tender and the broth is a clear yellow.
+</Step>
+
+<Step id="shred-chicken">
+  Lift the chicken out, remove and discard the bones, and tear the meat and skin into strips while the broth keeps simmering for <Dur step="shred-chicken"/>.
+</Step>
+
+<Step id="soak-noodles">
+  Soak the <Qty ref="noodles"/> in hot water for <Dur step="soak-noodles"/>, until soft, then drain them.
+</Step>
+
+<Step id="assemble-soto">
+  Divide the noodles and the <Qty ref="sprouts"/> between the bowls, add the shredded chicken and a half of the <Qty ref="egg"/> to each, and pour over the hot broth. Finish with the <Qty ref="spring-onion"/> and a squeeze of the <Qty ref="lime"/>.
+</Step>

@@ -1,0 +1,114 @@
+---
+title: Tandoori Chicken
+subtitle: Bone-in chicken thighs marinated in spiced yoghurt and roasted in a clay tandoor until blistered and charred at the edges.
+label: Tandoor
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [roasting]
+names:
+  notToBeConfusedWith:
+    - name: Chicken tikka
+      note: Boneless chicken in the same kind of marinade, cut into small pieces and skewered as a starter. Tandoori chicken is bone-in thighs roasted whole as a main course.
+      slugRef: chicken-tikka
+image:
+  src: images/recipes/tandoori-chicken.webp
+  alt: "Charred, red-marinated tandoori chicken pieces on a dark serving plate, scattered with chopped coriander"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: thigh
+    amount: 1000
+    unit: g
+    note: bone-in thighs and drumsticks, skin removed, with two or three slits cut in each piece
+    consumedFraction: 0.8
+    consumedFractionNote: "The bone is not eaten, and it is about a fifth of a bone-in thigh by weight. That share is an editorial estimate, not a sourced figure."
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 200
+    unit: g
+    note: plain, whisked smooth
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 20
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 20
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: crushed
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 8
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: mustard-oil
+    ingredientRef: mustard-oil
+    form: oil
+    amount: 20
+    unit: ml
+steps:
+  - { id: score-chicken, durationMin: 5, type: active, phase: prep }
+  - { componentRef: garam-masala, multiplier: 0.4 }
+  - { id: marinate-chicken, durationMin: 240, type: passive }
+  - { id: heat-tandoor, durationMin: 60, type: "parallel-with:marinate-chicken", phase: rest }
+  - { id: roast-chicken, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken marinates best overnight in the fridge. Roast it on the day, since the charred edges are lost once it has been left to cool and reheated.
+  freezable: true
+  freezeInstructions: Freeze the marinated, uncooked chicken for up to a month, and thaw it fully in the fridge before roasting.
+  reheatInstructions: Warm cooked pieces in a hot oven for a few minutes, until heated through and the edges crisp again.
+notes:
+  techniqueRationale:
+    - stepId: roast-chicken
+      text: Bone-in thighs hold their moisture at a very high heat, so the outside chars before the centre dries, and the bone keeps the meat near it from overcooking.
+  commonPitfalls:
+    - stepId: roast-chicken
+      text: A tandoor that has not been heated through gives pale, steamed chicken. Wait until the clay walls are glowing before the first piece goes in.
+---
+
+<Step id="score-chicken">
+  Cut two or three shallow slits into each piece of <Qty ref="chicken"/>, so that the marinade
+  can reach the meat under the skin.
+</Step>
+
+<Step id="marinate-chicken">
+  Mix the <Qty ref="yoghurt"/>, the <Qty ref="lemon-juice"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="garlic"/>, the <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/>, the
+  <Qty ref="salt"/>, the <Qty ref="mustard-oil"/> and the garam masala from the step above. Rub the
+  marinade well into the chicken, cover it and leave it for <Dur step="marinate-chicken"/>, ideally
+  in the fridge.
+</Step>
+
+<Step id="heat-tandoor">
+  Light the fire in the tandoor and leave the clay to heat through for <Dur step="heat-tandoor"/>,
+  until the walls are glowing and the fire has burnt down to embers.
+</Step>
+
+<Step id="roast-chicken">
+  Thread the pieces onto long skewers and lower them into the tandoor, so that they hang against
+  its hot walls. Roast them for <Dur step="roast-chicken"/>, turning once, until the surface is
+  blistered and charred and the meat is cooked right to the bone. The tandoor should be at
+  <Temp c={480}/>, and the chicken should not be crowded against the wall.
+</Step>

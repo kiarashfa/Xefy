@@ -1,0 +1,55 @@
+{
+  "id": "glutinous-rice",
+  "name": "Glutinous Rice",
+  "proseName": "glutinous rice",
+  "category": "grain",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, white, unenriched",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168883",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168883/nutrients",
+      "sourceNote": "USDA's record for raw white glutinous rice, unenriched. It is the grain sold as sticky or sweet rice, and the unenriched record is the one that matches it.",
+      "nutritionPer100g": {
+        "kcal": 370,
+        "protein": 6.81,
+        "fat": 0.55,
+        "carbs": 81.68,
+        "fiber": 2.8,
+        "calcium": 11,
+        "iron": 1.6,
+        "magnesium": 23,
+        "phosphorus": 71,
+        "potassium": 77,
+        "sodium": 7,
+        "zinc": 1.2,
+        "copper": 0.171,
+        "manganese": 0.974,
+        "seleniumMcg": 15.1,
+        "vitaminC": 0,
+        "thiamin": 0.18,
+        "riboflavin": 0.055,
+        "niacin": 2.145,
+        "vitaminB6": 0.107,
+        "folateMcg": 7,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminDMcg": 0,
+        "saturatedFat": 0.111,
+        "monounsaturatedFat": 0.2,
+        "polyunsaturatedFat": 0.198,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 185,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/glutinous-rice-thumb.webp"
+}

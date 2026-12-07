@@ -1,0 +1,61 @@
+{
+  "id": "cashew",
+  "name": "Cashews",
+  "proseName": "cashews",
+  "category": "nut",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "nuts"
+  ],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170162",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170162/nutrients",
+      "sourceNote": "USDA's record for raw cashews. Its fat breakdown and fibre are complete, which the Foundation record of the same nut is not, so the SR Legacy record is taken. USDA publishes no household measure for the nut, so the density is a class estimate.",
+      "nutritionPer100g": {
+        "kcal": 553,
+        "protein": 18.22,
+        "fat": 43.85,
+        "carbs": 30.19,
+        "fiber": 3.3,
+        "sugars": 5.91,
+        "calcium": 37,
+        "iron": 6.68,
+        "magnesium": 292,
+        "phosphorus": 593,
+        "potassium": 660,
+        "sodium": 12,
+        "zinc": 5.78,
+        "copper": 2.195,
+        "manganese": 1.655,
+        "seleniumMcg": 19.9,
+        "vitaminC": 0.5,
+        "thiamin": 0.423,
+        "riboflavin": 0.058,
+        "niacin": 1.062,
+        "vitaminB6": 0.417,
+        "folateMcg": 25,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.9,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 34.1,
+        "saturatedFat": 7.783,
+        "monounsaturatedFat": 23.797,
+        "polyunsaturatedFat": 7.845,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 143,
+        "densitySource": "estimated",
+        "densityClass": "nut-whole"
+      }
+    }
+  ],
+  "image": "images/ingredients/cashew-thumb.webp"
+}

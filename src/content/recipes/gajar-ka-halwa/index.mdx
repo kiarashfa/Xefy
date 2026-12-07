@@ -1,0 +1,110 @@
+---
+title: Gajar ka Halwa
+subtitle: Grated carrot cooked slowly in milk and ghee until the milk is absorbed and the mixture sets into a dense, glossy pudding. A serving is about a cupful.
+label: Reduced milk and khoya
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [dessert]
+  method: [simmering]
+image:
+  src: images/recipes/gajar-ka-halwa.webp
+  alt: "Gajar ka halwa in a clear glass bowl on a blue plate: grated carrot pudding in orange, topped with two cashews, with carrot slices at the edge"
+ingredients:
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 800
+    unit: g
+    note: finely grated
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 1000
+    unit: ml
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 60
+    unit: g
+    portions:
+      - { id: ghee-nuts, amount: 15, note: for frying the nuts }
+      - { id: ghee-halwa, amount: 45, note: for the halwa }
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 120
+    unit: g
+  - id: khoya
+    ingredientRef: khoya
+    form: reduced
+    amount: 60
+    unit: g
+    note: crumbled
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 3
+    unit: g
+    note: split and ground
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are discarded after grinding, and only the seeds are eaten."
+  - id: almonds
+    ingredientRef: almonds
+    form: raw
+    amount: 30
+    unit: g
+    note: chopped
+  - id: pistachio
+    ingredientRef: pistachio
+    form: raw
+    amount: 20
+    unit: g
+    note: chopped
+  - id: raisins
+    ingredientRef: raisins
+    form: dried
+    amount: 30
+    unit: g
+steps:
+  - { id: grate-carrot, durationMin: 10, type: active, phase: prep }
+  - { id: fry-nuts, durationMin: 5, type: "parallel-with:cook-carrot", phase: prep }
+  - { id: cook-carrot, durationMin: 50, type: active, phase: cook }
+  - { id: finish-halwa, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The halwa keeps for three days in a sealed container in the fridge. Warm it gently with a splash of milk, stirring, before serving.
+  freezable: true
+  freezeInstructions: Freeze the halwa in a sealed container for up to two months. It loosens on thawing, so reheat it with a little milk and stir until it sets again.
+  reheatInstructions: Warm the halwa in a heavy pan over a low heat with a splash of milk, stirring often.
+notes:
+  techniqueRationale:
+    - stepId: cook-carrot
+      text: Cooking the carrot in the milk on a low heat, rather than boiling it hard, lets the milk reduce around the grated carrot so the halwa sets without catching on the base.
+  commonPitfalls:
+    - stepId: cook-carrot
+      text: Milk left at a hard boil scorches on the base of the pan, and the burnt flavour carries through the whole dish. Stir from the bottom of the pan as the milk thickens.
+---
+
+<Step id="grate-carrot">
+  Grate the <Qty ref="carrot"/> finely, so the strands cook down to a soft, even texture.
+</Step>
+
+<Step id="fry-nuts">
+  Warm the <Qty ref="ghee-nuts"/> in a small pan and fry the <Qty ref="almonds"/>, the
+  <Qty ref="pistachio"/> and the <Qty ref="raisins"/> until the raisins swell and the nuts turn
+  pale gold. Lift them out and set them aside. This takes <Dur step="fry-nuts"/>.
+</Step>
+
+<Step id="cook-carrot">
+  Put the grated carrot and the <Qty ref="milk"/> into a heavy pan over a medium heat. Bring it to
+  a gentle simmer and cook for <Dur step="cook-carrot"/>, stirring often, until the milk has reduced
+  and the carrot is very soft. Add the <Qty ref="ghee-halwa"/> and the <Qty ref="sugar"/> and stir
+  until the sugar dissolves.
+</Step>
+
+<Step id="finish-halwa">
+  Stir in the <Qty ref="khoya"/> and the <Qty ref="cardamom"/>, and keep stirring over the heat for
+  <Dur step="finish-halwa"/>, until the halwa is thick, glossy and comes away from the sides of the pan.
+  Scatter the fried nuts and raisins over the top to serve.
+</Step>

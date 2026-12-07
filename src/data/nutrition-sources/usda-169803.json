@@ -1,0 +1,42 @@
+{
+  "sourceDataset": "USDA FDC SR Legacy",
+  "sourceId": "169803",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/169803/nutrients",
+  "description": "Cockles, raw (Alaska Native)",
+  "category": "American Indian/Alaska Native Foods",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-07",
+  "nutritionPer100g": {
+    "kcal": 79,
+    "protein": 13.5,
+    "fat": 0.7,
+    "carbs": 4.7,
+    "calcium": 30,
+    "iron": 16.2,
+    "thiamin": 0.01,
+    "riboflavin": 0.2,
+    "niacin": 3.2
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 78.8,
+      "unit": "g"
+    },
+    {
+      "number": "268",
+      "name": "Energy",
+      "amount": 331,
+      "unit": "kJ"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 2.3,
+      "unit": "g"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": []
+}

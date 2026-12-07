@@ -1,0 +1,183 @@
+---
+title: Murgh Makhani
+subtitle: Yoghurt-marinated chicken, grilled until charred and finished in a smooth sauce of tomato, butter, cashew and cream, scented with fenugreek leaves.
+label: Home grill and stovetop
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [grilling, simmering]
+names:
+  alsoKnownAs:
+    - { name: Butter Chicken, region: India }
+  notToBeConfusedWith:
+    - name: Chicken tikka masala
+      note: The more heavily spiced, tomato-forward dish. This one is milder, with a smooth sauce built on butter, cashew and cream and finished with kasuri methi.
+      slugRef: chicken-tikka-masala
+    - name: Paneer makhani
+      note: The same butter and tomato sauce made with paneer in place of the chicken. This recipe is the chicken dish, and its sauce carries cashew.
+      slugRef: paneer-makhani
+image:
+  src: images/recipes/butter-chicken.webp
+  alt: "Butter chicken in a white oval dish, pieces of chicken in a smooth orange tomato sauce scattered with chopped coriander, a spoon resting at the edge"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 700
+    unit: g
+    note: boneless and skinless, cut into large pieces
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 120
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 20
+    unit: g
+    note: grated to a paste
+    portions:
+      - { id: ginger-marinade, amount: 8 }
+      - { id: ginger-sauce, amount: 12 }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: crushed to a paste
+    portions:
+      - { id: garlic-marinade, amount: 8 }
+      - { id: garlic-sauce, amount: 12 }
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 6
+    unit: g
+    portions:
+      - { id: chilli-marinade, amount: 2 }
+      - { id: chilli-sauce, amount: 4 }
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+    portions:
+      - { id: salt-marinade, amount: 3 }
+      - { id: salt-sauce, amount: 5 }
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+    portions:
+      - { id: butter-onion, amount: 30 }
+      - { id: butter-finish, amount: 30 }
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: tinned-tomato
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 400
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 20
+    unit: g
+  - id: cashew
+    ingredientRef: cashew
+    form: raw
+    amount: 40
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: double-cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 120
+    unit: g
+  - id: kasuri-methi
+    ingredientRef: kasuri-methi
+    form: dried-leaves
+    amount: 3
+    unit: g
+    note: rubbed between the palms
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped, to finish
+steps:
+  - { componentRef: garam-masala, multiplier: 0.3 }
+  - { id: marinate-chicken, durationMin: 120, type: passive }
+  - { id: cook-onion, durationMin: 12, type: "parallel-with:marinate-chicken", phase: prep }
+  - { id: grill-chicken, durationMin: 15, type: active, phase: cook }
+  - { id: simmer-sauce, durationMin: 15, type: active, phase: cook }
+  - { id: finish-curry, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken is best marinated overnight. The sauce can be made a day ahead, up to the point where the cream goes in, and reheated before the grilled chicken is added.
+  freezable: true
+  freezeInstructions: Freeze the finished curry without the fresh coriander for up to two months. Cool it quickly, and expect the sauce to loosen a little on thawing.
+  reheatInstructions: Warm the curry gently on the stove, stirring often, without letting it boil hard, which can split the cream.
+notes:
+  techniqueRationale:
+    - stepId: grill-chicken
+      text: The chicken is charred separately, under heat much fiercer than the sauce can take, so it keeps its colour and smoke rather than stewing in the sauce.
+  commonPitfalls:
+    - stepId: finish-curry
+      text: Adding the cream to a sauce that is boiling can split it. Bring the sauce down to a gentle simmer first, then stir the cream in and keep the heat low.
+---
+
+<Step id="marinate-chicken">
+  Mix the <Qty ref="yoghurt"/>, the <Qty ref="lemon-juice"/>, the <Qty ref="ginger-marinade"/>,
+  the <Qty ref="garlic-marinade"/>, the <Qty ref="chilli-marinade"/>, the <Qty ref="turmeric"/>,
+  the <Qty ref="salt-marinade"/> and the garam masala from the step above. Turn the
+  <Qty ref="chicken"/> in the marinade, cover it and leave it for <Dur step="marinate-chicken"/>.
+</Step>
+
+<Step id="cook-onion">
+  Melt the <Qty ref="butter-onion"/> in a wide pan over a medium heat, and cook the
+  <Qty ref="onion"/> for <Dur step="cook-onion"/>, until soft and turning golden. Stir in the
+  <Qty ref="ginger-sauce"/>, the <Qty ref="garlic-sauce"/> and the <Qty ref="chilli-sauce"/>, and
+  cook for a minute more, until fragrant.
+</Step>
+
+<Step id="grill-chicken">
+  Lift the chicken out of its marinade, shaking off the excess, and lay it on a foil-lined tray
+  under a very hot grill. Turn it once and grill for <Dur step="grill-chicken"/>, until charred in
+  places and cooked through. Keep it warm.
+</Step>
+
+<Step id="simmer-sauce">
+  Add the <Qty ref="tinned-tomato"/>, breaking the tomatoes up, with the <Qty ref="tomato-puree"/>,
+  the <Qty ref="salt-sauce"/>, the <Qty ref="sugar"/> and the <Qty ref="cashew"/>. Simmer for
+  <Dur step="simmer-sauce"/>, then blend the sauce until smooth and return it to the pan.
+</Step>
+
+<Step id="finish-curry">
+  Bring the sauce down to a gentle simmer and stir in the <Qty ref="butter-finish"/>, the
+  <Qty ref="double-cream"/> and the <Qty ref="kasuri-methi"/>. Add the grilled chicken and warm
+  it through for <Dur step="finish-curry"/>, without letting the sauce boil. Scatter over the
+  <Qty ref="coriander-leaf"/> to serve.
+</Step>

@@ -1,0 +1,47 @@
+{
+  "sourceDataset": "USDA FDC SR Legacy",
+  "sourceId": "168023",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/168023/nutrients",
+  "description": "Fish, salmon, tipnuk, fermented (Alaska Native)",
+  "category": "American Indian/Alaska Native Foods",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-07",
+  "nutritionPer100g": {
+    "kcal": 159,
+    "protein": 15.9,
+    "fat": 10.6,
+    "carbs": 0,
+    "phosphorus": 46,
+    "thiamin": 0.13,
+    "riboflavin": 0.15,
+    "niacin": 1.9
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 68.8,
+      "unit": "g"
+    },
+    {
+      "number": "268",
+      "name": "Energy",
+      "amount": 665,
+      "unit": "kJ"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "number": "318",
+      "name": "Vitamin A, IU",
+      "amount": 780,
+      "unit": "IU"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": []
+}

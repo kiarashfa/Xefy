@@ -1,0 +1,163 @@
+---
+title: Khao Man Gai
+subtitle: A whole chicken poached gently in its own broth, with the rice cooked in that broth, served with a sharp, dark dipping sauce of ginger, garlic and vinegar.
+label: Poached Thai
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Thai chicken rice
+      region: Thailand
+      lang: en
+      note: The common English description of the dish in Thailand. It is distinct from the Hainanese chicken rice of Singapore and Malaysia, which uses a different dip.
+  searchOnly: ["khao man kai", "kao man gai"]
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [poaching]
+image:
+  src: images/recipes/khao-man-gai.webp
+  alt: "Poached golden-skinned chicken sliced on a white plate with a dish of brown dipping sauce, a mound of yellow rice and a bowl of clear winter melon soup with coriander"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: whole
+    amount: 1400
+    unit: g
+    note: rinsed, excess fat removed from the cavity
+    consumedFraction: 0.6
+    consumedFractionNote: "The bones are discarded once the broth is strained. The edible share of a poached bird is an editorial estimate, not a sourced figure."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+    note: for poaching and then for the rice
+    consumedFraction: 0.5
+    consumedFractionNote: "Most of the poaching liquid is absorbed by the rice and eaten with it, and the rest is strained away with the bones. This is an editorial estimate."
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    note: for the poaching water
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 20
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: bruised, with the skin left on
+  - id: rice
+    ingredientRef: rice
+    form: jasmine
+    amount: 300
+    unit: g
+    note: rinsed until the water runs clear
+  - id: dip-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: finely chopped
+  - id: dip-ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: peeled and finely grated
+  - id: dip-chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 20
+    unit: g
+    note: finely sliced
+  - id: dip-soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 30
+    unit: ml
+  - id: dip-vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 30
+    unit: ml
+  - id: dip-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 15
+    unit: g
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 100
+    unit: g
+    note: sliced, to serve
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: picked, to serve
+steps:
+  - { id: prep-chicken, durationMin: 10, type: active, phase: prep }
+  - { id: poach, durationMin: 45, type: passive }
+  - { id: cook-rice, durationMin: 20, type: "parallel-with:poach", phase: cook }
+  - { id: make-dip, durationMin: 10, type: "parallel-with:poach", phase: prep }
+  - { id: cool, durationMin: 30, type: passive }
+  - { id: carve, durationMin: 10, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The dip keeps covered in the fridge for a day or two. The chicken is best poached on the day, though the broth can be made ahead.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: poach
+      text: The chicken is poached at the lowest simmer and then cooled in its own liquid, which keeps the meat soft and moist; boiling it hard toughens the flesh and splits the skin.
+    - stepId: cook-rice
+      text: The rice is cooked in the poaching broth rather than in water, so that every grain carries the flavour of the chicken.
+  commonPitfalls:
+    - stepId: cool
+      text: Carving the chicken straight from the pot lets the juices run out. Leave it to cool in the liquid until it can be handled.
+---
+
+<Step id="prep-chicken">
+  Trim the excess fat from the cavity of the <Qty ref="chicken"/>, season the cavity with the
+  <Qty ref="salt"/>, and put the bird in a pan with the <Qty ref="water"/>, the
+  <Qty ref="ginger"/> and the <Qty ref="garlic"/>. Set it over a moderate heat.
+</Step>
+
+<Step id="poach">
+  Bring the water to a bare simmer and poach the bird, without letting the liquid boil, for
+  <Dur step="poach"/>, until the thickest part of the thigh reads <Temp c={74}/>.
+</Step>
+
+<Step id="cook-rice">
+  Lift out about half the poaching liquid and set it aside. Put the <Qty ref="rice"/> into the
+  remaining liquid, cover and cook over the lowest heat for <Dur step="cook-rice"/>, until the
+  grains are tender and have drunk the stock. Keep the reserved broth warm to serve with it.
+</Step>
+
+<Step id="make-dip">
+  Pound the <Qty ref="dip-garlic"/> with a pinch of the <Qty ref="salt"/> and mix in the
+  <Qty ref="dip-ginger"/>, the <Qty ref="dip-chilli"/>, the <Qty ref="dip-soy"/>, the
+  <Qty ref="dip-vinegar"/> and the <Qty ref="dip-sugar"/>. Stir until the sugar has dissolved;
+  this takes <Dur step="make-dip"/>.
+</Step>
+
+<Step id="cool">
+  Lift the bird into a bowl of cold water, or leave it in the poaching liquid off the heat, for
+  <Dur step="cool"/>, so the meat firms and the skin stays intact.
+</Step>
+
+<Step id="carve">
+  Drain the bird, cut it into pieces through the bone and arrange them on the rice with the
+  <Qty ref="cucumber"/> and the <Qty ref="coriander"/>. Serve with the dip and a bowl of the
+  reserved broth.
+</Step>

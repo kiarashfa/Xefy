@@ -1,0 +1,126 @@
+---
+title: Som Tam
+subtitle: Shredded green papaya pounded with garlic, chilli, palm sugar, fish sauce and lime, with dried shrimp, tomato, long beans and peanuts; the Thai version of the salad.
+label: Thai
+defaultServings: 2
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Green papaya salad
+      region: Thailand
+      lang: en
+      note: The common English name for the dish.
+  notToBeConfusedWith:
+    - name: Tam mak hoong
+      slugRef: tam-mak-hoong
+      note: The Lao papaya salad, which is made with fermented fish where the Thai version uses dried shrimp and peanuts. It is a separate dish.
+  searchOnly: ["tam som", "somtam", "papaya salad"]
+tags:
+  cuisine: [thai]
+  course: [salad]
+  method: [no-cook]
+image:
+  src: images/recipes/som-tam.webp
+  alt: "Close view of som tam: shredded green papaya and carrot with tomato wedges, red chilli and peanuts in a pale orange dressing on a white plate"
+ingredients:
+  - id: papaya
+    ingredientRef: green-papaya
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled, seeded and shredded into fine strips
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 15
+    unit: g
+    note: pounded whole
+  - id: beans
+    ingredientRef: long-beans
+    form: raw
+    amount: 60
+    unit: g
+    note: cut into short lengths
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: cut into wedges
+  - id: shrimp
+    ingredientRef: dried-shrimp
+    form: dried
+    amount: 15
+    unit: g
+    note: rinsed and soaked briefly
+  - id: peanuts
+    ingredientRef: peanut
+    form: roasted
+    amount: 30
+    unit: g
+    note: crushed coarsely
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 20
+    unit: g
+    note: grated off the block
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 40
+    unit: ml
+steps:
+  - { id: shred-papaya, durationMin: 12, type: active, phase: prep }
+  - { id: pound-dressing, durationMin: 6, type: active, phase: prep }
+  - { id: add-papaya, durationMin: 3, type: active, phase: prep }
+  - { id: add-tomato, durationMin: 2, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The dressing can be made a few hours ahead. The papaya is shredded and dressed at the last minute, because it weeps and softens once it has been pounded.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: pound-dressing
+      text: The garlic, chilli, beans, sugar and fish sauce are pounded together first, so that the sugar dissolves into the sauce before the papaya goes in.
+    - stepId: add-papaya
+      text: The papaya is only lightly pounded, so it bruises and takes up the dressing without turning to a purée.
+  commonPitfalls:
+    - stepId: add-papaya
+      text: Pounding the papaya hard makes it wet and soft, and the salad loses its crunch within minutes. Bruise it gently and serve at once.
+---
+
+<Step id="shred-papaya">
+  Peel the <Qty ref="papaya"/>, cut it in half, scrape out the seeds and shred it into fine
+  strips with a knife or a grater. The strips should be crisp and thin; this takes
+  <Dur step="shred-papaya"/>.
+</Step>
+
+<Step id="pound-dressing">
+  In a mortar, pound the <Qty ref="garlic"/>, the <Qty ref="chilli"/>, the <Qty ref="beans"/>, the
+  <Qty ref="palm-sugar"/>, the <Qty ref="shrimp"/>, the <Qty ref="peanuts"/> and the
+  <Qty ref="fish-sauce"/> together for <Dur step="pound-dressing"/>, until the sugar has
+  dissolved and the beans are bruised.
+</Step>
+
+<Step id="add-papaya">
+  Add the <Qty ref="papaya"/> and the <Qty ref="lime"/> and pound very gently for
+  <Dur step="add-papaya"/>, turning the salad with a spoon so that it is coated but not
+  mashed.
+</Step>
+
+<Step id="add-tomato">
+  Add the <Qty ref="tomato"/> and fold it in gently for <Dur step="add-tomato"/>. Turn out
+  onto a plate and serve at once.
+</Step>

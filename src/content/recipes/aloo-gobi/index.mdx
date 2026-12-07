@@ -1,0 +1,122 @@
+---
+title: Aloo Gobi
+subtitle: Potato and cauliflower fried with onion and tomato, then covered and cooked in their own steam with ginger, turmeric and garam masala.
+label: Home stovetop
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [side]
+  method: [sauteing, steaming]
+image:
+  src: images/recipes/aloo-gobi.webp
+  alt: "Aloo gobi in a white bowl: potato, cauliflower and green peas in an orange tomato sauce, scattered with chopped coriander"
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and cut into chunks
+  - id: cauliflower
+    ingredientRef: cauliflower
+    form: raw
+    amount: 400
+    unit: g
+    note: cut into small florets
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 200
+    unit: g
+    note: chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: vegetable-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 45
+    unit: ml
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped, to finish
+steps:
+  - { componentRef: garam-masala, multiplier: 0.25 }
+  - { id: fry-vegetables, durationMin: 12, type: active, phase: cook }
+  - { id: cook-base, durationMin: 10, type: active, phase: cook }
+  - { id: cover-simmer, durationMin: 15, type: passive }
+  - { id: finish-gobi, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Aloo gobi is best cooked on the day. It softens as it stands, so reheat it gently rather than cooking it twice.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Warm the aloo gobi in a covered pan over a low heat, with a splash of water, until hot through.
+notes:
+  commonPitfalls:
+    - stepId: cover-simmer
+      text: Cauliflower that is cooked uncovered for too long turns to mush and dries out at the edges. Keep the lid on and check it once, so that the florets cook through and hold their shape.
+---
+
+<Step id="fry-vegetables">
+  Heat the <Qty ref="vegetable-oil"/> in a wide, heavy pan over a medium-high heat. Add the
+  <Qty ref="potato"/> and the <Qty ref="cauliflower"/> and fry them for <Dur step="fry-vegetables"/>,
+  turning them now and then, until they are lightly coloured at the edges. Lift them out and set them aside.
+</Step>
+
+<Step id="cook-base">
+  In the same pan, cook the <Qty ref="onion"/> over a medium heat until soft and golden. Stir in the
+  <Qty ref="ginger"/>, the <Qty ref="garlic"/>, the <Qty ref="green-chilli"/>, the <Qty ref="turmeric"/>,
+  the <Qty ref="kashmiri-chilli"/> and the garam masala from the step above, and fry for a minute. Add
+  the <Qty ref="tomato"/> and cook for <Dur step="cook-base"/>, until it has broken down.
+</Step>
+
+<Step id="cover-simmer">
+  Return the potato and cauliflower to the pan with the <Qty ref="salt"/>, and stir to coat them with
+  the base. Cover the pan and cook over a low heat for <Dur step="cover-simmer"/>, until the potato is
+  tender and the cauliflower is soft through.
+</Step>
+
+<Step id="finish-gobi">
+  Take the lid off and cook for <Dur step="finish-gobi"/>, stirring gently, until the vegetables are
+  dry enough to hold their shape. Scatter over the <Qty ref="coriander-leaf"/> to serve.
+</Step>

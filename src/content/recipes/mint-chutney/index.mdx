@@ -1,0 +1,87 @@
+---
+title: Pudina Chutney
+subtitle: Fresh mint and coriander ground with green chilli, ginger and lemon juice into a bright green dip with no cooking.
+label: Home blender
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [condiment]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: Mint Chutney, region: India }
+image:
+  src: images/recipes/mint-chutney.webp
+  alt: "Bright green mint and coriander chutney in a white bowl, with a metal spoon resting in it"
+ingredients:
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 40
+    unit: g
+    note: leaves only, picked from the stems
+  - id: coriander-leaf
+    ingredientRef: coriander
+    form: fresh
+    amount: 40
+    unit: g
+    note: leaves and tender stems
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: roughly chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: peeled and roughly chopped
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 60
+    unit: ml
+steps:
+  - { id: wash-leaves, durationMin: 5, type: active, phase: prep }
+  - { id: blend-chutney, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The chutney is best made the same day, since the mint darkens as it stands. It can be kept covered and cold for a day, with a squeeze of lemon stirred back in before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: blend-chutney
+      text: Blending the leaves for too long heats them, and the chutney turns a dull olive green. Run the blender in short bursts and stop as soon as it is smooth.
+---
+
+<Step id="wash-leaves">
+  Pick the leaves of the <Qty ref="mint"/> from the stems, and do the same with the
+  <Qty ref="coriander-leaf"/>. Wash them in cold water and shake them as dry as you can. Set
+  out the <Qty ref="ginger"/> and the <Qty ref="green-chilli"/>, roughly chopped.
+</Step>
+
+<Step id="blend-chutney">
+  Put everything into a blender with the <Qty ref="lemon-juice"/>, the <Qty ref="salt"/>, the
+  <Qty ref="cumin"/> and the <Qty ref="water"/>. Blend in short bursts for
+  <Dur step="blend-chutney"/>, scraping the sides once, until the chutney is smooth and bright
+  green.
+</Step>

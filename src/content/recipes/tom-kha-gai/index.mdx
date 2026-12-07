@@ -1,0 +1,138 @@
+---
+title: Tom Kha Gai
+subtitle: A soup of chicken and mushrooms in coconut milk, flavoured by galangal and lemongrass, sour with lime and hot with fresh chilli.
+label: Central Thai
+defaultServings: 4
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Tom kha kai
+      region: Thailand
+      lang: th
+      note: The romanised Thai name, with kai for chicken.
+  searchOnly: ["tom ka gai", "tom kha", "tom kha kai"]
+tags:
+  cuisine: [thai]
+  course: [soup]
+  method: [simmering]
+image:
+  src: images/recipes/tom-kha-gai.webp
+  alt: "Tom kha gai in a white bowl: pale coconut broth with shredded chicken, straw mushrooms, galangal, red chilli and coriander leaves"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 400
+    unit: g
+    note: sliced thinly across the grain
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 600
+    unit: ml
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 40
+    unit: g
+    note: sliced thickly
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 30
+    unit: g
+    note: bruised with the back of a knife and cut into lengths
+  - id: leaves
+    ingredientRef: makrut-lime
+    form: leaf
+    amount: 8
+    unit: g
+    note: torn
+  - id: mushrooms
+    ingredientRef: mushroom
+    form: raw
+    amount: 150
+    unit: g
+    note: sliced
+  - id: coconut
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: bruised
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 40
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 10
+    unit: g
+    note: grated off the block
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: picked, to finish
+steps:
+  - { id: prep, durationMin: 10, type: active, phase: prep }
+  - { id: infuse, durationMin: 10, type: active, phase: cook }
+  - { id: cook-chicken, durationMin: 6, type: active, phase: cook }
+  - { id: add-coconut, durationMin: 5, type: active, phase: cook }
+  - { id: season, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth with galangal and lemongrass can be made a day ahead and strained. The coconut milk, the chicken and the lime are added on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: infuse
+      text: The galangal and lemongrass are simmered in the stock before anything else goes in, so their aroma is in the broth rather than in the coconut milk alone.
+    - stepId: add-coconut
+      text: The coconut milk is warmed gently rather than boiled. A hard boil splits it and leaves the soup oily instead of creamy.
+  commonPitfalls:
+    - stepId: season
+      text: Lime juice added to a boiling soup loses its sharpness and turns the coconut slightly grey. Add it off the heat, after the chilli and fish sauce.
+---
+
+<Step id="prep">
+  Slice the <Qty ref="chicken"/> thinly, slice the <Qty ref="galangal"/>, bruise the
+  <Qty ref="lemongrass"/> and slice the <Qty ref="mushrooms"/>. Tear the <Qty ref="leaves"/>
+  and bruise the <Qty ref="chilli"/>. This takes <Dur step="prep"/>.
+</Step>
+
+<Step id="infuse">
+  Bring the <Qty ref="stock"/> to a simmer with the <Qty ref="galangal"/>, the
+  <Qty ref="lemongrass"/> and the <Qty ref="leaves"/>, and let it infuse for
+  <Dur step="infuse"/>, until the broth tastes of the aromatics.
+</Step>
+
+<Step id="cook-chicken">
+  Add the <Qty ref="chicken"/> and the <Qty ref="mushrooms"/> and simmer for
+  <Dur step="cook-chicken"/>, until the chicken is white right through.
+</Step>
+
+<Step id="add-coconut">
+  Pour in the <Qty ref="coconut"/> and warm it through over a gentle heat for
+  <Dur step="add-coconut"/>, without letting it boil.
+</Step>
+
+<Step id="season">
+  Take the pan off the heat and stir in the <Qty ref="chilli"/>, the <Qty ref="fish-sauce"/>,
+  the <Qty ref="palm-sugar"/> and the <Qty ref="lime"/> for <Dur step="season"/>. Ladle into
+  bowls and scatter the <Qty ref="coriander"/> over the top.
+</Step>

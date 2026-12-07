@@ -1,0 +1,50 @@
+{
+  "id": "pork-pate",
+  "name": "Pork Pâté",
+  "proseName": "pork pâté",
+  "category": "meat",
+  "animalOrigin": "meat",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "liver",
+      "label": "Pork liver pâté",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173870",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173870/nutrients",
+      "sourceNote": "USDA has no record for Vietnamese pork liver pâté. This is its record for pork liver sausage, the nearest spreadable pork-liver product. The figures are a stand-in, not an analysis of the pâté.",
+      "nutritionPer100g": {
+        "kcal": 326,
+        "protein": 14.1,
+        "fat": 28.5,
+        "carbs": 2.2,
+        "fiber": 0,
+        "calcium": 26,
+        "iron": 6.4,
+        "magnesium": 12,
+        "phosphorus": 230,
+        "potassium": 170,
+        "sodium": 860,
+        "zinc": 2.3,
+        "copper": 0.24,
+        "manganese": 0.155,
+        "seleniumMcg": 58,
+        "vitaminC": 0,
+        "thiamin": 0.272,
+        "riboflavin": 1.03,
+        "niacin": 4.3,
+        "vitaminB6": 0.19,
+        "folateMcg": 30,
+        "vitaminB12Mcg": 13.46,
+        "vitaminAMcg": 8308,
+        "saturatedFat": 10.6,
+        "monounsaturatedFat": 13.34,
+        "polyunsaturatedFat": 2.6,
+        "cholesterol": 158
+      }
+    }
+  ],
+  "image": "images/ingredients/pork-pate-thumb.webp"
+}

@@ -1,0 +1,104 @@
+---
+title: Gado-Gado
+subtitle: Blanched and fried vegetables, tofu, tempeh and egg under a warm peanut sauce, with prawn crackers on the side. A serving is a quarter of the plate; the sauce is the same peanut sauce as the satay component.
+label: Betawi
+defaultServings: 4
+difficulty: Easy
+names:
+  searchOnly: ["gado gado", "gado gado betawi"]
+tags:
+  cuisine: [indonesian]
+  course: [salad]
+  method: [blanching, pan-frying]
+image:
+  src: images/recipes/gado-gado.webp
+  alt: "Gado-gado in a brown-rimmed bowl: boiled potato, tofu, tempeh, green beans, carrot and a boiled egg with shredded cabbage, covered in peanut sauce and a pink prawn cracker"
+ingredients:
+  - id: long-beans
+    ingredientRef: long-beans
+    form: raw
+    amount: 120
+    unit: g
+    note: cut into lengths
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 100
+    unit: g
+    note: tails pinched off
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 120
+    unit: g
+    note: shredded
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 250
+    unit: g
+    note: sliced
+  - id: tofu
+    ingredientRef: tofu
+    form: fried
+    amount: 150
+    unit: g
+    note: cut into cubes
+  - id: tempeh
+    ingredientRef: tempeh
+    form: block
+    amount: 150
+    unit: g
+    note: cut into slices
+  - id: egg
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 100
+    unit: g
+    note: halved
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 120
+    unit: g
+    note: sliced
+  - id: crackers
+    ingredientRef: prawn-crackers
+    form: packaged
+    amount: 40
+    unit: g
+    note: to serve
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 60
+    unit: ml
+    consumedFraction: 0.3
+    consumedFractionNote: "Most of the frying oil stays in the pan. The share taken up by the tofu and tempeh is an editorial estimate, not a sourced figure."
+steps:
+  - { id: blanch-vegetables, durationMin: 4, type: active, phase: prep }
+  - { id: fry-tofu-tempeh, durationMin: 8, type: active, phase: prep }
+  - { id: assemble, durationMin: 5, type: active, phase: prep }
+  - { componentRef: peanut-sauce, multiplier: 1 }
+makeAhead:
+  aheadInstructions: The sauce keeps for several days in the fridge and the vegetables can be blanched a few hours ahead. Assemble on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: blanch-vegetables
+      text: Blanching the vegetables for longer than the time given turns the beans and cabbage grey and soft, and they lose the crunch that the peanut sauce is set against.
+---
+
+<Step id="blanch-vegetables">
+  Blanch the <Qty ref="long-beans"/>, the <Qty ref="sprouts"/> and the <Qty ref="cabbage"/> in separate pans of boiling water for <Dur step="blanch-vegetables"/> each. Drain them and refresh them under cold water so they keep their colour.
+</Step>
+
+<Step id="fry-tofu-tempeh">
+  Heat the <Qty ref="oil"/> in a frying pan and fry the <Qty ref="tofu"/> and the <Qty ref="tempeh"/> until golden on all sides, for <Dur step="fry-tofu-tempeh"/>. Drain them on kitchen paper.
+</Step>
+
+<Step id="assemble">
+  Arrange the <Qty ref="potato"/>, the blanched vegetables, the fried tofu and tempeh, the <Qty ref="egg"/> halves and the <Qty ref="cucumber"/> on a platter or in individual plates. Spoon the warm peanut sauce over the top rather than mixing it in, and serve the <Qty ref="crackers"/> at the side.
+</Step>

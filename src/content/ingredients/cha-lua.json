@@ -1,0 +1,61 @@
+{
+  "id": "cha-lua",
+  "name": "Chả Lụa",
+  "proseName": "chả lụa",
+  "names": {
+    "searchOnly": [
+      "cha lua",
+      "cha lua sausage"
+    ]
+  },
+  "category": "meat",
+  "animalOrigin": "meat",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "cooked",
+      "label": "Cooked pork sausage",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173856",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173856/nutrients",
+      "sourceNote": "USDA has no record for chả lụa, the Vietnamese steamed pork sausage. This is its record for pork bologna, a cooked, sliced pork sausage of similar use. The figures are a stand-in, not an analysis of chả lụa.",
+      "nutritionPer100g": {
+        "kcal": 247,
+        "protein": 15.3,
+        "fat": 19.87,
+        "carbs": 0.73,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 11,
+        "iron": 0.77,
+        "magnesium": 14,
+        "phosphorus": 139,
+        "potassium": 281,
+        "sodium": 907,
+        "zinc": 2.03,
+        "copper": 0.08,
+        "manganese": 0.036,
+        "seleniumMcg": 12.7,
+        "vitaminC": 0,
+        "thiamin": 0.523,
+        "riboflavin": 0.157,
+        "niacin": 3.9,
+        "vitaminB6": 0.27,
+        "folateMcg": 5,
+        "choline": 54.4,
+        "vitaminB12Mcg": 0.93,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.26,
+        "vitaminDMcg": 1.4,
+        "vitaminKMcg": 0.3,
+        "saturatedFat": 6.839,
+        "monounsaturatedFat": 9.732,
+        "polyunsaturatedFat": 2.107,
+        "cholesterol": 59
+      }
+    }
+  ],
+  "image": "images/ingredients/cha-lua-thumb.webp"
+}

@@ -1,0 +1,101 @@
+---
+title: Kaya Toast
+subtitle: Charcoal-toasted white bread spread with butter and a coconut egg jam, served with soft-boiled eggs seasoned with dark soy and white pepper. A serving is one set, two slices of toast with an egg.
+label: With soft-boiled eggs
+defaultServings: 3
+difficulty: Easy
+names:
+  searchOnly: ["kaya toast", "kaya bread"]
+tags:
+  cuisine: [singaporean]
+  course: [breakfast]
+  method: [boiling, pan-frying]
+image:
+  src: images/recipes/kaya-toast.webp
+  alt: "Kaya toast: two stacked toasted sandwiches cut in halves on a white plate, with kaya jam and butter showing at the edge"
+ingredients:
+  - id: egg-kaya
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten, for the jam
+  - id: egg-boiled
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: for the soft-boiled eggs, in the shell
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 120
+    unit: g
+  - id: cream
+    ingredientRef: coconut-milk
+    form: cream
+    amount: 150
+    unit: ml
+  - id: pandan
+    ingredientRef: pandan
+    form: leaf
+    amount: 10
+    unit: g
+    note: two or three leaves, bruised
+  - id: bread
+    ingredientRef: sandwich-bread
+    form: white
+    amount: 180
+    unit: g
+    note: six thin slices
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+  - id: soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 15
+    unit: ml
+  - id: pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: make-kaya, durationMin: 25, type: active, phase: cook }
+  - { id: boil-eggs, durationMin: 7, type: "parallel-with:make-kaya", phase: cook }
+  - { id: toast-bread, durationMin: 4, type: active, phase: cook }
+  - { id: butter-toast, durationMin: 3, type: active, phase: prep }
+  - { id: serve-eggs, durationMin: 2, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The kaya keeps for about a week in a sealed jar in the fridge, and it firms as it cools. Toast the bread and boil the eggs on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  commonPitfalls:
+    - stepId: make-kaya
+      text: Heating the egg mixture over direct heat scrambles it into lumps. Use a bowl over barely simmering water and keep stirring.
+---
+
+<Step id="make-kaya">
+  Bruise the <Qty ref="pandan"/> and simmer it in the <Qty ref="cream"/> for a few minutes, then strain. Beat the <Qty ref="egg-kaya"/> with the <Qty ref="sugar"/> and the strained cream. Set the bowl over a pan of barely simmering water and stir for <Dur step="make-kaya"/>, until the mixture is thick enough to coat a spoon. Leave it to cool, when it firms.
+</Step>
+
+<Step id="boil-eggs">
+  Lower the <Qty ref="egg-boiled"/> into boiling water and cook for <Dur step="boil-eggs"/>, until the whites are just set and the yolks still run.
+</Step>
+
+<Step id="toast-bread">
+  Toast the <Qty ref="bread"/> over a charcoal grill or a hot grill until the edges are browned.
+</Step>
+
+<Step id="butter-toast">
+  Spread the <Qty ref="butter"/> thickly on the hot toast, then the kaya, and close each pair of slices.
+</Step>
+
+<Step id="serve-eggs">
+  Crack each egg into a small dish, season it with the <Qty ref="soy"/> and a pinch of the <Qty ref="pepper"/>, and eat it with a spoon, dipping the toast in as you go.
+</Step>

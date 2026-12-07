@@ -1,0 +1,68 @@
+{
+  "id": "prawn-crackers",
+  "name": "Prawn Crackers",
+  "proseName": "prawn crackers",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Kerupuk udang",
+        "region": "Indonesia",
+        "lang": "id"
+      }
+    ]
+  },
+  "category": "snack",
+  "animalOrigin": "shellfish",
+  "animalOriginNote": "Made with shrimp in the dough, so not vegetarian or vegan.",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "shellfish"
+  ],
+  "forms": [
+    {
+      "id": "packaged",
+      "label": "Packaged, ready to eat",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173160",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173160/nutrients",
+      "sourceNote": "Matched to USDA's record for shrimp crackers, a packaged ready-to-eat snack. The record is the finished cracker, so no frying oil is added on this line.",
+      "nutritionPer100g": {
+        "kcal": 426,
+        "protein": 7.14,
+        "fat": 17.86,
+        "carbs": 59.09,
+        "fiber": 5.6,
+        "sugars": 21.43,
+        "calcium": 20,
+        "iron": 1.91,
+        "magnesium": 72,
+        "phosphorus": 191,
+        "potassium": 193,
+        "sodium": 571,
+        "zinc": 1.38,
+        "copper": 0.221,
+        "manganese": 2.14,
+        "seleniumMcg": 33.1,
+        "vitaminC": 0,
+        "thiamin": 0.264,
+        "riboflavin": 0.091,
+        "niacin": 2.631,
+        "vitaminB6": 0.216,
+        "folateMcg": 23,
+        "choline": 17.6,
+        "vitaminB12Mcg": 0.02,
+        "vitaminAMcg": 0,
+        "vitaminE": 3.28,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 12.8,
+        "saturatedFat": 5.357,
+        "monounsaturatedFat": 7.997,
+        "polyunsaturatedFat": 3.971,
+        "transFat": 0.066,
+        "cholesterol": 2
+      }
+    }
+  ],
+  "image": "images/ingredients/prawn-crackers-thumb.webp"
+}

@@ -1,0 +1,186 @@
+---
+title: Gaeng Keow Wan
+subtitle: A central Thai curry of fresh green chillies, coconut milk and chicken, its sweetness coming from the pale colour of the sauce rather than its taste.
+label: Central Thai
+defaultServings: 4
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - name: Green curry
+      region: Thailand
+      lang: en
+      note: The common English name for the dish.
+    - name: Kaeng khiao wan
+      region: Thailand
+      lang: th
+      note: The Thai name, usually written this way in transliteration.
+tags:
+  cuisine: [thai]
+  course: [main-course]
+  method: [simmering]
+image:
+  src: images/recipes/green-curry.webp
+  alt: "Thai green curry in a black bowl with chicken, aubergine, peas and red chilli under a sprig of Thai basil, served with pieces of fried roti"
+ingredients:
+  - id: chillies
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 30
+    unit: g
+    note: stalks removed, roughly chopped
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 30
+    unit: g
+    note: tough outer layers removed, sliced thinly
+  - id: galangal
+    ingredientRef: galangal
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced
+  - id: coriander-root
+    ingredientRef: coriander-root
+    form: root
+    amount: 15
+    unit: g
+    note: scraped and chopped
+  - id: lime-zest
+    ingredientRef: makrut-lime
+    form: zest
+    amount: 3
+    unit: g
+  - id: shrimp-paste
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 8
+    unit: g
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 5
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: white-pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: coconut
+    ingredientRef: coconut-milk
+    form: tinned
+    amount: 400
+    unit: ml
+    portions:
+      - { id: coconut-cream, amount: 100, note: thick top layer, to fry the paste }
+      - { id: coconut-thin, amount: 300, note: the rest, to simmer }
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 500
+    unit: g
+    note: cut into bite-sized pieces
+  - id: aubergine
+    ingredientRef: aubergine
+    form: raw
+    amount: 200
+    unit: g
+    note: cut into wedges
+  - id: leaves
+    ingredientRef: makrut-lime
+    form: leaf
+    amount: 8
+    unit: g
+    note: torn
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: palm-sugar
+    ingredientRef: palm-sugar
+    form: block
+    amount: 15
+    unit: g
+    note: grated off the block
+  - id: basil
+    ingredientRef: thai-basil
+    form: fresh
+    amount: 20
+    unit: g
+    note: picked, to finish
+steps:
+  - { id: make-paste, durationMin: 15, type: active, phase: prep }
+  - { id: prep-chicken, durationMin: 10, type: "parallel-with:make-paste", phase: prep }
+  - { id: fry-paste, durationMin: 6, type: active, phase: cook }
+  - { id: simmer-curry, durationMin: 15, type: active, phase: cook }
+  - { id: finish, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The paste keeps covered in the fridge for a couple of days, and is worth pounding in a larger batch. The curry itself is best made on the day.
+  freezable: true
+  freezeInstructions: The paste can be frozen in small portions. Freeze the finished curry without the basil and the aubergine, which go soft.
+  reheatInstructions: Reheat gently over a low heat, and add the basil at the end.
+notes:
+  techniqueRationale:
+    - stepId: make-paste
+      text: The paste is pounded to the same ratio as the red curry paste, so the two differ only in their chillies; the green chilli gives the colour and the dried red chilli gives the heat of the other.
+    - stepId: fry-paste
+      text: The paste is fried in the thick cream before the thin coconut goes in. Frying splits the cream and releases the oils in the aromatics, which is what gives the curry its depth.
+  commonPitfalls:
+    - stepId: simmer-curry
+      text: A fierce boil after the chicken goes in turns the coconut grainy and tightens the meat. Keep the pan at a gentle simmer.
+---
+
+<Step id="make-paste">
+  Pound the <Qty ref="chillies"/>, the <Qty ref="shallot"/>, the <Qty ref="garlic"/>, the
+  <Qty ref="lemongrass"/>, the <Qty ref="galangal"/>, the <Qty ref="coriander-root"/>, the
+  <Qty ref="lime-zest"/> and the <Qty ref="shrimp-paste"/> together in a mortar, adding a
+  pinch of the <Qty ref="salt"/> to help. Work in the <Qty ref="coriander"/>, the
+  <Qty ref="cumin"/> and the <Qty ref="white-pepper"/> last, and pound until smooth, which
+  takes <Dur step="make-paste"/>.
+</Step>
+
+<Step id="prep-chicken">
+  Cut the <Qty ref="chicken"/> into bite-sized pieces, the <Qty ref="aubergine"/> into
+  wedges, and tear the <Qty ref="leaves"/>. Keep each apart on the board.
+</Step>
+
+<Step id="fry-paste">
+  Bring the <Qty ref="coconut-cream"/> to a simmer in a heavy pan and stir in the paste.
+  Fry it for <Dur step="fry-paste"/>, until the cream splits and the oil shows at the edge and
+  the paste smells cooked rather than raw.
+</Step>
+
+<Step id="simmer-curry">
+  Add the <Qty ref="chicken"/> and turn it in the paste until the pieces are white on the
+  outside. Pour in the <Qty ref="coconut-thin"/>, bring it to a gentle simmer and cook for
+  <Dur step="simmer-curry"/>, until the chicken is cooked through.
+</Step>
+
+<Step id="finish">
+  Add the <Qty ref="aubergine"/>, the <Qty ref="leaves"/>, the <Qty ref="fish-sauce"/> and the
+  <Qty ref="palm-sugar"/>, and simmer for <Dur step="finish"/>, until the aubergine is tender.
+  The curry should taste salty first, then hot, then faintly sweet. Scatter the
+  <Qty ref="basil"/> over the top and serve with rice.
+</Step>

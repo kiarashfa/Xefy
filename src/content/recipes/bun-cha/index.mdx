@@ -1,0 +1,185 @@
+---
+title: Bún Chả
+subtitle: Charcoal-grilled pork patties and sliced pork belly in a sweet, sour nước chấm, served with rice vermicelli, lettuce and a basket of herbs.
+label: Hanoi
+defaultServings: 4
+difficulty: Medium
+names:
+  searchOnly: ["bun cha", "bún chả Hà Nội", "bun cha hanoi"]
+tags:
+  cuisine: [vietnamese]
+  course: [main-course]
+  method: [grilling]
+relatedRecipes: [nuoc-cham]
+image:
+  src: images/recipes/bun-cha.webp
+  alt: "Bún chả: a blue bowl of grilled pork patties and pork slices in a sweet-sour dipping broth, with a plate of white rice vermicelli, herbs, sliced chilli and chopped garlic"
+ingredients:
+  - id: mince
+    ingredientRef: pork-mince
+    form: raw
+    amount: 250
+    unit: g
+    note: shaped into small patties
+  - id: belly
+    ingredientRef: pork-belly
+    form: raw
+    amount: 250
+    unit: g
+    note: sliced thinly across the grain
+  - id: pork-fish
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 20
+    unit: ml
+    note: for the marinade
+  - id: pork-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 15
+    unit: g
+    note: for the marinade
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 40
+    unit: g
+    note: finely minced
+  - id: pork-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: finely minced, for the marinade
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+    note: for brushing the grill
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: dried-thin
+    amount: 200
+    unit: g
+    note: dry weight, cooked to package time
+  - id: lettuce
+    ingredientRef: romaine-lettuce
+    form: raw
+    amount: 200
+    unit: g
+    note: torn into leaves, to serve
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 30
+    unit: g
+    note: to serve
+  - id: perilla
+    ingredientRef: perilla
+    form: fresh
+    amount: 20
+    unit: g
+    note: to serve
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: to serve
+  - id: sauce-fish
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 60
+    unit: ml
+    note: for the nước chấm
+  - id: sauce-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 33
+    unit: g
+    note: for the nước chấm
+  - id: sauce-water
+    ingredientRef: water
+    form: tap
+    amount: 107
+    unit: ml
+    note: for the nước chấm
+  - id: sauce-lime
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 53
+    unit: ml
+    note: for the nước chấm
+  - id: sauce-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 7
+    unit: g
+    note: finely minced, for the nước chấm
+  - id: sauce-chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 7
+    unit: g
+    note: finely sliced, for the nước chấm
+steps:
+  - { id: marinate, durationMin: 30, type: passive }
+  - { id: shape-patties, durationMin: 8, type: "parallel-with:marinate", phase: prep }
+  - { id: make-sauce, durationMin: 4, type: "parallel-with:marinate", phase: prep }
+  - { id: cook-noodles, durationMin: 4, type: "parallel-with:marinate", phase: cook }
+  - { id: grill, durationMin: 15, type: active, phase: cook }
+  - { id: serve, durationMin: 4, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The pork can be marinated and shaped the day before and kept cold. The nước chấm is best made a few hours ahead. Grill and serve on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: marinate
+      text: The minced pork is seasoned with fish sauce, sugar, garlic and shallot, then left to take in the flavour before it is shaped, so the patties are seasoned through rather than only on the surface.
+    - stepId: grill
+      text: The patties and the belly are grilled over charcoal, which gives them the smoky char that the dish is known for. Turn them often so the sugar in the marinade caramelises without burning.
+  commonPitfalls:
+    - stepId: grill
+      text: Sugar in the marinade burns quickly over fierce coals. Keep the fire moderate and move the meat to a cooler part of the grill if it darkens too fast.
+---
+
+<Step id="marinate">
+  Mix the <Qty ref="mince"/> with the <Qty ref="pork-fish"/>, the <Qty ref="pork-sugar"/>, the
+  <Qty ref="shallot"/>, the <Qty ref="pork-garlic"/> and the <Qty ref="pepper"/>, and set aside
+  the <Qty ref="belly"/> in the same marinade for <Dur step="marinate"/>.
+</Step>
+
+<Step id="shape-patties">
+  Shape the seasoned <Qty ref="mince"/> into small, flattened patties, and lay them out with the
+  sliced <Qty ref="belly"/> ready for the grill.
+</Step>
+
+<Step id="make-sauce">
+  Stir the <Qty ref="sauce-sugar"/> into the <Qty ref="sauce-water"/> until dissolved, then add the
+  <Qty ref="sauce-fish"/>, the <Qty ref="sauce-lime"/>, the <Qty ref="sauce-garlic"/> and the
+  <Qty ref="sauce-chilli"/>. Set aside for <Dur step="make-sauce"/>.
+</Step>
+
+<Step id="cook-noodles">
+  Cook the <Qty ref="noodles"/> in boiling water until tender, then drain and rinse them under cold
+  water for <Dur step="cook-noodles"/>.
+</Step>
+
+<Step id="grill">
+  Brush a grill with the <Qty ref="oil"/> and cook the patties and the belly over a charcoal fire
+  for <Dur step="grill"/>, turning often, until they are charred at the edges and cooked through.
+</Step>
+
+<Step id="serve">
+  Set the grilled meat in the warm sauce, or serve it beside the sauce. Arrange the noodles, the
+  <Qty ref="lettuce"/>, the <Qty ref="mint"/>, the <Qty ref="perilla"/> and the
+  <Qty ref="coriander"/> on a platter, which takes <Dur step="serve"/>.
+</Step>

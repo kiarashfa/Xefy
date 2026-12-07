@@ -1,0 +1,86 @@
+---
+title: Rasgulla
+subtitle: Soft, spongy balls of kneaded chhena, simmered in sugar syrup until they swell and soaked until the syrup has gone right through. A serving is two balls with their syrup.
+label: Sugar syrup
+defaultServings: 8
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [dessert]
+  method: [simmering]
+image:
+  src: images/recipes/rasgulla.webp
+  alt: "A heap of white spongy rasgulla in an orange dish, some topped with almond slivers and one broken open to show the soft crumb"
+ingredients:
+  - id: chhena
+    ingredientRef: chhena
+    form: fresh
+    amount: 500
+    unit: g
+    note: kneaded until smooth
+  - id: semolina
+    ingredientRef: semolina
+    form: fine
+    amount: 20
+    unit: g
+    note: to bind the chhena
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 400
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "Some syrup is left in the pan, and the balls take up a share of the rest."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.5
+    consumedFractionNote: "Part of the water is lost as steam while the syrup boils, and the rest stays in the sweet."
+steps:
+  - { id: knead-chhena, durationMin: 8, type: active, phase: prep }
+  - { id: make-syrup, durationMin: 10, type: "parallel-with:knead-chhena", phase: prep }
+  - { id: shape-balls, durationMin: 8, type: active, phase: prep }
+  - { id: simmer-balls, durationMin: 15, type: active, phase: cook }
+  - { id: soak-balls, durationMin: 60, type: passive }
+makeAhead:
+  aheadInstructions: Rasgulla keeps for two days in its syrup, covered in the fridge. Bring it back to room temperature before serving so the syrup can soak in again.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: simmer-balls
+      text: The balls are cooked in a gently boiling syrup with the pan covered, so they swell evenly. Pushed too hard they split, and the centres stay dense.
+  commonPitfalls:
+    - stepId: shape-balls
+      text: Chhena with a crack in it breaks open in the syrup and dissolves. Knead it until it is smooth and free of grit before shaping, and keep any dry edges moistened.
+---
+
+<Step id="knead-chhena">
+  Knead the <Qty ref="chhena"/> with the heel of the hand for <Dur step="knead-chhena"/>, until it is
+  smooth and free of grit. Work in the <Qty ref="semolina"/> until the dough holds together.
+</Step>
+
+<Step id="make-syrup">
+  Dissolve the <Qty ref="sugar"/> in the <Qty ref="water"/> in a wide pan over a medium heat, and
+  bring it to a boil. Keep it on a low simmer until the balls are ready. This takes
+  <Dur step="make-syrup"/>.
+</Step>
+
+<Step id="shape-balls">
+  Divide the chhena dough and roll each piece between the palms into a smooth ball with no cracks,
+  about the size of a small walnut. This takes <Dur step="shape-balls"/>.
+</Step>
+
+<Step id="simmer-balls">
+  Lower the balls into the simmering syrup, cover the pan, and cook for <Dur step="simmer-balls"/>.
+  They swell and roughly double in size. Keep the syrup at a bare simmer and turn the balls once
+  halfway through.
+</Step>
+
+<Step id="soak-balls">
+  Take the pan off the heat and leave the balls in the syrup for <Dur step="soak-balls"/>, until they
+  are soft right through and have taken up the sweetness. Serve them in their syrup, warm or cool.
+</Step>

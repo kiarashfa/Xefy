@@ -1,0 +1,163 @@
+---
+title: Kottu Roti
+subtitle: Flatbread fried on a hot griddle, chopped fine with two blades and stir-fried with egg, chicken, leek and cabbage in a curry-spiced sauce. A serving is one plate.
+label: Chicken and egg
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [sri-lankan]
+  course: [main-course]
+  method: [stir-frying, pan-frying]
+image:
+  src: images/recipes/kottu-roti.webp
+  alt: "Chopped griddled roti with onion and spice on a banana leaf, topped with pieces of fried chicken, served with a small pot of orange curry sauce and a dark sambal"
+ingredients:
+  - id: atta
+    ingredientRef: wheat-flour
+    form: atta
+    amount: 250
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+    note: added a little at a time
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: salt-dough, amount: 2 }
+      - { id: salt-stir, amount: 4 }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 90
+    unit: ml
+    portions:
+      - { id: oil-dough, amount: 20, note: rubbed into the dough and brushed on the griddle }
+      - { id: oil-stir, amount: 70, note: for stir-frying }
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 300
+    unit: g
+    note: boneless and skinless, cut into small pieces
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 200
+    unit: g
+    note: beaten
+  - id: leek
+    ingredientRef: leek
+    form: raw
+    amount: 80
+    unit: g
+    note: thinly sliced
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 80
+    unit: g
+    note: cut into fine matchsticks
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 100
+    unit: g
+    note: finely shredded
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: finely sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 8
+    unit: g
+    note: grated
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: sliced
+  - id: curry-powder
+    ingredientRef: curry-powder
+    form: ground
+    amount: 10
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 6
+    unit: g
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: chopped
+steps:
+  - { id: knead-roti, durationMin: 8, type: active, phase: prep }
+  - { id: rest-roti, durationMin: 20, type: passive }
+  - { id: prep-filling, durationMin: 12, type: "parallel-with:rest-roti", phase: prep }
+  - { id: cook-roti, durationMin: 12, type: active, phase: cook }
+  - { id: stir-fry-kottu, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The roti can be cooked a few hours ahead and kept wrapped. Kottu is best stir-fried and eaten straight away, since the roti goes soft as it stands.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cook-roti
+      text: The roti is fried until it is crisp and spotted, then chopped, so that the pieces take up the egg and the sauce and keep a little bite. Roti that is soft when it goes into the pan turns to paste.
+  commonPitfalls:
+    - stepId: stir-fry-kottu
+      text: The kottu sticks and steams if the pan is not hot enough or is overcrowded. Work in two batches if the pan is small, and keep the chopping and the stirring fast so the bread stays crisp.
+---
+
+<Step id="knead-roti">
+  Mix the <Qty ref="atta"/> with the <Qty ref="salt-dough"/>, the <Qty ref="oil-dough"/> and the
+  <Qty ref="water"/> a little at a time, and knead for <Dur step="knead-roti"/>, until the dough is smooth
+  and elastic. Cover it.
+</Step>
+
+<Step id="rest-roti">
+  Leave the dough, covered, for <Dur step="rest-roti"/>, then divide it and roll each piece thin.
+</Step>
+
+<Step id="prep-filling">
+  Prepare the <Qty ref="chicken"/>, the <Qty ref="leek"/>, the <Qty ref="carrot"/>, the <Qty ref="cabbage"/>,
+  the <Qty ref="onion"/>, the <Qty ref="tomato"/> and the <Qty ref="egg"/>, and set them out by the pan. This
+  takes <Dur step="prep-filling"/>.
+</Step>
+
+<Step id="cook-roti">
+  Heat a flat griddle or heavy pan and brush it with a little of the <Qty ref="oil-stir"/>. Fry each thin
+  roti for a few minutes on both sides until crisp and spotted, then stack them. Leave them to cool for a
+  few minutes, then chop them fine with two knives. This takes <Dur step="cook-roti"/> in total.
+</Step>
+
+<Step id="stir-fry-kottu">
+  Heat the rest of the <Qty ref="oil-stir"/> in a wide pan over a high heat, and stir-fry the
+  <Qty ref="chicken"/> until it is cooked through. Add the <Qty ref="garlic"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="onion"/> and the <Qty ref="green-chilli"/>, and fry until soft. Stir in the
+  <Qty ref="curry-powder"/>, the <Qty ref="curry-leaves"/> and the <Qty ref="tomato"/>. Add the
+  <Qty ref="leek"/>, the <Qty ref="carrot"/> and the <Qty ref="cabbage"/>, and stir until they wilt.
+  Pour in the beaten <Qty ref="egg"/> and scramble it into the vegetables, then add the chopped roti and the
+  <Qty ref="salt-stir"/>, and toss hard for <Dur step="stir-fry-kottu"/>, until everything is hot and the
+  bread is coated.
+</Step>

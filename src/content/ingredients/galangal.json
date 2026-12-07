@@ -1,0 +1,61 @@
+{
+  "id": "galangal",
+  "name": "Galangal",
+  "proseName": "galangal",
+  "category": "vegetable",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh root",
+      "proseQualifier": "fresh",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169231",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+      "sourceNote": "USDA publishes no record for galangal (Alpinia galanga). This is the record for fresh ginger root, the nearest relative in the same family that USDA carries. The figures describe ginger rather than galangal, and galangal's sharper, more resinous flavour is not reflected in them.",
+      "nutritionPer100g": {
+        "kcal": 80,
+        "protein": 1.82,
+        "fat": 0.75,
+        "carbs": 17.77,
+        "fiber": 2,
+        "sugars": 1.7,
+        "calcium": 16,
+        "iron": 0.6,
+        "magnesium": 43,
+        "phosphorus": 34,
+        "potassium": 415,
+        "sodium": 13,
+        "zinc": 0.34,
+        "copper": 0.226,
+        "manganese": 0.229,
+        "seleniumMcg": 0.7,
+        "vitaminC": 5,
+        "thiamin": 0.025,
+        "riboflavin": 0.034,
+        "niacin": 0.75,
+        "vitaminB6": 0.16,
+        "folateMcg": 11,
+        "choline": 28.8,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.26,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.1,
+        "saturatedFat": 0.203,
+        "monounsaturatedFat": 0.154,
+        "polyunsaturatedFat": 0.154,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 96,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/galangal-thumb.webp"
+}

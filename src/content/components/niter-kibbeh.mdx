@@ -1,0 +1,86 @@
+---
+title: Niter Kibbeh
+summary: "The Ethiopian spiced clarified butter: butter simmered slowly with onion, garlic, ginger and whole spices until the milk solids settle, then strained."
+batchLabel: About 200 g
+standalonePage: true
+ingredients:
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 250
+    unit: g
+    consumedFraction: 0.8
+    consumedFractionNote: "About a fifth of the butter is water and milk solids, which boil off or are strained out; only the clear fat is kept."
+  - id: onion
+    ingredientRef: onion
+    form: red
+    amount: 40
+    unit: g
+    note: finely chopped
+    consumedFraction: 0.05
+    consumedFractionNote: "The aromatics are strained out and discarded; only what they give up to the fat is eaten."
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+    note: crushed
+    consumedFraction: 0.05
+    consumedFractionNote: "Strained out and discarded with the other aromatics."
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 8
+    unit: g
+    note: peeled and sliced
+    consumedFraction: 0.05
+    consumedFractionNote: "Strained out and discarded with the other aromatics."
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 1
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 2
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: "The whole spices are strained out and discarded."
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: "The whole spices are strained out and discarded."
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.3
+    unit: g
+steps:
+  - { id: melt-butter, durationMin: 8, type: active, phase: cook }
+  - { id: simmer-spices, durationMin: 40, type: active, phase: cook }
+  - { id: strain-butter, durationMin: 5, type: active, phase: cook }
+---
+
+<Step id="melt-butter">
+  Melt the <Qty ref="butter"/> in a small heavy pan over a low heat and bring it to a
+  gentle simmer over <Dur step="melt-butter"/>. A white foam will rise; leave it.
+</Step>
+
+<Step id="simmer-spices">
+  Add the <Qty ref="onion"/>, <Qty ref="garlic"/>, <Qty ref="ginger"/>,
+  <Qty ref="turmeric"/>, <Qty ref="cinnamon"/>, <Qty ref="cumin"/> and <Qty ref="nutmeg"/>. Keep the heat low
+  enough that the surface barely trembles and cook for <Dur step="simmer-spices"/>, until
+  the foam has cleared, the milk solids have sunk and browned lightly on the bottom, and
+  the fat is a clear golden colour. Browning the aromatics instead of drawing them out
+  gently makes the butter bitter.
+</Step>
+
+<Step id="strain-butter">
+  Take the pan off the heat and let it settle for <Dur step="strain-butter"/>. Pour it
+  through a sieve lined with muslin, leaving the sediment behind. Cool it to a soft set.
+  Kept in a sealed jar in a cool place it holds for weeks.
+</Step>

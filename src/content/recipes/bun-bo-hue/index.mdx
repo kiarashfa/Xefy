@@ -1,0 +1,188 @@
+---
+title: Bún Bò Huế
+subtitle: A spiced beef and pork noodle soup from the former imperial city, perfumed with lemongrass, coloured with annatto oil and deepened with shrimp paste, with thick round rice noodles.
+label: Huế
+defaultServings: 4
+difficulty: Hard
+names:
+  searchOnly: ["bun bo hue", "bun bo", "bun bo hue beef noodle soup"]
+tags:
+  cuisine: [vietnamese]
+  course: [soup]
+  method: [simmering]
+image:
+  src: images/recipes/bun-bo-hue.webp
+  alt: "Close view of bún bò Huế: round rice noodles in a red-orange broth with sliced beef shank, a cube of pork blood, pickled shallots, carrot, lemongrass stalk and chopped spring onion"
+ingredients:
+  - id: shank
+    ingredientRef: beef-shank
+    form: raw
+    amount: 400
+    unit: g
+    note: bone-in shank cut into pieces, with the marrow bone left in
+    consumedFraction: 0.8
+    consumedFractionNote: "The bone and sinew are discarded after simmering; the edible share of the shank is an editorial estimate."
+  - id: beef-bones
+    ingredientRef: beef-bones
+    form: raw
+    amount: 500
+    unit: g
+    note: bone-in, cracked
+    consumedFraction: 0.2
+    consumedFractionNote: "The bones are simmered for the broth and discarded. The share of meat and marrow that is eaten is an editorial estimate."
+  - id: trotters
+    ingredientRef: pork-bones
+    form: trotters
+    amount: 300
+    unit: g
+    note: split pork trotters, bone-in
+    consumedFraction: 0.6
+    consumedFractionNote: "The trotters are bone-in and largely discarded once they have given their gelatine to the broth. The edible share is an editorial estimate, not a sourced figure."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2500
+    unit: ml
+    note: for the broth
+  - id: lemongrass
+    ingredientRef: lemongrass
+    form: fresh
+    amount: 60
+    unit: g
+    note: bruised and cut into lengths
+  - id: shrimp-paste
+    ingredientRef: shrimp-paste
+    form: alamang
+    amount: 15
+    unit: g
+    note: fried briefly in the oil before it goes into the broth
+  - id: annatto
+    ingredientRef: achiote
+    form: ground
+    amount: 10
+    unit: g
+    note: steeped in the oil to colour it
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+    note: for the annatto oil
+  - id: onion
+    ingredientRef: onion
+    form: red
+    amount: 40
+    unit: g
+    note: quartered
+  - id: sugar
+    ingredientRef: rock-sugar
+    form: standard
+    amount: 20
+    unit: g
+    note: broken into pieces
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 40
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 20
+    unit: g
+    note: bruised, to serve in the bowl
+  - id: noodles
+    ingredientRef: rice-noodles
+    form: fresh-round
+    amount: 300
+    unit: g
+    note: thick and round, loosened in hot water
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 60
+    unit: g
+    note: finely shredded, to serve
+  - id: sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 80
+    unit: g
+    note: blanched, to serve
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced, to serve
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: picked, to serve
+steps:
+  - { id: prep, durationMin: 15, type: active, phase: prep }
+  - { id: annatto-oil, durationMin: 5, type: active, phase: cook }
+  - { id: simmer-broth, durationMin: 120, type: passive }
+  - { id: season-broth, durationMin: 10, type: "parallel-with:simmer-broth", phase: cook }
+  - { id: cook-noodles, durationMin: 4, type: active, phase: cook }
+  - { id: assemble, durationMin: 6, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The broth can be made a day ahead, strained and chilled, and the fat lifted off. The meat is sliced and the garnishes prepared on the day.
+  freezable: true
+  freezeInstructions: The broth freezes well without the noodles or the garnishes.
+  reheatInstructions: Bring the broth to a simmer, then add the noodles and meat for the last minute.
+notes:
+  techniqueRationale:
+    - stepId: annatto-oil
+      text: The annatto is steeped in warm oil rather than boiled, which gives the oil its red colour and only a faint earthy flavour. The oil is strained and added as a finish, so the broth is coloured without being muddied.
+    - stepId: simmer-broth
+      text: The bones and trotters are simmered for a long time at a bare simmer, so the broth turns rich and slightly sticky. A rolling boil clouds the broth and leaves it greasy.
+  commonPitfalls:
+    - stepId: simmer-broth
+      text: Skimming is the job that makes the broth clear. Skim the scum in the first half hour, and again whenever it rises.
+---
+
+<Step id="prep">
+  Bruise the <Qty ref="lemongrass"/>, quarter the <Qty ref="onion"/>, crack the
+  <Qty ref="beef-bones"/> and split the <Qty ref="trotters"/>, and rinse the <Qty ref="shank"/>.
+  Break the <Qty ref="sugar"/> into pieces and cut the <Qty ref="cabbage"/>, the
+  <Qty ref="spring-onion"/> and the <Qty ref="coriander"/> ready for the bowls. This takes
+  <Dur step="prep"/>.
+</Step>
+
+<Step id="annatto-oil">
+  Warm the <Qty ref="oil"/> gently, add the <Qty ref="annatto"/> and let it steep over a low heat
+  for <Dur step="annatto-oil"/>, until the oil is red. Strain it and keep it warm.
+</Step>
+
+<Step id="simmer-broth">
+  Put the <Qty ref="beef-bones"/>, the <Qty ref="trotters"/> and the <Qty ref="shank"/> in the
+  <Qty ref="water"/> and bring it slowly to a simmer. Skim the scum, add the <Qty ref="lemongrass"/>,
+  the <Qty ref="onion"/> and the <Qty ref="shrimp-paste"/> and simmer gently for
+  <Dur step="simmer-broth"/>, until the shank is tender.
+</Step>
+
+<Step id="season-broth">
+  Lift out the <Qty ref="shank"/>, slice it thinly and keep it warm. Strain the broth, then season
+  it with the <Qty ref="fish-sauce"/>, the <Qty ref="sugar"/>, the <Qty ref="salt"/> and a spoonful of
+  the annatto oil, for <Dur step="season-broth"/>.
+</Step>
+
+<Step id="cook-noodles">
+  Loosen the <Qty ref="noodles"/> in boiling water for <Dur step="cook-noodles"/>, then drain and
+  divide between the bowls.
+</Step>
+
+<Step id="assemble">
+  Ladle the hot broth over the noodles, and lay the sliced shank and the trotter meat on top.
+  Serve with the <Qty ref="chilli"/>, the <Qty ref="sprouts"/>, the <Qty ref="cabbage"/>, the
+  <Qty ref="spring-onion"/> and the <Qty ref="coriander"/> alongside. Serve within
+  <Dur step="assemble"/>, while the noodles are still firm.
+</Step>

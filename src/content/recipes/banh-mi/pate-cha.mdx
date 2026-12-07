@@ -1,0 +1,79 @@
+---
+label: Pâté and chả lụa
+defaultServings: 2
+difficulty: Easy
+ingredients:
+  - id: baguette
+    ingredientRef: baguette
+    form: french
+    amount: 240
+    unit: g
+    note: a fresh baguette, split lengthwise
+  - id: pate
+    ingredientRef: pork-pate
+    form: liver
+    amount: 80
+    unit: g
+    note: sliced thinly
+  - id: cha-lua
+    ingredientRef: cha-lua
+    form: cooked
+    amount: 120
+    unit: g
+    note: sliced thinly
+  - id: pickle
+    ingredientRef: pickled-carrot-daikon
+    form: pickled
+    amount: 120
+    unit: g
+    note: drained
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 60
+    unit: g
+    note: sliced lengthwise
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: leaves and stems
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 10
+    unit: g
+    note: sliced
+  - id: mayo
+    ingredientRef: mayonnaise
+    form: regular
+    amount: 30
+    unit: g
+makeAhead:
+  aheadInstructions: The pâté and the pickles keep chilled for a day. Warm the bread and assemble on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+steps:
+  - { id: warm-bread, durationMin: 4, type: active, phase: cook }
+  - { id: spread-pate, durationMin: 3, type: active, phase: prep }
+  - { id: slice-cold-cuts, durationMin: 3, type: active, phase: prep }
+  - { id: assemble-banh-mi, durationMin: 4, type: active, phase: prep }
+---
+
+<Step id="warm-bread">
+  Warm the <Qty ref="baguette"/> in a hot oven until the crust is crisp, then split it lengthwise without cutting right through.
+</Step>
+
+<Step id="spread-pate">
+  Spread the <Qty ref="pate"/> thinly over the inside of the loaf, on the bread side, so it does not run out.
+</Step>
+
+<Step id="slice-cold-cuts">
+  Lay the <Qty ref="cha-lua"/> over the pâté in slices, overlapping them a little, so each bite has both.
+</Step>
+
+<Step id="assemble-banh-mi">
+  Spread the <Qty ref="mayo"/> over the top half of the loaf, then add the <Qty ref="pickle"/>, the <Qty ref="cucumber"/>, the <Qty ref="coriander"/> and the <Qty ref="chilli"/>. Close, cut into portions and serve at once.
+</Step>

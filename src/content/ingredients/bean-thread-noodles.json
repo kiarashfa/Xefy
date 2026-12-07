@@ -1,0 +1,79 @@
+{
+  "id": "bean-thread-noodles",
+  "name": "Bean Thread Noodles",
+  "proseName": "bean thread noodles",
+  "category": "pasta",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Dried, from mung bean starch",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174258",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174258/nutrients",
+      "sourceNote": "USDA's record for dehydrated Chinese cellophane noodles made from mung beans, the same product.",
+      "nutritionPer100g": {
+        "kcal": 351,
+        "protein": 0.16,
+        "fat": 0.06,
+        "carbs": 86.09,
+        "fiber": 0.5,
+        "sugars": 0,
+        "calcium": 25,
+        "iron": 2.17,
+        "magnesium": 3,
+        "phosphorus": 32,
+        "potassium": 10,
+        "sodium": 10,
+        "zinc": 0.41,
+        "copper": 0.081,
+        "manganese": 0.1,
+        "seleniumMcg": 7.9,
+        "vitaminC": 0,
+        "thiamin": 0.15,
+        "riboflavin": 0,
+        "niacin": 0.2,
+        "vitaminB6": 0.05,
+        "folateMcg": 2,
+        "choline": 93.2,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.13,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 0.017,
+        "monounsaturatedFat": 0.008,
+        "polyunsaturatedFat": 0.018,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 140,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Cellophane noodles",
+        "region": "United States",
+        "lang": "en"
+      },
+      {
+        "name": "Wun sen",
+        "region": "Thailand",
+        "lang": "th"
+      }
+    ],
+    "notToBeConfusedWith": [],
+    "searchOnly": [
+      "glass noodles",
+      "long rice"
+    ]
+  },
+  "image": "images/ingredients/bean-thread-noodles-thumb.webp"
+}

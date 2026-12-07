@@ -1,0 +1,152 @@
+---
+title: Meen Curry
+subtitle: Seer fish in a sharp, red coconut gravy soured with kudampuli, tempered with mustard seed and curry leaves in coconut oil.
+label: Kerala
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Kerala Fish Curry, region: Kerala }
+image:
+  src: images/recipes/kerala-fish-curry.webp
+  alt: "Kerala fish curry in a black clay pot: pieces of fish in a red-orange coconut sauce with a sprig of curry leaves"
+ingredients:
+  - id: seer-fish
+    ingredientRef: seer-fish
+    form: raw
+    amount: 600
+    unit: g
+    note: cut into thick steaks on the bone
+    consumedFraction: 0.85
+    consumedFractionNote: "The bones and skin left on the plate are part of the fish's weight. That share is an editorial estimate for bone-in steaks, not a sourced figure."
+  - id: kudampuli
+    ingredientRef: kudampuli
+    form: smoked-dried
+    amount: 10
+    unit: g
+    note: two or three pieces, soaked
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    portions:
+      - { id: water-soak, amount: 150, note: for soaking the kudampuli }
+      - { id: water-curry, amount: 150 }
+  - id: coconut
+    ingredientRef: coconut
+    form: fresh
+    amount: 100
+    unit: g
+    note: freshly grated
+  - id: coconut-oil
+    ingredientRef: coconut-oil
+    form: oil
+    amount: 30
+    unit: ml
+  - id: mustard-seed
+    ingredientRef: mustard-seed
+    form: whole
+    amount: 3
+    unit: g
+  - id: fenugreek-seed
+    ingredientRef: fenugreek-seed
+    form: whole
+    amount: 2
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 10
+    unit: g
+  - id: shallot
+    ingredientRef: shallot
+    form: raw
+    amount: 150
+    unit: g
+    note: thinly sliced
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: slit
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 8
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+steps:
+  - { id: soak-kudampuli, durationMin: 20, type: passive }
+  - { id: grind-coconut, durationMin: 6, type: "parallel-with:soak-kudampuli", phase: prep }
+  - { id: temper-curry, durationMin: 5, type: active, phase: cook }
+  - { id: simmer-fish, durationMin: 12, type: passive }
+  - { id: finish-meen, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The gravy can be made a day ahead, without the fish. Bring it back to a simmer and add the fish just before serving, since it firms up and breaks in the fridge.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: temper-curry
+      text: The mustard seed and curry leaves are fried in hot coconut oil before the gravy goes in, so their flavour is carried through the sauce rather than sitting on the top.
+  commonPitfalls:
+    - stepId: simmer-fish
+      text: Boiling the curry after the fish goes in breaks the steaks and clouds the gravy. Keep it at a gentle simmer, and spoon the sauce over the fish rather than stirring it.
+---
+
+<Step id="soak-kudampuli">
+  Soak the <Qty ref="kudampuli"/> in the <Qty ref="water-soak"/> for <Dur step="soak-kudampuli"/>, until
+  it has softened and the water has turned sour.
+</Step>
+
+<Step id="grind-coconut">
+  Grind the <Qty ref="coconut"/> with the <Qty ref="green-chilli"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/> and a splash of the <Qty ref="water-curry"/> to a
+  smooth paste. This takes <Dur step="grind-coconut"/>.
+</Step>
+
+<Step id="temper-curry">
+  Heat the <Qty ref="coconut-oil"/> in a heavy pan over a medium heat. Add the <Qty ref="mustard-seed"/>,
+  and when they pop, add the <Qty ref="fenugreek-seed"/> and the <Qty ref="curry-leaves"/>. Fry for
+  <Dur step="temper-curry"/>, then add the <Qty ref="shallot"/> and the <Qty ref="garlic"/>, and cook until
+  the shallot is soft.
+</Step>
+
+<Step id="simmer-fish">
+  Stir in the ground coconut paste and the soaked kudampuli, with its water, and the <Qty ref="salt"/>.
+  Add the rest of the <Qty ref="water-curry"/> and bring the gravy to a gentle simmer. Lay the
+  <Qty ref="seer-fish"/> in the pan and cook for <Dur step="simmer-fish"/>, until the fish is just cooked through.
+</Step>
+
+<Step id="finish-meen">
+  Take the pan off the heat and let it stand for <Dur step="finish-meen"/>, so that the gravy settles and
+  thickens around the fish. Serve at once.
+</Step>

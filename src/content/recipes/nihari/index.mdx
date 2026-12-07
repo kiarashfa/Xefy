@@ -1,0 +1,160 @@
+---
+title: Nihari
+subtitle: Beef shank simmered for hours with ginger, garlic and warm spices until the broth thickens, then finished with lemon, ginger and green chilli. A serving is a generous bowl with its meat and gravy.
+label: Beef shank, wheat-thickened
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [pakistani]
+  course: [main-course]
+  method: [simmering, slow-cooking]
+image:
+  src: images/recipes/nihari.webp
+  alt: "Beef nihari in a turquoise bowl: pieces of beef in a bright red-orange oily gravy topped with julienned ginger, chopped green chilli and coriander"
+ingredients:
+  - id: beef
+    ingredientRef: beef-shank
+    form: raw
+    amount: 1000
+    unit: g
+    note: crosscut with the bone, cut into thick pieces
+    consumedFraction: 0.8
+    consumedFractionNote: "The marrow bone is left on the plate. The meat, the fat and the soft connective tissue are eaten."
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 80
+    unit: g
+    portions:
+      - { id: ghee-onion, amount: 30, note: for frying the onion }
+      - { id: ghee-meat, amount: 50, note: for browning the meat }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: thinly sliced and fried until deep brown
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    note: crushed
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 30
+    unit: g
+    note: grated, with a little left over for the garnish
+    portions:
+      - { id: ginger-stew, amount: 20 }
+      - { id: ginger-garnish, amount: 10, note: cut into thin matchsticks }
+  - id: flour
+    ingredientRef: wheat-flour
+    form: atta
+    amount: 40
+    unit: g
+    note: mixed to a smooth paste with a little cold water
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 5
+    unit: g
+  - id: fennel
+    ingredientRef: fennel-seed
+    form: whole
+    amount: 5
+    unit: g
+    note: crushed
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 8
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 2
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: "The bay leaves are picked out of the pot and discarded."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+    consumedFraction: 0.6
+    consumedFractionNote: "Much of the water reduces into the gravy, and the rest is lost as steam over the long simmer."
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 12
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 20
+    unit: ml
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: finely sliced
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped, to finish
+steps:
+  - { componentRef: garam-masala, multiplier: 0.5 }
+  - { id: fry-onion, durationMin: 20, type: active, phase: prep }
+  - { id: brown-meat, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-nihari, durationMin: 240, type: passive }
+  - { id: thicken-nihari, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Nihari is better the day after it is made, once the fat has set on top and can be lifted off. Chill it, then reheat it gently.
+  freezable: true
+  freezeInstructions: Freeze the nihari without the lemon, ginger garnish or coriander for up to three months. Thaw it in the fridge, then reheat it gently and finish with fresh garnish.
+  reheatInstructions: Warm the nihari slowly in a heavy pan, stirring, and add a splash of water if it has thickened too far. Finish with the lemon, ginger and coriander.
+notes:
+  techniqueRationale:
+    - stepId: simmer-nihari
+      text: The long, low simmer turns the connective tissue of the shank to a rich gelatinous gravy, which is what the wheat paste then thickens. A faster boil leaves the meat tough and the gravy thin.
+  commonPitfalls:
+    - stepId: thicken-nihari
+      text: Wheat paste stirred in cold lumps into a hot broth. Add it slowly, whisking, and keep the broth at a simmer so it thickens smoothly instead of setting in clots.
+---
+
+<Step id="fry-onion">
+  Heat the <Qty ref="ghee-onion"/> in a wide, heavy pot over a medium heat. Fry the <Qty ref="onion"/> for
+  <Dur step="fry-onion"/>, stirring often, until it is deep brown and crisp at the edges. Lift out half
+  of it to garnish, and leave the rest in the pot.
+</Step>
+
+<Step id="brown-meat">
+  Add the <Qty ref="ghee-meat"/> to the pot and brown the <Qty ref="beef"/> well on all sides, for
+  <Dur step="brown-meat"/>. Stir in the <Qty ref="garlic"/>, the <Qty ref="ginger-stew"/>, the
+  <Qty ref="cumin"/>, the <Qty ref="fennel"/>, the <Qty ref="kashmiri-chilli"/>, the <Qty ref="turmeric"/>
+  and the garam masala from the step above, and cook for a minute until fragrant.
+</Step>
+
+<Step id="simmer-nihari">
+  Pour in the <Qty ref="water"/>, add the <Qty ref="bay-leaf"/> and the <Qty ref="salt"/>, and bring to a
+  boil. Skim the surface, then reduce the heat to the lowest simmer, cover, and cook for
+  <Dur step="simmer-nihari"/>, until the meat is falling from the bone and the broth has reduced by about
+  half.
+</Step>
+
+<Step id="thicken-nihari">
+  Lift out the bay leaves. Stir the <Qty ref="flour"/> paste into the broth a little at a time, whisking
+  between additions, and simmer for <Dur step="thicken-nihari"/>, until the gravy coats the back of a
+  spoon. Stir in the <Qty ref="lemon-juice"/>, and serve scattered with the <Qty ref="ginger-garnish"/>,
+  the <Qty ref="green-chilli"/>, the <Qty ref="coriander"/> and the fried onion from the first step.
+</Step>

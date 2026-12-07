@@ -1,0 +1,96 @@
+---
+title: Rice Kheer
+subtitle: Basmati rice simmered slowly in milk until it breaks down into a thick, creamy pudding, scented with cardamom and saffron. A serving is about a small bowl.
+label: Basmati and milk
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [dessert]
+  method: [simmering]
+image:
+  src: images/recipes/kheer.webp
+  alt: "Kheer in a white plate, a creamy rice pudding topped with whole almonds, pistachio slivers, raisins and coconut slices"
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 60
+    unit: g
+    note: rinsed and soaked
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 1500
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 100
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 3
+    unit: g
+    note: split and lightly crushed
+    consumedFraction: 0.7
+    consumedFractionNote: "The papery husks are picked out of the pan and only the seeds are eaten."
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.2
+    unit: g
+    note: steeped in a spoonful of warm milk
+  - id: almonds
+    ingredientRef: almonds
+    form: blanched
+    amount: 20
+    unit: g
+    note: chopped
+  - id: pistachio
+    ingredientRef: pistachio
+    form: raw
+    amount: 20
+    unit: g
+    note: chopped
+  - id: raisins
+    ingredientRef: raisins
+    form: dried
+    amount: 20
+    unit: g
+steps:
+  - { id: soak-rice, durationMin: 20, type: passive }
+  - { id: simmer-kheer, durationMin: 50, type: active, phase: cook }
+  - { id: finish-kheer, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Kheer keeps for two days in the fridge. It thickens as it cools, so loosen it with a splash of milk before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: simmer-kheer
+      text: Stirring the rice on a low heat breaks the grains down against the sides of the pan, and that is what thickens the milk. Pressure or a hard boil would leave the grains whole in a thin liquid.
+  commonPitfalls:
+    - stepId: simmer-kheer
+      text: Milk left to boil fast forms a skin and sticks to the base, and the scorched milk tastes bitter in the finished kheer. Keep the heat low and stir the base often.
+---
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> until the water runs clear, then cover it with cold water and leave it
+  to soak for <Dur step="soak-rice"/>. Drain it well before it goes into the milk.
+</Step>
+
+<Step id="simmer-kheer">
+  Bring the <Qty ref="milk"/> to a simmer in a heavy, wide pan over a medium heat, and add the drained
+  rice and the <Qty ref="cardamom"/>. Reduce the heat and cook for <Dur step="simmer-kheer"/>, stirring
+  often from the base, until the rice has broken down and the milk has thickened to a coating
+  consistency.
+</Step>
+
+<Step id="finish-kheer">
+  Stir in the <Qty ref="sugar"/>, the <Qty ref="saffron"/> with its milk, the <Qty ref="almonds"/>,
+  the <Qty ref="pistachio"/> and the <Qty ref="raisins"/>. Cook for <Dur step="finish-kheer"/> more,
+  then serve warm or chilled.
+</Step>
