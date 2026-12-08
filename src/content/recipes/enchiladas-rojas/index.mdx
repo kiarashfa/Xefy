@@ -1,0 +1,176 @@
+---
+title: Enchiladas Rojas
+subtitle: Corn tortillas dipped in a fried guajillo and ancho sauce, rolled around poached chicken and baked under more sauce, queso fresco and onion. A serving is three enchiladas.
+description: "Mexican enchiladas rojas: corn tortillas passed through a cooked red guajillo and ancho chilli sauce, filled with shredded poached chicken, rolled, baked in the remaining sauce and finished with queso fresco, onion and soured cream."
+label: Guajillo and ancho
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [main-course]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Enchiladas verdes
+      note: Rolled and sauced in the same way, but in a cooked tomatillo and serrano sauce, which is tart and green rather than dried-chilli red.
+      slugRef: enchiladas-verdes
+  searchOnly: ["red enchiladas", "enchiladas rojas de pollo", "chicken enchiladas"]
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-breast
+    form: raw
+    amount: 450
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 600
+    unit: ml
+    consumedFraction: 0.75
+    consumedFractionNote: Most of the poaching liquid is kept and blended into the sauce; only a small share is poured away. The fraction is an editorial estimate.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    portions:
+      - { id: salt-poach, amount: 4 }
+      - { id: salt-sauce, amount: 6 }
+  - id: guajillo
+    ingredientRef: guajillo-chilli
+    form: dried
+    amount: 30
+    unit: g
+    note: stemmed and deseeded
+  - id: ancho
+    ingredientRef: ancho-chilli
+    form: dried
+    amount: 15
+    unit: g
+    note: stemmed and deseeded
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 80
+    unit: g
+    portions:
+      - { id: onion-sauce, amount: 40, note: roughly chopped, for the sauce }
+      - { id: onion-topping, amount: 40, note: finely diced, for the topping }
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 1
+    unit: g
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 1
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 120
+    unit: ml
+    consumedFraction: 0.4
+    consumedFractionNote: Each tortilla takes up a thin film of oil as it is fried and the rest stays in the pan. The share is an editorial estimate.
+  - id: tortillas
+    ingredientRef: corn-tortilla
+    form: small
+    amount: 360
+    unit: g
+  - id: cheese
+    ingredientRef: queso-fresco
+    form: crumbled
+    amount: 100
+    unit: g
+  - id: cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 80
+    unit: g
+steps:
+  - { id: poach-chicken, durationMin: 20, type: passive }
+  - { id: toast-chillies, durationMin: 3, type: "parallel-with:poach-chicken", phase: prep }
+  - { id: soak-chillies, durationMin: 15, type: passive }
+  - { id: shred-chicken, durationMin: 5, type: "parallel-with:soak-chillies", phase: prep }
+  - { id: blend-sauce, durationMin: 3, type: active, phase: prep }
+  - { id: fry-sauce, durationMin: 6, type: active, phase: cook }
+  - { id: dip-tortillas, durationMin: 10, type: active, phase: cook }
+  - { id: roll, durationMin: 8, type: active, phase: prep }
+  - { id: bake, durationMin: 12, type: passive }
+  - { id: top, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The sauce and shredded chicken keep, covered and refrigerated, for up to three days. Assemble and bake the enchiladas only when they are to be served, since the tortillas soften further as they stand.
+  freezable: true
+  freezeInstructions: Freeze the sauce alone in a sealed container. The assembled, unbaked enchiladas can also be frozen, tightly covered, but the tortillas are softer once thawed.
+  reheatInstructions: Reheat covered in a moderate oven until hot through.
+notes:
+  techniqueRationale:
+    - stepId: fry-sauce
+      text: Frying the blended chilli purée in hot oil cooks out its raw edge and deepens the colour, and it is what makes the sauce cling to the tortillas rather than soak straight through them.
+  commonPitfalls:
+    - stepId: dip-tortillas
+      text: Tortillas that go straight from the sauce into a filling and the oven without a quick pass in hot oil first split when rolled and turn to paste in the bake. Fry each one briefly before it is rolled.
+---
+
+<Step id="poach-chicken">
+  Put the <Qty ref="chicken"/> in a pan with the <Qty ref="water"/> and
+  <Qty ref="salt-poach"/>. Bring to a gentle simmer and poach for
+  <Dur step="poach-chicken"/>, until cooked through. Lift out the chicken and keep
+  the poaching liquid.
+</Step>
+
+<Step id="toast-chillies">
+  Toast the <Qty ref="guajillo"/> and <Qty ref="ancho"/> in a dry pan, turning
+  constantly for <Dur step="toast-chillies"/>, until they smell fragrant and soften
+  slightly. Do not let them scorch.
+</Step>
+
+<Step id="soak-chillies">
+  Cover the toasted chillies with some of the hot poaching liquid and leave them
+  to soften for <Dur step="soak-chillies"/>.
+</Step>
+
+<Step id="shred-chicken">
+  Shred the poached chicken finely with two forks.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the softened chillies and their liquid with the <Qty ref="onion-sauce"/>,
+  <Qty ref="garlic"/>, <Qty ref="cumin"/>, <Qty ref="oregano"/> and
+  <Qty ref="salt-sauce"/> for <Dur step="blend-sauce"/>, adding poaching liquid as
+  needed to make a smooth, pourable sauce. Pass it through a sieve.
+</Step>
+
+<Step id="fry-sauce">
+  Heat a spoonful of the <Qty ref="oil"/> in a wide pan, pour in the sauce and
+  fry it for <Dur step="fry-sauce"/>, stirring, until it darkens and thickens
+  enough to coat a spoon.
+</Step>
+
+<Step id="dip-tortillas">
+  Heat the remaining oil in a second pan. Fry the <Qty ref="tortillas"/> one at a
+  time for a few seconds on each side until pliable, drain briefly, then pass each
+  through the warm sauce. Work through all of them in <Dur step="dip-tortillas"/>.
+</Step>
+
+<Step id="roll">
+  Fill each sauced tortilla with shredded chicken, roll it tightly and lay it seam
+  side down in a baking dish, which takes <Dur step="roll"/>. Pour the remaining
+  sauce over the top.
+</Step>
+
+<Step id="bake">
+  Bake at <Temp c={200}/> for <Dur step="bake"/>, until the sauce is bubbling at
+  the edges.
+</Step>
+
+<Step id="top">
+  Scatter the <Qty ref="cheese"/> and <Qty ref="onion-topping"/> over the
+  enchiladas and drizzle with the <Qty ref="cream"/> to serve.
+</Step>

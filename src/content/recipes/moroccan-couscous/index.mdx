@@ -1,0 +1,245 @@
+---
+title: Couscous Sebaa Khodari
+subtitle: Couscous grain steamed over a lamb and chickpea stew, heaped on a platter under seven vegetables and moistened with the broth; serves six.
+description: "Moroccan couscous with seven vegetables: lamb and chickpeas simmered in a saffron and ginger broth, vegetables added in stages, and the grain steamed twice in the rising steam, raked, buttered and served beneath the stew."
+label: Seven vegetable
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [moroccan]
+  course: [main-course]
+  method: [steaming, stewing]
+names:
+  alsoKnownAs:
+    - { name: Couscous aux sept légumes, region: Morocco, lang: fr, note: The French name by which the dish is usually written on North African menus. }
+  notToBeConfusedWith:
+    - name: Ptitim
+      note: Israeli couscous, a toasted wheat pasta extruded into pearls. Couscous is semolina rolled by hand into granules and steamed, not a pasta.
+  searchOnly: ["couscous seven vegetables", "seven vegetable couscous", "moroccan couscous", "couscous sebaa", "couscous with seven vegetables", "couscous aux legumes"]
+ingredients:
+  - id: chickpeas
+    ingredientRef: chickpea
+    form: dried
+    amount: 120
+    unit: g
+    note: soaked overnight in plenty of cold water, then drained
+  - id: lamb
+    ingredientRef: mutton
+    form: shoulder
+    amount: 600
+    unit: g
+    note: lamb or mutton shoulder, boneless, in large chunks
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 300
+    unit: g
+    note: cut into thick wedges
+  - id: butter-stew
+    ingredientRef: butter
+    form: unsalted
+    amount: 20
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 6
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 3
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.3
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 3
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: tied in a bunch with the parsley
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 20
+    unit: g
+  - id: water-stew
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: carrots
+    ingredientRef: carrot
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and cut into large pieces
+  - id: turnips
+    ingredientRef: turnip
+    form: raw
+    amount: 250
+    unit: g
+    note: peeled and quartered
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: cut into large wedges
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 250
+    unit: g
+    note: cut into thick wedges through the core
+  - id: pumpkin
+    ingredientRef: pumpkin
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and cut into large pieces
+  - id: courgettes
+    ingredientRef: courgette
+    form: raw
+    amount: 250
+    unit: g
+    note: cut in half lengthways, and across
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 17
+    unit: g
+    portions:
+      - { id: salt-stew, amount: 12 }
+      - { id: salt-couscous, amount: 5 }
+  - id: couscous
+    ingredientRef: couscous
+    form: dry
+    amount: 360
+    unit: g
+  - id: water-couscous
+    ingredientRef: water
+    form: tap
+    amount: 360
+    unit: ml
+    portions:
+      - { id: water-hydrate, amount: 240 }
+      - { id: water-sprinkle, amount: 120 }
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 40
+    unit: ml
+    portions:
+      - { id: oil-couscous, amount: 20 }
+      - { id: oil-stew, amount: 20 }
+  - id: butter-couscous
+    ingredientRef: butter
+    form: unsalted
+    amount: 40
+    unit: g
+    note: cut into small pieces
+steps:
+  - { id: soak-chickpeas, durationMin: 480, type: passive }
+  - { id: start-stew, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-meat, durationMin: 45, type: passive }
+  - { id: hydrate-couscous, durationMin: 12, type: "parallel-with:simmer-meat", phase: prep }
+  - { id: add-roots, durationMin: 20, type: passive }
+  - { id: steam-first, durationMin: 20, type: "parallel-with:add-roots", phase: cook }
+  - { id: rake, durationMin: 8, type: active, phase: prep }
+  - { id: add-soft, durationMin: 20, type: passive }
+  - { id: steam-second, durationMin: 20, type: "parallel-with:add-soft", phase: cook }
+  - { id: finish-couscous, durationMin: 6, type: active, phase: prep }
+  - { id: serve, durationMin: 6, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The chickpeas are soaked the night before. The stew, without the softer vegetables, can be made a day ahead; reheat it and add the vegetables on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat leftover couscous in a steamer or covered with a splash of water; reheat the stew gently.
+notes:
+  techniqueRationale:
+    - stepId: rake
+      text: Raking the grain apart between steamings breaks up the clumps that form as it swells, and lets each grain take up water evenly. Couscous steamed once and left alone comes out in lumps, with hard centres.
+  commonPitfalls:
+    - stepId: add-soft
+      text: Vegetables added too early collapse into the broth. The softest ones go in last, and the cabbage and pumpkin should still hold a firm edge when the pot comes off the heat.
+---
+
+<Step id="soak-chickpeas">
+  Soak the <Qty ref="chickpeas"/> in plenty of cold water for <Dur step="soak-chickpeas"/>, and
+  drain them.
+</Step>
+
+<Step id="start-stew">
+  In a large, deep pot, warm the <Qty ref="butter-stew"/> and the <Qty ref="oil-stew"/> and stir in
+  the <Qty ref="lamb"/>, the <Qty ref="onion"/>, the <Qty ref="ginger"/>, the
+  <Qty ref="turmeric"/>, the <Qty ref="black-pepper"/> and the <Qty ref="salt-stew"/>. Cook,
+  turning, for <Dur step="start-stew"/>, until the meat has stiffened and the spices smell warm.
+  Add the <Qty ref="saffron"/>, the <Qty ref="cinnamon"/>, the soaked chickpeas and the <Qty ref="coriander"/> and <Qty ref="parsley"/>, tied together in a bunch, then pour in the <Qty ref="water-stew"/>.
+</Step>
+
+<Step id="simmer-meat">
+  Bring the pot to the boil, then lower the heat and simmer for <Dur step="simmer-meat"/>, skimming
+  as needed, until the lamb is half tender and the chickpeas are beginning to soften.
+</Step>
+
+<Step id="hydrate-couscous">
+  While the meat simmers, spread the <Qty ref="couscous"/> in a wide tray and sprinkle it with the
+  <Qty ref="water-hydrate"/>, in which the <Qty ref="salt-couscous"/> has been dissolved. Rub it
+  through the fingers for <Dur step="hydrate-couscous"/>, adding the <Qty ref="oil-couscous"/>
+  gradually, until every grain is separate, damp and lightly glossy.
+</Step>
+
+<Step id="add-roots">
+  Add the <Qty ref="carrots"/>, the <Qty ref="turnips"/> and the <Qty ref="tomatoes"/> to the
+  pot and return it to a simmer. Cook for <Dur step="add-roots"/>.
+</Step>
+
+<Step id="steam-first">
+  Set a couscous steamer, or a colander lined with muslin, on top of the pot so that the steam rises
+  through it, and pile in the couscous loosely. Steam for <Dur step="steam-first"/>, uncovered,
+  until steam is coming through the whole surface.
+</Step>
+
+<Step id="rake">
+  Tip the couscous back into the tray and sprinkle over the <Qty ref="water-sprinkle"/>. Rake and
+  break up the lumps with a fork and the fingertips for <Dur step="rake"/>, then leave it to swell
+  until the second steaming.
+</Step>
+
+<Step id="add-soft">
+  Add the <Qty ref="cabbage"/>, the <Qty ref="pumpkin"/> and the <Qty ref="courgettes"/> to the
+  pot, pushing them into the broth, and simmer for <Dur step="add-soft"/> until all the vegetables
+  are tender and still whole.
+</Step>
+
+<Step id="steam-second">
+  Return the couscous to the steamer over the pot and steam it for <Dur step="steam-second"/>,
+  until it is hot all through and fully swollen.
+</Step>
+
+<Step id="finish-couscous">
+  Tip the couscous into a wide dish and work in the <Qty ref="butter-couscous"/> with a fork over
+  <Dur step="finish-couscous"/>, until the butter has melted and the grains are light, separate and
+  glossy.
+</Step>
+
+<Step id="serve">
+  Mound the couscous on a large platter and make a well in the middle. Take the lamb and
+  chickpeas out of the pot with a slotted spoon and set them in the well, then arrange the
+  vegetables over and around. Taste the broth for salt and serve it in a jug to ladle over each
+  portion. This takes <Dur step="serve"/>.
+</Step>

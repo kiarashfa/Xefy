@@ -1,0 +1,92 @@
+---
+title: Menemen
+subtitle: Eggs stirred into soft tomato and green pepper, taken off the heat while still creamy and eaten from the pan with bread; serves two for breakfast.
+description: "Turkish menemen: green peppers softened in olive oil, tomatoes cooked down to a thick sauce, and eggs stirred in and pulled off the heat while still wet, finished with Maraş pepper."
+label: Without onion
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [turkish]
+  course: [breakfast, main-course]
+  method: [pan-frying, sauteing]
+names:
+  notToBeConfusedWith:
+    - name: Shakshuka
+      note: The North African dish with the same core ingredients in which the eggs are poached whole in the sauce and the sauce is spiced with caraway, cumin and chilli; in menemen the eggs are stirred through to a soft scramble.
+      slugRef: shakshuka
+  searchOnly: ["menemen eggs", "turkish scrambled eggs", "turkish eggs", "menemen recipe", "turkish menemen"]
+ingredients:
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 30
+    unit: ml
+  - id: green-pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 150
+    unit: g
+    note: long Turkish green peppers or similar, seeded and finely chopped
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: ripe, peeled and finely chopped
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 200
+    unit: g
+    note: lightly beaten
+  - id: maras-pepper
+    ingredientRef: maras-pepper
+    form: flakes
+    amount: 2
+    unit: g
+steps:
+  - { id: soften-peppers, durationMin: 6, type: active, phase: cook }
+  - { id: cook-tomatoes, durationMin: 12, type: active, phase: cook }
+  - { id: add-eggs, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The tomato and pepper base can be made a day ahead and reheated. The eggs are added only when it is hot and are cooked at the last moment.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cook-tomatoes
+      text: The tomatoes are cooked until their liquid has largely gone, because the eggs go in directly. A watery base makes a pale, weeping scramble in which the egg and the tomato separate.
+  commonPitfalls:
+    - stepId: add-eggs
+      text: Eggs left on the heat until they look set are overcooked by the time they reach the table, because the hot pan keeps cooking them. Take the pan off while the eggs are still glossy and wet.
+---
+
+<Step id="soften-peppers">
+  Warm the <Qty ref="olive-oil"/> in a wide pan over a medium heat and cook the
+  <Qty ref="green-pepper"/> for <Dur step="soften-peppers"/>, stirring, until it has softened and
+  its raw smell has gone.
+</Step>
+
+<Step id="cook-tomatoes">
+  Add the <Qty ref="tomatoes"/>, the <Qty ref="salt"/> and the <Qty ref="black-pepper"/>, and cook
+  for <Dur step="cook-tomatoes"/> over a medium heat, stirring now and then, until the tomatoes have
+  broken down into a thick, jammy sauce and the juice has largely cooked away.
+</Step>
+
+<Step id="add-eggs">
+  Reduce the heat to low and pour in the <Qty ref="eggs"/>. Stir gently for
+  <Dur step="add-eggs"/>, until the eggs have just begun to set in soft, wet curds streaked with
+  the red of the tomato. Take the pan off the heat while they are still glossy, sprinkle over the
+  <Qty ref="maras-pepper"/> and serve in the pan with bread.
+</Step>

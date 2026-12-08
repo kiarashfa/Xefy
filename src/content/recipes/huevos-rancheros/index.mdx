@@ -1,0 +1,132 @@
+---
+title: Huevos Rancheros
+subtitle: Fried eggs on lightly fried corn tortillas under a cooked tomato and serrano salsa, finished with fresh cheese, two eggs to a serving.
+description: Huevos rancheros, with corn tortillas softened in oil, fried eggs and a blended and fried tomato, onion, garlic and serrano salsa, topped with queso fresco and coriander.
+label: Classic
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [breakfast, main-course]
+  method: [pan-frying]
+relatedRecipes: [frijoles-refritos, corn-tortillas, arroz-mexicano, pico-de-gallo]
+names:
+  alsoKnownAs:
+    - { name: "Ranch-style eggs", lang: en }
+  notToBeConfusedWith:
+    - name: Huevos divorciados
+      note: Two fried eggs on separate tortillas, one under red salsa and one under green, with refried beans between them.
+    - name: Chilaquiles
+      note: Fried tortilla pieces simmered in salsa until softened, with the egg served on top, where in huevos rancheros the tortillas stay whole underneath.
+  searchOnly: ["huevos ranchero", "rancheros eggs", "ranchero eggs", "huevos a la ranchera"]
+ingredients:
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 600
+    unit: g
+    note: ripe, quartered
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 80
+    unit: g
+    note: roughly chopped
+  - id: chilli
+    ingredientRef: serrano-chilli
+    form: fresh
+    amount: 16
+    unit: g
+    note: stalks removed
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: peeled
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 90
+    unit: ml
+    portions:
+      - { id: oil-salsa, amount: 30, note: for the salsa }
+      - { id: oil-tortillas, amount: 30, note: for the tortillas }
+      - { id: oil-eggs, amount: 30, note: for the eggs }
+    consumedFraction: 0.7
+    consumedFractionNote: "Shared between the salsa, the tortillas and the eggs; a good part is absorbed, but some stays in the pan. An editorial estimate."
+  - id: tortillas
+    ingredientRef: corn-tortilla
+    form: small
+    amount: 210
+    unit: g
+    note: small, ready-made or made as in the corn tortilla recipe
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 400
+    unit: g
+  - id: cheese
+    ingredientRef: queso-fresco
+    form: crumbled
+    amount: 80
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: leaves, roughly chopped
+steps:
+  - { id: blend-salsa, durationMin: 5, type: active, phase: prep }
+  - { id: cook-salsa, durationMin: 15, type: active, phase: cook }
+  - { id: fry-tortillas, durationMin: 6, type: "parallel-with:cook-salsa", phase: cook }
+  - { id: fry-eggs, durationMin: 8, type: active, phase: cook }
+  - { id: assemble, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The salsa keeps for three days, covered, in the refrigerator; reheat it before serving.
+  freezable: true
+  freezeInstructions: Freeze the cooled salsa alone for up to three months. The eggs and tortillas do not freeze.
+  reheatInstructions: Warm the salsa in a pan until simmering, then fry the tortillas and eggs fresh.
+notes:
+  techniqueRationale:
+    - stepId: cook-salsa
+      text: Frying the blended salsa in a little oil until it darkens and thickens cooks off the raw tomato and gives a concentrated sauce that clings to the egg instead of running onto the plate.
+  commonPitfalls:
+    - stepId: fry-tortillas
+      text: Tortillas fried until crisp turn into tostadas and shatter under the egg; fry them only until they are soft, pliable and just blistered.
+---
+
+<Step id="blend-salsa">
+  Blend the <Qty ref="tomato"/>, <Qty ref="onion"/>, <Qty ref="chilli"/>, <Qty ref="garlic"/> and
+  <Qty ref="salt"/> to a coarse purée. This takes about <Dur step="blend-salsa"/>.
+</Step>
+
+<Step id="cook-salsa">
+  Heat the <Qty ref="oil-salsa"/> in a wide pan over a medium-high heat. Pour in the purée, which
+  will spit, and cook, stirring often, until it darkens and thickens to the consistency of a
+  loose sauce. This takes about <Dur step="cook-salsa"/>. Keep the salsa warm over a low heat.
+</Step>
+
+<Step id="fry-tortillas">
+  While the salsa cooks, heat the <Qty ref="oil-tortillas"/> in a separate pan and fry the
+  <Qty ref="tortillas"/> one at a time for a few seconds a side, until soft and just blistered. Drain
+  on paper and keep them warm, taking about <Dur step="fry-tortillas"/> in all.
+</Step>
+
+<Step id="fry-eggs">
+  Heat the <Qty ref="oil-eggs"/> in the pan over a medium heat and fry the <Qty ref="eggs"/> in batches, spooning the hot
+  fat over the whites, until the whites are set and the yolks are still runny. This takes about
+  <Dur step="fry-eggs"/>.
+</Step>
+
+<Step id="assemble">
+  Lay the tortillas on warm plates, set the eggs on top and spoon the salsa over the whites, leaving the yolks
+  clear. Scatter with the <Qty ref="cheese"/> and the <Qty ref="coriander"/>. This takes about
+  <Dur step="assemble"/>.
+</Step>

@@ -1,0 +1,46 @@
+{
+  "id": "poblano",
+  "name": "Poblano",
+  "proseName": "poblano chillies",
+  "category": "vegetable",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh, seeded",
+      "sourceDataset": "USDA FDC Foundation",
+      "sourceId": "2747662",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/2747662/nutrients",
+      "nutritionPer100g": {
+        "kcal": 27.991,
+        "protein": 1.426,
+        "fat": 0.191,
+        "carbs": 5.143,
+        "fiber": 2.07,
+        "calcium": 8.366,
+        "iron": 0.117,
+        "magnesium": 10.73,
+        "phosphorus": 22.41,
+        "potassium": 191.6,
+        "sodium": 0,
+        "zinc": 0.128,
+        "copper": 0.064,
+        "manganese": 0.148,
+        "vitaminC": 128.4,
+        "niacin": 0.645,
+        "vitaminB6": 0.309,
+        "vitaminKMcg": 61.3
+      },
+      "sourceNote": "USDA Foundation record for raw, seeded poblano. It publishes no fat breakdown, which is immaterial at under one gram of fat per 100 g.",
+      "countUnit": {
+        "singular": "poblano chilli",
+        "plural": "poblano chillies",
+        "grams": 120
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "kashk",
+  "name": "Kashk",
+  "proseName": "kashk",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Kashk-e maye",
+        "region": "Iran",
+        "lang": "fa",
+        "note": "The liquid kashk sold in jars, as against the hard dried form."
+      }
+    ],
+    "searchOnly": [
+      "kashk",
+      "kishk",
+      "keshk",
+      "liquid kashk",
+      "persian kashk",
+      "whey kashk"
+    ]
+  },
+  "category": "dairy",
+  "animalOrigin": "dairy",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": [
+    "dairy"
+  ],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "liquid",
+      "label": "Liquid, thick and soured",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "171284",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171284/nutrients",
+      "nutritionPer100g": {
+        "kcal": 61,
+        "protein": 3.47,
+        "fat": 3.25,
+        "carbs": 4.66,
+        "fiber": 0,
+        "sugars": 4.66,
+        "calcium": 121,
+        "iron": 0.05,
+        "magnesium": 12,
+        "phosphorus": 95,
+        "potassium": 155,
+        "sodium": 46,
+        "zinc": 0.59,
+        "copper": 0.009,
+        "manganese": 0.004,
+        "seleniumMcg": 2.2,
+        "vitaminC": 0.5,
+        "thiamin": 0.029,
+        "riboflavin": 0.142,
+        "niacin": 0.075,
+        "vitaminB6": 0.032,
+        "folateMcg": 7,
+        "choline": 15.2,
+        "vitaminB12Mcg": 0.37,
+        "vitaminAMcg": 27,
+        "vitaminE": 0.06,
+        "vitaminDMcg": 0.1,
+        "vitaminKMcg": 0.2,
+        "saturatedFat": 2.096,
+        "monounsaturatedFat": 0.893,
+        "polyunsaturatedFat": 0.092,
+        "cholesterol": 13
+      },
+      "density": {
+        "gPerCup": 245,
+        "densitySource": "measured"
+      },
+      "sourceNote": "USDA has no record for kashk, a fermented dairy product made by cooking down and drying yoghurt or whey, then reconstituted into a thick sour liquid. This is its record for plain whole-milk yoghurt, the nearest published profile of a soured, thickened dairy product, and the same record the yoghurt ingredient on this site uses. Kashk is usually much saltier than yoghurt.",
+      "nutritionCaveat": "Cited against plain whole-milk yoghurt. Kashk is a concentrated, strongly salted fermented dairy product, so its sodium in particular is well above these figures; USDA publishes no kashk record."
+    }
+  ]
+}

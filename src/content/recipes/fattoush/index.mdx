@@ -1,0 +1,147 @@
+---
+title: Fattoush
+subtitle: A chopped salad of tomato, cucumber, radish and herbs, dressed with lemon, sumac and pomegranate molasses and finished with toasted pieces of flatbread; serves four as a starter.
+description: "Levantine fattoush: crisp salad vegetables and herbs in a sharp lemon, garlic and sumac dressing, with pita torn and baked until it crunches and tossed in at the last moment."
+label: Lebanese
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [levantine]
+  course: [salad, starter, side]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Tabbouleh
+      note: The other Levantine chopped salad, built on parsley and a little fine bulgur, with no bread in it.
+      slugRef: tabbouleh
+  searchOnly: ["fattush", "fatoush", "fattouch", "fatush", "fattoush salad"]
+ingredients:
+  - id: pita
+    ingredientRef: pita-bread
+    form: white
+    amount: 120
+    unit: g
+    note: stale, or a day old
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 85
+    unit: ml
+    portions:
+      - { id: oil-toast, amount: 25 }
+      - { id: oil-dressing, amount: 60 }
+  - id: romaine
+    ingredientRef: romaine-lettuce
+    form: raw
+    amount: 200
+    unit: g
+    note: the leaves cut across into broad strips
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: cut into chunky dice
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 200
+    unit: g
+    note: cut into chunky dice
+  - id: radishes
+    ingredientRef: radish
+    form: red
+    amount: 80
+    unit: g
+    note: thinly sliced
+  - id: spring-onions
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 50
+    unit: g
+    note: sliced thin
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 25
+    unit: g
+    note: leaves and fine stalks, roughly chopped
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 10
+    unit: g
+    note: leaves only, torn
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 50
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 6
+    unit: g
+  - id: pomegranate-molasses
+    ingredientRef: pomegranate-molasses
+    form: syrup
+    amount: 15
+    unit: ml
+  - id: sumac
+    ingredientRef: sumac
+    form: ground
+    amount: 8
+    unit: g
+    portions:
+      - { id: sumac-dressing, amount: 5 }
+      - { id: sumac-finish, amount: 3, note: to finish }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+steps:
+  - { id: toast-pita, durationMin: 12, type: active, phase: cook }
+  - { id: chop, durationMin: 15, type: "parallel-with:toast-pita", phase: prep }
+  - { id: dress, durationMin: 4, type: active, phase: prep }
+  - { id: assemble, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The pita can be toasted a day ahead and kept airtight, and the dressing made a few hours ahead. Keep the vegetables, dressing and bread apart until the moment of serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: assemble
+      text: The bread goes in last because it is the only part of the salad that is meant to stay crisp. Left in the dressing it softens within minutes into the older, soaked form of the dish.
+  commonPitfalls:
+    - stepId: chop
+      text: Wet leaves and wet tomatoes thin the dressing and stop it clinging. Dry the leaves thoroughly, and cut the tomatoes just before they are used.
+---
+
+<Step id="toast-pita">
+  Heat the oven to <Temp c={200}/>. Split the <Qty ref="pita"/> open into two thin layers, tear
+  them into rough pieces, and toss them with the <Qty ref="oil-toast"/>. Spread them out on a tray
+  and bake for <Dur step="toast-pita"/>, turning them once, until they are crisp and golden
+  right through. Leave them to cool completely.
+</Step>
+
+<Step id="chop">
+  While the bread bakes, prepare the <Qty ref="romaine"/>, the <Qty ref="tomatoes"/>, the
+  <Qty ref="cucumber"/>, the <Qty ref="radishes"/> and the <Qty ref="spring-onions"/>, and put
+  them in a large bowl with the <Qty ref="parsley"/> and the <Qty ref="mint"/>. This takes
+  <Dur step="chop"/>.
+</Step>
+
+<Step id="dress">
+  Whisk the <Qty ref="lemon-juice"/>, the <Qty ref="garlic"/>, the
+  <Qty ref="pomegranate-molasses"/>, the <Qty ref="sumac-dressing"/> and the <Qty ref="salt"/>
+  together, then whisk in the <Qty ref="oil-dressing"/> in a thin stream. Allow
+  <Dur step="dress"/>; the dressing should be sharp and noticeably sour.
+</Step>
+
+<Step id="assemble">
+  Pour the dressing over the vegetables and toss thoroughly. Add the toasted bread and toss
+  again briefly, over <Dur step="assemble"/>. Sprinkle with the <Qty ref="sumac-finish"/> and serve
+  at once.
+</Step>

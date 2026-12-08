@@ -1,0 +1,87 @@
+---
+title: Flour Tortillas
+subtitle: Soft, thin wheat tortillas made with lard in the northern Mexican style, rolled out and cooked on a dry griddle, one tortilla to a serving.
+description: Flour tortillas with lard, kneaded smooth, rested, rolled thin and blistered on a hot dry comal or cast-iron pan.
+label: Sonoran
+defaultServings: 16
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [bread, side]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: "Tortillas de harina", region: Mexico, lang: es }
+  notToBeConfusedWith:
+    - name: Corn tortilla
+      note: Made from nixtamalised corn masa rather than wheat, so it is smaller, sturdier and the usual choice for tacos rather than burritos.
+      slugRef: corn-tortillas
+  searchOnly: ["tortillas de harina", "flour tortilla", "burrito tortillas", "homemade flour tortillas"]
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 500
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: lard
+    ingredientRef: lard
+    form: standard
+    amount: 100
+    unit: g
+    note: at room temperature
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 270
+    unit: ml
+    note: warm
+steps:
+  - { id: make-dough, durationMin: 12, type: active, phase: prep }
+  - { id: rest-balls, durationMin: 40, type: passive }
+  - { id: roll, durationMin: 15, type: active, phase: prep }
+  - { id: cook, durationMin: 20, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dough balls keep, covered, in the refrigerator for a day; bring them to room temperature before rolling.
+  freezable: true
+  freezeInstructions: Freeze cooked, cooled tortillas in a stack with a sheet of baking paper between each for up to three months.
+  reheatInstructions: Warm each tortilla for about half a minute a side on a hot dry griddle, or wrap a stack in foil and warm it in the oven.
+notes:
+  techniqueRationale:
+    - stepId: make-dough
+      text: Rubbing the fat into the flour before any water goes in coats the flour and shortens the gluten strands, which keeps the cooked tortilla tender rather than chewy.
+  commonPitfalls:
+    - stepId: roll
+      text: Dough rolled straight after kneading springs back and will not stretch thin; the rest is what relaxes the gluten.
+---
+
+<Step id="make-dough">
+  Whisk the <Qty ref="salt"/> into the <Qty ref="flour"/> in a large bowl. Rub in the
+  <Qty ref="lard"/> with the fingertips until the mixture resembles coarse crumbs. Add the
+  <Qty ref="water"/> and mix to a shaggy dough, then knead on a bench until smooth and
+  elastic, about <Dur step="make-dough"/> in all.
+</Step>
+
+<Step id="rest-balls">
+  Divide the dough into as many equal balls as tortillas are being made and roll each
+  between the palms until smooth. Cover them with a damp cloth and leave for
+  <Dur step="rest-balls"/>.
+</Step>
+
+<Step id="roll">
+  Flatten a ball and roll it out on a lightly floured bench, turning it a quarter turn
+  after every pass, to a thin round about <Len cm={20}/> across. Keep the rolled rounds
+  apart and the unrolled balls covered. Rolling the batch takes about <Dur step="roll"/>.
+</Step>
+
+<Step id="cook">
+  Heat a dry comal, griddle or cast-iron pan over a medium-high heat. Lay a tortilla on
+  the surface and cook until it bubbles and the underside is dotted with brown
+  spots, then turn and cook the second side until it is flecked in the same way. Each tortilla
+  takes under a minute. Stack the cooked tortillas in a cloth to keep them soft.
+  Cooking the batch takes about <Dur step="cook"/>.
+</Step>

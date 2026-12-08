@@ -1,0 +1,70 @@
+{
+  "id": "meju",
+  "name": "Meju Powder",
+  "proseName": "meju powder",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Fermented soybean powder",
+        "region": "Korea",
+        "lang": "en"
+      }
+    ]
+  },
+  "category": "seasoning",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "soy"
+  ],
+  "forms": [
+    {
+      "id": "powder",
+      "label": "Ground dried meju",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174273",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174273/nutrients",
+      "sourceNote": "USDA has no record for meju, the boiled, moulded and dried soybean block from which doenjang and gochujang are made. This is its record for raw full-fat soy flour, a dry soybean powder; the fermentation changes the proteins and flavour but not the dry-matter macronutrient profile by much.",
+      "nutritionPer100g": {
+        "kcal": 434,
+        "protein": 37.81,
+        "fat": 20.65,
+        "carbs": 31.92,
+        "fiber": 9.6,
+        "sugars": 7.5,
+        "calcium": 206,
+        "iron": 6.37,
+        "magnesium": 429,
+        "phosphorus": 494,
+        "potassium": 2515,
+        "sodium": 13,
+        "zinc": 3.92,
+        "copper": 2.92,
+        "manganese": 2.275,
+        "seleniumMcg": 7.5,
+        "vitaminC": 0,
+        "thiamin": 0.581,
+        "riboflavin": 1.16,
+        "niacin": 4.32,
+        "vitaminB6": 0.461,
+        "folateMcg": 345,
+        "choline": 190.6,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 6,
+        "vitaminE": 1.95,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 70,
+        "saturatedFat": 2.987,
+        "monounsaturatedFat": 4.561,
+        "polyunsaturatedFat": 11.657,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 84,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

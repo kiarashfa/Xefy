@@ -1,0 +1,60 @@
+{
+  "id": "pomegranate",
+  "name": "Pomegranate",
+  "proseName": "pomegranate",
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "arils",
+      "label": "Seeds (arils)",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169134",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169134/nutrients",
+      "nutritionPer100g": {
+        "kcal": 83,
+        "protein": 1.67,
+        "fat": 1.17,
+        "carbs": 18.7,
+        "fiber": 4,
+        "sugars": 13.67,
+        "calcium": 10,
+        "iron": 0.3,
+        "magnesium": 12,
+        "phosphorus": 36,
+        "potassium": 236,
+        "sodium": 3,
+        "zinc": 0.35,
+        "copper": 0.158,
+        "manganese": 0.119,
+        "seleniumMcg": 0.5,
+        "vitaminC": 10.2,
+        "thiamin": 0.067,
+        "riboflavin": 0.053,
+        "niacin": 0.293,
+        "vitaminB6": 0.075,
+        "folateMcg": 38,
+        "choline": 7.6,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.6,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 16.4,
+        "saturatedFat": 0.12,
+        "monounsaturatedFat": 0.093,
+        "polyunsaturatedFat": 0.079,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 174,
+        "densitySource": "measured"
+      },
+      "sourceNote": "USDA's record is for the edible part of the raw fruit, which is the juicy seeds (arils) without the rind or membrane. Weigh the seeds, not the whole fruit."
+    }
+  ]
+}

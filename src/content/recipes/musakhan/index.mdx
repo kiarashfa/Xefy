@@ -1,0 +1,133 @@
+---
+title: Musakhan
+subtitle: Chicken roasted and set on flatbread under a deep layer of onions slow-cooked in olive oil and sumac, finished with pine nuts; one piece of chicken on one bread is a serving.
+description: "Palestinian musakhan: spiced chicken pieces roasted until the skin crisps, laid over bread spread with a heap of onions cooked down in olive oil and sumac, and baked together so the bread takes up the juices."
+label: Palestinian
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [levantine]
+  course: [main-course]
+  method: [roasting, baking]
+names:
+  searchOnly: ["msakhan", "mussakhan", "musakhkhan", "musakhan chicken", "chicken musakhan"]
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: raw
+    amount: 1200
+    unit: g
+    consumedFraction: 0.75
+    consumedFractionNote: "Weighed on the bone with the skin on; roughly a quarter of the weight is bone, an editorial estimate for jointed chicken."
+    note: legs and thighs, bone in, skin on
+  - id: onions
+    ingredientRef: onion
+    form: yellow
+    amount: 900
+    unit: g
+    note: halved and sliced thin
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 120
+    unit: ml
+    portions:
+      - { id: oil-chicken, amount: 20 }
+      - { id: oil-onions, amount: 80 }
+      - { id: oil-nuts, amount: 10 }
+      - { id: oil-bread, amount: 10, note: for brushing the bread }
+  - id: sumac
+    ingredientRef: sumac
+    form: ground
+    amount: 36
+    unit: g
+    portions:
+      - { id: sumac-chicken, amount: 8 }
+      - { id: sumac-onions, amount: 28 }
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 4
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 12
+    unit: g
+    portions:
+      - { id: salt-chicken, amount: 5 }
+      - { id: salt-onions, amount: 7 }
+  - id: pine-nuts
+    ingredientRef: pine-nuts
+    form: shelled
+    amount: 36
+    unit: g
+  - id: bread
+    ingredientRef: pita-bread
+    form: white
+    amount: 330
+    unit: g
+    note: split in half, or one large flatbread for each serving
+steps:
+  - { id: season-chicken, durationMin: 8, type: active, phase: prep }
+  - { id: roast-chicken, durationMin: 40, type: passive }
+  - { id: cook-onions, durationMin: 35, type: "parallel-with:roast-chicken", phase: cook }
+  - { id: fry-pine-nuts, durationMin: 4, type: "parallel-with:roast-chicken", phase: cook }
+  - { id: assemble, durationMin: 6, type: active, phase: prep }
+  - { id: bake-together, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The onions can be cooked a day ahead and kept in the fridge. The chicken is best roasted on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat on a tray in a hot oven until the bread is crisp at the edges and the chicken is hot through.
+notes:
+  techniqueRationale:
+    - stepId: cook-onions
+      text: The onions cook low and slow, covered at first, so that they sweat down in their own liquid and the oil without browning. Browned onions turn bitter against the sumac, and the point of the dish is a soft, sour-sweet layer.
+  commonPitfalls:
+    - stepId: assemble
+      text: Bread laid under the chicken straight from the packet drinks the juices and turns to paste. Brush it with oil and bake it briefly first so it holds together.
+---
+
+<Step id="season-chicken">
+  Heat the oven to <Temp c={210}/>. Rub the <Qty ref="chicken"/> all over with the
+  <Qty ref="oil-chicken"/>, the <Qty ref="sumac-chicken"/>, the <Qty ref="allspice"/>, the
+  <Qty ref="black-pepper"/> and the <Qty ref="salt-chicken"/>, working the spices under the skin
+  as well. Arrange the pieces skin-side up in a roasting tin.
+</Step>
+
+<Step id="roast-chicken">
+  Roast the chicken for <Dur step="roast-chicken"/> until the skin is deep golden and the juices
+  run clear when the thickest piece is pierced.
+</Step>
+
+<Step id="cook-onions">
+  While the chicken roasts, warm the <Qty ref="oil-onions"/> in a wide, heavy pan over a low heat
+  and add the <Qty ref="onions"/> with the <Qty ref="salt-onions"/>. Cover and cook gently,
+  stirring now and then, then uncover and stir in the <Qty ref="sumac-onions"/>. Over
+  <Dur step="cook-onions"/> in all, the onions should collapse completely to a soft, glossy,
+  deep-red mass with no colour from browning.
+</Step>
+
+<Step id="fry-pine-nuts">
+  In a small pan, warm the <Qty ref="oil-nuts"/> over a medium heat and fry the
+  <Qty ref="pine-nuts"/> for <Dur step="fry-pine-nuts"/>, stirring constantly, until they are
+  golden. Tip them out at once, since they darken in the pan's heat.
+</Step>
+
+<Step id="assemble">
+  Lower the oven to <Temp c={200}/>. Split the <Qty ref="bread"/> open, brush the pieces with the
+  <Qty ref="oil-bread"/> and lay them on a large tray, overlapping. Spread them thickly with the
+  onions, and set the roasted chicken on top. This takes <Dur step="assemble"/>.
+</Step>
+
+<Step id="bake-together">
+  Return the tray to the oven for <Dur step="bake-together"/>, until the bread edges have crisped
+  and the base has soaked up the chicken's juices. Scatter the pine nuts over the top and serve
+  from the tray.
+</Step>

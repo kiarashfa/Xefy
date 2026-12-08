@@ -1,0 +1,52 @@
+{
+  "id": "saeujeot",
+  "name": "Salted Shrimp (Saeujeot)",
+  "proseName": "salted shrimp",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Saeujeot",
+        "region": "Korea",
+        "lang": "ko"
+      }
+    ]
+  },
+  "category": "seasoning",
+  "animalOrigin": "shellfish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "shellfish"
+  ],
+  "forms": [
+    {
+      "id": "salted",
+      "label": "Salted, fermented",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "175179",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/175179/nutrients",
+      "sourceNote": "USDA publishes no record for salted fermented shrimp. This is its record for raw shrimp, the same animal before curing.",
+      "nutritionCaveat": "Cited against raw shrimp. Saeujeot is cured in a large proportion of salt, so its sodium is many times these figures; USDA publishes no salted-shrimp record.",
+      "nutritionPer100g": {
+        "kcal": 85,
+        "protein": 20.1,
+        "fat": 0.51,
+        "carbs": 0,
+        "calcium": 64,
+        "iron": 0.52,
+        "magnesium": 35,
+        "phosphorus": 214,
+        "potassium": 264,
+        "sodium": 119,
+        "zinc": 1.34,
+        "copper": 0.391,
+        "manganese": 0.033,
+        "saturatedFat": 0.101,
+        "monounsaturatedFat": 0.086,
+        "polyunsaturatedFat": 0.152,
+        "transFat": 0.004,
+        "cholesterol": 161
+      }
+    }
+  ]
+}

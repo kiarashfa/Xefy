@@ -1,0 +1,196 @@
+---
+title: Maqluba
+subtitle: Chicken, fried aubergine and cauliflower layered with rice in a pot, cooked in the chicken's broth and turned out onto a platter; one wedge is a serving.
+description: "Palestinian maqluba: spiced chicken poached for its broth, aubergine and cauliflower fried until golden, and everything built in layers in a pot with rice, cooked sealed and inverted onto a tray in a single mould."
+label: Palestinian
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [levantine]
+  course: [main-course]
+  method: [simmering, pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Maqlouba, region: Levant, lang: ar, note: One of the common spellings of the same Arabic name, which means upside-down. }
+  searchOnly: ["makloubeh", "maqlouba", "makluba", "maqluba rice", "upside down rice", "magloubeh"]
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: raw
+    amount: 1000
+    unit: g
+    consumedFraction: 0.75
+    consumedFractionNote: "Weighed on the bone with the skin on; roughly a quarter of the weight is bone, an editorial estimate for jointed chicken."
+    note: thighs and drumsticks, bone in
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: halved
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.6
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 1.6
+    unit: g
+    note: lightly crushed
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 6
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 3
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 18
+    unit: g
+    portions:
+      - { id: salt-chicken, amount: 8 }
+      - { id: salt-aubergine, amount: 6 }
+      - { id: salt-rice, amount: 4 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1300
+    unit: ml
+  - id: aubergines
+    ingredientRef: aubergine
+    form: raw
+    amount: 600
+    unit: g
+    note: cut lengthways into slices a finger thick
+  - id: cauliflower
+    ingredientRef: cauliflower
+    form: raw
+    amount: 300
+    unit: g
+    note: in large florets
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 200
+    unit: ml
+    consumedFraction: 0.4
+    consumedFractionNote: "The aubergine and cauliflower absorb part of the oil and the rest stays in the pan; the absorbed share is an editorial estimate."
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: sliced thickly
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 420
+    unit: g
+    note: rinsed until the water runs clear, then soaked
+  - id: almonds
+    ingredientRef: almonds
+    form: blanched
+    amount: 40
+    unit: g
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 250
+    unit: g
+    note: plain, to serve
+steps:
+  - { id: simmer-chicken, durationMin: 40, type: passive }
+  - { id: salt-slices, durationMin: 15, type: "parallel-with:simmer-chicken", phase: prep }
+  - { id: fry-vegetables, durationMin: 25, type: "parallel-with:simmer-chicken", phase: cook }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:simmer-chicken", phase: rest }
+  - { id: toast-almonds, durationMin: 4, type: active, phase: cook }
+  - { id: layer, durationMin: 12, type: active, phase: prep }
+  - { id: cook-rice, durationMin: 35, type: passive }
+  - { id: rest, durationMin: 15, type: passive }
+  - { id: unmould, durationMin: 4, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The chicken can be poached and its broth strained a day ahead, and the vegetables fried the same day. The layering and cooking are best done just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat portions covered in a low oven or in a pan with a splash of water.
+notes:
+  techniqueRationale:
+    - stepId: layer
+      text: The tomatoes go in first because they protect the bottom layer from catching, and because the juices they give up on the heat cook into the base. The chicken follows, then the vegetables, and the rice last, so that the heavy, dense layers are the ones that end up on top once the pot is turned.
+  commonPitfalls:
+    - stepId: unmould
+      text: Turning the pot out while it is still piping hot makes the layers slump. Rest it for the full time, loosen the sides with a knife and invert it with one confident motion over a tray larger than the pot.
+---
+
+<Step id="simmer-chicken">
+  Put the <Qty ref="chicken"/>, the <Qty ref="onion"/>, the <Qty ref="bay-leaf"/> and the
+  <Qty ref="cardamom"/> in a large pot with the <Qty ref="water"/> and the
+  <Qty ref="salt-chicken"/>. Bring to the boil, skim, then cover and simmer for
+  <Dur step="simmer-chicken"/> until the chicken is cooked through. Lift out the chicken and
+  strain the broth, keeping both.
+</Step>
+
+<Step id="salt-slices">
+  Spread the <Qty ref="aubergines"/> on a tray, sprinkle them with the <Qty ref="salt-aubergine"/>
+  and leave for <Dur step="salt-slices"/>. Blot off the moisture that rises with paper.
+</Step>
+
+<Step id="fry-vegetables">
+  Heat the <Qty ref="frying-oil"/> in a wide pan and fry the aubergine slices in batches, then the
+  <Qty ref="cauliflower"/>, over a steady heat for <Dur step="fry-vegetables"/> in all, until
+  each is golden on both sides. Drain on paper.
+</Step>
+
+<Step id="soak-rice">
+  Cover the <Qty ref="rice"/> with cold water in a bowl and leave it for
+  <Dur step="soak-rice"/>, then drain well.
+</Step>
+
+<Step id="toast-almonds">
+  Toast the <Qty ref="almonds"/> in a dry pan over a medium heat for <Dur step="toast-almonds"/>,
+  shaking often, until they are golden. Set them aside.
+</Step>
+
+<Step id="layer">
+  Choose a heavy, deep pot, line the base with the <Qty ref="tomatoes"/> in an overlapping layer,
+  and set the chicken on top, skin-side down. Arrange the aubergine and cauliflower over the
+  chicken. Mix the <Qty ref="allspice"/>, the <Qty ref="cinnamon"/>, the <Qty ref="turmeric"/>, the
+  <Qty ref="black-pepper"/> and the <Qty ref="salt-rice"/> through the drained rice and pack it
+  over the vegetables in an even layer. Pour in enough of the strained broth to cover the rice by
+  about a finger's width, pressing the rice down gently. This takes <Dur step="layer"/>.
+</Step>
+
+<Step id="cook-rice">
+  Bring the pot to the boil uncovered, then cover tightly, reduce the heat to its lowest and cook
+  for <Dur step="cook-rice"/>, without lifting the lid, until the broth is absorbed and the rice
+  is tender.
+</Step>
+
+<Step id="rest">
+  Take the pot off the heat and leave it covered for <Dur step="rest"/>. This lets the layers
+  firm up so that they hold their shape when turned.
+</Step>
+
+<Step id="unmould">
+  Run a knife around the edge of the pot. Set a large tray over the top, hold the two firmly
+  together, and turn them over in one movement. Leave the pot in place for a few minutes, then
+  lift it away slowly. Scatter the almonds over the top and serve with the <Qty ref="yoghurt"/>.
+  This takes <Dur step="unmould"/>.
+</Step>

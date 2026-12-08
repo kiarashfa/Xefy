@@ -15,6 +15,7 @@
       "sourceDataset": "USDA FDC SR Legacy",
       "sourceId": "175303",
       "sourceUrl": "https://fdc.nal.usda.gov/food-details/175303/nutrients",
+      "nutritionCaveat": "USDA lists lean goat meat only, trimmed of fat. Goat cooked on the bone with its fat, as in a stew, carries more energy than this record gives.",
       "nutritionPer100g": {
         "kcal": 109,
         "protein": 20.6,

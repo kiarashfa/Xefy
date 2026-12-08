@@ -1,0 +1,168 @@
+---
+title: Jajangmyeon
+subtitle: Wheat noodles under a glossy black sauce of fried chunjang, pork, onion and vegetables, thickened with starch. A serving is one bowl.
+label: Classic
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [korean]
+  course: [main-course]
+  method: [stir-frying, simmering, boiling]
+names:
+  searchOnly: ["jjajangmyeon", "jajangmyun", "jajang myeon", "korean black bean noodles", "black bean noodles"]
+ingredients:
+  - id: noodles
+    ingredientRef: wheat-noodles
+    form: dried
+    amount: 320
+    unit: g
+    note: thick wheat noodles
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 3060
+    unit: ml
+    consumedFraction: 0.18
+    consumedFractionNote: The noodle cooking water is poured away; only the water that goes into the sauce is eaten. The share is an editorial estimate.
+    portions:
+      - { id: boiling-water, amount: 2500 }
+      - { id: sauce-water, amount: 500 }
+      - { id: slurry-water, amount: 60 }
+  - id: chunjang
+    ingredientRef: chunjang
+    form: standard
+    amount: 150
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 80
+    unit: ml
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 250
+    unit: g
+    note: cut into small dice
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 400
+    unit: g
+    note: cut into dice
+  - id: courgette
+    ingredientRef: courgette
+    form: raw
+    amount: 200
+    unit: g
+    note: cut into dice
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 200
+    unit: g
+    note: cut into squares
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 200
+    unit: g
+    note: peeled and cut into dice
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: finely minced
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 8
+    unit: g
+    note: finely minced
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 20
+    unit: g
+  - id: starch
+    ingredientRef: potato-starch
+    form: starch
+    amount: 25
+    unit: g
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 120
+    unit: g
+    note: cut into fine matchsticks
+steps:
+  - { id: cut-vegetables, durationMin: 20, type: active, phase: prep }
+  - { id: fry-chunjang, durationMin: 6, type: active, phase: cook }
+  - { id: cook-pork, durationMin: 8, type: active, phase: cook }
+  - { id: cook-vegetables, durationMin: 10, type: active, phase: cook }
+  - { id: simmer-sauce, durationMin: 12, type: active, phase: cook }
+  - { id: boil-noodles, durationMin: 8, type: "parallel-with:simmer-sauce", phase: cook }
+  - { id: thicken-sauce, durationMin: 3, type: active, phase: cook }
+  - { id: serve, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce keeps for three days in the refrigerator and thickens as it cools. Boil the noodles just before serving.
+  freezable: true
+  freezeInstructions: Freeze the sauce alone in a sealed container. Do not freeze the noodles.
+  reheatInstructions: Reheat the sauce in a pan with a splash of water, stirring, until it is bubbling and loose.
+notes:
+  techniqueRationale:
+    - stepId: fry-chunjang
+      text: Raw chunjang is bitter and harsh. Frying it in a generous amount of oil cooks out the rawness and turns it glossy, and the flavoured oil then carries through the rest of the sauce.
+  commonPitfalls:
+    - stepId: thicken-sauce
+      text: Starch slurry stirred into a sauce that is not boiling does not set, and one tipped in all at once forms lumps. Keep the sauce at a simmer and pour the slurry in a thin stream while stirring.
+---
+
+<Step id="cut-vegetables">
+  Cut the <Qty ref="onion"/>, <Qty ref="courgette"/>, <Qty ref="cabbage"/> and
+  <Qty ref="potato"/> into pieces of about the same size, and the <Qty ref="pork"/> into small
+  dice. Mince the <Qty ref="garlic"/> and <Qty ref="ginger"/>, and cut the <Qty ref="cucumber"/>
+  into fine matchsticks for the top. This takes <Dur step="cut-vegetables"/>.
+</Step>
+
+<Step id="fry-chunjang">
+  Heat the <Qty ref="oil"/> in a wide wok over a medium heat and fry the <Qty ref="chunjang"/>,
+  stirring constantly, for <Dur step="fry-chunjang"/>, until it loosens, turns glossy and
+  loses its raw smell. Lift the paste out with most of the oil left behind, and set it aside.
+</Step>
+
+<Step id="cook-pork">
+  Raise the heat, add the pork to the oil left in the wok with the garlic and ginger, and cook
+  for <Dur step="cook-pork"/>, until the fat has rendered and the pork is browned at the edges.
+</Step>
+
+<Step id="cook-vegetables">
+  Add the onion and potato to the wok and stir over a high heat for
+  <Dur step="cook-vegetables"/>, until the onion softens and turns translucent. Add the
+  courgette and cabbage and cook briefly, until they lose their raw edge.
+</Step>
+
+<Step id="simmer-sauce">
+  Return the fried chunjang to the wok with the <Qty ref="sugar"/> and pour in the
+  <Qty ref="sauce-water"/>. Bring to a simmer and cook for <Dur step="simmer-sauce"/>, until
+  the potato is tender and the sauce is dark and well blended.
+</Step>
+
+<Step id="boil-noodles">
+  While the sauce simmers, boil the <Qty ref="noodles"/> in the <Qty ref="boiling-water"/> for
+  <Dur step="boil-noodles"/>, until tender but still springy. Drain and rinse them under hot
+  water to remove the surface starch.
+</Step>
+
+<Step id="thicken-sauce">
+  Stir the <Qty ref="starch"/> into the <Qty ref="slurry-water"/>, then pour it into the
+  simmering sauce in a thin stream, stirring, for <Dur step="thicken-sauce"/>, until the sauce
+  turns glossy and thick enough to coat a spoon.
+</Step>
+
+<Step id="serve">
+  Divide the noodles between deep bowls, ladle the sauce over each, and top with the
+  cucumber. Serve at once, and mix the sauce through the noodles at the table. This takes
+  <Dur step="serve"/>.
+</Step>

@@ -1,0 +1,135 @@
+---
+label: Radish cubes
+defaultServings: 20
+difficulty: Easy
+ingredients:
+  - id: radish
+    ingredientRef: korean-radish
+    form: raw
+    amount: 1500
+    unit: g
+    note: peeled and cut into cubes
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 30
+    unit: g
+    consumedFraction: 0.5
+    consumedFractionNote: Part of the salt leaves with the liquid the radish gives up. The share left in the radish is an editorial estimate, not a sourced figure.
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 30
+    unit: g
+    portions:
+      - { id: sugar-cure, amount: 20 }
+      - { id: sugar-paste, amount: 10 }
+  - id: rice-flour
+    ingredientRef: glutinous-rice-flour
+    form: mochiko
+    amount: 15
+    unit: g
+  - id: porridge-water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+  - id: gochugaru
+    ingredientRef: gochugaru
+    form: coarse
+    amount: 60
+    unit: g
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 30
+    unit: ml
+  - id: saeujeot
+    ingredientRef: saeujeot
+    form: salted
+    amount: 20
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    note: minced
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: minced
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 50
+    unit: g
+    note: cut into short lengths
+steps:
+  - { id: cure-radish, durationMin: 40, type: passive }
+  - { id: cook-porridge, durationMin: 8, type: "parallel-with:cure-radish", phase: prep }
+  - { id: drain-radish, durationMin: 5, type: active, phase: prep }
+  - { id: colour-radish, durationMin: 5, type: active, phase: cook }
+  - { id: mix-radish, durationMin: 10, type: active, phase: cook }
+  - { id: pack-container, durationMin: 5, type: active, phase: cook }
+  - { id: ferment, durationMin: 2880, type: passive }
+  - { id: ripen, durationMin: 4320, type: passive }
+makeAhead:
+  aheadInstructions: Kkakdugi is a make-ahead dish. It is crunchy and mild at first, tangy after a week in the refrigerator, and keeps for weeks, softening and souring slowly.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: colour-radish
+      text: Tossing the cubes with the dry chilli before anything wet goes in coats them evenly and gives the kimchi its bright, deep red colour.
+  commonPitfalls:
+    - stepId: drain-radish
+      text: The liquid drawn out of the radish is salty and sweet but is not added back to the container, because it would dilute the paste and make the kimchi watery and bland.
+---
+
+<Step id="cure-radish">
+  Toss the <Qty ref="radish"/> with the <Qty ref="salt"/> and <Qty ref="sugar-cure"/> in a
+  large bowl and leave it for <Dur step="cure-radish"/>, turning the cubes now and then,
+  until they have released a good deal of liquid and bend slightly when pressed.
+</Step>
+
+<Step id="cook-porridge">
+  Meanwhile, whisk the <Qty ref="rice-flour"/> into the <Qty ref="porridge-water"/> in a small
+  pan and stir over a medium heat for <Dur step="cook-porridge"/>, until thick and
+  translucent. Leave it to cool completely.
+</Step>
+
+<Step id="drain-radish">
+  Drain the radish well, discarding the liquid, which takes <Dur step="drain-radish"/>.
+  Return the cubes to the dry bowl.
+</Step>
+
+<Step id="colour-radish">
+  Add the <Qty ref="gochugaru"/> to the radish and toss for <Dur step="colour-radish"/>,
+  until every cube is coated in red.
+</Step>
+
+<Step id="mix-radish">
+  Add the cooled porridge, <Qty ref="fish-sauce"/>, <Qty ref="saeujeot"/>, <Qty ref="garlic"/>,
+  <Qty ref="ginger"/>, <Qty ref="sugar-paste"/> and <Qty ref="spring-onion"/> and mix by hand
+  for <Dur step="mix-radish"/>, until the seasoning clings to every cube.
+</Step>
+
+<Step id="pack-container">
+  Pack the radish tightly into a clean glass or ceramic container, pressing down so that the
+  liquid rises. Leave a clear space at the top and close the lid. This takes
+  <Dur step="pack-container"/>.
+</Step>
+
+<Step id="ferment">
+  Leave the container at cool room temperature for <Dur step="ferment"/>, until small
+  bubbles rise and the radish smells pleasantly sour.
+</Step>
+
+<Step id="ripen">
+  Move the container to the refrigerator for <Dur step="ripen"/> more before serving, so the
+  flavour deepens.
+</Step>

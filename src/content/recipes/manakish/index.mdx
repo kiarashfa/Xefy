@@ -1,0 +1,113 @@
+---
+title: Manakish Zaatar
+subtitle: A round of soft yeasted dough pressed with the fingertips, spread with zaatar loosened in olive oil and baked hot; one round is a serving.
+description: "Lebanese manakish zaatar: a soft dough proved once, dimpled by hand, covered with a paste of zaatar and olive oil and baked on a preheated tray until the edges colour."
+label: Lebanese
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [levantine]
+  course: [breakfast, bread]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: "Man'ouché", region: Lebanon, lang: ar, note: The singular, and the form most used in Lebanon; manakish is its plural. }
+  notToBeConfusedWith:
+    - name: Lahmacun
+      note: The Turkish thin flatbread spread with raw minced meat, tomato and pepper. A man'ouché is a softer, thicker dough with a herb and oil topping and no meat in it.
+      slugRef: lahmacun
+  searchOnly: ["manaeesh", "manakeesh", "manousheh", "manoushe", "mankousha", "man'oushe", "zaatar flatbread"]
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: bread
+    amount: 480
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 5
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 8
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 105
+    unit: ml
+    portions:
+      - { id: dough-oil, amount: 30 }
+      - { id: topping-oil, amount: 75 }
+  - id: zaatar
+    ingredientRef: zaatar
+    form: blend
+    amount: 45
+    unit: g
+steps:
+  - { id: knead, durationMin: 12, type: active, phase: prep }
+  - { id: prove, durationMin: 60, type: passive }
+  - { id: heat-oven, durationMin: 30, type: "parallel-with:prove", phase: cook }
+  - { id: mix-topping, durationMin: 3, type: "parallel-with:prove", phase: prep }
+  - { id: shape, durationMin: 12, type: active, phase: prep }
+  - { id: bake, durationMin: 9, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dough can be made the day before and proved slowly in the fridge, covered. Bring it back to room temperature before shaping. The zaatar paste keeps for a week in a jar.
+  freezable: true
+  freezeInstructions: Bake the manakish, cool them completely and freeze them flat for up to two months. Do not freeze the raw dough with the topping on it.
+  reheatInstructions: Warm in a hot oven for a few minutes until the edges are crisp again.
+notes:
+  techniqueRationale:
+    - stepId: mix-topping
+      text: The zaatar goes on as a loose paste with plenty of oil, not as a dry sprinkle. The oil carries the herbs and protects them from the oven, where dry thyme and sesame on bare dough scorch before the bread is cooked.
+  commonPitfalls:
+    - stepId: shape
+      text: Topping spread right to the rim runs off in the oven and burns on the tray. Leave a clear border of dough and press the dimples in before spreading, so the paste settles into them.
+---
+
+<Step id="knead">
+  Combine the <Qty ref="flour"/>, the <Qty ref="yeast"/>, the <Qty ref="sugar"/> and the
+  <Qty ref="salt"/> in a large bowl, then add the <Qty ref="water"/> and the
+  <Qty ref="dough-oil"/>. Knead for <Dur step="knead"/>, until the dough is smooth, soft and
+  slightly tacky, and springs back when pressed.
+</Step>
+
+<Step id="prove">
+  Cover the bowl and leave the dough somewhere warm for <Dur step="prove"/>, until it has
+  doubled in size.
+</Step>
+
+<Step id="heat-oven">
+  While the dough proves, put a heavy baking tray or a baking stone into the oven and heat it to
+  <Temp c={250}/> for <Dur step="heat-oven"/>.
+</Step>
+
+<Step id="mix-topping">
+  Stir the <Qty ref="zaatar"/> into the <Qty ref="topping-oil"/> and leave it to stand for
+  <Dur step="mix-topping"/>, until it has loosened to a spreadable paste.
+</Step>
+
+<Step id="shape">
+  Divide the dough into equal pieces, one for each serving, and shape them into balls. Over
+  about <Dur step="shape"/>, press each ball out with the fingertips into a round of about
+  <Len cm={18}/> across, leaving the edge slightly thicker, and press dimples across the surface.
+  Spread the zaatar paste over each round, stopping short of the rim.
+</Step>
+
+<Step id="bake">
+  Slide the rounds onto the hot tray, in batches if they do not fit, and bake for
+  <Dur step="bake"/> at <Temp c={250}/>, until the rims are golden and the underside is
+  lightly browned and firm. Serve hot, folded or rolled.
+</Step>

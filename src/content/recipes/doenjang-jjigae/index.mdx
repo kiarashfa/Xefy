@@ -1,0 +1,139 @@
+---
+title: Doenjang Jjigae
+subtitle: A Korean stew of doenjang, anchovy and kelp stock, radish, potato, courgette, mushrooms and tofu, simmered until thick and savoury. A serving is a quarter of the pot.
+label: Anchovy stock
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [soup, main-course]
+  method: [simmering, stewing]
+names:
+  searchOnly: ["doenjang chigae", "dwenjang jjigae", "denjang jjigae", "korean soybean paste stew", "doenjang stew"]
+ingredients:
+  - id: anchovies
+    ingredientRef: dried-anchovy
+    form: dried
+    amount: 25
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The anchovies are strained out and discarded once the stock is made, so only a small share of their nutrients reaches the dish. The share is an editorial estimate, not a sourced figure.
+    note: heads and guts removed
+  - id: kombu
+    ingredientRef: kombu
+    form: dried
+    amount: 10
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The kombu is lifted out and discarded once the stock is made, so only a small share of its nutrients reaches the dish. The share is an editorial estimate, not a sourced figure.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+  - id: radish
+    ingredientRef: korean-radish
+    form: raw
+    amount: 150
+    unit: g
+    note: peeled and cut into thin squares
+  - id: doenjang
+    ingredientRef: doenjang
+    form: standard
+    amount: 60
+    unit: g
+  - id: gochugaru
+    ingredientRef: gochugaru
+    form: coarse
+    amount: 6
+    unit: g
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 150
+    unit: g
+    note: peeled and cut into bite-sized pieces
+  - id: courgette
+    ingredientRef: courgette
+    form: raw
+    amount: 150
+    unit: g
+    note: cut into half-moons
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: cut into wedges
+  - id: mushrooms
+    ingredientRef: mushroom
+    form: raw
+    amount: 100
+    unit: g
+    note: sliced
+  - id: tofu
+    ingredientRef: tofu
+    form: firm
+    amount: 300
+    unit: g
+    note: cut into cubes
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: finely minced
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: sliced
+steps:
+  - { id: make-stock, durationMin: 18, type: active, phase: cook }
+  - { id: cut-vegetables, durationMin: 12, type: "parallel-with:make-stock", phase: prep }
+  - { id: simmer-potato, durationMin: 10, type: active, phase: cook }
+  - { id: add-vegetables-tofu, durationMin: 8, type: active, phase: cook }
+  - { id: finish-stew, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The stew reheats well and deepens overnight, though the courgette softens further. The stock can be made two days ahead.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat gently in a covered pot until bubbling, adding a splash of water if it has thickened too much.
+notes:
+  techniqueRationale:
+    - stepId: simmer-potato
+      text: The doenjang is stirred in through a sieve rather than dropped in lumps, and is simmered only briefly. A paste boiled hard for a long time turns the broth bitter, and the sieve also holds back the coarse bits of soybean.
+  commonPitfalls:
+    - stepId: make-stock
+      text: Anchovies left in the pot, and kombu left to boil, turn the stock bitter and fishy. Remove the kombu just before the stock boils, and strain out the anchovies as soon as the stock is ready.
+---
+
+<Step id="make-stock">
+  Put the <Qty ref="anchovies"/>, <Qty ref="kombu"/> and <Qty ref="radish"/> in a pot with the
+  <Qty ref="water"/>. Bring it to a gentle boil and lift out the kombu as it begins to
+  bubble, then simmer for <Dur step="make-stock"/> in all, until the radish is nearly tender.
+  Strain out the anchovies and keep the radish in the stock.
+</Step>
+
+<Step id="cut-vegetables">
+  While the stock simmers, cut the <Qty ref="potato"/>, <Qty ref="courgette"/>,
+  <Qty ref="onion"/>, <Qty ref="mushrooms"/>, <Qty ref="tofu"/> and <Qty ref="spring-onion"/> as
+  needed. This takes <Dur step="cut-vegetables"/>.
+</Step>
+
+<Step id="simmer-potato">
+  Dissolve the <Qty ref="doenjang"/> in the stock through a small sieve, pressing it with the
+  back of a spoon. Add the potato, onion and <Qty ref="garlic"/> and simmer for
+  <Dur step="simmer-potato"/>, until the potato is nearly tender.
+</Step>
+
+<Step id="add-vegetables-tofu">
+  Add the courgette, mushrooms and <Qty ref="gochugaru"/>, then lay the tofu on top. Simmer for
+  <Dur step="add-vegetables-tofu"/>, until the courgette is tender and the stew has thickened.
+</Step>
+
+<Step id="finish-stew">
+  Scatter in the spring onion and cook for <Dur step="finish-stew"/> more. Serve bubbling
+  hot, straight from the pot.
+</Step>

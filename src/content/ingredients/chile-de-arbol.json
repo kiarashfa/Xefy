@@ -1,0 +1,73 @@
+{
+  "id": "chile-de-arbol",
+  "name": "Chile de Árbol",
+  "proseName": "chiles de árbol",
+  "category": "spice",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Dried, whole",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168570",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168570/nutrients",
+      "nutritionPer100g": {
+        "kcal": 324,
+        "protein": 10.58,
+        "fat": 5.81,
+        "carbs": 69.86,
+        "fiber": 28.7,
+        "sugars": 41.06,
+        "calcium": 45,
+        "iron": 6.04,
+        "magnesium": 88,
+        "phosphorus": 159,
+        "potassium": 1870,
+        "sodium": 91,
+        "zinc": 1.02,
+        "copper": 0.228,
+        "manganese": 0.821,
+        "seleniumMcg": 3.5,
+        "vitaminC": 31.4,
+        "thiamin": 0.081,
+        "riboflavin": 1.205,
+        "niacin": 8.669,
+        "vitaminB6": 0.81,
+        "folateMcg": 51,
+        "choline": 84.3,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 1324,
+        "vitaminE": 3.14,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 108.2,
+        "saturatedFat": 0.813,
+        "monounsaturatedFat": 0.468,
+        "polyunsaturatedFat": 3.079,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 37,
+        "densitySource": "measured"
+      },
+      "sourceNote": "USDA has no chile de árbol record. Cited against its generic sun-dried hot chile profile, the closest dried-chile nutrient set it publishes.",
+      "countUnit": {
+        "singular": "dried chile de árbol",
+        "plural": "dried chiles de árbol",
+        "grams": 1
+      }
+    }
+  ],
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Bird's beak chilli",
+        "lang": "en"
+      }
+    ]
+  }
+}

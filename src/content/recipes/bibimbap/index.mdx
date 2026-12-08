@@ -1,0 +1,202 @@
+---
+title: Bibimbap
+subtitle: Rice topped with seasoned vegetables, marinated beef and a fried egg, stirred together at the table with a sweet gochujang sauce. A serving is one bowl.
+label: Bowl
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [korean]
+  course: [main-course]
+  method: [sauteing, blanching, boiling]
+names:
+  searchOnly: ["bibimbab", "bi bim bap", "bibim bap", "korean mixed rice"]
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: sushi
+    amount: 360
+    unit: g
+    note: short-grain, weighed raw
+  - id: beef
+    ingredientRef: beef-topside
+    form: raw
+    amount: 240
+    unit: g
+    note: sliced thinly across the grain
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 20
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 20
+    unit: g
+    portions:
+      - { id: sugar-beef, amount: 8 }
+      - { id: sugar-sauce, amount: 12 }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 14
+    unit: g
+    note: finely minced
+    portions:
+      - { id: garlic-beef, amount: 8 }
+      - { id: garlic-namul, amount: 6 }
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 33
+    unit: ml
+    portions:
+      - { id: sesame-oil-beef, amount: 8 }
+      - { id: sesame-oil-namul, amount: 10 }
+      - { id: sesame-oil-sauce, amount: 15 }
+  - id: spinach
+    ingredientRef: spinach
+    form: raw
+    amount: 200
+    unit: g
+  - id: bean-sprouts
+    ingredientRef: bean-sprouts
+    form: raw
+    amount: 200
+    unit: g
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 120
+    unit: g
+    note: cut into matchsticks
+  - id: courgette
+    ingredientRef: courgette
+    form: raw
+    amount: 160
+    unit: g
+    note: cut into half-moons
+  - id: shiitake
+    ingredientRef: shiitake
+    form: dried
+    amount: 12
+    unit: g
+    note: soaked in warm water until soft, stems removed, sliced
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: salt-spinach, amount: 2 }
+      - { id: salt-sprouts, amount: 2 }
+      - { id: salt-vegetables, amount: 2 }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 24
+    unit: ml
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1520
+    unit: ml
+    consumedFraction: 0.02
+    consumedFractionNote: The blanching water is poured away; only the small share that goes into the sauce is eaten.
+    portions:
+      - { id: blanching-water, amount: 1500 }
+      - { id: sauce-water, amount: 20 }
+  - id: egg
+    ingredientRef: egg
+    form: fried
+    amount: 180
+    unit: g
+  - id: gochujang
+    ingredientRef: gochujang
+    form: standard
+    amount: 60
+    unit: g
+  - id: sesame-seeds
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 6
+    unit: g
+    note: toasted
+steps:
+  - { id: marinate-beef, durationMin: 8, type: active, phase: prep }
+  - { id: cook-rice, durationMin: 30, type: passive }
+  - { id: rest-beef, durationMin: 20, type: "parallel-with:cook-rice", phase: rest }
+  - { id: make-sauce, durationMin: 3, type: "parallel-with:cook-rice", phase: prep }
+  - { id: blanch-namul, durationMin: 12, type: "parallel-with:cook-rice", phase: prep }
+  - { id: saute-vegetables, durationMin: 12, type: "parallel-with:cook-rice", phase: cook }
+  - { id: cook-beef, durationMin: 5, type: active, phase: cook }
+  - { id: fry-eggs, durationMin: 4, type: active, phase: cook }
+  - { id: assemble, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The seasoned vegetables and the sauce keep for two days in the refrigerator. Cook the rice, beef and eggs just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Serve the cold vegetables over hot rice, or warm them briefly in a pan before assembling.
+notes:
+  techniqueRationale:
+    - stepId: blanch-namul
+      text: Each vegetable is cooked and seasoned separately so that it keeps its own colour, texture and flavour. The bowl is about contrast, and a single mixed sauté would blur it into one taste.
+  commonPitfalls:
+    - stepId: blanch-namul
+      text: Spinach and bean sprouts hold water. Squeeze them thoroughly before seasoning, or the oil and salt slide off and the bowl turns watery under the sauce.
+---
+
+<Step id="marinate-beef">
+  Combine the <Qty ref="beef"/> with the <Qty ref="soy"/>, <Qty ref="sugar-beef"/>,
+  <Qty ref="garlic-beef"/> and <Qty ref="sesame-oil-beef"/> in a bowl and mix by hand for
+  <Dur step="marinate-beef"/>, until each slice is coated.
+</Step>
+
+<Step id="cook-rice">
+  Rinse the <Qty ref="rice"/> in several changes of cold water until the water runs almost
+  clear, then drain it well. Cook it in a heavy pan with a tight lid, and leave it covered
+  for the last part of the time, for <Dur step="cook-rice"/> in all. Keep it warm.
+</Step>
+
+<Step id="rest-beef">
+  Leave the beef to marinate for <Dur step="rest-beef"/>.
+</Step>
+
+<Step id="make-sauce">
+  Stir the <Qty ref="gochujang"/>, <Qty ref="sugar-sauce"/>, <Qty ref="sesame-oil-sauce"/>
+  and <Qty ref="sauce-water"/> together for <Dur step="make-sauce"/>, until smooth and glossy.
+</Step>
+
+<Step id="blanch-namul">
+  Bring the <Qty ref="blanching-water"/> to the boil. Blanch the <Qty ref="spinach"/> briefly,
+  lift it into cold water, then squeeze it dry and season it with the
+  <Qty ref="salt-spinach"/>, half of the <Qty ref="garlic-namul"/> and half of the
+  <Qty ref="sesame-oil-namul"/>. Blanch the <Qty ref="bean-sprouts"/> in the same water until
+  just tender, drain and squeeze them dry, and season them with the <Qty ref="salt-sprouts"/>
+  and the rest of the garlic and sesame oil. The whole step takes <Dur step="blanch-namul"/>.
+</Step>
+
+<Step id="saute-vegetables">
+  Heat a little of the <Qty ref="oil"/> in a frying pan and cook the <Qty ref="carrot"/>
+  with a pinch of the <Qty ref="salt-vegetables"/> until tender but still bright, then tip
+  it out. Cook the <Qty ref="courgette"/> and the drained <Qty ref="shiitake"/> in turn in
+  the rest of the oil in the same way, seasoning each lightly. Keep each vegetable in its own
+  pile. This takes <Dur step="saute-vegetables"/>.
+</Step>
+
+<Step id="cook-beef">
+  Cook the marinated beef in a hot pan, spreading it out so that it browns rather than
+  stews, for <Dur step="cook-beef"/>, until cooked through and lightly caramelised.
+</Step>
+
+<Step id="fry-eggs">
+  Fry the <Qty ref="egg"/> in the pan that cooked the vegetables, which still holds a film of
+  oil, for <Dur step="fry-eggs"/>, until the whites are set and the yolks are still runny.
+</Step>
+
+<Step id="assemble">
+  Divide the rice between wide bowls. Arrange the vegetables and the beef over it in
+  separate piles, set a fried egg in the centre and scatter over the
+  <Qty ref="sesame-seeds"/>. Serve with the sauce, which is stirred through at the table.
+  This takes <Dur step="assemble"/>.
+</Step>

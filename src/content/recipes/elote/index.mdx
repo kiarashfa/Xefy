@@ -1,0 +1,89 @@
+---
+title: Elote
+subtitle: Charred ears of corn spread with mayonnaise and soured cream, rolled in crumbled cotija, dusted with chilli and finished with lime, one ear to a serving.
+description: Elote, Mexican street corn, grilled in the husk until charred, then dressed with a mayonnaise and cream mixture, cotija, chilli powder and lime.
+label: On the cob
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [snack, side]
+  method: [grilling]
+names:
+  alsoKnownAs:
+    - { name: "Mexican street corn", region: United States, lang: en }
+    - { name: "Elote asado", region: Mexico, lang: es }
+  notToBeConfusedWith:
+    - name: Esquites
+      note: The same dressing on loose kernels cut from the cob and served in a cup, usually with the kernels boiled or fried rather than grilled and often with broth.
+  searchOnly: ["elotes", "street corn", "mexican corn on the cob", "elote callejero"]
+ingredients:
+  - id: corn
+    ingredientRef: corn
+    form: fresh
+    amount: 400
+    unit: g
+    note: whole husked ears, weighed as the kernels alone; left on the cob and in their husks to grill
+  - id: mayonnaise
+    ingredientRef: mayonnaise
+    form: regular
+    amount: 60
+    unit: g
+  - id: cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 60
+    unit: g
+    note: standing in for Mexican crema
+  - id: cotija
+    ingredientRef: cotija
+    form: crumbled
+    amount: 60
+    unit: g
+    note: finely crumbled
+  - id: chilli-powder
+    ingredientRef: ancho-chilli
+    form: dried
+    amount: 4
+    unit: g
+    note: ground to a powder
+  - id: lime-juice
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 30
+    unit: ml
+steps:
+  - { id: grill-corn, durationMin: 20, type: active, phase: cook }
+  - { id: mix-dressing, durationMin: 3, type: "parallel-with:grill-corn", phase: prep }
+  - { id: dress, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The corn can be grilled up to an hour before, kept warm in its husks, and dressed at the last moment.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: grill-corn
+      text: Leaving the husks on steams the kernels tender in their own moisture while the outside chars, so the corn is both juicy and smoky.
+  commonPitfalls:
+    - stepId: dress
+      text: Dressing corn that has gone cold makes the mayonnaise mixture sit as a film instead of melting into the kernels, so spread it on while the ears are still hot.
+---
+
+<Step id="grill-corn">
+  Grill the <Qty ref="corn"/> over a medium-high heat with the husks left on, turning often,
+  until the husks are blackened and the kernels beneath are tender. Peel the husks back to
+  form a handle and char the kernels directly over the heat until they are spotted with
+  brown. The whole process takes about <Dur step="grill-corn"/>.
+</Step>
+
+<Step id="mix-dressing">
+  While the corn grills, stir the <Qty ref="mayonnaise"/> and <Qty ref="cream"/> together
+  until smooth.
+</Step>
+
+<Step id="dress">
+  Spread the mayonnaise mixture over each hot ear, then roll the ears in the
+  <Qty ref="cotija"/> so it clings. Dust with the <Qty ref="chilli-powder"/> and squeeze the
+  <Qty ref="lime-juice"/> over the top. Dressing takes about <Dur step="dress"/>.
+</Step>

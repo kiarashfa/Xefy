@@ -1,0 +1,68 @@
+---
+title: Quesadillas
+subtitle: "Corn tortillas folded around melting Oaxaca cheese and cooked on a hot pan until the cheese runs and the edges blister. A serving is three small quesadillas."
+description: "Mexican quesadillas de maíz: small corn tortillas filled with shredded queso Oaxaca, folded in half and cooked on a hot, lightly oiled pan until the cheese melts and the tortilla blisters."
+label: Corn and Oaxaca cheese
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [snack, main-course]
+  method: [pan-frying]
+names:
+  searchOnly: ["quesadilla", "quesadillas de queso", "quesadillas de maiz", "corn quesadilla"]
+ingredients:
+  - id: tortillas
+    ingredientRef: corn-tortilla
+    form: small
+    amount: 360
+    unit: g
+  - id: cheese
+    ingredientRef: queso-oaxaca
+    form: fresh
+    amount: 300
+    unit: g
+    note: pulled into thin strands
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+    consumedFraction: 0.5
+    consumedFractionNote: Only a thin film of the oil coats the pan and the tortillas; the rest is wiped away. The fraction is an editorial estimate.
+steps:
+  - { id: warm-tortillas, durationMin: 3, type: active, phase: prep }
+  - { id: fill, durationMin: 5, type: active, phase: prep }
+  - { id: cook, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The quesadillas are best cooked just before they are eaten. The filled, folded tortillas can be held under a damp cloth for a short while before cooking.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: warm-tortillas
+      text: Warming the tortillas first makes them pliable enough to fold without cracking along the crease, which is where the cheese would otherwise escape.
+  commonPitfalls:
+    - stepId: cook
+      text: A pan that is too cool melts the cheese before the tortilla has crisped and leaves a limp, greasy quesadilla, while one that is too hot scorches the tortilla before the cheese has melted. Keep the heat at medium and turn each quesadilla once.
+---
+
+<Step id="warm-tortillas">
+  Warm the <Qty ref="tortillas"/> in a dry pan or on a comal for
+  <Dur step="warm-tortillas"/>, until soft and pliable, and keep them wrapped in a
+  cloth.
+</Step>
+
+<Step id="fill">
+  Lay a tortilla flat and put a share of the <Qty ref="cheese"/> over one half,
+  leaving a narrow border. Fold the other half over and press down gently. Fill them
+  all in <Dur step="fill"/>.
+</Step>
+
+<Step id="cook">
+  Heat a wide pan over a medium heat and brush it lightly with the <Qty ref="oil"/>.
+  Cook the quesadillas in batches for <Dur step="cook"/> in all, pressing gently and
+  turning once, until the cheese has melted and the tortillas are blistered and
+  golden in places. Serve at once.
+</Step>

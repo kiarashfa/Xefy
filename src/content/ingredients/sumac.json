@@ -1,0 +1,34 @@
+{
+  "id": "sumac",
+  "name": "Sumac",
+  "proseName": "sumac",
+  "category": "spice",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "ground",
+      "label": "Ground",
+      "sourceDataset": "Foods 2022, 11(4), 538: Rhus coriaria from Sicily, Table 1 (published proximate analysis)",
+      "sourceId": "10.3390/foods11040538",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8871098/",
+      "sourceNote": "USDA FoodData Central carries no sumac record and no honest stand-in, so these figures come from a published proximate analysis of ground Rhus coriaria fruit (protein 3.47, fat 9.56, crude fibre 33.21 g per 100 g). The paper does not determine carbohydrate or energy: carbohydrate here is by difference from its moisture, ash, protein and fat (75.55 g, fibre included, as USDA counts it) and energy is calculated from those with the standard 4, 4 and 9 kcal per gram. Micronutrients are left out rather than guessed. The density is a ground-spice class estimate.",
+      "nutritionPer100g": {
+        "kcal": 269,
+        "protein": 3.47,
+        "carbs": 75.55,
+        "fat": 9.56,
+        "fiber": 33.21
+      },
+      "density": {
+        "gPerTsp": 1.4,
+        "gPerTbsp": 4.5,
+        "densitySource": "estimated",
+        "densityClass": "ground-spice"
+      }
+    }
+  ]
+}

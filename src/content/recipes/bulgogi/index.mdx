@@ -1,0 +1,132 @@
+---
+title: Bulgogi
+subtitle: Thin slices of beef marinated in soy sauce, pear, garlic and sesame, then cooked quickly over high heat with onion and spring onion. A serving is a quarter of the pan.
+label: Pan-cooked
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [main-course]
+  method: [stir-frying, grilling]
+names:
+  notToBeConfusedWith:
+    - name: Neobiani
+      note: The older court dish of broad, thin slices of beef marinated and grilled whole over a flame, not stir-fried in a pan with onion and its marinade.
+  searchOnly: ["bulgoki", "bulgogi beef", "korean bbq beef"]
+ingredients:
+  - id: beef
+    ingredientRef: ribeye
+    form: raw
+    amount: 600
+    unit: g
+    note: sliced very thinly across the grain
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 60
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 30
+    unit: g
+  - id: pear
+    ingredientRef: korean-pear
+    form: raw
+    amount: 120
+    unit: g
+    note: peeled, cored and finely grated
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    portions:
+      - { id: onion-marinade, amount: 80, note: finely grated }
+      - { id: onion-pan, amount: 120, note: sliced into thin half-moons }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 25
+    unit: g
+    note: finely minced
+  - id: mirin
+    ingredientRef: mirin
+    form: standard
+    amount: 30
+    unit: ml
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 20
+    unit: ml
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 50
+    unit: g
+    note: cut into short lengths
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+  - id: sesame-seeds
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 8
+    unit: g
+    note: toasted
+steps:
+  - { id: slice-beef, durationMin: 10, type: active, phase: prep }
+  - { id: make-marinade, durationMin: 8, type: active, phase: prep }
+  - { id: marinate, durationMin: 60, type: passive }
+  - { id: slice-vegetables, durationMin: 8, type: "parallel-with:marinate", phase: prep }
+  - { id: cook-bulgogi, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The beef can sit in its marinade in the refrigerator for up to a day before cooking. Cook it just before serving.
+  freezable: true
+  freezeInstructions: Freeze the raw beef in its marinade in a flat, sealed bag. Thaw it in the refrigerator overnight.
+  reheatInstructions: Reheat leftovers briefly in a hot pan so the beef does not toughen.
+notes:
+  techniqueRationale:
+    - stepId: make-marinade
+      text: Grated pear and onion contain protease enzymes that soften the surface of the meat, and their sugar helps it caramelise in the pan. This is why the marinade is grated rather than chopped.
+  commonPitfalls:
+    - stepId: cook-bulgogi
+      text: Crowding the pan drops its heat, so the beef stews in its own juice and turns grey instead of browning. Cook in batches over high heat, and keep the slices spread out.
+---
+
+<Step id="slice-beef">
+  Slice the <Qty ref="beef"/> across the grain into slices that are as thin as a knife
+  allows. A piece that is half-frozen cuts more cleanly. This takes <Dur step="slice-beef"/>.
+</Step>
+
+<Step id="make-marinade">
+  Stir the <Qty ref="soy"/>, <Qty ref="sugar"/>, <Qty ref="mirin"/>, <Qty ref="sesame-oil"/>
+  and <Qty ref="pepper"/> together until the sugar dissolves, then add the <Qty ref="pear"/>,
+  the <Qty ref="onion-marinade"/> and the <Qty ref="garlic"/>. Work the beef through the
+  marinade by hand until every slice is coated. This takes <Dur step="make-marinade"/>.
+</Step>
+
+<Step id="marinate">
+  Cover the beef and leave it in the refrigerator for <Dur step="marinate"/>.
+</Step>
+
+<Step id="slice-vegetables">
+  While the beef marinates, prepare the <Qty ref="onion-pan"/> and the <Qty ref="spring-onion"/>
+  in <Dur step="slice-vegetables"/>.
+</Step>
+
+<Step id="cook-bulgogi">
+  Heat the <Qty ref="oil"/> in a large frying pan or griddle until smoking. Cook the beef in
+  batches with its marinade, spreading it out, along with the onion, for
+  <Dur step="cook-bulgogi"/> in all, until the beef is browned at the edges and just cooked
+  through and the juices have thickened to a glaze. Fold in the spring onion for the last
+  moments, and scatter over the <Qty ref="sesame-seeds"/>.
+</Step>

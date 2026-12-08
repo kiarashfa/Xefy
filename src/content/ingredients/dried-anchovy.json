@@ -1,0 +1,64 @@
+{
+  "id": "dried-anchovy",
+  "name": "Dried Anchovy",
+  "proseName": "dried anchovy",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Myeolchi",
+        "region": "Korea",
+        "lang": "ko"
+      }
+    ]
+  },
+  "category": "seafood",
+  "animalOrigin": "fish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "fish"
+  ],
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Dried whole",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174182",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174182/nutrients",
+      "sourceNote": "USDA publishes no record for dried anchovy. This is its record for raw European anchovy, the same fish before drying.",
+      "nutritionCaveat": "Cited against raw anchovy. Dried anchovy holds a fraction of the water, so it is several times as concentrated as these figures show; USDA publishes no dried-anchovy record.",
+      "nutritionPer100g": {
+        "kcal": 131,
+        "protein": 20.35,
+        "fat": 4.84,
+        "carbs": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 147,
+        "iron": 3.25,
+        "magnesium": 41,
+        "phosphorus": 174,
+        "potassium": 383,
+        "sodium": 104,
+        "zinc": 1.72,
+        "copper": 0.211,
+        "manganese": 0.07,
+        "seleniumMcg": 36.5,
+        "vitaminC": 0,
+        "thiamin": 0.055,
+        "riboflavin": 0.256,
+        "niacin": 14.024,
+        "vitaminB6": 0.143,
+        "folateMcg": 9,
+        "vitaminB12Mcg": 0.62,
+        "vitaminAMcg": 15,
+        "vitaminE": 0.57,
+        "vitaminKMcg": 0.1,
+        "saturatedFat": 1.282,
+        "monounsaturatedFat": 1.182,
+        "polyunsaturatedFat": 1.637,
+        "cholesterol": 60
+      }
+    }
+  ]
+}

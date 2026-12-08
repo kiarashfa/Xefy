@@ -1,0 +1,88 @@
+{
+  "id": "dried-lime",
+  "name": "Dried Lime",
+  "proseName": "dried limes",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Limoo amani",
+        "region": "Iran",
+        "lang": "fa"
+      }
+    ],
+    "searchOnly": [
+      "dried lime",
+      "dry limes",
+      "omani lime",
+      "omani limes",
+      "limoo omani",
+      "limu omani",
+      "loomi",
+      "black lime",
+      "black limes"
+    ]
+  },
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "whole",
+      "label": "Whole, sun-dried",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168155",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168155/nutrients",
+      "nutritionPer100g": {
+        "kcal": 30,
+        "protein": 0.7,
+        "fat": 0.2,
+        "carbs": 10.54,
+        "fiber": 2.8,
+        "sugars": 1.69,
+        "calcium": 33,
+        "iron": 0.6,
+        "magnesium": 6,
+        "phosphorus": 18,
+        "potassium": 102,
+        "sodium": 2,
+        "zinc": 0.11,
+        "copper": 0.065,
+        "manganese": 0.008,
+        "seleniumMcg": 0.4,
+        "vitaminC": 29.1,
+        "thiamin": 0.03,
+        "riboflavin": 0.02,
+        "niacin": 0.2,
+        "vitaminB6": 0.043,
+        "folateMcg": 8,
+        "choline": 5.1,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 2,
+        "vitaminE": 0.22,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.6,
+        "saturatedFat": 0.022,
+        "monounsaturatedFat": 0.019,
+        "polyunsaturatedFat": 0.055,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "countUnit": {
+        "singular": "dried lime",
+        "plural": "dried limes",
+        "grams": 8
+      },
+      "sourceNote": "USDA has no record for dried limes, which are whole limes boiled in brine and sun-dried until hollow and pale or black. This is its record for raw lime, the same fruit before drying. The drying removes most of the water, so a gram of dried lime holds several times the solids of a gram of fresh. The density is a class estimate for dried leafy herbs, since USDA publishes nothing for the dried fruit.",
+      "nutritionCaveat": "Cited against raw lime. A dried lime has lost most of its water and gained a salt cure, so it is several times as concentrated as these figures show; USDA publishes no record for the dried fruit.",
+      "density": {
+        "gPerTsp": 0.7,
+        "gPerTbsp": 2.1,
+        "densitySource": "estimated",
+        "densityClass": "leafy-dried-herb"
+      }
+    }
+  ]
+}

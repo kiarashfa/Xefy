@@ -1,0 +1,111 @@
+---
+title: Harissa
+subtitle: A Tunisian paste of sun-dried chillies pounded with garlic, caraway and coriander and kept under olive oil; a serving is one tablespoon.
+description: "Tunisian harissa made the traditional way: dried chillies soaked, drained and pounded with garlic, salt and ground seeds, then sealed under a layer of olive oil."
+label: Tunisian
+defaultServings: 12
+difficulty: Easy
+tags:
+  cuisine: [tunisian]
+  course: [condiment, sauce]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: Harīsa, region: Tunisia, lang: ar, note: The Arabic form of the name, from a verb meaning to break into pieces. }
+  notToBeConfusedWith:
+    - name: Armenian harisa
+      note: A porridge of wheat and chicken, cooked for hours and beaten smooth. It shares a name and nothing else with the Tunisian chilli paste.
+  searchOnly: ["harisa", "harrisa", "harissa paste", "tunisian harissa"]
+ingredients:
+  - id: chillies
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 100
+    unit: g
+    consumedFraction: 0.85
+    consumedFractionNote: "The stalks and seeds are removed and thrown away; their share of a dried pod is an editorial estimate."
+    note: stalks and seeds removed
+  - id: soaking-water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    consumedFraction: 0.2
+    consumedFractionNote: "The chillies take up a fraction of the soaking water; the rest is drained off."
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    note: peeled
+  - id: caraway
+    ingredientRef: caraway
+    form: whole
+    amount: 4
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 3
+    unit: g
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 70
+    unit: ml
+    portions:
+      - { id: oil-paste, amount: 40 }
+      - { id: oil-seal, amount: 30, note: to cover the jar }
+steps:
+  - { id: trim-chillies, durationMin: 8, type: active, phase: prep }
+  - { id: soak, durationMin: 30, type: passive }
+  - { id: pound, durationMin: 15, type: active, phase: prep }
+  - { id: pack, durationMin: 4, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The paste keeps for three weeks in the fridge as long as the surface stays covered with oil. Smooth the top and add a little more oil each time some is taken out.
+  freezable: true
+  freezeInstructions: Freeze in small portions, in ice-cube trays or small jars, for up to six months. Thaw in the fridge and re-seal with oil.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: pack
+      text: The layer of oil is what preserves the paste. It keeps air off the surface, where the chilli would otherwise darken and mould.
+  commonPitfalls:
+    - stepId: pound
+      text: Chillies that go into the mortar wet make a loose paste that sours within days. Squeeze them as dry as possible after soaking.
+---
+
+<Step id="trim-chillies">
+  Split each of the <Qty ref="chillies"/> lengthways and pull out the stalks and the seeds,
+  discarding both. Tear the pods into large pieces.
+</Step>
+
+<Step id="soak">
+  Cover the pieces with the <Qty ref="soaking-water"/>, brought to the boil and taken off the
+  heat, and leave them for <Dur step="soak"/> until they are completely soft. Drain, then
+  squeeze the pieces firmly in the hand to press out as much water as they will give.
+</Step>
+
+<Step id="pound">
+  Pound the <Qty ref="garlic"/>, the <Qty ref="caraway"/>, the <Qty ref="cumin"/>, the
+  <Qty ref="coriander"/> and the <Qty ref="salt"/> to a rough paste in a large mortar. Add the
+  chillies a handful at a time, working each addition in before the next, and pound for
+  <Dur step="pound"/>. Loosen with the <Qty ref="oil-paste"/> as the paste comes together. It is
+  ready when it is thick and coarse, with no whole pieces of skin left.
+</Step>
+
+<Step id="pack">
+  Press the paste firmly into a clean jar to leave no air pockets, smooth the surface and pour
+  the <Qty ref="oil-seal"/> over it to form a continuous layer. This takes <Dur step="pack"/>;
+  close the jar and keep it in the fridge.
+</Step>

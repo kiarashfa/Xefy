@@ -1,0 +1,167 @@
+---
+label: Goat stew
+defaultServings: 6
+difficulty: Medium
+ingredients:
+  - id: goat
+    ingredientRef: goat
+    form: raw
+    amount: 1000
+    unit: g
+    note: boneless, cut into large chunks
+  - id: guajillo
+    ingredientRef: guajillo-chilli
+    form: dried
+    amount: 40
+    unit: g
+    note: stemmed and deseeded
+  - id: ancho
+    ingredientRef: ancho-chilli
+    form: dried
+    amount: 20
+    unit: g
+    note: stemmed and deseeded
+  - id: arbol
+    ingredientRef: chile-de-arbol
+    form: dried
+    amount: 4
+    unit: g
+    note: stems removed
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 120
+    unit: g
+    portions:
+      - { id: onion-adobo, amount: 60, note: roughly chopped, for the adobo }
+      - { id: onion-topping, amount: 60, note: finely diced, for serving }
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 3
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 0.5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 1
+    unit: g
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+  - id: vinegar
+    ingredientRef: cider-vinegar
+    form: standard
+    amount: 60
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 16
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1200
+    unit: ml
+  - id: tortillas
+    ingredientRef: corn-tortilla
+    form: small
+    amount: 300
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 134
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.3
+    consumedFractionNote: Only the juice squeezed from the wedge at the table is eaten; most of the peel, pith and flesh is left behind.
+steps:
+  - { id: toast-chillies, durationMin: 3, type: active, phase: prep }
+  - { id: soak-chillies, durationMin: 15, type: passive }
+  - { id: blend-adobo, durationMin: 3, type: active, phase: prep }
+  - { id: marinate, durationMin: 240, type: passive }
+  - { id: braise, durationMin: 180, type: passive }
+  - { id: warm-tortillas, durationMin: 3, type: "parallel-with:braise", phase: cook }
+  - { id: serve, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The goat can marinate, covered and refrigerated, overnight before braising. The finished stew keeps, covered and refrigerated, for up to three days and improves on the second.
+  freezable: true
+  freezeInstructions: Freeze the stew in a sealed container.
+  reheatInstructions: Reheat gently in a covered pot until hot through.
+notes:
+  techniqueRationale:
+    - stepId: marinate
+      text: Goat has a strong, gamey flavour and the vinegar-and-spice adobo works on it for hours before the braise, which is what tames it. Skipping the marinade leaves the stew tasting of the meat rather than the chillies.
+  commonPitfalls:
+    - stepId: braise
+      text: A hard boil toughens goat and clouds the broth. Keep the pot at a bare simmer with the lid on, and keep the meat covered by the liquid.
+---
+
+<Step id="toast-chillies">
+  Toast the <Qty ref="guajillo"/>, <Qty ref="ancho"/> and <Qty ref="arbol"/> in a dry
+  pan, turning constantly for <Dur step="toast-chillies"/>, until they are fragrant
+  and pliable. Do not let them scorch.
+</Step>
+
+<Step id="soak-chillies">
+  Cover the toasted chillies with just-boiled water and leave them to soften for
+  <Dur step="soak-chillies"/>, then drain.
+</Step>
+
+<Step id="blend-adobo">
+  Blend the softened chillies with the <Qty ref="onion-adobo"/>, <Qty ref="garlic"/>,
+  <Qty ref="cumin"/>, <Qty ref="oregano"/>, <Qty ref="cloves"/>, <Qty ref="pepper"/>,
+  <Qty ref="cinnamon"/>, <Qty ref="vinegar"/> and <Qty ref="salt"/> for
+  <Dur step="blend-adobo"/>, until smooth. Pass the adobo through a sieve.
+</Step>
+
+<Step id="marinate">
+  Coat the <Qty ref="goat"/> thoroughly in the adobo. Cover and marinate,
+  refrigerated, for <Dur step="marinate"/>.
+</Step>
+
+<Step id="braise">
+  Put the goat and all of its adobo in a heavy pot with the <Qty ref="bay"/> and
+  <Qty ref="water"/>. Cover and simmer gently for <Dur step="braise"/>, until the
+  goat is very tender and falls from a spoon.
+</Step>
+
+<Step id="warm-tortillas">
+  Near the end of the braise, warm the <Qty ref="tortillas"/> briefly over direct
+  heat until soft and lightly charred, and keep them wrapped in a cloth.
+</Step>
+
+<Step id="serve">
+  Ladle the goat and its red broth into bowls. Scatter with the
+  <Qty ref="onion-topping"/> and <Qty ref="coriander"/> and serve with the tortillas
+  and the <Qty ref="lime"/>.
+</Step>

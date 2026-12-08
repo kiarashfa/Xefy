@@ -1,0 +1,82 @@
+---
+title: Corn Tortillas
+subtitle: Thin discs of nixtamalised corn dough, pressed and cooked on a dry griddle until they puff, one tortilla to a serving.
+description: Corn tortillas from masa harina, mixed to a soft dough, rested, pressed thin and cooked on a hot dry comal or cast-iron pan until they puff.
+label: Masa harina
+defaultServings: 12
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [bread, side]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: "Tortillas de maíz", region: Mexico, lang: es }
+  notToBeConfusedWith:
+    - name: Flour tortilla
+      note: Made from wheat flour and fat rather than nixtamalised corn, so it is softer, larger and stretchier, and the usual wrapper for burritos rather than tacos.
+      slugRef: flour-tortillas
+    - name: Tortilla española
+      note: A thick Spanish omelette of eggs and potato, not a flatbread.
+  searchOnly: ["tortillas de maiz", "corn tortilla", "homemade tortillas", "masa harina tortillas"]
+ingredients:
+  - id: masa-harina
+    ingredientRef: maize-meal
+    form: masa-harina
+    amount: 250
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 320
+    unit: ml
+    note: warm
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+steps:
+  - { id: make-dough, durationMin: 5, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 15, type: passive }
+  - { id: press, durationMin: 10, type: active, phase: prep }
+  - { id: cook, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dough keeps for a day, wrapped airtight in the refrigerator; knead in a little water to loosen it before pressing.
+  freezable: true
+  freezeInstructions: Freeze cooked, cooled tortillas in a stack with a sheet of baking paper between each for up to three months.
+  reheatInstructions: Warm each tortilla for a few seconds a side on a hot dry griddle, or steam a stack wrapped in a damp cloth.
+notes:
+  techniqueRationale:
+    - stepId: rest-dough
+      text: Masa harina is a fine, dry flour that absorbs water slowly, so a rest lets the dough finish hydrating and stops it cracking at the edges when pressed.
+  commonPitfalls:
+    - stepId: make-dough
+      text: A dough that cracks at the rim when a ball is flattened is too dry, and one that sticks to the plastic is too wet; work in water or flour a spoonful at a time until a pressed disc has smooth edges.
+---
+
+<Step id="make-dough">
+  Stir the <Qty ref="salt"/> into the <Qty ref="masa-harina"/>, then work in the
+  <Qty ref="water"/> with the hands until the mixture comes together into a soft,
+  smooth dough that feels like modelling clay and does not stick to the fingers.
+  This takes about <Dur step="make-dough"/>.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough with a damp cloth and leave it for <Dur step="rest-dough"/>.
+</Step>
+
+<Step id="press">
+  Divide the dough into as many equal balls as tortillas are being made and keep
+  them covered. Press each ball between two sheets of plastic in a tortilla press,
+  or under a flat-bottomed pan, to a round about <Len cm={15}/> across and just
+  under three millimetres thick. This takes about <Dur step="press"/>.
+</Step>
+
+<Step id="cook">
+  Heat a dry comal, griddle or cast-iron pan over a medium-high heat. Peel the
+  tortilla from the plastic and lay it on the surface. Cook for half a minute,
+  turn and cook for a full minute, then turn once more and cook until the tortilla
+  puffs and carries pale brown flecks. Stack the cooked tortillas in a cloth to
+  steam and soften. Cooking the whole batch takes about <Dur step="cook"/>.
+</Step>

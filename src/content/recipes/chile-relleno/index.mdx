@@ -1,0 +1,146 @@
+---
+title: Chile Relleno
+subtitle: "Roasted, peeled poblano chillies stuffed with melting cheese, coated in a light egg batter, fried and served in a thin tomato broth. A serving is two chillies."
+description: "Chile relleno, the classic battered form: poblano chillies roasted and peeled, stuffed with queso Oaxaca, dredged in flour and a whisked egg-white batter, fried until golden and served in a simple tomato caldillo."
+label: Capeado
+defaultServings: 4
+difficulty: Hard
+tags:
+  cuisine: [mexican]
+  course: [main-course]
+  method: [deep-frying]
+names:
+  notToBeConfusedWith:
+    - name: Chiles en nogada
+      note: A different Puebla dish of poblanos stuffed with a spiced pork and fruit picadillo, covered in a cold walnut cream sauce and pomegranate seeds. It is neither battered nor fried and is not served in tomato broth.
+  searchOnly: ["chiles rellenos", "stuffed poblano", "chile relleno capeado", "relleno"]
+ingredients:
+  - id: poblanos
+    ingredientRef: poblano
+    form: fresh
+    amount: 960
+    unit: g
+  - id: cheese
+    ingredientRef: queso-oaxaca
+    form: fresh
+    amount: 280
+    unit: g
+    note: shredded
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 60
+    unit: g
+  - id: whites
+    ingredientRef: egg
+    form: white
+    amount: 132
+    unit: g
+  - id: yolks
+    ingredientRef: egg
+    form: yolk
+    amount: 68
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 600
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: Most frying oil stays in the pan; the batter absorbs only a small share. The fraction is an editorial estimate.
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 600
+    unit: g
+    note: quartered
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 60
+    unit: g
+    note: roughly chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    portions:
+      - { id: salt-caldillo, amount: 6 }
+      - { id: salt-batter, amount: 4 }
+steps:
+  - { id: roast-chillies, durationMin: 15, type: active, phase: cook }
+  - { id: sweat-chillies, durationMin: 15, type: passive }
+  - { id: simmer-caldillo, durationMin: 15, type: "parallel-with:sweat-chillies", phase: cook }
+  - { id: stuff, durationMin: 10, type: active, phase: prep }
+  - { id: beat-batter, durationMin: 8, type: active, phase: prep }
+  - { id: fry, durationMin: 15, type: active, phase: cook }
+  - { id: serve, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The roasted, peeled and stuffed chillies can be refrigerated, covered, for up to a day before they are battered and fried. The caldillo keeps, covered and refrigerated, for up to three days.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: beat-batter
+      text: Whisking the whites to stiff peaks before the yolks go in gives a batter that puffs into a light, airy coat around the chilli rather than the heavy, greasy crust of a plain flour batter.
+  commonPitfalls:
+    - stepId: fry
+      text: Chillies that are wet when they are floured shed their batter in the oil. Pat each one dry before dredging it, and fry it straight after dipping, because the whisked batter deflates quickly.
+---
+
+<Step id="roast-chillies">
+  Roast the <Qty ref="poblanos"/> directly over a gas flame, under a very hot grill
+  or on a hot dry griddle for <Dur step="roast-chillies"/>, turning them until the
+  skin is blistered and blackened all over.
+</Step>
+
+<Step id="sweat-chillies">
+  Put the hot chillies in a covered bowl and leave them to steam for
+  <Dur step="sweat-chillies"/>. Rub off the skin, and with a small knife make a single
+  lengthwise slit in each chilli, keeping the stems on. Lift out the seeds and the
+  veins through the slit and pat the chillies dry.
+</Step>
+
+<Step id="simmer-caldillo">
+  While the chillies steam, blend the <Qty ref="tomatoes"/> with the
+  <Qty ref="onion"/>, <Qty ref="garlic"/>, <Qty ref="water"/> and
+  <Qty ref="salt-caldillo"/> until smooth. Pour into a saucepan and simmer for
+  <Dur step="simmer-caldillo"/>, until slightly reduced into a thin, bright sauce.
+</Step>
+
+<Step id="stuff">
+  Fill each chilli with the <Qty ref="cheese"/>, pressing the slit closed and
+  securing it with a toothpick if it will not stay shut. Take <Dur step="stuff"/>
+  over this, then dust each chilli with the <Qty ref="flour"/>, shaking off the
+  excess.
+</Step>
+
+<Step id="beat-batter">
+  Whisk the <Qty ref="whites"/> with the <Qty ref="salt-batter"/> to stiff peaks,
+  which takes <Dur step="beat-batter"/>. Fold in the <Qty ref="yolks"/> gently, until
+  just combined.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="frying-oil"/> in a deep, wide pan to <Temp c={180}/>. Holding
+  each chilli by the stem, coat it in the batter and lower it into the oil, in
+  batches without crowding. Fry for <Dur step="fry"/> in all, turning once, until
+  golden on both sides. Drain on a rack.
+</Step>
+
+<Step id="serve">
+  Ladle the hot caldillo into shallow bowls and set the chillies in it, which takes
+  <Dur step="serve"/>. Remove the toothpicks and serve at once.
+</Step>

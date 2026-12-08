@@ -1,0 +1,40 @@
+{
+  "id": "jameed",
+  "name": "Jameed",
+  "proseName": "jameed",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Jameed Karaki",
+        "region": "Jordan",
+        "lang": "ar",
+        "note": "Jameed from Karak, the town most associated with it."
+      }
+    ],
+    "searchOnly": ["jameid", "dried yoghurt", "dried fermented yoghurt", "jameed balls"]
+  },
+  "category": "dairy",
+  "animalOrigin": "dairy",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": ["dairy"],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Dried, hard",
+      "proseQualifier": "dried",
+      "sourceDataset": "Applied Sciences 2024, 14(2), 678: Nutritional and Food Safety Characteristics of Jameed, Tables 2 and 3 (80 Jordanian market samples)",
+      "sourceId": "10.3390/app14020678",
+      "sourceUrl": "https://www.mdpi.com/2076-3417/14/2/678",
+      "sourceNote": "USDA FoodData Central carries no jameed and no dried yoghurt, and its fresh yoghurt record would understate this by many times, so these figures come from a published analysis of eighty hard jameed balls bought in eight Jordanian districts. They are the mean of the eight district means the paper reports: total solids 84.6, protein 47.2, fat 13.4 and ash 16.4 g per 100 g, salt 15.7 g per 100 g. The paper does not determine carbohydrate or energy, so carbohydrate is by difference (7.6 g) and energy is calculated from protein, fat and carbohydrate at 4, 9 and 4 kcal per gram. Sodium is taken as 39.3 per cent of the reported salt. Jameed is dried salted yoghurt, so it is a recipe's ingredient before rehydration; the dish is weighed with it dry. No density is given: it is a hard dry ball.",
+      "nutritionPer100g": {
+        "kcal": 339,
+        "protein": 47.2,
+        "carbs": 7.6,
+        "fat": 13.4,
+        "sodium": 6168
+      }
+    }
+  ]
+}

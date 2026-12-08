@@ -1,0 +1,103 @@
+{
+  "sourceDataset": "USDA FDC Foundation",
+  "sourceId": "2747665",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/2747665/nutrients",
+  "description": "Radishes, red, raw",
+  "category": "Vegetables and Vegetable Products",
+  "publicationDate": "12/18/2025",
+  "retrieved": "2026-12-08",
+  "nutritionPer100g": {
+    "kcal": 19.6,
+    "protein": 0.656,
+    "fat": 0.083,
+    "carbs": 4.057,
+    "fiber": 1.314,
+    "calcium": 21.51,
+    "iron": 0,
+    "magnesium": 8.944,
+    "phosphorus": 17.91,
+    "potassium": 197.8,
+    "sodium": 51.16,
+    "zinc": 0.104,
+    "copper": 0.002,
+    "manganese": 0.07,
+    "vitaminC": 17.76,
+    "vitaminKMcg": 0
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 94.68,
+      "unit": "g"
+    },
+    {
+      "number": "202",
+      "name": "Nitrogen",
+      "amount": 0.105,
+      "unit": "g"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 0.5238,
+      "unit": "g"
+    },
+    {
+      "number": "269.3",
+      "name": "Sugars, Total",
+      "amount": 2.644,
+      "unit": "g"
+    },
+    {
+      "number": "210",
+      "name": "Sucrose",
+      "amount": 0,
+      "unit": "g"
+    },
+    {
+      "number": "211",
+      "name": "Glucose",
+      "amount": 1.562,
+      "unit": "g"
+    },
+    {
+      "number": "212",
+      "name": "Fructose",
+      "amount": 1.082,
+      "unit": "g"
+    },
+    {
+      "number": "213",
+      "name": "Lactose",
+      "amount": 0,
+      "unit": "g"
+    },
+    {
+      "number": "214",
+      "name": "Maltose",
+      "amount": 0,
+      "unit": "g"
+    },
+    {
+      "number": "416",
+      "name": "Biotin",
+      "amount": 0.8625,
+      "unit": "µg"
+    },
+    {
+      "number": "417",
+      "name": "Folate, total",
+      "amount": 63.2,
+      "unit": "µg"
+    },
+    {
+      "number": "428",
+      "name": "Vitamin K (Menaquinone-4)",
+      "amount": 0,
+      "unit": "µg"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": []
+}

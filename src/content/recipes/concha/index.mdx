@@ -1,0 +1,139 @@
+---
+title: Conchas
+subtitle: Soft, lightly sweet yeasted buns capped with a scored sugar paste that cracks into a seashell pattern as it bakes, one bun to a serving.
+description: Conchas, the Mexican pan dulce, with an enriched milk, egg and butter dough, proved twice and topped with a vanilla sugar paste scored in a shell pattern.
+label: Vanilla
+defaultServings: 12
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [bread, breakfast, pastry]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Melonpan
+      note: A Japanese sweet bun with a biscuit-dough crust scored in a grid, a similar idea but a different bread.
+  searchOnly: ["concha bread", "conchas pan dulce", "mexican sweet bread", "pan dulce"]
+ingredients:
+  - id: bread-flour
+    ingredientRef: wheat-flour
+    form: bread
+    amount: 500
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 100
+    unit: g
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 7
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 180
+    unit: ml
+    note: lukewarm
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 100
+    unit: g
+    note: softened
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 8
+    unit: ml
+    portions:
+      - { id: vanilla-dough, amount: 5, note: for the dough }
+      - { id: vanilla-topping, amount: 3, note: for the topping }
+  - id: topping-flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 125
+    unit: g
+  - id: icing-sugar
+    ingredientRef: icing-sugar
+    form: white
+    amount: 110
+    unit: g
+  - id: shortening
+    ingredientRef: vegetable-shortening
+    form: standard
+    amount: 100
+    unit: g
+    note: at room temperature
+steps:
+  - { id: make-dough, durationMin: 20, type: active, phase: prep }
+  - { id: first-prove, durationMin: 75, type: passive }
+  - { id: make-topping, durationMin: 8, type: "parallel-with:first-prove", phase: prep }
+  - { id: shape, durationMin: 20, type: active, phase: prep }
+  - { id: top, durationMin: 12, type: active, phase: prep }
+  - { id: second-prove, durationMin: 50, type: passive }
+  - { id: bake, durationMin: 18, type: passive }
+makeAhead:
+  aheadInstructions: The shaped buns can be topped and left covered in the refrigerator overnight; bring them to room temperature before they are baked.
+  freezable: true
+  freezeInstructions: Freeze the baked, fully cooled conchas in a sealed bag for up to two months.
+  reheatInstructions: Thaw at room temperature, then warm for a few minutes in a moderate oven until soft.
+notes:
+  techniqueRationale:
+    - stepId: make-topping
+      text: The paste has no liquid and little gluten, so it dries and cracks as the bun rises beneath it; this is what opens the scored lines into the shell pattern.
+  commonPitfalls:
+    - stepId: top
+      text: A topping pressed on too thick or without sealing the edges slides off or bakes into a heavy cap; roll it thin and press it to the dough.
+---
+
+<Step id="make-dough">
+  Whisk the <Qty ref="bread-flour"/>, <Qty ref="sugar"/>, <Qty ref="yeast"/> and <Qty ref="salt"/> in a large
+  bowl. Add the <Qty ref="milk"/>, <Qty ref="egg"/> and <Qty ref="vanilla-dough"/> and mix to a rough dough.
+  Work in the <Qty ref="butter"/> a piece at a time, then knead until the dough is smooth, elastic and
+  slightly tacky. This takes about <Dur step="make-dough"/>.
+</Step>
+
+<Step id="first-prove">
+  Shape the dough into a ball, cover the bowl and leave it in a warm place for <Dur step="first-prove"/>,
+  until it has doubled in size.
+</Step>
+
+<Step id="make-topping">
+  While the dough proves, beat the <Qty ref="shortening"/> with the <Qty ref="icing-sugar"/> and
+  <Qty ref="vanilla-topping"/> until creamy, then work in the <Qty ref="topping-flour"/> to form a soft, pliable paste.
+  Divide it into as many equal balls as there will be buns and cover them.
+</Step>
+
+<Step id="shape">
+  Knock back the dough and divide it into as many equal pieces as there will be buns. Roll each into a smooth ball
+  and set them well apart on lined trays. This takes about <Dur step="shape"/>.
+</Step>
+
+<Step id="top">
+  Press a ball of the paste between two sheets of baking paper into a thin round just wider than a dough ball. Peel it off and
+  lay it over a bun, pressing the edges down gently. Score the paste with a sharp knife or a shell-shaped cutter into a seashell pattern,
+  cutting through the paste without cutting into the dough. This takes about <Dur step="top"/>.
+</Step>
+
+<Step id="second-prove">
+  Cover the trays loosely and leave the buns to prove for <Dur step="second-prove"/>, until puffed and almost doubled.
+  Heat the oven to <Temp c={180}/> during the last part of the prove.
+</Step>
+
+<Step id="bake">
+  Bake at <Temp c={180}/> for <Dur step="bake"/>, until the buns are risen and golden at the edges and the topping is set and
+  has cracked along the scored lines. Cool on a wire rack.
+</Step>

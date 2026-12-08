@@ -1,0 +1,100 @@
+---
+title: Cachapa
+subtitle: A sweet griddled pancake of fresh corn, folded over soft white cheese that melts as it is closed, one cachapa to a serving.
+description: Cachapas, Venezuelan fresh corn pancakes blended with a little precooked corn flour, cooked on a hot griddle and folded over queso de mano.
+label: Classic
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [venezuelan]
+  course: [breakfast, main-course]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: "Cachapa de budare", region: Venezuela, lang: es }
+  notToBeConfusedWith:
+    - name: Arepa de choclo
+      note: A Colombian griddle cake of fresh corn and precooked corn flour, close kin to the cachapa, with the cheese worked into the batter rather than folded inside.
+      slugRef: arepas-colombianas
+    - name: Arepa venezolana
+      note: A thick Venezuelan cake of precooked corn flour, split open and stuffed, where the cachapa is a thin, sweet pancake of fresh corn and is folded over its cheese.
+      slugRef: arepas-venezolanas
+  searchOnly: ["cachapas", "cachapas venezolanas", "venezuelan corn pancake", "cachapa con queso"]
+ingredients:
+  - id: corn
+    ingredientRef: corn
+    form: fresh
+    amount: 500
+    unit: g
+    note: kernels cut from the cob, or frozen kernels, thawed
+  - id: meal
+    ingredientRef: maize-meal
+    form: precooked
+    amount: 60
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+  - id: cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 60
+    unit: g
+    note: standing in for Venezuelan crema
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 20
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 30
+    unit: g
+    note: for the griddle
+  - id: cheese
+    ingredientRef: queso-de-mano
+    form: fresh
+    amount: 200
+    unit: g
+    note: sliced thin
+steps:
+  - { id: blend-batter, durationMin: 6, type: active, phase: prep }
+  - { id: rest-batter, durationMin: 10, type: passive }
+  - { id: cook, durationMin: 25, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The batter keeps for a few hours, covered, in the refrigerator; stir it before cooking.
+  freezable: true
+  freezeInstructions: Freeze cooked, unfilled cachapas between sheets of baking paper for up to a month.
+  reheatInstructions: Warm on a hot griddle for a minute a side, then fill with the cheese.
+notes:
+  techniqueRationale:
+    - stepId: rest-batter
+      text: The precooked corn flour needs a few minutes to swell in the corn liquid; a batter that has rested holds together on the griddle instead of tearing when it is turned.
+  commonPitfalls:
+    - stepId: cook
+      text: Turning a cachapa before the underside is deeply browned and set tears it; wait until the surface is covered in bubbles and the edges look dry.
+---
+
+<Step id="blend-batter">
+  Blend the <Qty ref="corn"/> with the <Qty ref="egg"/>, <Qty ref="cream"/>, <Qty ref="sugar"/> and <Qty ref="salt"/> until nearly smooth, leaving a
+  few small pieces of kernel for texture. Add the <Qty ref="meal"/> and pulse until combined. This takes about <Dur step="blend-batter"/>.
+</Step>
+
+<Step id="rest-batter">
+  Leave the batter to stand for <Dur step="rest-batter"/> so that the corn flour can swell and thicken it.
+</Step>
+
+<Step id="cook">
+  Heat a griddle or heavy pan over a medium heat and grease it lightly with a little of the <Qty ref="butter"/>. Pour on a ladleful of
+  batter for each cachapa and spread it into a round, then cook until the surface is covered in bubbles and the underside is deep golden. Turn and cook
+  the second side until set and browned. Lay slices of the <Qty ref="cheese"/> over one half of each cachapa, fold the other half
+  over and leave for a minute for the cheese to soften. Cooking the whole batch takes about <Dur step="cook"/>.
+</Step>

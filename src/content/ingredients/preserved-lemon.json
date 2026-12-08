@@ -1,0 +1,77 @@
+{
+  "id": "preserved-lemon",
+  "name": "Preserved Lemon",
+  "proseName": "preserved lemon",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Hamid",
+        "region": "Morocco",
+        "lang": "ar",
+        "note": "The Moroccan Arabic word for the salt-cured lemon, as in the dish name Tagine Djaj bil Hamid."
+      }
+    ],
+    "searchOnly": [
+      "preserved lemons",
+      "salted lemons",
+      "pickled lemon",
+      "lemon pickle",
+      "lemons preserved in salt"
+    ]
+  },
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "rind",
+      "label": "Rind, cured in salt",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "167749",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/167749/nutrients",
+      "nutritionPer100g": {
+        "kcal": 47,
+        "protein": 1.5,
+        "fat": 0.3,
+        "carbs": 16,
+        "fiber": 10.6,
+        "sugars": 4.17,
+        "calcium": 134,
+        "iron": 0.8,
+        "magnesium": 15,
+        "phosphorus": 12,
+        "potassium": 160,
+        "sodium": 6,
+        "zinc": 0.25,
+        "copper": 0.092,
+        "seleniumMcg": 0.7,
+        "vitaminC": 129,
+        "thiamin": 0.06,
+        "riboflavin": 0.08,
+        "niacin": 0.4,
+        "vitaminB6": 0.172,
+        "folateMcg": 13,
+        "choline": 8.5,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 3,
+        "vitaminE": 0.25,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 0.039,
+        "monounsaturatedFat": 0.011,
+        "polyunsaturatedFat": 0.089,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerTsp": 2,
+        "densitySource": "measured"
+      },
+      "sourceNote": "USDA has no record for preserved lemon. This is its record for raw lemon peel, the nearest published profile of the part that is eaten (the pulp is usually discarded). The cure adds a great deal of salt that this record does not show.",
+      "nutritionCaveat": "Cited against raw lemon peel. Preserved lemon rind has been cured in salt for weeks, so it carries far more sodium than these figures show; USDA publishes no record for the cured fruit."
+    }
+  ]
+}

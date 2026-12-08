@@ -1,0 +1,116 @@
+---
+title: Samgyeopsal
+subtitle: Thick slices of unmarinated pork belly grilled until browned and crisp at the edges, then wrapped in leaves with garlic, kimchi and dips. A serving is a quarter of the pork.
+label: Pan-grilled
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [main-course]
+  method: [grilling, pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Samgyeopsal-gui, region: Korea, lang: ko }
+  searchOnly: ["samgyupsal", "samgyeop-sal", "korean pork belly bbq", "korean grilled pork belly"]
+relatedRecipes: [ssamjang, kimchi]
+ingredients:
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 600
+    unit: g
+    consumedFraction: 0.85
+    consumedFractionNote: A share of the fat renders into the pan and is poured off. The share is an editorial estimate, not a sourced figure.
+    note: skinless, sliced into thick slices
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: salt-pork, amount: 3 }
+      - { id: salt-dip, amount: 3 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+    portions:
+      - { id: pepper-pork, amount: 1 }
+      - { id: pepper-dip, amount: 1 }
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 30
+    unit: ml
+  - id: lettuce
+    ingredientRef: romaine-lettuce
+    form: raw
+    amount: 160
+    unit: g
+    note: separated into whole leaves
+  - id: perilla
+    ingredientRef: perilla
+    form: fresh
+    amount: 20
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 40
+    unit: g
+    note: sliced
+  - id: kimchi
+    ingredientRef: kimchi
+    form: aged
+    amount: 200
+    unit: g
+steps:
+  - { id: season-pork, durationMin: 10, type: passive }
+  - { id: prepare-wraps, durationMin: 10, type: "parallel-with:season-pork", phase: prep }
+  - { id: make-dip, durationMin: 2, type: "parallel-with:season-pork", phase: prep }
+  - { id: grill-pork, durationMin: 14, type: active, phase: cook }
+  - { id: grill-garlic-kimchi, durationMin: 6, type: "parallel-with:grill-pork", phase: cook }
+makeAhead:
+  aheadInstructions: The leaves can be washed, dried and stored in the refrigerator a day ahead. Grill the pork at the last moment, as it is eaten straight from the pan.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: grill-pork
+      text: The pork is grilled without oil because pork belly carries its own. The fat renders and fries the meat in it, and the same fat then softens the garlic and crisps the kimchi.
+  commonPitfalls:
+    - stepId: grill-pork
+      text: Turning the slices too soon tears the surface and keeps them from browning. Leave each side undisturbed until it releases cleanly from the pan, and pour off the rendered fat as it builds up.
+---
+
+<Step id="season-pork">
+  Season the <Qty ref="pork"/> on both sides with the <Qty ref="salt-pork"/> and
+  <Qty ref="pepper-pork"/> and leave it at room temperature for <Dur step="season-pork"/>, while the table is prepared.
+</Step>
+
+<Step id="prepare-wraps">
+  Wash and dry the <Qty ref="lettuce"/> and the <Qty ref="perilla"/> and slice the
+  <Qty ref="garlic"/>. Put them on a plate with the <Qty ref="kimchi"/>, ready for the table.
+  This takes <Dur step="prepare-wraps"/>.
+</Step>
+
+<Step id="make-dip">
+  Stir the <Qty ref="sesame-oil"/>, <Qty ref="salt-dip"/> and <Qty ref="pepper-dip"/> together
+  in a small dish to make the dip, which takes <Dur step="make-dip"/>.
+</Step>
+
+<Step id="grill-pork">
+  Heat a heavy cast-iron pan or griddle over a medium-high heat until very hot. Lay in the
+  pork in a single layer with no oil and grill it for <Dur step="grill-pork"/> in all, in
+  batches, turning once, until deeply browned and crisp at the edges and cooked through. Pour
+  off the fat as it builds. Cut the slices into bite-sized pieces with scissors.
+</Step>
+
+<Step id="grill-garlic-kimchi">
+  Add some of the sliced garlic and the kimchi to the rendered fat at the side of the pan and
+  cook for <Dur step="grill-garlic-kimchi"/>, until the garlic is golden and the kimchi has
+  caramelised at the edges. To eat, wrap a piece of pork in a leaf with garlic, kimchi and a
+  little of the dip.
+</Step>

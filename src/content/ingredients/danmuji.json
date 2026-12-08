@@ -1,0 +1,68 @@
+{
+  "id": "danmuji",
+  "name": "Danmuji",
+  "proseName": "danmuji",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Yellow pickled radish",
+        "region": "Korea",
+        "lang": "en"
+      }
+    ]
+  },
+  "category": "vegetable",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "pickled",
+      "label": "Yellow pickled radish",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169889",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169889/nutrients",
+      "sourceNote": "USDA has no record for danmuji, the sweet, sour, turmeric-yellow pickled daikon cut into sticks for kimbap. This is its record for pickled radish in a sweet-sour brine, the closest published pickle.",
+      "nutritionPer100g": {
+        "kcal": 28,
+        "protein": 1.1,
+        "fat": 0.3,
+        "carbs": 5.2,
+        "fiber": 2.2,
+        "sugars": 2,
+        "calcium": 28,
+        "iron": 0.23,
+        "magnesium": 8,
+        "phosphorus": 31,
+        "potassium": 333,
+        "sodium": 789,
+        "zinc": 0.22,
+        "copper": 0.171,
+        "manganese": 0.057,
+        "seleniumMcg": 0.7,
+        "vitaminC": 0,
+        "thiamin": 0.02,
+        "riboflavin": 0.03,
+        "niacin": 0.31,
+        "vitaminB6": 0.1,
+        "folateMcg": 9,
+        "choline": 11.6,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.5,
+        "saturatedFat": 0.092,
+        "monounsaturatedFat": 0.05,
+        "polyunsaturatedFat": 0.135,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 150,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

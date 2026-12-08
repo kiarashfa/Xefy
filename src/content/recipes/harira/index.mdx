@@ -1,0 +1,191 @@
+---
+title: Harira
+subtitle: A thick Moroccan soup of tomato, lentils, chickpeas and a little lamb, scented with ginger and saffron and thickened with a flour and water paste; serves six as a first course.
+description: "Moroccan harira: lamb, onion, celery and herbs softened in butter, simmered with lentils, chickpeas and fresh tomato, thickened with a flour paste, finished with vermicelli and lemon juice."
+label: Moroccan
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [moroccan]
+  course: [soup, starter]
+  method: [simmering]
+names:
+  searchOnly: ["hrira", "harira soup", "moroccan harira", "moroccan soup", "ramadan soup"]
+ingredients:
+  - id: chickpeas
+    ingredientRef: chickpea
+    form: dried
+    amount: 100
+    unit: g
+    note: soaked overnight in plenty of cold water, then drained
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 20
+    unit: g
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 20
+    unit: ml
+  - id: lamb
+    ingredientRef: mutton
+    form: shoulder
+    amount: 200
+    unit: g
+    note: lamb or mutton shoulder, boneless, cut into small cubes
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: celery
+    ingredientRef: celery
+    form: raw
+    amount: 100
+    unit: g
+    note: stalks and leaves, finely chopped
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 30
+    unit: g
+    note: finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 30
+    unit: g
+    note: finely chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 6
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.2
+    unit: g
+  - id: lentils
+    ingredientRef: lentils
+    form: brown
+    amount: 100
+    unit: g
+    note: picked over and rinsed
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 600
+    unit: g
+    note: peeled and puréed
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 30
+    unit: g
+  - id: water-soup
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 40
+    unit: g
+  - id: water-paste
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+  - id: vermicelli
+    ingredientRef: vermicelli
+    form: dried
+    amount: 50
+    unit: g
+    note: broken into short lengths
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: ml
+steps:
+  - { id: soak-chickpeas, durationMin: 480, type: passive }
+  - { id: sweat-base, durationMin: 12, type: active, phase: cook }
+  - { id: simmer, durationMin: 60, type: passive }
+  - { id: thicken, durationMin: 12, type: active, phase: cook }
+  - { id: add-vermicelli, durationMin: 8, type: active, phase: cook }
+  - { id: finish, durationMin: 2, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Harira keeps three days in the fridge, and is better on the second. It thickens as it stands, so loosen it with a little water on reheating, and add the lemon juice after reheating.
+  freezable: true
+  freezeInstructions: Freeze without the vermicelli for up to three months. Cook the vermicelli in the reheated soup.
+  reheatInstructions: Reheat over a low heat, stirring, with a splash of water.
+notes:
+  techniqueRationale:
+    - stepId: thicken
+      text: The flour paste is stirred into the soup in a stream, and the soup cooked for some time after it, because the flour gives it body, and also because raw flour left uncooked tastes pasty. A well-made harira is thick but not stodgy.
+  commonPitfalls:
+    - stepId: thicken
+      text: Flour tipped in dry or in a paste with lumps forms clots in the soup. Whisk the flour into the cold water until entirely smooth and add it slowly, stirring all the time.
+---
+
+<Step id="soak-chickpeas">
+  Soak the <Qty ref="chickpeas"/> in plenty of cold water for <Dur step="soak-chickpeas"/>, and
+  drain them.
+</Step>
+
+<Step id="sweat-base">
+  In a large pot, warm the <Qty ref="butter"/> and the <Qty ref="olive-oil"/> over a medium heat
+  and add the <Qty ref="lamb"/>, the <Qty ref="onion"/>, the <Qty ref="celery"/>, the
+  <Qty ref="parsley"/> and the <Qty ref="coriander"/>. Stir in the <Qty ref="ginger"/>, the
+  <Qty ref="turmeric"/>, the <Qty ref="cinnamon"/>, the <Qty ref="black-pepper"/> and the
+  <Qty ref="saffron"/> and cook for <Dur step="sweat-base"/>, stirring, until the onion has
+  softened and the meat has lost its raw colour.
+</Step>
+
+<Step id="simmer">
+  Add the <Qty ref="lentils"/>, the soaked chickpeas, the <Qty ref="tomatoes"/>, the
+  <Qty ref="tomato-puree"/>, the <Qty ref="water-soup"/> and the <Qty ref="salt"/>. Bring to the
+  boil, skim, then cover and simmer for <Dur step="simmer"/>, until the chickpeas and the lamb are
+  tender.
+</Step>
+
+<Step id="thicken">
+  Whisk the <Qty ref="flour"/> into the <Qty ref="water-paste"/> until it is completely smooth.
+  With the soup at a steady simmer, pour in the paste in a thin stream, stirring all the time, and
+  cook for <Dur step="thicken"/> more, until the soup has thickened and the raw taste of the flour
+  has gone.
+</Step>
+
+<Step id="add-vermicelli">
+  Stir in the <Qty ref="vermicelli"/> and cook for <Dur step="add-vermicelli"/>, until it is
+  tender.
+</Step>
+
+<Step id="finish">
+  Take the pot off the heat and stir in the <Qty ref="lemon-juice"/>. Taste for salt and serve
+  hot, within <Dur step="finish"/>.
+</Step>

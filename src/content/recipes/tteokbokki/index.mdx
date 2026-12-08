@@ -1,0 +1,140 @@
+---
+title: Tteokbokki
+subtitle: Cylinders of chewy rice cake simmered in a sweet, hot gochujang sauce on an anchovy and kelp stock, with onion, spring onion and boiled egg. A serving is a quarter of the pan.
+label: Gochujang
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [snack, main-course]
+  method: [simmering]
+names:
+  searchOnly: ["topokki", "tteokpokki", "ddeokbokki", "dukbokki", "tteok-bokki", "korean rice cakes in spicy sauce"]
+  notToBeConfusedWith:
+    - name: Gungjung tteokbokki
+      note: The older court version, with rice cakes stir-fried in soy sauce with beef and vegetables and no chilli, which is soy-brown rather than red.
+ingredients:
+  - id: rice-cakes
+    ingredientRef: rice-cakes
+    form: cylinder
+    amount: 500
+    unit: g
+  - id: anchovies
+    ingredientRef: dried-anchovy
+    form: dried
+    amount: 20
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The anchovies are strained out and discarded once the stock is made, so only a small share of their nutrients reaches the dish. The share is an editorial estimate, not a sourced figure.
+    note: heads and guts removed
+  - id: kombu
+    ingredientRef: kombu
+    form: dried
+    amount: 10
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The kombu is lifted out and discarded once the stock is made, so only a small share of its nutrients reaches the dish. The share is an editorial estimate, not a sourced figure.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 700
+    unit: ml
+  - id: gochujang
+    ingredientRef: gochujang
+    form: standard
+    amount: 60
+    unit: g
+  - id: gochugaru
+    ingredientRef: gochugaru
+    form: coarse
+    amount: 12
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 30
+    unit: g
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 15
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: finely minced
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: sliced into thin half-moons
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: cut into short lengths
+  - id: eggs
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 200
+    unit: g
+    note: peeled
+  - id: sesame-seeds
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 4
+    unit: g
+    note: toasted
+steps:
+  - { id: soak-rice-cakes, durationMin: 15, type: passive }
+  - { id: make-stock, durationMin: 15, type: "parallel-with:soak-rice-cakes", phase: cook }
+  - { id: boil-eggs, durationMin: 10, type: "parallel-with:soak-rice-cakes", phase: cook }
+  - { id: simmer-rice-cakes, durationMin: 10, type: active, phase: cook }
+  - { id: finish-pan, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The stock keeps for two days in the refrigerator. Cook the rice cakes just before serving, because they harden as they cool.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat in a pan with a splash of water over a low heat, stirring, until the rice cakes soften again.
+notes:
+  techniqueRationale:
+    - stepId: make-stock
+      text: A stock of dried anchovy and kelp gives the sauce a savoury depth that water alone cannot, and it balances the sweetness of the sugar and the heat of the chilli.
+  commonPitfalls:
+    - stepId: simmer-rice-cakes
+      text: Rice cakes stick to the pan and to each other as their starch cooks out. Stir often over a medium heat, and add a splash of water if the sauce reduces too far before they are soft.
+---
+
+<Step id="soak-rice-cakes">
+  If the <Qty ref="rice-cakes"/> are hard or have been refrigerated, soak them in cold water for
+  <Dur step="soak-rice-cakes"/>, then drain them. Separate any that have stuck together.
+</Step>
+
+<Step id="make-stock">
+  Put the <Qty ref="anchovies"/> and <Qty ref="kombu"/> in a pot with the <Qty ref="water"/>, bring
+  it to a gentle boil and simmer for <Dur step="make-stock"/>. Lift out the kombu and strain out
+  the anchovies.
+</Step>
+
+<Step id="boil-eggs">
+  While the stock simmers, boil the <Qty ref="eggs"/> in a small pan of water for
+  <Dur step="boil-eggs"/>, then cool, peel and set them aside.
+</Step>
+
+<Step id="simmer-rice-cakes">
+  Stir the <Qty ref="gochujang"/>, <Qty ref="gochugaru"/>, <Qty ref="sugar"/>, <Qty ref="soy"/> and
+  <Qty ref="garlic"/> into the strained stock in a wide pan and bring it to the boil. Add the
+  rice cakes and the <Qty ref="onion"/> and simmer, stirring often, for
+  <Dur step="simmer-rice-cakes"/>, until the rice cakes are soft and chewy and the sauce has
+  thickened to coat them.
+</Step>
+
+<Step id="finish-pan">
+  Add the <Qty ref="spring-onion"/> and the boiled eggs and simmer for
+  <Dur step="finish-pan"/>, until the sauce is glossy and thick. Scatter over the
+  <Qty ref="sesame-seeds"/> and serve at once.
+</Step>

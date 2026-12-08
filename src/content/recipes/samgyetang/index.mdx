@@ -1,0 +1,137 @@
+---
+title: Samgyetang
+subtitle: Small whole chickens stuffed with glutinous rice, garlic, jujube and ginseng and simmered until the meat falls from the bone, served in their own broth. A serving is one chicken.
+label: Ginseng
+defaultServings: 2
+difficulty: Medium
+tags:
+  cuisine: [korean]
+  course: [soup, main-course]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Gyesamtang, region: Korea, lang: ko, note: "The earlier name of the dish, with the chicken (gye) named before the ginseng (sam)." }
+  searchOnly: ["samgye tang", "samgye-tang", "korean ginseng chicken soup", "ginseng chicken soup", "korean chicken soup"]
+ingredients:
+  - id: chickens
+    ingredientRef: chicken
+    form: whole
+    amount: 1000
+    unit: g
+    consumedFraction: 0.55
+    consumedFractionNote: "The chickens are weighed whole, with their bones, which are left in the bowl, so the figure counts the meat and skin that are eaten. The share is an editorial estimate, not a sourced figure."
+    note: small whole young chickens, one for each serving, cleaned and with the wing tips trimmed
+  - id: rice
+    ingredientRef: glutinous-rice
+    form: raw
+    amount: 100
+    unit: g
+    note: rinsed and soaked
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 40
+    unit: g
+    note: peeled, whole cloves
+    portions:
+      - { id: garlic-stuffing, amount: 20 }
+      - { id: garlic-broth, amount: 20 }
+  - id: jujube
+    ingredientRef: jujube
+    form: dried
+    amount: 24
+    unit: g
+    portions:
+      - { id: jujube-stuffing, amount: 12 }
+      - { id: jujube-broth, amount: 12 }
+  - id: ginseng
+    ingredientRef: ginseng
+    form: fresh
+    amount: 30
+    unit: g
+    note: scrubbed, left whole
+    portions:
+      - { id: ginseng-stuffing, amount: 15 }
+      - { id: ginseng-broth, amount: 15 }
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: sliced
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1800
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: salt-broth, amount: 4 }
+      - { id: salt-table, amount: 2, note: for dipping }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: finely sliced
+steps:
+  - { id: soak-rice, durationMin: 60, type: passive }
+  - { id: stuff-chickens, durationMin: 15, type: active, phase: prep }
+  - { id: bring-to-boil, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-chickens, durationMin: 50, type: passive }
+  - { id: season-and-serve, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chickens can be stuffed and kept covered in the refrigerator for a day before cooking. The finished soup is best eaten at once, while the rice inside the chicken is still soft.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat gently in a covered pot until the broth is steaming, and avoid boiling it hard, which toughens the meat.
+notes:
+  techniqueRationale:
+    - stepId: stuff-chickens
+      text: The legs are crossed and tucked into a slit in the skin, or tied together, so that the rice and herbs stay sealed inside. As the chicken simmers the rice swells in the cavity and takes up its juices, and some starch escapes to thicken the broth slightly.
+  commonPitfalls:
+    - stepId: stuff-chickens
+      text: Packing the cavity tightly makes the swelling rice split the bird. Fill it only about two-thirds full, since the rice roughly doubles as it cooks.
+---
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in cold water until it runs clear, then soak it in fresh water for
+  <Dur step="soak-rice"/> and drain it well.
+</Step>
+
+<Step id="stuff-chickens">
+  Rinse the <Qty ref="chickens"/> inside and out and pat them dry. Fill each cavity about
+  two-thirds full with the soaked rice, the <Qty ref="garlic-stuffing"/>, the
+  <Qty ref="jujube-stuffing"/> and the <Qty ref="ginseng-stuffing"/>. Cross the legs and tuck them
+  through a small slit cut in the skin, or tie them, so that the filling is sealed in. This takes
+  <Dur step="stuff-chickens"/>.
+</Step>
+
+<Step id="bring-to-boil">
+  Set the chickens in a deep pot just large enough to hold them snugly, and add the
+  <Qty ref="water"/>, the <Qty ref="garlic-broth"/>, <Qty ref="jujube-broth"/>,
+  <Qty ref="ginseng-broth"/> and <Qty ref="ginger"/>. Bring it to the boil over a high heat for
+  <Dur step="bring-to-boil"/>, skimming off the grey scum that rises.
+</Step>
+
+<Step id="simmer-chickens">
+  Turn the heat to low, cover the pot and simmer for <Dur step="simmer-chickens"/>, until the
+  chickens are very tender and the meat is ready to come away from the bone, and the rice is
+  soft.
+</Step>
+
+<Step id="season-and-serve">
+  Season the broth with the <Qty ref="salt-broth"/> and the <Qty ref="pepper"/>. Serve each
+  chicken in a deep bowl or stone pot with plenty of broth, scatter over the
+  <Qty ref="spring-onion"/>, and set out the <Qty ref="salt-table"/> in a small dish for
+  dipping the meat. This takes <Dur step="season-and-serve"/>.
+</Step>

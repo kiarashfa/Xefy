@@ -1,0 +1,154 @@
+---
+label: Verde
+defaultServings: 6
+difficulty: Medium
+ingredients:
+  - id: pork
+    ingredientRef: pork-shoulder
+    form: raw
+    amount: 900
+    unit: g
+    note: cut into large chunks
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2500
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 270
+    unit: g
+    portions:
+      - { id: onion-broth, amount: 150, note: halved, for the broth }
+      - { id: onion-sauce, amount: 60, note: roughly chopped, for the green sauce }
+      - { id: onion-topping, amount: 60, note: finely diced, for serving }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    portions:
+      - { id: garlic-broth, amount: 20, note: whole cloves, for the broth }
+      - { id: garlic-sauce, amount: 10, note: for the green sauce }
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 14
+    unit: g
+  - id: tomatillos
+    ingredientRef: tomatillo
+    form: raw
+    amount: 500
+    unit: g
+    note: husked and rinsed
+  - id: serrano
+    ingredientRef: serrano-chilli
+    form: fresh
+    amount: 24
+    unit: g
+    note: stems removed
+  - id: pepitas
+    ingredientRef: squash-seeds
+    form: hulled-dried
+    amount: 60
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 40
+    unit: g
+    note: leaves and tender stems
+  - id: hominy
+    ingredientRef: hominy
+    form: canned
+    amount: 800
+    unit: g
+    note: drained and rinsed
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 200
+    unit: g
+    note: finely shredded
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 3
+    unit: g
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 134
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.3
+    consumedFractionNote: Only the juice squeezed from the wedge at the table is eaten; most of the peel, pith and flesh is left behind.
+steps:
+  - { id: simmer-pork, durationMin: 90, type: passive }
+  - { id: husk-tomatillos, durationMin: 5, type: "parallel-with:simmer-pork", phase: prep }
+  - { id: toast-pepitas, durationMin: 4, type: "parallel-with:simmer-pork", phase: prep }
+  - { id: simmer-tomatillos, durationMin: 8, type: "parallel-with:simmer-pork", phase: cook }
+  - { id: blend-sauce, durationMin: 3, type: "parallel-with:simmer-pork", phase: prep }
+  - { id: add-hominy, durationMin: 45, type: passive }
+  - { id: serve, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Pozole keeps, covered and refrigerated, for up to four days, though the green sauce dulls to olive. Prepare the garnishes only when serving.
+  freezable: true
+  freezeInstructions: Freeze the pozole without the garnishes in a sealed container.
+  reheatInstructions: Reheat gently on the hob until simmering, loosening with a little water if it has thickened.
+notes:
+  techniqueRationale:
+    - stepId: toast-pepitas
+      text: Toasting the pepitas until they swell and pop before they are ground gives the green sauce its nutty body and thickens the broth, which a tomatillo and chilli purée alone would not.
+  commonPitfalls:
+    - stepId: toast-pepitas
+      text: Pepitas left on the heat past their first pops scorch within moments and turn the sauce bitter. Take them off as soon as most have swelled and smell nutty.
+---
+
+<Step id="simmer-pork">
+  Put the <Qty ref="pork"/> in a large pot with the <Qty ref="water"/>,
+  <Qty ref="onion-broth"/>, <Qty ref="garlic-broth"/>, <Qty ref="bay"/> and half
+  the <Qty ref="salt"/>. Bring to a simmer, skim off any grey foam, then cover and
+  simmer gently for <Dur step="simmer-pork"/>, until the pork is almost tender.
+</Step>
+
+<Step id="husk-tomatillos">
+  While the pork simmers, peel the husks from the <Qty ref="tomatillos"/> and rinse
+  them under warm water until no longer sticky, for <Dur step="husk-tomatillos"/>.
+</Step>
+
+<Step id="toast-pepitas">
+  Toast the <Qty ref="pepitas"/> in a dry pan over a medium heat for
+  <Dur step="toast-pepitas"/>, shaking constantly, until most have swelled and
+  popped.
+</Step>
+
+<Step id="simmer-tomatillos">
+  Simmer the tomatillos and <Qty ref="serrano"/> in a little of the pork broth for
+  <Dur step="simmer-tomatillos"/>, until the tomatillos turn dull olive and are just
+  soft.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the tomatillos, chillies and pepitas with the <Qty ref="onion-sauce"/>,
+  <Qty ref="garlic-sauce"/>, <Qty ref="coriander"/> and a ladle of the pork broth for
+  <Dur step="blend-sauce"/>, until smooth.
+</Step>
+
+<Step id="add-hominy">
+  Stir the <Qty ref="hominy"/> and the green sauce into the pot with the rest of the
+  salt. Simmer, partly covered, for <Dur step="add-hominy"/>, until the pork is tender
+  and some of the hominy kernels have burst open.
+</Step>
+
+<Step id="serve">
+  Ladle the pozole into large bowls. Pass the <Qty ref="cabbage"/>,
+  <Qty ref="onion-topping"/>, <Qty ref="oregano"/> (crumbled between the fingers) and
+  <Qty ref="lime"/> at the table, taking <Dur step="serve"/> to set them out.
+</Step>

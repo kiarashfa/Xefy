@@ -1,0 +1,196 @@
+---
+title: Ash-e Reshteh
+subtitle: A thick Persian soup of beans, lentils, a mass of fresh herbs and spinach and flat wheat noodles, finished with sour kashk and fried onion and mint; serves six.
+description: "Persian ash-e reshteh: chickpeas, kidney beans and lentils simmered with onion and turmeric, herbs and spinach stirred in, reshteh noodles cooked in the soup, then topped with fried onion, fried dried mint and a drizzle of kashk."
+label: Persian
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [persian]
+  course: [soup, main-course]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Aash-e reshteh, region: Iran, lang: fa, note: A common English transliteration of the same name. }
+  searchOnly: ["ash reshteh", "aush reshteh", "ash-e reshte", "aash reshteh", "persian noodle soup", "persian new year soup", "reshteh soup"]
+ingredients:
+  - id: chickpeas
+    ingredientRef: chickpea
+    form: dried
+    amount: 80
+    unit: g
+  - id: kidney-beans
+    ingredientRef: kidney-beans
+    form: dried
+    amount: 80
+    unit: g
+  - id: lentils
+    ingredientRef: lentils
+    form: brown
+    amount: 80
+    unit: g
+    note: picked over and rinsed
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 100
+    unit: ml
+    portions:
+      - { id: oil-soup, amount: 30 }
+      - { id: oil-onions, amount: 50 }
+      - { id: oil-mint, amount: 20 }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 400
+    unit: g
+    note: halved and sliced thin
+    portions:
+      - { id: onion-soup, amount: 150 }
+      - { id: onion-fried, amount: 250, note: for the topping }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: sliced thin
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 4
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2200
+    unit: ml
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 120
+    unit: g
+    note: finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 100
+    unit: g
+    note: finely chopped
+  - id: spring-onions
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 100
+    unit: g
+    note: finely chopped
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 40
+    unit: g
+    note: finely chopped
+  - id: spinach
+    ingredientRef: spinach
+    form: raw
+    amount: 250
+    unit: g
+    note: washed and coarsely chopped
+  - id: noodles
+    ingredientRef: reshteh-noodles
+    form: dried
+    amount: 150
+    unit: g
+    note: broken in half
+  - id: mint
+    ingredientRef: mint
+    form: dried
+    amount: 8
+    unit: g
+  - id: kashk
+    ingredientRef: kashk
+    form: liquid
+    amount: 150
+    unit: g
+    portions:
+      - { id: kashk-soup, amount: 60 }
+      - { id: kashk-serve, amount: 90, note: to drizzle on top }
+steps:
+  - { id: soak-pulses, durationMin: 480, type: passive }
+  - { id: start-soup, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-pulses, durationMin: 60, type: passive }
+  - { id: fry-onions, durationMin: 28, type: "parallel-with:simmer-pulses", phase: cook }
+  - { id: fry-mint, durationMin: 2, type: "parallel-with:simmer-pulses", phase: cook }
+  - { id: add-herbs, durationMin: 25, type: passive }
+  - { id: add-noodles, durationMin: 15, type: active, phase: cook }
+  - { id: finish, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The soup keeps three days in the fridge and thickens as it stands. The toppings are best made on the day, but the fried onion keeps two days.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat gently with a splash of water, stirring, as the noodles will have absorbed much of the liquid.
+notes:
+  techniqueRationale:
+    - stepId: fry-mint
+      text: Dried mint is fried for a minute or two only, in oil that is warm and not hot. It releases its flavour into the fat almost at once and turns bitter and black if it is left in the pan.
+  commonPitfalls:
+    - stepId: add-noodles
+      text: The noodles sink and stick to the base of the pot if the soup is not stirred often. Add them a few at a time and keep stirring until they soften, and serve the soup soon after, before they swell and soak up the broth.
+---
+
+<Step id="soak-pulses">
+  Soak the <Qty ref="chickpeas"/> and the <Qty ref="kidney-beans"/> together in plenty of cold
+  water for <Dur step="soak-pulses"/>, and drain them.
+</Step>
+
+<Step id="start-soup">
+  In a large pot, warm the <Qty ref="oil-soup"/> over a medium heat and cook the
+  <Qty ref="onion-soup"/> for <Dur step="start-soup"/>, stirring, until golden. Stir in the
+  <Qty ref="turmeric"/> and the <Qty ref="black-pepper"/>, then add the drained chickpeas and
+  beans, the <Qty ref="lentils"/>, the <Qty ref="water"/> and the <Qty ref="salt"/>.
+</Step>
+
+<Step id="simmer-pulses">
+  Bring the pot to the boil, then cover and simmer for <Dur step="simmer-pulses"/>, until the
+  chickpeas and beans are nearly tender.
+</Step>
+
+<Step id="fry-onions">
+  While the pulses simmer, warm the <Qty ref="oil-onions"/> in a wide pan and cook the
+  <Qty ref="onion-fried"/> over a medium heat for <Dur step="fry-onions"/>, stirring more often as
+  they colour, until they are deep golden brown and crisp at the edges. Add the
+  <Qty ref="garlic"/> for the last few minutes, until it is just golden. Lift the onion and garlic
+  out onto paper and keep the pan.
+</Step>
+
+<Step id="fry-mint">
+  In the same pan, warm the <Qty ref="oil-mint"/> over a low heat and stir in the
+  <Qty ref="mint"/>. Fry for <Dur step="fry-mint"/> and no longer, until it has darkened and smells of
+  toasted mint. Take it off the heat at once.
+</Step>
+
+<Step id="add-herbs">
+  Stir the <Qty ref="parsley"/>, the <Qty ref="coriander"/>, the <Qty ref="spring-onions"/>, the
+  <Qty ref="dill"/> and the <Qty ref="spinach"/> into the soup and simmer for
+  <Dur step="add-herbs"/>, until the herbs have collapsed into the broth and the pulses are
+  completely tender.
+</Step>
+
+<Step id="add-noodles">
+  Stir in the <Qty ref="noodles"/> a few at a time, bring the soup back to a simmer and cook for
+  <Dur step="add-noodles"/>, stirring often, until the noodles are tender and the soup is thick.
+</Step>
+
+<Step id="finish">
+  Stir the <Qty ref="kashk-soup"/> into the soup. Ladle it into bowls and top each with the
+  fried onion and garlic, a spoonful of the fried mint and its oil, and a drizzle of the
+  <Qty ref="kashk-serve"/>. This takes <Dur step="finish"/>.
+</Step>

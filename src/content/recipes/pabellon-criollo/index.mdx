@@ -1,0 +1,190 @@
+---
+title: Pabellón Criollo
+subtitle: Venezuela's plate of shredded stewed beef, black beans, white rice and fried ripe plantain, here with the plantain slices lengthways at the sides, one plate to a serving.
+description: Pabellón criollo with carne mechada, sweetened caraotas negras, white rice and fried ripe plantain, the Venezuelan national dish, in its con barandas form.
+label: Con barandas
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [venezuelan]
+  course: [main-course]
+  method: [simmering, pan-frying]
+relatedRecipes: [arepas-venezolanas, cachapa, tequenos, frijoles-refritos]
+names:
+  alsoKnownAs:
+    - { name: "Pabellón con barandas", region: Venezuela, lang: es }
+  notToBeConfusedWith:
+    - name: Pabellón a caballo
+      note: The same plate topped with a fried egg, as though the egg were riding on it.
+  searchOnly: ["pabellon", "pabellon criollo", "pabellon venezolano", "caraotas y carne mechada"]
+ingredients:
+  - id: beef
+    ingredientRef: beef-flank
+    form: raw
+    amount: 600
+    unit: g
+  - id: beans
+    ingredientRef: black-beans
+    form: dried
+    amount: 200
+    unit: g
+    note: picked over and rinsed
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: long-grain white, rinsed
+  - id: plantain
+    ingredientRef: plantain
+    form: ripe
+    amount: 400
+    unit: g
+    note: very ripe with mostly black skins, peeled weight
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 180
+    unit: g
+    portions:
+      - { id: onion-poach, amount: 50, note: halved, to simmer with the beef }
+      - { id: onion-meat, amount: 70, note: finely chopped, for the beef sofrito }
+      - { id: onion-beans, amount: 60, note: finely chopped, for the beans }
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 15
+    unit: g
+    portions:
+      - { id: garlic-meat, amount: 8, note: for the beef sofrito }
+      - { id: garlic-beans, amount: 7, note: for the beans }
+  - id: red-pepper
+    ingredientRef: red-pepper
+    form: fresh
+    amount: 80
+    unit: g
+    note: seeded and finely chopped
+  - id: green-pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 60
+    unit: g
+    note: seeded and finely chopped
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 200
+    unit: g
+    note: ripe, finely chopped
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+    portions:
+      - { id: cumin-meat, amount: 2, note: for the beef }
+      - { id: cumin-beans, amount: 1, note: for the beans }
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+    note: for the beans
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 14
+    unit: g
+    portions:
+      - { id: salt-meat, amount: 4, note: for the beef sofrito }
+      - { id: salt-beans, amount: 5, note: for the beans }
+      - { id: salt-rice, amount: 5, note: for the rice }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2500
+    unit: ml
+    portions:
+      - { id: water-beef, amount: 1200, note: to simmer the beef }
+      - { id: water-beans, amount: 900, note: to simmer the beans }
+      - { id: water-rice, amount: 400, note: to cook the rice }
+    consumedFraction: 0.55
+    consumedFractionNote: "Blended across three uses: the rice takes up all of its water, the beans most of theirs, and the beef's simmering liquid is mostly drained away. Water carries no calories, so the figure is an editorial estimate."
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 155
+    unit: ml
+    portions:
+      - { id: oil-meat, amount: 20, note: for the beef sofrito }
+      - { id: oil-beans, amount: 15, note: for the beans }
+      - { id: oil-rice, amount: 20, note: for the rice }
+      - { id: oil-frying, amount: 100, note: to fry the plantain }
+    consumedFraction: 0.5
+    consumedFractionNote: "Blended across four uses: the oil that sautés the beef and beans and coats the rice is eaten, but most of the frying oil stays in the pan, so about half the total reaches the plate. An editorial estimate."
+steps:
+  - { id: poach-beef, durationMin: 110, type: passive }
+  - { id: sofrito-beans, durationMin: 8, type: "parallel-with:poach-beef", phase: prep }
+  - { id: simmer-beans, durationMin: 105, type: "parallel-with:poach-beef", phase: rest }
+  - { id: shred-beef, durationMin: 12, type: active, phase: prep }
+  - { id: sofrito-meat, durationMin: 18, type: active, phase: cook }
+  - { id: cook-rice, durationMin: 20, type: "parallel-with:sofrito-meat", phase: cook }
+  - { id: fry-plantain, durationMin: 12, type: active, phase: cook }
+  - { id: assemble, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The beef and the beans can be cooked up to two days ahead and reheated; they taste better after a night in the refrigerator. Cook the rice and fry the plantain fresh.
+  freezable: true
+  freezeInstructions: Freeze the beans and the shredded beef separately, in their sauces, for up to three months.
+  reheatInstructions: Reheat the beef and beans in a covered pan with a splash of water, stirring, until hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: sofrito-meat
+      text: Frying the shredded beef in the vegetables and tomato after it has been simmered tender gives it a brown, savoury edge and lets the cut take up the sauce, so every shred is moist and seasoned throughout.
+  commonPitfalls:
+    - stepId: fry-plantain
+      text: Plantain that is not ripe enough, or fried in oil that is too hot, browns outside while staying starchy; use fruit with mostly black skin and a medium heat so the sugars caramelise.
+---
+
+<Step id="poach-beef">
+  Put the <Qty ref="beef"/> in a large pot with the <Qty ref="water-beef"/> and the <Qty ref="onion-poach"/>. Bring to a boil,
+  skim, then reduce the heat, cover and simmer for <Dur step="poach-beef"/>, until the beef is tender enough to shred easily.
+</Step>
+
+<Step id="sofrito-beans">
+  While the beef simmers, heat the <Qty ref="oil-beans"/> in a second large pot over a medium heat and fry the <Qty ref="onion-beans"/>, the
+  <Qty ref="green-pepper"/> and the <Qty ref="garlic-beans"/> until soft. Stir in the <Qty ref="cumin-beans"/>. This takes about <Dur step="sofrito-beans"/>.
+</Step>
+
+<Step id="simmer-beans">
+  Add the <Qty ref="beans"/> and the <Qty ref="water-beans"/> to the sofrito, bring to a boil, then lower the heat and simmer, partly covered, for
+  <Dur step="simmer-beans"/>, topping up with hot water if needed, until the beans are completely soft and the liquid has thickened. Stir in the
+  <Qty ref="salt-beans"/> and <Qty ref="sugar"/> for the last quarter hour.
+</Step>
+
+<Step id="shred-beef">
+  Lift the beef from the pot and keep the cooking liquid. Shred the beef along the grain, by hand or with two forks, into fine strands. This takes about
+  <Dur step="shred-beef"/>.
+</Step>
+
+<Step id="sofrito-meat">
+  Heat the <Qty ref="oil-meat"/> in a wide pan over a medium heat. Fry the <Qty ref="onion-meat"/>, <Qty ref="red-pepper"/> and
+  <Qty ref="garlic-meat"/> until soft, then add the <Qty ref="tomato"/>, the <Qty ref="cumin-meat"/> and the <Qty ref="salt-meat"/> and cook until
+  the tomato breaks down into a thick sauce. Add the shredded beef and a ladleful of the reserved liquid, and cook, stirring, until the beef is moist,
+  coated and the liquid has almost gone. This takes about <Dur step="sofrito-meat"/>.
+</Step>
+
+<Step id="cook-rice">
+  While the beef cooks, rinse the <Qty ref="rice"/> and heat the <Qty ref="oil-rice"/> in a small pan. Stir the rice in for a minute, add the
+  <Qty ref="water-rice"/> and the <Qty ref="salt-rice"/>, bring to a boil, then cover tightly and cook over the lowest heat for
+  <Dur step="cook-rice"/>, including a short rest off the heat, until the water is absorbed and the grains are tender.
+</Step>
+
+<Step id="fry-plantain">
+  Slice the <Qty ref="plantain"/> lengthways into long strips. Heat the <Qty ref="oil-frying"/> in a frying pan over a medium heat and fry the slices in
+  batches, turning once, until deeply golden and caramelised at the edges. Drain on paper. This takes about <Dur step="fry-plantain"/>.
+</Step>
+
+<Step id="assemble">
+  Serve each plate with a mound of rice, a ladleful of beans beside it and a portion of shredded beef, with the strips of plantain laid along the side. This takes about
+  <Dur step="assemble"/>.
+</Step>

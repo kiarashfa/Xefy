@@ -1,0 +1,164 @@
+---
+label: Verdes
+defaultServings: 9
+difficulty: Hard
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 600
+    unit: g
+    note: whole thighs
+  - id: tomatillos
+    ingredientRef: tomatillo
+    form: raw
+    amount: 500
+    unit: g
+    note: husked and rinsed
+  - id: serrano
+    ingredientRef: serrano-chilli
+    form: fresh
+    amount: 24
+    unit: g
+    note: stems removed
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 60
+    unit: g
+    note: roughly chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: leaves and tender stems
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    consumedFraction: 0.5
+    consumedFractionNote: The simmering liquid reduces into the filling and the surplus is discarded. The fraction is an editorial estimate.
+  - id: masa-harina
+    ingredientRef: maize-meal
+    form: masa-harina
+    amount: 400
+    unit: g
+  - id: lard
+    ingredientRef: lard
+    form: standard
+    amount: 180
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 600
+    unit: ml
+    note: warm
+  - id: baking-powder
+    ingredientRef: baking-powder
+    form: double-acting
+    amount: 7
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 14
+    unit: g
+    portions:
+      - { id: salt-filling, amount: 6 }
+      - { id: salt-masa, amount: 8 }
+steps:
+  - { id: husk-tomatillos, durationMin: 5, type: active, phase: prep }
+  - { id: simmer-chicken, durationMin: 30, type: passive }
+  - { id: soak-husks, durationMin: 60, type: "parallel-with:simmer-chicken", phase: rest }
+  - { id: blend-sauce, durationMin: 3, type: active, phase: prep }
+  - { id: shred-chicken, durationMin: 10, type: active, phase: prep }
+  - { id: whip-lard, durationMin: 5, type: active, phase: prep }
+  - { id: mix-masa, durationMin: 8, type: active, phase: prep }
+  - { id: assemble, durationMin: 40, type: active, phase: prep }
+  - { id: steam, durationMin: 75, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The filling keeps, covered and refrigerated, for up to three days. Assembled, unsteamed tamales can be refrigerated overnight, tightly covered, and steamed the next day.
+  freezable: true
+  freezeInstructions: Freeze steamed tamales in their husks in a sealed bag.
+  reheatInstructions: Steam from frozen or chilled in their husks until hot through, or microwave wrapped in a damp cloth.
+notes:
+  techniqueRationale:
+    - stepId: whip-lard
+      text: Whipping the lard until pale and fluffy before the masa goes in traps air that expands in the steam, which is what makes a tamal tender instead of dense and pasty.
+  commonPitfalls:
+    - stepId: steam
+      text: Tamales whose masa sticks to the husk are underdone. Return them to the steamer rather than unwrapping them early, and let them rest afterwards so the masa firms and releases.
+---
+
+<Step id="husk-tomatillos">
+  Peel the husks from the <Qty ref="tomatillos"/> and rinse them under warm water
+  until no longer sticky, for <Dur step="husk-tomatillos"/>.
+</Step>
+
+<Step id="simmer-chicken">
+  Put the <Qty ref="chicken"/>, tomatillos and <Qty ref="serrano"/> in a pan with
+  the <Qty ref="water"/>. Simmer gently for <Dur step="simmer-chicken"/>, until the
+  chicken is cooked through and the tomatillos are soft and olive-coloured. Lift out
+  the chicken and tomatillos and keep the liquid.
+</Step>
+
+<Step id="soak-husks">
+  While the chicken simmers, soak dried corn husks in hot water for
+  <Dur step="soak-husks"/>, weighted down so they stay submerged, until pliable.
+  Allow a few more than the number of tamales, for tearing into ties and for lining
+  the steamer. Drain and pat dry.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the tomatillos and chillies with the <Qty ref="onion"/>, <Qty ref="garlic"/>,
+  <Qty ref="coriander"/> and <Qty ref="salt-filling"/> for
+  <Dur step="blend-sauce"/>, adding a little of the cooking liquid, until smooth.
+</Step>
+
+<Step id="shred-chicken">
+  Shred the chicken, then stir it through the sauce in a pan over a medium heat
+  until the sauce has thickened and clings to the meat. This takes
+  <Dur step="shred-chicken"/>. Cool until just warm.
+</Step>
+
+<Step id="whip-lard">
+  Beat the <Qty ref="lard"/> with a mixer for <Dur step="whip-lard"/>, until pale
+  and fluffy like whipped butter.
+</Step>
+
+<Step id="mix-masa">
+  Mix the <Qty ref="masa-harina"/>, <Qty ref="baking-powder"/> and
+  <Qty ref="salt-masa"/> together. With the mixer running, add them to the lard in
+  spoonfuls, alternating with the <Qty ref="stock"/>, for
+  <Dur step="mix-masa"/>, until the masa is soft and spreadable like thick
+  frosting. A small piece dropped into cold water should float.
+</Step>
+
+<Step id="assemble">
+  Spread a thin layer of masa over the smooth side of each husk, leaving a wide
+  border at the pointed end and a narrow one at the top. Spoon a line of filling down
+  the centre, fold the sides together so the masa encloses the filling, and fold the
+  tail up. Tie with a strip of husk if needed. Allow <Dur step="assemble"/> for all of
+  them.
+</Step>
+
+<Step id="steam">
+  Stand the tamales open end up in a steamer lined with spare husks, packed snugly
+  but not tightly, and cover. Steam over simmering water for <Dur step="steam"/>,
+  topping up with boiling water as needed, until the masa pulls cleanly from the
+  husk.
+</Step>
+
+<Step id="rest">
+  Turn off the heat and leave the tamales covered in the steamer for
+  <Dur step="rest"/> to firm up before serving in their husks.
+</Step>

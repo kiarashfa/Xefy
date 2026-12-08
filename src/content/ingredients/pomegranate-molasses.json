@@ -1,0 +1,75 @@
+{
+  "id": "pomegranate-molasses",
+  "name": "Pomegranate Molasses",
+  "proseName": "pomegranate molasses",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Dibs rumman",
+        "region": "Levant",
+        "lang": "ar"
+      }
+    ],
+    "searchOnly": [
+      "pomegranate syrup",
+      "pomegranate concentrate"
+    ]
+  },
+  "category": "seasoning",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "syrup",
+      "label": "Reduced syrup",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "167787",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/167787/nutrients",
+      "nutritionPer100g": {
+        "kcal": 54,
+        "protein": 0.15,
+        "fat": 0.29,
+        "carbs": 13.13,
+        "fiber": 0.1,
+        "sugars": 12.65,
+        "calcium": 11,
+        "iron": 0.1,
+        "magnesium": 7,
+        "phosphorus": 11,
+        "potassium": 214,
+        "sodium": 9,
+        "zinc": 0.09,
+        "copper": 0.021,
+        "manganese": 0.095,
+        "seleniumMcg": 0.3,
+        "vitaminC": 0.1,
+        "thiamin": 0.015,
+        "riboflavin": 0.015,
+        "niacin": 0.233,
+        "vitaminB6": 0.04,
+        "folateMcg": 24,
+        "choline": 4.8,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.38,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 10.4,
+        "saturatedFat": 0.077,
+        "monounsaturatedFat": 0.059,
+        "polyunsaturatedFat": 0.05,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerMl": 1.42,
+        "densitySource": "estimated",
+        "densityClass": "honey-syrup-like"
+      },
+      "sourceNote": "USDA has no record for pomegranate molasses, a pomegranate juice boiled down to a dark, sour syrup. This is its record for bottled pomegranate juice, the nearest published profile of the same fruit. Reduction concentrates sugar and acid several times over, so the figures here understate it. The density is the honey and heavy-syrup class estimate, not the juice's own measure.",
+      "nutritionCaveat": "Cited against bottled pomegranate juice. Pomegranate molasses is that juice boiled down, so it is several times as concentrated in sugar and energy as these figures show; USDA publishes no pomegranate molasses record."
+    }
+  ]
+}

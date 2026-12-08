@@ -1,0 +1,157 @@
+---
+title: Sundubu Jjigae
+subtitle: Extra-soft, uncurdled tofu in a fiery gochugaru broth with clams and pork, an egg cracked into each bubbling pot at the end. A serving is a quarter of the pot.
+label: Clam and pork
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [soup, main-course]
+  method: [simmering, stewing]
+names:
+  searchOnly: ["soondubu", "soon tofu", "soondubu jjigae", "sundubu chigae", "korean soft tofu stew", "sundubu stew"]
+ingredients:
+  - id: anchovies
+    ingredientRef: dried-anchovy
+    form: dried
+    amount: 15
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The anchovies are strained out and discarded once the stock is made, so only a small share of their nutrients reaches the dish. The share is an editorial estimate, not a sourced figure.
+    note: heads and guts removed
+  - id: kombu
+    ingredientRef: kombu
+    form: dried
+    amount: 8
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The kombu is lifted out and discarded once the stock is made, so only a small share of its nutrients reaches the dish. The share is an editorial estimate, not a sourced figure.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 700
+    unit: ml
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 10
+    unit: ml
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 100
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: finely minced
+  - id: gochugaru
+    ingredientRef: gochugaru
+    form: coarse
+    amount: 16
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 80
+    unit: g
+    note: finely diced
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 20
+    unit: ml
+  - id: saeujeot
+    ingredientRef: saeujeot
+    form: salted
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: clams
+    ingredientRef: quahog-clams
+    form: raw
+    amount: 150
+    unit: g
+    note: shucked, or small clams opened in the pot and their meat kept
+  - id: tofu
+    ingredientRef: tofu
+    form: silken
+    amount: 600
+    unit: g
+    note: extra-soft, uncurdled if available
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 200
+    unit: g
+    note: raw
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: sliced
+steps:
+  - { id: make-stock, durationMin: 15, type: active, phase: cook }
+  - { id: prepare-ingredients, durationMin: 8, type: "parallel-with:make-stock", phase: prep }
+  - { id: fry-chilli-oil, durationMin: 5, type: active, phase: cook }
+  - { id: simmer-broth, durationMin: 8, type: active, phase: cook }
+  - { id: add-tofu-clams, durationMin: 6, type: active, phase: cook }
+  - { id: add-eggs, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth can be made through the simmering step a day ahead. Add the tofu, clams and eggs only when it is reheated for serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Bring the broth to a rolling boil before adding the tofu, clams and eggs, so the stew arrives bubbling.
+notes:
+  techniqueRationale:
+    - stepId: fry-chilli-oil
+      text: Frying the gochugaru briefly in oil with the pork and garlic dissolves its colour and flavour into the fat, which gives the broth its red sheen and rounded heat. Raw flakes stirred into water would taste harsh and thin.
+  commonPitfalls:
+    - stepId: add-tofu-clams
+      text: Extra-soft tofu breaks up at the slightest stir. Spoon it into the broth in large pieces and let the simmer, not the spoon, break it into curds.
+---
+
+<Step id="make-stock">
+  Put the <Qty ref="anchovies"/> and <Qty ref="kombu"/> in a pot with the <Qty ref="water"/>.
+  Bring it to a gentle boil, lift out the kombu as it begins to bubble, then simmer for
+  <Dur step="make-stock"/> in all and strain out the anchovies.
+</Step>
+
+<Step id="prepare-ingredients">
+  While the stock simmers, mince the <Qty ref="garlic"/>, dice the <Qty ref="onion"/>, chop the
+  <Qty ref="saeujeot"/> and slice the <Qty ref="spring-onion"/>. This takes
+  <Dur step="prepare-ingredients"/>.
+</Step>
+
+<Step id="fry-chilli-oil">
+  Heat the <Qty ref="oil"/> and the <Qty ref="sesame-oil"/> in a heavy earthenware or iron pot
+  over a medium heat. Fry the <Qty ref="pork"/> and the garlic for
+  <Dur step="fry-chilli-oil"/>, until the pork is no longer pink, then take the pot off the heat
+  and stir in the <Qty ref="gochugaru"/> until the oil turns red.
+</Step>
+
+<Step id="simmer-broth">
+  Return the pot to a medium heat, add the onion, <Qty ref="soy"/> and saeujeot, and pour in the
+  strained stock. Bring it to the boil and simmer for <Dur step="simmer-broth"/>, until the
+  onion is soft and the broth is a deep red.
+</Step>
+
+<Step id="add-tofu-clams">
+  Add the <Qty ref="clams"/>, and spoon in the <Qty ref="tofu"/> in large pieces. Simmer, without
+  stirring more than needed, for <Dur step="add-tofu-clams"/>, until the clams are cooked and the
+  tofu is hot through and breaking into soft curds.
+</Step>
+
+<Step id="add-eggs">
+  Crack the <Qty ref="eggs"/> into the pot, one for each serving, scatter over the spring onion
+  and cook for <Dur step="add-eggs"/>, until the whites are barely set and the yolks are still
+  runny. Serve at once, bubbling hot, with rice.
+</Step>

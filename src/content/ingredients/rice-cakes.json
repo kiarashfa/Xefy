@@ -1,0 +1,67 @@
+{
+  "id": "rice-cakes",
+  "name": "Rice Cakes",
+  "proseName": "rice cakes",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Tteok",
+        "region": "Korea",
+        "lang": "ko"
+      },
+      {
+        "name": "Garaetteok",
+        "region": "Korea",
+        "lang": "ko",
+        "note": "The long cylinder form used for tteokbokki and tteokguk."
+      }
+    ]
+  },
+  "category": "grain",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "cylinder",
+      "label": "Cylinder (garaetteok)",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168932",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+      "sourceNote": "USDA has no record for tteok. Garaetteok is steamed, pounded short-grain rice, so this is its record for cooked short-grain white rice.",
+      "nutritionCaveat": "Cited against cooked short-grain rice. Pounded rice cake holds noticeably less water than cooked rice, so it is several tens of percent denser in energy than these figures show.",
+      "nutritionPer100g": {
+        "kcal": 130,
+        "protein": 2.36,
+        "fat": 0.19,
+        "carbs": 28.73,
+        "calcium": 1,
+        "iron": 0.2,
+        "magnesium": 8,
+        "phosphorus": 33,
+        "potassium": 26,
+        "sodium": 0,
+        "zinc": 0.4,
+        "copper": 0.072,
+        "manganese": 0.357,
+        "vitaminC": 0,
+        "thiamin": 0.02,
+        "riboflavin": 0.016,
+        "niacin": 0.4,
+        "vitaminB6": 0.059,
+        "folateMcg": 2,
+        "vitaminB12Mcg": 0,
+        "vitaminDMcg": 0,
+        "saturatedFat": 0.051,
+        "monounsaturatedFat": 0.058,
+        "polyunsaturatedFat": 0.05,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 205,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

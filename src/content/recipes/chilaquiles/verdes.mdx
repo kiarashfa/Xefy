@@ -1,0 +1,137 @@
+---
+label: Verdes
+defaultServings: 4
+difficulty: Easy
+ingredients:
+  - id: tomatillos
+    ingredientRef: tomatillo
+    form: raw
+    amount: 300
+    unit: g
+    note: husked and rinsed
+  - id: serrano
+    ingredientRef: serrano-chilli
+    form: fresh
+    amount: 16
+    unit: g
+    note: stems removed
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 80
+    unit: g
+    portions:
+      - { id: onion-sauce, amount: 40, note: roughly chopped, for the sauce }
+      - { id: onion-topping, amount: 40, note: thinly sliced, for the topping }
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: leaves and tender stems
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 250
+    unit: ml
+    consumedFraction: 0.5
+    consumedFractionNote: Only the share of the simmering liquid blended into the sauce is eaten; the rest is poured away. The fraction is an editorial estimate.
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: chips
+    ingredientRef: tortilla-chips
+    form: fried
+    amount: 240
+    unit: g
+    note: thick, plain and lightly salted
+  - id: eggs
+    ingredientRef: egg
+    form: fried
+    amount: 180
+    unit: g
+  - id: cheese
+    ingredientRef: queso-fresco
+    form: crumbled
+    amount: 80
+    unit: g
+  - id: cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 60
+    unit: g
+steps:
+  - { id: husk, durationMin: 5, type: active, phase: prep }
+  - { id: simmer-tomatillos, durationMin: 8, type: active, phase: cook }
+  - { id: blend-sauce, durationMin: 3, type: active, phase: prep }
+  - { id: fry-sauce, durationMin: 5, type: active, phase: cook }
+  - { id: fry-eggs, durationMin: 5, type: "parallel-with:fry-sauce", phase: cook }
+  - { id: toss-chips, durationMin: 2, type: active, phase: cook }
+  - { id: serve, durationMin: 2, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The sauce keeps, covered and refrigerated, for up to four days, though it dulls from green to olive. Toss it with the chips only when the plates are about to be served.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: toss-chips
+      text: The chips are in the sauce for barely a couple of minutes so that they soften at the edges but keep a crisp centre; left longer they dissolve into a paste, which is a different dish.
+  commonPitfalls:
+    - stepId: husk
+      text: Tomatillos left coated in the sticky film under the husk give the sauce a bitter, soapy edge. Rinse each one until the surface is no longer tacky.
+---
+
+<Step id="husk">
+  Peel the husks from the <Qty ref="tomatillos"/> and rinse the fruit under warm
+  water until it no longer feels sticky, for <Dur step="husk"/>.
+</Step>
+
+<Step id="simmer-tomatillos">
+  Put the tomatillos and <Qty ref="serrano"/> in a saucepan with the
+  <Qty ref="water"/>. Simmer for <Dur step="simmer-tomatillos"/>, until the
+  tomatillos have turned from bright green to a dull olive and are just soft. Lift
+  them out and keep the liquid.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the tomatillos and chillies with the <Qty ref="onion-sauce"/>,
+  <Qty ref="garlic"/>, <Qty ref="coriander"/> and <Qty ref="salt"/> for
+  <Dur step="blend-sauce"/>, adding enough of the cooking liquid to make a smooth,
+  pourable sauce.
+</Step>
+
+<Step id="fry-sauce">
+  Heat the <Qty ref="oil"/> in a wide, deep pan, pour in the sauce and fry it
+  for <Dur step="fry-sauce"/>, stirring, until it darkens to olive and thickens
+  enough to coat a spoon.
+</Step>
+
+<Step id="fry-eggs">
+  While the sauce reduces, fry the <Qty ref="eggs"/> in a separate pan for
+  <Dur step="fry-eggs"/>, until the whites are set and the yolks still runny.
+</Step>
+
+<Step id="toss-chips">
+  Tip the <Qty ref="chips"/> into the sauce and fold them over for
+  <Dur step="toss-chips"/>, until every chip is coated and the edges have begun to
+  soften.
+</Step>
+
+<Step id="serve">
+  Divide the chilaquiles between plates at once. Top each with a fried egg, the
+  <Qty ref="cheese"/>, the <Qty ref="cream"/> and the <Qty ref="onion-topping"/>,
+  which takes <Dur step="serve"/>.
+</Step>

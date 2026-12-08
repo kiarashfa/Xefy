@@ -1,0 +1,129 @@
+---
+title: Khoresh-e Fesenjan
+subtitle: Chicken simmered in a dark, rich sauce of ground walnuts and pomegranate molasses until the nut oil rises to the top; serves six with rice.
+description: "Persian fesenjan: ground walnuts cooked slowly with onion and water, soured with pomegranate molasses and balanced with a little sugar, with chicken poached in the sauce and a scatter of pomegranate seeds."
+label: Persian
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [persian]
+  course: [main-course]
+  method: [stewing, simmering]
+names:
+  alsoKnownAs:
+    - { name: Fesenjoon, region: Iran, lang: fa, note: The form used in the Tehrani dialect. }
+  searchOnly: ["fesenjan", "fesenjoon", "fessenjan", "fesenjan chicken", "pomegranate walnut stew", "persian walnut stew", "khoresh fesenjan"]
+ingredients:
+  - id: walnuts
+    ingredientRef: walnut
+    form: chopped
+    amount: 300
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 250
+    unit: g
+    note: finely chopped
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 900
+    unit: ml
+  - id: pomegranate-molasses
+    ingredientRef: pomegranate-molasses
+    form: syrup
+    amount: 120
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 25
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 900
+    unit: g
+    note: boneless and skinless, cut into large pieces
+  - id: pomegranate
+    ingredientRef: pomegranate
+    form: arils
+    amount: 40
+    unit: g
+steps:
+  - { id: toast-grind, durationMin: 12, type: active, phase: prep }
+  - { id: cook-onion, durationMin: 15, type: active, phase: cook }
+  - { id: simmer-sauce, durationMin: 60, type: passive }
+  - { id: add-chicken, durationMin: 35, type: passive }
+  - { id: finish, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Fesenjan is better on the second day, as the flavours settle and the sauce darkens. It keeps three days in the fridge.
+  freezable: true
+  freezeInstructions: Freeze in portions for up to three months. Thaw in the fridge and warm gently, adding a splash of water if it has tightened.
+  reheatInstructions: Reheat gently over a low heat, stirring, with a splash of water.
+notes:
+  techniqueRationale:
+    - stepId: simmer-sauce
+      text: The walnuts need a long, low simmer. As they cook the oil leaves the ground nut and rises as a slick, and the sauce loses the bitter, raw edge of walnut skin and turns dark, smooth and sweet.
+  commonPitfalls:
+    - stepId: toast-grind
+      text: Over-toasted walnuts turn the whole stew bitter, and over-grinding into a paste in the food processor releases the oil too early. Toast only until fragrant, and grind in short bursts to a fine meal.
+---
+
+<Step id="toast-grind">
+  Toast the <Qty ref="walnuts"/> in a dry pan over a medium heat, shaking often, until they are
+  just fragrant, then tip them out to cool. Grind them in short bursts to a fine, sandy meal. This
+  takes <Dur step="toast-grind"/>.
+</Step>
+
+<Step id="cook-onion">
+  In a wide, heavy pot, warm the <Qty ref="oil"/> over a medium heat and cook the
+  <Qty ref="onion"/> for <Dur step="cook-onion"/>, stirring, until it is soft and golden. Stir in
+  the <Qty ref="turmeric"/>, the <Qty ref="cinnamon"/> and the <Qty ref="black-pepper"/> and cook for
+  a minute more.
+</Step>
+
+<Step id="simmer-sauce">
+  Add the ground walnuts, the <Qty ref="water"/> and the <Qty ref="salt"/>, and stir until smooth.
+  Bring to a simmer, then cover with the lid ajar and cook over the lowest heat for
+  <Dur step="simmer-sauce"/>, stirring from time to time and scraping the base, until the sauce is
+  thick and a darker brown.
+</Step>
+
+<Step id="add-chicken">
+  Stir in the <Qty ref="pomegranate-molasses"/> and the <Qty ref="sugar"/>, then add the
+  <Qty ref="chicken"/>, pushing the pieces down into the sauce. Cook, covered, for
+  <Dur step="add-chicken"/>, until the chicken is very tender.
+</Step>
+
+<Step id="finish">
+  Uncover and cook for <Dur step="finish"/> more, until the sauce has thickened and the oil from
+  the walnuts has risen to the surface in a clear slick. Scatter the <Qty ref="pomegranate"/> over
+  the top and serve with plain rice.
+</Step>

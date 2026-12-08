@@ -1,0 +1,149 @@
+---
+title: Chilaquiles
+subtitle: "Fried tortilla chips simmered briefly in a cooked chilli sauce and finished with cheese, onion, cream and a fried egg: the Mexican breakfast of yesterday's tortillas. A serving is a plate."
+description: "Mexican chilaquiles rojos: tortilla chips tossed in a cooked guajillo and tomato sauce until they soften at the edges, topped with fried egg, queso fresco, soured cream and raw onion."
+label: Rojos
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [breakfast, main-course]
+  method: [simmering]
+names:
+  searchOnly: ["chilaquiles rojos", "red chilaquiles", "chillaquiles"]
+ingredients:
+  - id: guajillo
+    ingredientRef: guajillo-chilli
+    form: dried
+    amount: 25
+    unit: g
+    note: stemmed and deseeded
+  - id: arbol
+    ingredientRef: chile-de-arbol
+    form: dried
+    amount: 3
+    unit: g
+    note: stems removed
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    note: quartered
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 80
+    unit: g
+    portions:
+      - { id: onion-sauce, amount: 40, note: roughly chopped, for the sauce }
+      - { id: onion-topping, amount: 40, note: thinly sliced, for the topping }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 250
+    unit: ml
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: chips
+    ingredientRef: tortilla-chips
+    form: fried
+    amount: 240
+    unit: g
+    note: thick, plain and lightly salted
+  - id: eggs
+    ingredientRef: egg
+    form: fried
+    amount: 180
+    unit: g
+  - id: cheese
+    ingredientRef: queso-fresco
+    form: crumbled
+    amount: 80
+    unit: g
+  - id: cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 60
+    unit: g
+steps:
+  - { id: toast-chillies, durationMin: 3, type: active, phase: prep }
+  - { id: soak-chillies, durationMin: 15, type: passive }
+  - { id: simmer-sauce, durationMin: 10, type: active, phase: cook }
+  - { id: blend-sauce, durationMin: 3, type: active, phase: prep }
+  - { id: fry-sauce, durationMin: 5, type: active, phase: cook }
+  - { id: fry-eggs, durationMin: 5, type: "parallel-with:fry-sauce", phase: cook }
+  - { id: toss-chips, durationMin: 2, type: active, phase: cook }
+  - { id: serve, durationMin: 2, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The sauce keeps, covered and refrigerated, for up to four days. Toss it with the chips only when the plates are about to be served.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: toss-chips
+      text: The chips are in the sauce for barely a couple of minutes so that they soften at the edges but keep a crisp centre; left longer they dissolve into a paste, which is a different dish.
+  commonPitfalls:
+    - stepId: toast-chillies
+      text: Chillies scorched in the dry pan turn the whole sauce bitter. Lift them as soon as they smell fragrant and soften.
+---
+
+<Step id="toast-chillies">
+  Toast the <Qty ref="guajillo"/> and <Qty ref="arbol"/> in a dry pan, turning
+  constantly for <Dur step="toast-chillies"/>, until they are fragrant and
+  pliable.
+</Step>
+
+<Step id="soak-chillies">
+  Cover the toasted chillies with just-boiled water and leave them to soften for
+  <Dur step="soak-chillies"/>, then drain.
+</Step>
+
+<Step id="simmer-sauce">
+  Put the softened chillies in a saucepan with the <Qty ref="tomatoes"/> and
+  <Qty ref="water"/>. Simmer for <Dur step="simmer-sauce"/>, until the tomatoes
+  have collapsed.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the contents of the pan with the <Qty ref="onion-sauce"/>,
+  <Qty ref="garlic"/> and <Qty ref="salt"/> for <Dur step="blend-sauce"/>, until
+  smooth.
+</Step>
+
+<Step id="fry-sauce">
+  Heat the <Qty ref="oil"/> in a wide, deep pan, pour in the sauce and fry it
+  for <Dur step="fry-sauce"/>, stirring, until it darkens and thickens enough to
+  coat a spoon.
+</Step>
+
+<Step id="fry-eggs">
+  While the sauce reduces, fry the <Qty ref="eggs"/> in a separate pan for
+  <Dur step="fry-eggs"/>, until the whites are set and the yolks still runny.
+</Step>
+
+<Step id="toss-chips">
+  Tip the <Qty ref="chips"/> into the sauce and fold them over for
+  <Dur step="toss-chips"/>, until every chip is coated and the edges have begun to
+  soften.
+</Step>
+
+<Step id="serve">
+  Divide the chilaquiles between plates at once. Top each with a fried egg, the
+  <Qty ref="cheese"/>, the <Qty ref="cream"/> and the <Qty ref="onion-topping"/>,
+  which takes <Dur step="serve"/>.
+</Step>

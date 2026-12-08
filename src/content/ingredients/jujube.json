@@ -1,0 +1,61 @@
+{
+  "id": "jujube",
+  "name": "Jujube",
+  "proseName": "jujube",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Daechu",
+        "region": "Korea",
+        "lang": "ko"
+      },
+      {
+        "name": "Chinese red date",
+        "region": "China",
+        "lang": "en"
+      }
+    ]
+  },
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Dried",
+      "proseQualifier": "dried",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168152",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168152/nutrients",
+      "sourceNote": "USDA's record for dried Chinese jujube, the red date sold as daechu.",
+      "nutritionPer100g": {
+        "kcal": 281,
+        "protein": 4.72,
+        "fat": 0.5,
+        "carbs": 72.52,
+        "fiber": 6,
+        "calcium": 63,
+        "iron": 5.09,
+        "phosphorus": 68,
+        "potassium": 217,
+        "sodium": 5,
+        "zinc": 0.39,
+        "copper": 0.233,
+        "manganese": 31.067,
+        "seleniumMcg": 0,
+        "vitaminC": 217.6,
+        "thiamin": 0.047,
+        "riboflavin": 0.053,
+        "vitaminB12Mcg": 0,
+        "cholesterol": 0
+      },
+      "countUnit": {
+        "singular": "dried jujube",
+        "plural": "dried jujubes",
+        "grams": 6
+      }
+    }
+  ]
+}

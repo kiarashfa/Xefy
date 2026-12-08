@@ -1,0 +1,157 @@
+---
+title: Kimbap
+subtitle: Short-grain rice seasoned with sesame oil and salt, rolled in dried laver round strips of egg, ham, spinach, carrot, cucumber and yellow pickled radish, then sliced. A serving is one roll.
+label: Classic
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [korean]
+  course: [snack, main-course]
+  method: [boiling, pan-frying]
+names:
+  searchOnly: ["gimbap", "kimbab", "gimbab", "korean sushi roll", "korean seaweed rice roll"]
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: sushi
+    amount: 280
+    unit: g
+    note: short-grain, weighed raw
+  - id: nori
+    ingredientRef: nori
+    form: dried
+    amount: 12
+    unit: g
+    note: whole sheets
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 30
+    unit: ml
+    portions:
+      - { id: sesame-oil-rice, amount: 15 }
+      - { id: sesame-oil-spinach, amount: 5 }
+      - { id: sesame-oil-brush, amount: 10, note: for brushing }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+    portions:
+      - { id: salt-rice, amount: 4 }
+      - { id: salt-spinach, amount: 1 }
+      - { id: salt-carrot, amount: 1 }
+      - { id: salt-egg, amount: 1 }
+  - id: sesame-seeds
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 8
+    unit: g
+    note: toasted
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+    note: beaten
+  - id: ham
+    ingredientRef: ham
+    form: sliced
+    amount: 120
+    unit: g
+    note: cut into long strips
+  - id: spinach
+    ingredientRef: spinach
+    form: raw
+    amount: 150
+    unit: g
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: cut into long matchsticks
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 120
+    unit: g
+    note: cut lengthwise into long strips, seeds removed
+  - id: danmuji
+    ingredientRef: danmuji
+    form: pickled
+    amount: 120
+    unit: g
+    note: cut into long strips
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.01
+    consumedFractionNote: The blanching water is poured away.
+steps:
+  - { id: cook-rice, durationMin: 30, type: passive }
+  - { id: cut-fillings, durationMin: 12, type: "parallel-with:cook-rice", phase: prep }
+  - { id: cook-fillings, durationMin: 16, type: "parallel-with:cook-rice", phase: cook }
+  - { id: season-rice, durationMin: 6, type: active, phase: prep }
+  - { id: roll-kimbap, durationMin: 16, type: active, phase: cook }
+  - { id: slice-kimbap, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The fillings can be cooked a day ahead and kept cold. The rice is best rolled while still warm, and the finished rolls should be eaten within a few hours.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: season-rice
+      text: Kimbap rice is seasoned with sesame oil and salt, not the vinegar and sugar of Japanese sushi rice. The oil also keeps the grains from sticking to each other and to the hands.
+  commonPitfalls:
+    - stepId: slice-kimbap
+      text: A dull knife crushes the roll and drags the fillings out. Wipe the blade clean and brush it with a little oil between cuts, and let the roll rest briefly so it holds its shape.
+---
+
+<Step id="cook-rice">
+  Rinse the <Qty ref="rice"/> in several changes of cold water until the water runs almost
+  clear, then drain it well. Cook it in a heavy pan with a tight lid, and leave it covered for
+  the last part of the time, for <Dur step="cook-rice"/> in all.
+</Step>
+
+<Step id="cut-fillings">
+  While the rice cooks, cut the <Qty ref="ham"/>, <Qty ref="carrot"/>, <Qty ref="cucumber"/> and
+  <Qty ref="danmuji"/> into long, even strips about as thick as a finger, so that they will lie
+  along the length of a roll. This takes <Dur step="cut-fillings"/>.
+</Step>
+
+<Step id="cook-fillings">
+  Season the <Qty ref="egg"/> with the <Qty ref="salt-egg"/> and cook it as a thin omelette in a
+  little of the <Qty ref="oil"/>, then slice it into strips. In turn, fry the carrot with the
+  <Qty ref="salt-carrot"/> until tender but bright, and fry the ham briefly. Blanch the
+  <Qty ref="spinach"/> in the <Qty ref="water"/> until wilted, cool it, squeeze it dry and season
+  it with the <Qty ref="salt-spinach"/> and <Qty ref="sesame-oil-spinach"/>. All of this takes
+  <Dur step="cook-fillings"/>.
+</Step>
+
+<Step id="season-rice">
+  Spread the hot rice on a wide tray, add the <Qty ref="sesame-oil-rice"/>,
+  <Qty ref="salt-rice"/> and <Qty ref="sesame-seeds"/>, and fold gently with a paddle for
+  <Dur step="season-rice"/>, until the rice is coated and has cooled to warm.
+</Step>
+
+<Step id="roll-kimbap">
+  Take a sheet from the <Qty ref="nori"/> and lay it shiny side down on a bamboo mat. Spread a thin, even
+  layer of rice over most of the sheet, leaving a clear margin at the far edge. Lay a row of
+  each filling across the rice near the near edge, then roll tightly away from you, pressing
+  as you go, and seal the margin with a few grains of rice. Brush each roll with a little of the
+  <Qty ref="sesame-oil-brush"/>. Rolling every roll takes <Dur step="roll-kimbap"/>.
+</Step>
+
+<Step id="slice-kimbap">
+  Slice each roll into rounds with a sharp, lightly oiled knife, wiping the blade between cuts.
+  This takes <Dur step="slice-kimbap"/>. Serve at once.
+</Step>

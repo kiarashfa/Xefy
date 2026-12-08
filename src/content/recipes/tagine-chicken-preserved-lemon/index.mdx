@@ -1,0 +1,150 @@
+---
+title: Tagine Djaj bil Hamid
+subtitle: Chicken braised with a great deal of onion, saffron and ginger, finished with green olives and the rind of preserved lemon; serves four with bread.
+description: "Moroccan chicken tagine with preserved lemon and olives: chicken marinated in ginger, saffron and turmeric, braised on a bed of soft onions in a covered pot, and finished with olives, preserved lemon rind and lemon juice."
+label: Moroccan
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [moroccan]
+  course: [main-course]
+  method: [braising]
+names:
+  alsoKnownAs:
+    - { name: Tagine Djaj bi Zaytoun wal Hamid, region: Morocco, lang: ar, note: The fuller name, adding the olives, under which the dish appears in Claudia Roden's Arabesque. }
+  notToBeConfusedWith:
+    - name: Tunisian tajine
+      note: A baked dish of eggs, cheese and meat, closer to a frittata, and not a slow-cooked stew; it shares only the name.
+  searchOnly: ["chicken tagine", "chicken tajine", "tajine djaj", "djaj mqualli", "chicken tagine preserved lemon olives", "tagine of chicken with preserved lemons and olives"]
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: raw
+    amount: 1000
+    unit: g
+    consumedFraction: 0.75
+    consumedFractionNote: "Weighed on the bone with the skin on; roughly a quarter of the weight is bone, an editorial estimate for jointed chicken."
+    note: thighs and drumsticks, bone in, skin on
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 12
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 8
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.4
+    unit: g
+    note: crumbled into a spoonful of warm water
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 50
+    unit: ml
+    portions:
+      - { id: oil-marinade, amount: 15 }
+      - { id: oil-pot, amount: 35 }
+  - id: onions
+    ingredientRef: onion
+    form: yellow
+    amount: 500
+    unit: g
+    note: grated or very finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: tied in a bunch with the parsley
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 20
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: olives
+    ingredientRef: olives
+    form: green
+    amount: 120
+    unit: g
+    note: soaked in cold water for half an hour if very salty, and drained
+  - id: preserved-lemon
+    ingredientRef: preserved-lemon
+    form: rind
+    amount: 40
+    unit: g
+    note: pulp scraped out and discarded, rind rinsed and cut into strips
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 25
+    unit: ml
+steps:
+  - { id: marinate, durationMin: 40, type: passive }
+  - { id: soften-onions, durationMin: 15, type: active, phase: cook }
+  - { id: braise, durationMin: 40, type: passive }
+  - { id: finish, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The tagine is better for standing and keeps two days in the fridge. Reheat it gently and add the olives and preserved lemon only once it is hot.
+  freezable: true
+  freezeInstructions: Freeze without the olives for up to two months. Thaw in the fridge before reheating.
+  reheatInstructions: Reheat in a covered pan over a low heat until the chicken is hot through, adding a spoonful of water if the sauce has tightened.
+notes:
+  techniqueRationale:
+    - stepId: braise
+      text: Very little water goes in. The onions give up most of the liquid, and the covered pot returns the steam to the stew, so the sauce stays short and concentrated rather than diluted.
+  commonPitfalls:
+    - stepId: finish
+      text: Preserved lemon and olives both carry a great deal of salt. They go in at the end and the dish is tasted before any more salt is added, or the sauce becomes inedible once it has reduced.
+---
+
+<Step id="marinate">
+  Combine the <Qty ref="garlic"/>, the <Qty ref="ginger"/>, the <Qty ref="turmeric"/>, the
+  <Qty ref="black-pepper"/>, the <Qty ref="saffron"/> and the <Qty ref="oil-marinade"/> in a bowl
+  and rub the paste thoroughly over the <Qty ref="chicken"/>. Cover and leave it for
+  <Dur step="marinate"/>.
+</Step>
+
+<Step id="soften-onions">
+  In a wide, heavy pot or the base of a tagine, warm the <Qty ref="oil-pot"/> over a low heat and
+  cook the <Qty ref="onions"/> with the <Qty ref="salt"/> for <Dur step="soften-onions"/>,
+  stirring, until they are soft, pale and have given up their liquid. They should not brown.
+</Step>
+
+<Step id="braise">
+  Set the chicken on the onions and add the <Qty ref="coriander"/> and <Qty ref="parsley"/>,
+  tied together in a bunch, and the <Qty ref="water"/>. Bring to a simmer, cover tightly and cook
+  gently for <Dur step="braise"/>, turning the chicken once, until it is tender and cooked through.
+</Step>
+
+<Step id="finish">
+  Lift the chicken out and keep it warm. Remove the herbs and boil the sauce uncovered, stirring
+  often, until it has thickened to a loose, glossy onion sauce. Return the chicken to the pot with
+  the <Qty ref="olives"/>, the <Qty ref="preserved-lemon"/> and the <Qty ref="lemon-juice"/>, and
+  simmer for <Dur step="finish"/> in all, spooning the sauce over the chicken, until everything is
+  hot through and the sauce clings.
+</Step>

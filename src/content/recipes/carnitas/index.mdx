@@ -1,0 +1,137 @@
+---
+title: Carnitas
+subtitle: "Pork shoulder simmered in its own fat and lard until tender, then crisped in the same pot and pulled into tacos. A serving is the meat for about three tacos."
+description: "Michoacán-style carnitas: chunks of pork shoulder salted, simmered slowly in lard with orange, onion, garlic and bay until tender, then browned until crisp at the edges and served on warm corn tortillas with onion, coriander and lime."
+label: Michoacán
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [main-course]
+  method: [slow-cooking]
+names:
+  notToBeConfusedWith:
+    - name: Pulled pork
+      note: The American barbecue dish of smoked pork shoulder, pulled and sauced. Carnitas is not smoked; it is simmered in lard and then crisped in the same fat.
+      slugRef: pulled-pork
+  searchOnly: ["carnitas michoacanas", "carnitas tacos"]
+ingredients:
+  - id: pork
+    ingredientRef: pork-shoulder
+    form: raw
+    amount: 1200
+    unit: g
+    note: cut into fist-sized chunks
+  - id: lard
+    ingredientRef: lard
+    form: standard
+    amount: 300
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: The pork is lifted out of the pot and most of the lard stays behind, though some is absorbed. The share is an editorial estimate.
+  - id: orange
+    ingredientRef: orange
+    form: raw
+    amount: 260
+    unit: g
+    note: halved
+    consumedFraction: 0.4
+    consumedFractionNote: Only the squeezed juice goes into the pot; the halves are discarded. The share is an editorial estimate.
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 210
+    unit: g
+    portions:
+      - { id: onion-pot, amount: 150, note: halved }
+      - { id: onion-topping, amount: 60, note: finely diced, for serving }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: unpeeled
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 14
+    unit: g
+  - id: tortillas
+    ingredientRef: corn-tortilla
+    form: small
+    amount: 300
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 134
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.3
+    consumedFractionNote: Only the juice squeezed from the wedge at the table is eaten; most of the peel, pith and flesh is left behind.
+steps:
+  - { id: season, durationMin: 10, type: active, phase: prep }
+  - { id: simmer, durationMin: 150, type: passive }
+  - { id: crisp, durationMin: 20, type: active, phase: cook }
+  - { id: warm-tortillas, durationMin: 3, type: "parallel-with:crisp", phase: cook }
+  - { id: assemble, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The pork can be simmered a day ahead and kept in its fat, covered and refrigerated, then crisped when needed.
+  freezable: true
+  freezeInstructions: Freeze the cooked pork with a little of its fat in a sealed container.
+  reheatInstructions: Crisp the pork again in a hot, dry pan until hot through and browned at the edges.
+notes:
+  techniqueRationale:
+    - stepId: simmer
+      text: Holding the fat at a bare simmer cooks the pork as a confit, so the meat stays moist and tender while the surface is left to be crisped later. A hard boil would toughen it.
+  commonPitfalls:
+    - stepId: crisp
+      text: Raising the heat too early browns the surface before the inside has turned tender, and crowding the pot steams the meat instead of crisping it. Crisp only after the pork shreds easily, and in an uncrowded layer.
+---
+
+<Step id="season">
+  Toss the <Qty ref="pork"/> with the <Qty ref="salt"/> and <Qty ref="oregano"/>
+  for <Dur step="season"/>, working the salt into every surface.
+</Step>
+
+<Step id="simmer">
+  Melt the <Qty ref="lard"/> in a heavy pot over a medium-low heat. Add the pork,
+  the <Qty ref="onion-pot"/>, <Qty ref="garlic"/> and <Qty ref="bay"/>, and squeeze
+  in the juice of the <Qty ref="orange"/>, dropping the squeezed halves in too.
+  The fat should cover most of the meat. Keep it at a bare simmer, close to
+  <Temp c={100}/>, for <Dur step="simmer"/>, turning the pork occasionally, until it
+  is tender enough to shred with a spoon.
+</Step>
+
+<Step id="crisp">
+  Raise the heat to medium-high and cook the pork in the fat for
+  <Dur step="crisp"/>, turning it gently, until the outside is deeply browned and
+  crisp at the edges. Lift it out, discard the orange halves, onion and bay, and let
+  the pork drain and rest. Pull it into chunky shreds.
+</Step>
+
+<Step id="warm-tortillas">
+  Warm the <Qty ref="tortillas"/> briefly over direct heat until soft and lightly
+  charred, and keep them wrapped in a cloth.
+</Step>
+
+<Step id="assemble">
+  Fill the tortillas with the pork and top with the <Qty ref="onion-topping"/> and
+  <Qty ref="coriander"/>. Serve with the <Qty ref="lime"/>.
+</Step>

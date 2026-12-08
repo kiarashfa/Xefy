@@ -1,0 +1,199 @@
+---
+title: Saltah
+subtitle: A Yemeni lamb and potato stew, served bubbling and finished with beaten egg, crowned with a cold whipped fenugreek froth and served with a raw tomato and chilli relish and flatbread; serves four.
+description: "Yemeni saltah: lamb simmered in a spiced broth with potato and rice, set with beaten egg, topped with a froth of soaked and whipped fenugreek seeds, and eaten with sahawiq, a raw pounded relish of tomato, chilli, garlic and coriander, and flatbread."
+label: Standard
+defaultServings: 4
+difficulty: Hard
+tags:
+  cuisine: [yemeni]
+  course: [main-course]
+  method: [simmering]
+names:
+  searchOnly: ["salta", "yemeni saltah", "yemeni stew", "saltah yemen", "yemeni national dish"]
+ingredients:
+  - id: fenugreek-seeds
+    ingredientRef: fenugreek-seed
+    form: whole
+    amount: 20
+    unit: g
+    note: rinsed and soaked in cold water until swollen and soft
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 25
+    unit: g
+    note: crushed
+    portions:
+      - { id: garlic-stew, amount: 10 }
+      - { id: garlic-sahawiq, amount: 10 }
+      - { id: garlic-hilba, amount: 5 }
+  - id: lamb
+    ingredientRef: mutton
+    form: shoulder
+    amount: 500
+    unit: g
+    note: lamb or mutton shoulder, boneless, cut into small chunks
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 5
+    unit: g
+    portions:
+      - { id: cumin-stew, amount: 4 }
+      - { id: cumin-sahawiq, amount: 1 }
+  - id: ground-coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 3
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water-stew
+    ingredientRef: water
+    form: tap
+    amount: 1800
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 12
+    unit: g
+    portions:
+      - { id: salt-stew, amount: 8 }
+      - { id: salt-sahawiq, amount: 2 }
+      - { id: salt-hilba, amount: 2 }
+  - id: potatoes
+    ingredientRef: potato
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and cut into small cubes
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 100
+    unit: g
+    note: rinsed
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    portions:
+      - { id: tomato-sahawiq, amount: 200, note: ripe, roughly chopped }
+      - { id: tomato-hilba, amount: 50, note: ripe, roughly chopped }
+  - id: chilli
+    ingredientRef: serrano-chilli
+    form: fresh
+    amount: 24
+    unit: g
+    note: green, stalks removed
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: leaves and fine stalks
+  - id: water-hilba
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+    note: ice cold
+  - id: bread
+    ingredientRef: pita-bread
+    form: white
+    amount: 160
+    unit: g
+    note: flatbread, warm, for scooping
+steps:
+  - { id: soak-fenugreek, durationMin: 240, type: passive }
+  - { id: brown-lamb, durationMin: 14, type: active, phase: cook }
+  - { id: simmer-lamb, durationMin: 60, type: passive }
+  - { id: make-sahawiq, durationMin: 12, type: "parallel-with:simmer-lamb", phase: prep }
+  - { id: add-starch, durationMin: 25, type: passive }
+  - { id: whip-hilba, durationMin: 10, type: active, phase: prep }
+  - { id: set-eggs, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The fenugreek is soaked in advance, and the lamb broth can be made a day ahead. The hilba and the sahawiq are made fresh, immediately before the dish is served.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat the stew over a low heat until bubbling; make the froth and relish fresh.
+notes:
+  techniqueRationale:
+    - stepId: whip-hilba
+      text: Soaking opens up the seed's gum, and whipping it with ice-cold water beats the gum into a stable froth. Warm water or a short soak gives a thin, gritty liquid, not a froth that holds on top of the hot stew.
+  commonPitfalls:
+    - stepId: set-eggs
+      text: Beaten egg poured into a boiling stew all at once cooks into hard lumps. Take the pot off the rolling boil, pour the egg in slowly in a thin stream and stir.
+---
+
+<Step id="soak-fenugreek">
+  Put the <Qty ref="fenugreek-seeds"/> in a bowl and cover them with plenty of cold water. Leave
+  them for <Dur step="soak-fenugreek"/> and drain them.
+</Step>
+
+<Step id="brown-lamb">
+  In a large, heavy pot, warm the <Qty ref="oil"/> over a medium heat and cook the
+  <Qty ref="onion"/> and the <Qty ref="garlic-stew"/> for a few minutes, until soft. Add the
+  <Qty ref="lamb"/>, the <Qty ref="cumin-stew"/>, the <Qty ref="ground-coriander"/>, the
+  <Qty ref="turmeric"/> and the <Qty ref="black-pepper"/> and cook for <Dur step="brown-lamb"/>,
+  turning, until the meat has lost its raw colour and the spices smell warm.
+</Step>
+
+<Step id="simmer-lamb">
+  Add the <Qty ref="water-stew"/> and the <Qty ref="salt-stew"/>, bring to the boil and skim. Cover
+  and simmer for <Dur step="simmer-lamb"/>, until the lamb is tender and the broth is rich.
+</Step>
+
+<Step id="make-sahawiq">
+  While the lamb simmers, pound or blend the <Qty ref="tomato-sahawiq"/>, the <Qty ref="chilli"/>,
+  the <Qty ref="garlic-sahawiq"/>, the <Qty ref="coriander"/>, the <Qty ref="cumin-sahawiq"/> and
+  the <Qty ref="salt-sahawiq"/> in a mortar to a rough, raw relish. This takes
+  <Dur step="make-sahawiq"/>. Keep it uncooked and at room temperature.
+</Step>
+
+<Step id="add-starch">
+  Stir the <Qty ref="potatoes"/> and the <Qty ref="rice"/> into the pot and simmer, uncovered,
+  for <Dur step="add-starch"/>, until both are tender and have thickened the broth.
+</Step>
+
+<Step id="whip-hilba">
+  Just before serving, blend the soaked fenugreek with the <Qty ref="tomato-hilba"/>, the
+  <Qty ref="garlic-hilba"/>, the <Qty ref="salt-hilba"/> and the <Qty ref="water-hilba"/> to a
+  smooth liquid, then whisk it by hand in a bowl for <Dur step="whip-hilba"/>, until it has
+  swollen into a pale, airy froth that holds its shape.
+</Step>
+
+<Step id="set-eggs">
+  Take the stew off the boil and stir in the <Qty ref="eggs"/> in a thin stream, so that it sets
+  in fine threads. This takes <Dur step="set-eggs"/>. Ladle the stew into hot bowls, spoon a
+  generous mound of the froth over each, and serve at once with the sahawiq and the
+  <Qty ref="bread"/>.
+</Step>

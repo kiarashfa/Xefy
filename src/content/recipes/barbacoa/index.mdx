@@ -1,0 +1,169 @@
+---
+title: Barbacoa
+subtitle: "Lamb seasoned with little more than salt and garlic, wrapped and steamed over a pot of chickpeas until it shreds, then eaten in tortillas with the broth that collects below. A serving is the meat for about three tacos plus a cup of consomé."
+description: "Hidalgo-style lamb barbacoa made at home: lamb seasoned with salt, garlic and oregano, wrapped and steamed on a rack above chickpeas and onion so that the drippings become a consomé, then shredded into corn tortillas with onion, coriander and lime."
+label: Hidalgo
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [main-course]
+  method: [steaming]
+names:
+  notToBeConfusedWith:
+    - name: Birria
+      note: A stew of goat, beef or lamb marinated and braised in a dried-chilli adobo. Barbacoa is steamed or pit-cooked with only plain seasoning, and its consomé is a broth rather than a chilli-red one.
+      slugRef: birria
+    - name: Barbecue
+      note: The English word descends from the same Spanish one, but American barbecue is smoked over a low fire. Mexican barbacoa is cooked wrapped and sealed, traditionally in an earth pit.
+  searchOnly: ["barbacoa de borrego", "lamb barbacoa", "barbacoa tacos"]
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-leg
+    form: raw
+    amount: 1000
+    unit: g
+    note: boneless, cut into large pieces
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 18
+    unit: g
+    portions:
+      - { id: salt-lamb, amount: 12 }
+      - { id: salt-consome, amount: 6 }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: peeled
+    portions:
+      - { id: garlic-lamb, amount: 10, note: crushed, for the lamb }
+      - { id: garlic-consome, amount: 10, note: whole, for the consomé }
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 2
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+  - id: chickpeas
+    ingredientRef: chickpea
+    form: dried
+    amount: 100
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 40
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 180
+    unit: g
+    portions:
+      - { id: onion-consome, amount: 120, note: quartered, for the consomé }
+      - { id: onion-topping, amount: 60, note: finely diced, for serving }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1200
+    unit: ml
+  - id: tortillas
+    ingredientRef: corn-tortilla
+    form: small
+    amount: 300
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 134
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.3
+    consumedFractionNote: Only the juice squeezed from the wedge at the table is eaten; most of the peel, pith and flesh is left behind.
+steps:
+  - { id: soak-chickpeas, durationMin: 480, type: passive }
+  - { id: season, durationMin: 10, type: active, phase: prep }
+  - { id: set-up, durationMin: 10, type: active, phase: prep }
+  - { id: steam, durationMin: 210, type: passive }
+  - { id: finish-consome, durationMin: 20, type: active, phase: cook }
+  - { id: shred, durationMin: 10, type: "parallel-with:finish-consome", phase: cook }
+  - { id: warm-tortillas, durationMin: 3, type: "parallel-with:finish-consome", phase: cook }
+  - { id: assemble, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The lamb can be seasoned and wrapped a day ahead and kept refrigerated. The cooked meat and consomé keep, covered and refrigerated, for up to three days.
+  freezable: true
+  freezeInstructions: Freeze the shredded lamb and the consomé separately in sealed containers.
+  reheatInstructions: Reheat the lamb gently in a covered pan with a ladle of consomé, and warm the consomé separately.
+notes:
+  techniqueRationale:
+    - stepId: set-up
+      text: Keeping the wrapped lamb on a rack above the liquid cooks it in steam and lets its drippings fall into the chickpeas and broth below, which is the home equivalent of the pot that collects the drippings under a pit barbacoa.
+  commonPitfalls:
+    - stepId: steam
+      text: Lifting the lid repeatedly, or letting the pot boil dry, ends the steaming and leaves the lamb tough. Keep the water at a gentle simmer, the lid on and the wrapping sealed, and top up with boiling water if it falls low.
+---
+
+<Step id="soak-chickpeas">
+  Cover the <Qty ref="chickpeas"/> generously with cold water and leave them to
+  soak for <Dur step="soak-chickpeas"/>, then drain.
+</Step>
+
+<Step id="season">
+  Rub the <Qty ref="lamb"/> all over with the <Qty ref="salt-lamb"/>,
+  <Qty ref="garlic-lamb"/>, <Qty ref="oregano"/> and <Qty ref="pepper"/>, working
+  it in for <Dur step="season"/>. Wrap the pieces tightly in baking parchment,
+  then in foil, so that no steam can escape.
+</Step>
+
+<Step id="set-up">
+  Put the drained chickpeas, <Qty ref="onion-consome"/>, <Qty ref="garlic-consome"/>,
+  <Qty ref="bay"/> and <Qty ref="water"/> in the bottom of a deep, heavy pot with
+  a tight lid. Set a rack above the liquid and stand the wrapped lamb on it, which
+  takes <Dur step="set-up"/>.
+</Step>
+
+<Step id="steam">
+  Cover and bring to a gentle simmer. Steam for <Dur step="steam"/>, until the lamb
+  is tender enough to fall apart when pressed through the wrapping and the
+  chickpeas are soft.
+</Step>
+
+<Step id="finish-consome">
+  Lift out the wrapped lamb and the rack, collecting the juices that have gathered
+  in the wrapping. Return those to the pot, add the <Qty ref="rice"/> and
+  <Qty ref="salt-consome"/>, and simmer for <Dur step="finish-consome"/>, until the
+  rice is tender.
+</Step>
+
+<Step id="shred">
+  Unwrap the lamb, discard any large pieces of fat, and shred the meat with two
+  forks in <Dur step="shred"/>, moistening it with a ladle of the consomé.
+</Step>
+
+<Step id="warm-tortillas">
+  Warm the <Qty ref="tortillas"/> briefly over direct heat until soft and lightly
+  charred, and keep them wrapped in a cloth.
+</Step>
+
+<Step id="assemble">
+  Fill the tortillas with the lamb and top with the <Qty ref="onion-topping"/> and
+  <Qty ref="coriander"/>. Serve with the <Qty ref="lime"/> and bowls of consomé.
+</Step>

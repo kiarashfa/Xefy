@@ -1,0 +1,128 @@
+---
+title: Baba Ghanoush
+subtitle: Aubergines charred whole until they collapse, drained, chopped by hand and dressed with olive oil, lemon, garlic and pomegranate molasses; it feeds four as part of a spread of small dishes.
+description: "Levantine baba ghanoush in its chopped, tahini-free form: whole aubergines blackened over a flame, the smoky flesh drained and dressed with lemon, garlic, pomegranate molasses, tomato, onion and parsley."
+label: Chopped
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [levantine]
+  course: [starter, condiment]
+  method: [grilling]
+names:
+  alsoKnownAs:
+    - { name: Baba ganouj, region: Levant, lang: ar, note: The spelling more common in North American English, for the same dish. }
+  notToBeConfusedWith:
+    - name: Mutabbal
+      note: The smooth, creamy relative, in which the flesh is mashed with tahini. The tahini is the usual dividing line between the two names, though some cooks and many menus use them interchangeably.
+  searchOnly: ["baba ganoush", "baba ganouj", "baba ghannouj", "baba ghanouj", "babaganoush", "baba ghanoush recipe"]
+ingredients:
+  - id: aubergines
+    ingredientRef: aubergine
+    form: raw
+    amount: 800
+    unit: g
+    consumedFraction: 0.85
+    consumedFractionNote: "The blackened skin and stalk are discarded after charring; their share of the weight is an editorial estimate."
+    note: whole, with the skin on
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 6
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: ml
+  - id: pomegranate-molasses
+    ingredientRef: pomegranate-molasses
+    form: syrup
+    amount: 10
+    unit: ml
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 45
+    unit: ml
+    portions:
+      - { id: oil-mix, amount: 30 }
+      - { id: oil-finish, amount: 15, note: to finish }
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 100
+    unit: g
+    note: seeded and cut into small dice
+  - id: onion
+    ingredientRef: onion
+    form: red
+    amount: 40
+    unit: g
+    note: finely diced
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 15
+    unit: g
+    note: finely chopped
+  - id: pomegranate
+    ingredientRef: pomegranate
+    form: arils
+    amount: 30
+    unit: g
+steps:
+  - { id: char, durationMin: 25, type: active, phase: cook }
+  - { id: steam, durationMin: 10, type: passive }
+  - { id: drain, durationMin: 20, type: passive }
+  - { id: dice, durationMin: 12, type: "parallel-with:drain", phase: prep }
+  - { id: mix, durationMin: 6, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The drained, chopped aubergine keeps a day in the fridge. Add the dressing, tomato, onion and parsley within an hour or two of serving, or they weep and dull.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: char
+      text: The skin is burned black, not browned, because it is the smoke from it that flavours the flesh. An aubergine baked at a gentler heat cooks through but tastes only of steamed vegetable.
+  commonPitfalls:
+    - stepId: drain
+      text: Aubergine flesh straight from the skin holds a great deal of bitter liquid. Left undrained it thins the dressing and leaves a pool in the bowl.
+---
+
+<Step id="char">
+  Put the <Qty ref="aubergines"/> straight onto a gas flame, a barbecue or a hot grill, and
+  turn them as each side blackens and blisters. Cook for <Dur step="char"/> in all, until the
+  skin is charred throughout and the flesh inside has collapsed to a soft pulp.
+</Step>
+
+<Step id="steam">
+  Put the aubergines in a bowl, cover it tightly, and leave them for <Dur step="steam"/>. The
+  steam loosens the skin from the flesh.
+</Step>
+
+<Step id="drain">
+  Split each aubergine lengthways and scrape the flesh away from the skin with a spoon,
+  discarding the skin and stalks. Put the flesh in a sieve and leave it to drain for
+  <Dur step="drain"/>, pressing lightly once or twice.
+</Step>
+
+<Step id="dice">
+  While the aubergine drains, dice the <Qty ref="tomato"/> and the <Qty ref="onion"/>, and
+  chop the <Qty ref="parsley"/>.
+</Step>
+
+<Step id="mix">
+  Chop the drained flesh roughly with a knife; it should stay in strands rather than a purée.
+  Crush the <Qty ref="garlic"/> with the <Qty ref="salt"/> and stir it into the aubergine with the
+  <Qty ref="lemon-juice"/>, the <Qty ref="pomegranate-molasses"/> and the <Qty ref="oil-mix"/>.
+  Fold in the tomato, onion and half the parsley. Mound it on a plate, drizzle over the
+  <Qty ref="oil-finish"/> and scatter the <Qty ref="pomegranate"/> and the remaining parsley on
+  top. This takes <Dur step="mix"/>.
+</Step>

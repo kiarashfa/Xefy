@@ -1,0 +1,89 @@
+---
+title: Salsa Roja
+subtitle: The cooked red table sauce of Mexico, tomatoes charred with onion and garlic and ground with dried chiles de árbol. A serving is a generous few spoonfuls.
+description: "Mexican salsa roja: tomatoes, white onion and garlic charred on a dry pan, blended with toasted chiles de árbol, salt and a little water into a thin, brick-red table sauce for tacos, eggs and fried tortillas."
+label: Charred
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [sauce, condiment]
+  method: [roasting]
+names:
+  searchOnly: ["red salsa", "mexican red sauce", "salsa de chile de arbol"]
+ingredients:
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 500
+    unit: g
+    note: halved
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 60
+    unit: g
+    note: cut into thick slices
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: unpeeled
+  - id: arbol
+    ingredientRef: chile-de-arbol
+    form: dried
+    amount: 6
+    unit: g
+    note: stems removed
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 60
+    unit: ml
+steps:
+  - { id: char, durationMin: 15, type: active, phase: cook }
+  - { id: toast-chillies, durationMin: 2, type: "parallel-with:char", phase: cook }
+  - { id: cool, durationMin: 10, type: passive }
+  - { id: blend, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The finished sauce keeps, covered and refrigerated, for up to five days and tastes better after a day.
+  freezable: true
+  freezeInstructions: Freeze in a sealed container; thaw in the refrigerator and stir before serving.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: char
+      text: Blistering the tomatoes in a dry pan until they blacken in patches concentrates their sugars and adds a smoky edge that boiling cannot give.
+  commonPitfalls:
+    - stepId: toast-chillies
+      text: Chillies left on the heat past the first wisp of smoke turn acrid, and a few scorched ones taint the whole batch. Lift them as soon as they darken and smell fragrant.
+---
+
+<Step id="char">
+  Set a dry cast-iron pan or griddle over a medium-high heat. Lay the
+  <Qty ref="tomatoes"/> cut side down with the <Qty ref="onion"/> and
+  <Qty ref="garlic"/>, and cook for <Dur step="char"/>, turning once, until the
+  skins have blistered and blackened in patches and the tomatoes have collapsed.
+  Peel the garlic.
+</Step>
+
+<Step id="toast-chillies">
+  Toast the <Qty ref="arbol"/> at the edge of the pan, turning them constantly
+  for <Dur step="toast-chillies"/>, until they darken slightly and smell fragrant.
+</Step>
+
+<Step id="cool">
+  Leave the charred vegetables and chillies to cool for <Dur step="cool"/>.
+</Step>
+
+<Step id="blend">
+  Blend the vegetables, garlic and chillies with the <Qty ref="salt"/> and
+  <Qty ref="water"/> for <Dur step="blend"/>, until the sauce is thin and
+  speckled with flecks of char. Serve at room temperature.
+</Step>

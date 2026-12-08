@@ -1,0 +1,101 @@
+---
+title: Gochujang
+subtitle: Korean fermented red pepper paste of chilli, meju, glutinous rice and salt, ripened for two months. A serving is one tablespoon.
+label: Home-fermented
+defaultServings: 40
+difficulty: Medium
+tags:
+  cuisine: [korean]
+  course: [condiment]
+  method: [fermenting]
+names:
+  searchOnly: ["kochujang", "korean red pepper paste", "korean chili paste"]
+ingredients:
+  - id: rice-flour
+    ingredientRef: glutinous-rice-flour
+    form: mochiko
+    amount: 80
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 360
+    unit: ml
+  - id: malt-syrup
+    ingredientRef: barley-malt-syrup
+    form: syrup
+    amount: 60
+    unit: g
+  - id: meju
+    ingredientRef: meju
+    form: powder
+    amount: 80
+    unit: g
+  - id: gochugaru
+    ingredientRef: gochugaru
+    form: fine
+    amount: 100
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 40
+    unit: g
+    portions:
+      - { id: salt-paste, amount: 34 }
+      - { id: salt-top, amount: 6, note: for the surface }
+steps:
+  - { id: cook-porridge, durationMin: 12, type: active, phase: cook }
+  - { id: sweeten, durationMin: 3, type: active, phase: cook }
+  - { id: cool-porridge, durationMin: 90, type: passive }
+  - { id: mix-paste, durationMin: 10, type: active, phase: prep }
+  - { id: pack-jar, durationMin: 10, type: active, phase: prep }
+  - { id: ferment, durationMin: 80640, type: passive }
+makeAhead:
+  aheadInstructions: The paste is itself the make-ahead. Once fermented, move it to the refrigerator, where it keeps for many months and continues to deepen slowly.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cool-porridge
+      text: The malt carries amylase enzymes, which break the rice starch down into sugars. Adding it to hot porridge that is allowed to cool slowly lets that conversion happen, and it is where the paste gets its sweetness.
+  commonPitfalls:
+    - stepId: pack-jar
+      text: Trapped air pockets and a wet jar rim are where mould starts. Pack the paste firmly, wipe the rim dry and keep the surface covered with a layer of salt.
+---
+
+<Step id="cook-porridge">
+  Whisk the <Qty ref="rice-flour"/> into the <Qty ref="water"/> until no lumps remain, then
+  cook over a medium heat, stirring constantly, for <Dur step="cook-porridge"/>, until the
+  mixture is a thick, translucent porridge that coats the spoon.
+</Step>
+
+<Step id="sweeten">
+  Take the pan off the heat and stir in the <Qty ref="malt-syrup"/> until it has dissolved
+  completely, which takes <Dur step="sweeten"/>.
+</Step>
+
+<Step id="cool-porridge">
+  Leave the porridge to cool for <Dur step="cool-porridge"/>, stirring now and then, until
+  it is no warmer than <Temp c={40}/>. Hot porridge would cook the meju.
+</Step>
+
+<Step id="mix-paste">
+  Add the <Qty ref="meju"/>, the <Qty ref="gochugaru"/> and the <Qty ref="salt-paste"/> to
+  the cooled porridge and work them in with a wooden spoon for <Dur step="mix-paste"/>,
+  until the paste is dark red, smooth and stiff enough to hold its shape.
+</Step>
+
+<Step id="pack-jar">
+  Pack the paste into a scrupulously clean, dry glass jar or earthenware crock, pressing it
+  down to leave no air pockets. Smooth the surface, wipe the rim and scatter the
+  <Qty ref="salt-top"/> evenly over the top. This takes <Dur step="pack-jar"/>.
+</Step>
+
+<Step id="ferment">
+  Cover the jar with a loose cloth or a lid left slightly ajar, and keep it somewhere warm
+  and well ventilated for <Dur step="ferment"/>, until the paste has darkened to a deep
+  brick red and smells sweet, savoury and mildly fermented. Stir it through, close the jar
+  and move it to the refrigerator.
+</Step>

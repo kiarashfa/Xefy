@@ -1,0 +1,112 @@
+---
+title: Mujaddara
+subtitle: Brown lentils and rice cooked together with cumin and heaped with onions fried until dark and crisp; serves four as a main course.
+description: "Levantine mujaddara: whole brown lentils simmered until just tender, then cooked with rice and cumin, and finished with a mound of deeply fried onions."
+label: Lebanese
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [levantine]
+  course: [main-course, side]
+  method: [simmering, pan-frying]
+names:
+  notToBeConfusedWith:
+    - name: Koshari
+      note: The Egyptian dish that also layers lentils and rice under fried onion, but adds pasta and chickpeas and is served with a spiced tomato sauce and a vinegar and garlic dressing.
+      slugRef: koshari
+  searchOnly: ["mujadara", "mjaddara", "moujadara", "majadra", "mejadra", "megadarra", "lentils and rice with onions"]
+ingredients:
+  - id: lentils
+    ingredientRef: lentils
+    form: brown
+    amount: 200
+    unit: g
+    note: picked over and rinsed
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 150
+    unit: g
+    note: rinsed until the water runs clear
+  - id: onions
+    ingredientRef: onion
+    form: yellow
+    amount: 700
+    unit: g
+    note: halved and sliced as thinly and evenly as possible
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 100
+    unit: ml
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 5
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    portions:
+      - { id: salt-onions, amount: 3 }
+      - { id: salt-pot, amount: 7 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 900
+    unit: ml
+    portions:
+      - { id: water-lentils, amount: 550 }
+      - { id: water-rice, amount: 350 }
+steps:
+  - { id: simmer-lentils, durationMin: 25, type: active, phase: cook }
+  - { id: fry-onions, durationMin: 25, type: "parallel-with:simmer-lentils", phase: cook }
+  - { id: cook-rice, durationMin: 18, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The onions can be fried a day ahead and kept in the fridge; crisp them again in a hot pan before serving. The cooked lentils and rice keep three days.
+  freezable: true
+  freezeInstructions: Freeze the lentils and rice without the onions for up to two months. Thaw in the fridge and reheat with a splash of water.
+  reheatInstructions: Reheat in a covered pan over a low heat with a splash of water, then top with freshly crisped onions.
+notes:
+  techniqueRationale:
+    - stepId: fry-onions
+      text: The onions are fried slowly in a good deal of oil and left alone for long stretches. The sugar in them has to colour evenly to a dark mahogany, which is what flavours the whole pot; onions taken only to gold taste sweet and thin.
+  commonPitfalls:
+    - stepId: cook-rice
+      text: Lentils that have been cooked to softness before the rice goes in turn to paste by the end. They should still hold a firm bite when the rice is added.
+---
+
+<Step id="simmer-lentils">
+  Put the <Qty ref="lentils"/> in a heavy pot with the <Qty ref="water-lentils"/>, bring to the
+  boil and then reduce to a gentle simmer. Cook for <Dur step="simmer-lentils"/>, until the
+  lentils are nearly tender but still hold a firm bite in the centre.
+</Step>
+
+<Step id="fry-onions">
+  While the lentils cook, warm the <Qty ref="olive-oil"/> in a wide, heavy pan over a medium
+  heat and add the <Qty ref="onions"/> with the <Qty ref="salt-onions"/>. Fry for
+  <Dur step="fry-onions"/>, stirring often at first and then more constantly as they colour,
+  until most of the onions are a deep, dark brown and crisp at the edges. Lift them out with a
+  slotted spoon onto paper, keeping the oil in the pan.
+</Step>
+
+<Step id="cook-rice">
+  Stir the <Qty ref="rice"/>, the <Qty ref="cumin"/>, the <Qty ref="black-pepper"/>, the
+  <Qty ref="salt-pot"/> and three spoonfuls of the onion oil into the lentils, then add the
+  <Qty ref="water-rice"/>. Bring to the boil, cover tightly, reduce the heat to its lowest and
+  cook for <Dur step="cook-rice"/>, without lifting the lid, until the water has been absorbed.
+</Step>
+
+<Step id="rest">
+  Take the pot off the heat and leave it covered for <Dur step="rest"/> so that the rice
+  finishes steaming. Fork it through, stirring in about a third of the fried onions, and
+  pile the rest on top to serve.
+</Step>

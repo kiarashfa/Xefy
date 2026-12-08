@@ -1,0 +1,88 @@
+---
+title: Pico de Gallo
+subtitle: Raw diced tomato, white onion, serrano chilli and coriander dressed with lime and salt, served as a fresh salsa for the table.
+description: Pico de gallo with ripe tomato, white onion, serrano, coriander, lime and salt, cut by hand and left to stand briefly so the juices come together.
+label: Classic
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [condiment, sauce, starter]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: "Salsa fresca", lang: es }
+    - { name: "Salsa cruda", lang: es }
+  notToBeConfusedWith:
+    - name: Salsa roja
+      note: A cooked or blended red salsa with a smooth, saucy texture, where pico de gallo is chopped, raw and holds no liquid of its own.
+  searchOnly: ["pico", "pico de gayo", "fresh salsa"]
+ingredients:
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 500
+    unit: g
+    note: firm, ripe, cored and diced
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 80
+    unit: g
+    note: finely diced
+  - id: chilli
+    ingredientRef: serrano-chilli
+    form: fresh
+    amount: 16
+    unit: g
+    note: seeded and finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: leaves and tender stalks, chopped
+  - id: lime-juice
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 30
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+steps:
+  - { id: cut, durationMin: 15, type: active, phase: prep }
+  - { id: combine, durationMin: 3, type: active, phase: prep }
+  - { id: stand, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: Keeps for a day, covered, in the refrigerator, though the tomato softens and releases liquid; drain before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cut
+      text: Cutting the tomato, onion and chilli to the same small dice means every spoonful carries all three, and it is the cut, not a blender, that keeps the salsa raw and distinct rather than a purée.
+  commonPitfalls:
+    - stepId: stand
+      text: Standing for much longer than the stated time draws the juice from the tomato and leaves the salsa watery; spoon it out with a slotted spoon if it has pooled.
+---
+
+<Step id="cut">
+  Cut the <Qty ref="tomato"/> into small, even dice, discarding the seeds and watery
+  pulp if the fruit is very juicy. Dice the <Qty ref="onion"/> and chop the
+  <Qty ref="chilli"/> and <Qty ref="coriander"/> just as finely. This takes about
+  <Dur step="cut"/>.
+</Step>
+
+<Step id="combine">
+  Toss everything together in a bowl with the <Qty ref="lime-juice"/> and the
+  <Qty ref="salt"/>. This takes about <Dur step="combine"/>.
+</Step>
+
+<Step id="stand">
+  Leave the salsa at room temperature for <Dur step="stand"/> so the salt and lime
+  draw the tomato juice and the flavours come together, then stir and serve.
+</Step>

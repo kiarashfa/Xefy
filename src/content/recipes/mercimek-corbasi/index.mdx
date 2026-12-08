@@ -1,0 +1,141 @@
+---
+title: Mercimek Çorbası
+subtitle: A smooth soup of red lentils, onion, carrot and potato, thickened with a spoonful of toasted flour and finished with sizzling butter, paprika and mint; serves four.
+description: "Turkish red lentil soup: onion, carrot and flour softened in butter, simmered with red lentils and potato, blended until velvety and poured over a finishing butter of paprika, dried mint and Maraş pepper."
+label: Classic
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [turkish]
+  course: [soup, starter]
+  method: [simmering, sauteing]
+names:
+  searchOnly: ["mercimek corbasi", "mercimek çorbası", "turkish lentil soup", "turkish red lentil soup", "red lentil soup turkish", "lentil soup turkish"]
+ingredients:
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+    portions:
+      - { id: butter-soup, amount: 40 }
+      - { id: butter-finish, amount: 20 }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: peeled and finely diced
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 20
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 20
+    unit: g
+  - id: lentils
+    ingredientRef: lentils
+    form: red
+    amount: 200
+    unit: g
+    note: rinsed until the water runs clear
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 150
+    unit: g
+    note: peeled and diced
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1500
+    unit: ml
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 3
+    unit: g
+  - id: maras-pepper
+    ingredientRef: maras-pepper
+    form: flakes
+    amount: 2
+    unit: g
+  - id: mint
+    ingredientRef: mint
+    form: dried
+    amount: 2
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 20
+    unit: ml
+steps:
+  - { id: sweat, durationMin: 10, type: active, phase: cook }
+  - { id: simmer, durationMin: 25, type: passive }
+  - { id: blend, durationMin: 6, type: active, phase: prep }
+  - { id: finish, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The soup keeps four days in the fridge. Make the finishing butter fresh, when serving.
+  freezable: true
+  freezeInstructions: Freeze the blended soup, without the finishing butter, for up to three months.
+  reheatInstructions: Reheat gently, thinning with a splash of water, then pour over a freshly sizzled finishing butter.
+notes:
+  techniqueRationale:
+    - stepId: sweat
+      text: The flour and tomato purée are cooked briefly in the butter before the liquid goes in. Raw flour thickens with a pasty taste, and raw purée tastes tinny; a minute or two over heat removes both.
+  commonPitfalls:
+    - stepId: blend
+      text: Blending the soup while it is boiling hot in a closed jar can blow the lid off. Let it cool for a few minutes, vent the lid, and blend in batches, or use a hand blender in the pot.
+---
+
+<Step id="sweat">
+  In a large pot, melt the <Qty ref="butter-soup"/> over a medium heat and cook the
+  <Qty ref="onion"/> and the <Qty ref="carrot"/> for <Dur step="sweat"/>, stirring, until the
+  onion is soft and translucent. Stir in the <Qty ref="flour"/> and the
+  <Qty ref="tomato-puree"/> and cook for a minute longer, stirring constantly, until the flour has
+  lost its raw smell.
+</Step>
+
+<Step id="simmer">
+  Add the <Qty ref="lentils"/>, the <Qty ref="potato"/>, the <Qty ref="water"/>, the
+  <Qty ref="cumin"/>, the <Qty ref="salt"/> and the <Qty ref="black-pepper"/>. Bring to the boil,
+  skim, then simmer for <Dur step="simmer"/>, until the lentils have fallen apart and the potato
+  is soft.
+</Step>
+
+<Step id="blend">
+  Purée the soup in the pot with a hand blender for <Dur step="blend"/>, until it is entirely
+  smooth, thinning it with a little hot water if it is too thick to pour. Stir in the
+  <Qty ref="lemon-juice"/> and taste for salt.
+</Step>
+
+<Step id="finish">
+  Melt the <Qty ref="butter-finish"/> in a small pan until it foams, take it off the heat and stir
+  in the <Qty ref="paprika"/>, the <Qty ref="maras-pepper"/> and the <Qty ref="mint"/>. Ladle
+  the soup into bowls and spoon the sizzling butter over each. This takes <Dur step="finish"/>.
+</Step>

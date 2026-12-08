@@ -1,0 +1,79 @@
+{
+  "id": "cal",
+  "name": "Cal (Calcium Hydroxide)",
+  "proseName": "cal",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Slaked lime",
+        "lang": "en"
+      },
+      {
+        "name": "Pickling lime",
+        "region": "United States",
+        "lang": "en"
+      }
+    ],
+    "notToBeConfusedWith": [
+      {
+        "name": "Food-grade lye",
+        "note": "Sodium hydroxide, a different alkali. Nixtamalisation uses calcium hydroxide, which also puts calcium into the corn."
+      },
+      {
+        "name": "Quicklime",
+        "note": "Calcium oxide, which reacts violently with water; it is slaked to calcium hydroxide before it is any use in the kitchen."
+      }
+    ]
+  },
+  "category": "alkali",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "calcium-hydroxide",
+      "label": "Food-grade calcium hydroxide",
+      "sourceDataset": "NOAA CAMEO Chemicals",
+      "sourceId": "8386",
+      "sourceUrl": "https://cameochemicals.noaa.gov/chemical/8386",
+      "sourceNote": "Calcium hydroxide is a chemical, not a food, and USDA publishes no record for it. This form cites the NOAA CAMEO datasheet, CAS 1305-62-0, for its identity and handling (formula Ca(OH)2, molecular weight 74.09). Its figures follow from its formula: it supplies no food energy or macronutrient, and calcium is 54.1 per cent of its mass (40.08 of 74.09), so the calcium figure is computed from the formula rather than measured. The cooking water is poured away after the corn has steeped, so the recipe line carries a consumed share that is an editorial estimate, not a measurement. CAMEO advises preventing skin and eye contact, and the dust irritates the eyes, nose and throat.",
+      "nutritionPer100g": {
+        "kcal": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "saturatedFat": 0,
+        "monounsaturatedFat": 0,
+        "polyunsaturatedFat": 0,
+        "transFat": 0,
+        "cholesterol": 0,
+        "sodium": 0,
+        "potassium": 0,
+        "calcium": 54090,
+        "iron": 0,
+        "magnesium": 0,
+        "phosphorus": 0,
+        "zinc": 0,
+        "copper": 0,
+        "manganese": 0,
+        "seleniumMcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminC": 0,
+        "vitaminDMcg": 0,
+        "vitaminE": 0,
+        "vitaminKMcg": 0,
+        "thiamin": 0,
+        "riboflavin": 0,
+        "niacin": 0,
+        "vitaminB6": 0,
+        "folateMcg": 0,
+        "vitaminB12Mcg": 0,
+        "choline": 0
+      }
+    }
+  ]
+}

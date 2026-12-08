@@ -1,0 +1,117 @@
+{
+  "id": "gochugaru",
+  "name": "Gochugaru",
+  "proseName": "gochugaru",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Korean chilli flakes",
+        "region": "Korea",
+        "lang": "en"
+      }
+    ]
+  },
+  "category": "spice",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "coarse",
+      "label": "Coarse flakes",
+      "proseQualifier": "coarse",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170932",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+      "sourceNote": "USDA has no record for gochugaru. This is its record for ground red or cayenne pepper, the closest dried red-chilli profile it publishes; gochugaru is sweeter and much milder, but the dried-pepper macronutrient profile is comparable. The density is a class estimate for a ground spice, because the USDA portion describes powder rather than flakes.",
+      "nutritionPer100g": {
+        "kcal": 318,
+        "protein": 12.01,
+        "fat": 17.27,
+        "carbs": 56.63,
+        "fiber": 27.2,
+        "sugars": 10.34,
+        "calcium": 148,
+        "iron": 7.8,
+        "magnesium": 152,
+        "phosphorus": 293,
+        "potassium": 2014,
+        "sodium": 30,
+        "zinc": 2.48,
+        "copper": 0.373,
+        "manganese": 2,
+        "seleniumMcg": 8.8,
+        "vitaminC": 76.4,
+        "thiamin": 0.328,
+        "riboflavin": 0.919,
+        "niacin": 8.701,
+        "vitaminB6": 2.45,
+        "folateMcg": 106,
+        "choline": 51.5,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 2081,
+        "vitaminE": 29.83,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 80.3,
+        "saturatedFat": 3.26,
+        "monounsaturatedFat": 2.75,
+        "polyunsaturatedFat": 8.37,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerTbsp": 4.5,
+        "gPerTsp": 1.4,
+        "densitySource": "estimated",
+        "densityClass": "ground-spice"
+      }
+    },
+    {
+      "id": "fine",
+      "label": "Fine powder",
+      "proseQualifier": "fine",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170932",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+      "sourceNote": "USDA has no record for gochugaru. This is its record for ground red or cayenne pepper, the closest dried red-chilli profile it publishes; gochugaru is sweeter and much milder, but the dried-pepper macronutrient profile is comparable.",
+      "nutritionPer100g": {
+        "kcal": 318,
+        "protein": 12.01,
+        "fat": 17.27,
+        "carbs": 56.63,
+        "fiber": 27.2,
+        "sugars": 10.34,
+        "calcium": 148,
+        "iron": 7.8,
+        "magnesium": 152,
+        "phosphorus": 293,
+        "potassium": 2014,
+        "sodium": 30,
+        "zinc": 2.48,
+        "copper": 0.373,
+        "manganese": 2,
+        "seleniumMcg": 8.8,
+        "vitaminC": 76.4,
+        "thiamin": 0.328,
+        "riboflavin": 0.919,
+        "niacin": 8.701,
+        "vitaminB6": 2.45,
+        "folateMcg": 106,
+        "choline": 51.5,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 2081,
+        "vitaminE": 29.83,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 80.3,
+        "saturatedFat": 3.26,
+        "monounsaturatedFat": 2.75,
+        "polyunsaturatedFat": 8.37,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerTbsp": 5.3,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

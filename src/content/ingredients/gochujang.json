@@ -1,0 +1,71 @@
+{
+  "id": "gochujang",
+  "name": "Gochujang",
+  "proseName": "gochujang",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Korean red pepper paste",
+        "region": "Korea",
+        "lang": "en"
+      }
+    ]
+  },
+  "category": "paste",
+  "animalOrigin": "none",
+  "containsGluten": true,
+  "containsDairy": false,
+  "allergenTags": [
+    "soy",
+    "gluten"
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Fermented red pepper paste",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172886",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172886/nutrients",
+      "sourceNote": "USDA has no record for gochujang, and the national Korean food-composition table could not be read in a usable form. This is its record for hoisin sauce, a sweet, salty fermented-soy paste whose energy, carbohydrate and sugar sit close to what gochujang labels declare. Gluten is flagged because most gochujang carries barley malt or wheat.",
+      "nutritionCaveat": "Cited against hoisin sauce. Gochujang carries somewhat more protein and considerably more sodium than hoisin; published product labels for gochujang cluster well above this record's sodium figure.",
+      "nutritionPer100g": {
+        "kcal": 220,
+        "protein": 3.31,
+        "fat": 3.39,
+        "carbs": 44.08,
+        "fiber": 2.8,
+        "sugars": 27.26,
+        "calcium": 32,
+        "iron": 1.01,
+        "magnesium": 24,
+        "phosphorus": 38,
+        "potassium": 119,
+        "sodium": 1615,
+        "zinc": 0.32,
+        "copper": 0.128,
+        "manganese": 0.254,
+        "seleniumMcg": 1.8,
+        "vitaminC": 0.4,
+        "thiamin": 0.004,
+        "riboflavin": 0.217,
+        "niacin": 1.17,
+        "vitaminB6": 0.062,
+        "folateMcg": 23,
+        "choline": 8,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.28,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.5,
+        "saturatedFat": 0.568,
+        "monounsaturatedFat": 0.963,
+        "polyunsaturatedFat": 1.698,
+        "cholesterol": 3
+      },
+      "density": {
+        "gPerTbsp": 16,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

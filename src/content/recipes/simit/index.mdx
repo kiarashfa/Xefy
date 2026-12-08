@@ -1,0 +1,122 @@
+---
+title: Simit
+subtitle: Thin rings of yeasted dough, dipped in grape molasses and water, coated thickly in sesame and baked until deep gold; one ring is a serving.
+description: "Turkish simit: a firm wheat dough twisted into rings, dipped in a thin grape molasses bath and pressed into sesame seeds, then baked in a very hot oven until the crust is crisp and the crumb chewy."
+label: Istanbul
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [turkish]
+  course: [bread, breakfast, snack]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Bagel
+      note: Often called the Turkish bagel. A bagel is boiled before baking and has a dense, chewy crumb; a simit is not boiled but dipped in a syrup, and is thinner, lighter and coated in sesame.
+      slugRef: bagel
+  searchOnly: ["simit bread", "turkish simit", "turkish bagel", "sesame ring", "gevrek", "simid"]
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: bread
+    amount: 500
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 280
+    unit: ml
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 5
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 8
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: molasses
+    ingredientRef: grape-molasses
+    form: syrup
+    amount: 100
+    unit: ml
+    consumedFraction: 0.3
+    consumedFractionNote: "Only the film that clings to each ring ends up in the bread; most of the dipping bath is left in the bowl, an editorial estimate."
+  - id: water-bath
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+  - id: sesame
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 130
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "A share of the seeds stays in the tray after the rings are pressed into it; the amount that sticks is an editorial estimate."
+steps:
+  - { id: knead, durationMin: 12, type: active, phase: prep }
+  - { id: prove, durationMin: 60, type: passive }
+  - { id: heat-oven, durationMin: 30, type: "parallel-with:prove", phase: cook }
+  - { id: shape, durationMin: 15, type: active, phase: prep }
+  - { id: dip-coat, durationMin: 8, type: active, phase: prep }
+  - { id: rest, durationMin: 15, type: passive }
+  - { id: bake, durationMin: 20, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Simit are best eaten within a few hours of baking. The shaped, coated rings can be held for an hour before baking.
+  freezable: true
+  freezeInstructions: Freeze the baked, cooled rings in a bag for up to two months. Refresh them in a hot oven.
+  reheatInstructions: Warm in a hot oven for a few minutes until the crust crisps again.
+notes:
+  techniqueRationale:
+    - stepId: dip-coat
+      text: The molasses bath does two jobs. The sugar in it caramelises in the oven to give the crust its deep colour and slight sweetness, and the sticky film is what makes the sesame seeds adhere.
+  commonPitfalls:
+    - stepId: shape
+      text: A soft, slack dough makes rings that spread and close up in the oven. The dough should be firm, and the ropes rolled long and thin so that the twisted ring keeps its hole.
+---
+
+<Step id="knead">
+  Combine the <Qty ref="flour"/>, the <Qty ref="yeast"/>, the <Qty ref="sugar"/> and the
+  <Qty ref="salt"/> in a large bowl, add the <Qty ref="water"/>, and knead for
+  <Dur step="knead"/>, until the dough is smooth, firm and elastic.
+</Step>
+
+<Step id="prove">
+  Cover the bowl and leave the dough somewhere warm for <Dur step="prove"/>, until it has risen by
+  about half.
+</Step>
+
+<Step id="heat-oven">
+  While the dough proves, heat the oven to <Temp c={230}/> with a large baking tray inside, for
+  <Dur step="heat-oven"/>.
+</Step>
+
+<Step id="shape">
+  Divide the dough into equal pieces, one for each serving. Roll each piece into a long, thin rope
+  and fold it in half. Twist the two strands round each other and join the ends into a ring,
+  pinching them firmly together. This takes <Dur step="shape"/>.
+</Step>
+
+<Step id="dip-coat">
+  Stir the <Qty ref="molasses"/> into the <Qty ref="water-bath"/> in a wide, shallow bowl and
+  spread the <Qty ref="sesame"/> in a tray. Dip each ring into the molasses bath, let the excess
+  drip off, then press it into the sesame seeds on both sides. This takes <Dur step="dip-coat"/>.
+</Step>
+
+<Step id="rest">
+  Lay the rings on a sheet of baking paper and leave them to rest for <Dur step="rest"/>, until
+  they have puffed slightly.
+</Step>
+
+<Step id="bake">
+  Slide the paper with the rings onto the hot tray and bake at <Temp c={230}/> for
+  <Dur step="bake"/>, in batches if needed, until they are a deep golden brown and the crust is
+  firm. Cool on a rack.
+</Step>

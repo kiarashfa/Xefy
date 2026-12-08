@@ -1,0 +1,151 @@
+---
+title: Pozole Rojo
+subtitle: "Pork and hominy simmered in a broth reddened with guajillo and ancho chillies and eaten with shredded cabbage, onion, oregano and lime. A serving is a large bowl."
+description: "Pozole rojo: pork shoulder simmered with onion, garlic and bay, then cooked on with hominy and a strained sauce of guajillo, ancho and árbol chillies, and served with cabbage, onion, oregano and lime."
+label: Rojo
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [soup, main-course]
+  method: [simmering]
+names:
+  searchOnly: ["pozole", "posole", "pozole rojo de puerco", "red pozole"]
+ingredients:
+  - id: pork
+    ingredientRef: pork-shoulder
+    form: raw
+    amount: 900
+    unit: g
+    note: cut into large chunks
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2500
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 270
+    unit: g
+    portions:
+      - { id: onion-broth, amount: 150, note: halved, for the broth }
+      - { id: onion-adobo, amount: 60, note: roughly chopped, for the chilli sauce }
+      - { id: onion-topping, amount: 60, note: finely diced, for serving }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    portions:
+      - { id: garlic-broth, amount: 20, note: whole cloves, for the broth }
+      - { id: garlic-adobo, amount: 10, note: for the chilli sauce }
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 14
+    unit: g
+  - id: guajillo
+    ingredientRef: guajillo-chilli
+    form: dried
+    amount: 40
+    unit: g
+    note: stemmed and deseeded
+  - id: ancho
+    ingredientRef: ancho-chilli
+    form: dried
+    amount: 20
+    unit: g
+    note: stemmed and deseeded
+  - id: arbol
+    ingredientRef: chile-de-arbol
+    form: dried
+    amount: 4
+    unit: g
+    note: stems removed
+  - id: hominy
+    ingredientRef: hominy
+    form: canned
+    amount: 800
+    unit: g
+    note: drained and rinsed
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 200
+    unit: g
+    note: finely shredded
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 3
+    unit: g
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 134
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.3
+    consumedFractionNote: Only the juice squeezed from the wedge at the table is eaten; most of the peel, pith and flesh is left behind.
+steps:
+  - { id: simmer-pork, durationMin: 90, type: passive }
+  - { id: toast-chillies, durationMin: 3, type: "parallel-with:simmer-pork", phase: prep }
+  - { id: soak-chillies, durationMin: 15, type: "parallel-with:simmer-pork", phase: rest }
+  - { id: blend-sauce, durationMin: 3, type: "parallel-with:simmer-pork", phase: prep }
+  - { id: add-hominy, durationMin: 45, type: passive }
+  - { id: serve, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Pozole keeps, covered and refrigerated, for up to four days and improves on the second. Prepare the garnishes only when serving.
+  freezable: true
+  freezeInstructions: Freeze the pozole without the garnishes in a sealed container.
+  reheatInstructions: Reheat gently on the hob until simmering, loosening with a little water if it has thickened.
+notes:
+  techniqueRationale:
+    - stepId: add-hominy
+      text: Adding the hominy and the strained chilli sauce only after the pork is tender keeps the broth clear and the hominy intact, and lets the chilli flavour the pot without scorching on the base during the long first simmer.
+  commonPitfalls:
+    - stepId: toast-chillies
+      text: Chillies that blacken in the pan make the whole pot bitter. Toast them only until fragrant and discard any that scorch.
+---
+
+<Step id="simmer-pork">
+  Put the <Qty ref="pork"/> in a large pot with the <Qty ref="water"/>,
+  <Qty ref="onion-broth"/>, <Qty ref="garlic-broth"/>, <Qty ref="bay"/> and half
+  the <Qty ref="salt"/>. Bring to a simmer, skim off any grey foam, then cover and
+  simmer gently for <Dur step="simmer-pork"/>, until the pork is almost tender.
+</Step>
+
+<Step id="toast-chillies">
+  While the pork simmers, toast the <Qty ref="guajillo"/>, <Qty ref="ancho"/> and
+  <Qty ref="arbol"/> in a dry pan, turning constantly for
+  <Dur step="toast-chillies"/>, until they are fragrant and pliable.
+</Step>
+
+<Step id="soak-chillies">
+  Cover the toasted chillies with just-boiled water and leave them to soften for
+  <Dur step="soak-chillies"/>, then drain.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the softened chillies with the <Qty ref="onion-adobo"/>,
+  <Qty ref="garlic-adobo"/> and a ladle of the pork broth for
+  <Dur step="blend-sauce"/>, until smooth. Pass the sauce through a sieve.
+</Step>
+
+<Step id="add-hominy">
+  Stir the <Qty ref="hominy"/> and the strained chilli sauce into the pot with the
+  rest of the salt. Simmer, partly covered, for <Dur step="add-hominy"/>, until the
+  pork is tender and some of the hominy kernels have burst open.
+</Step>
+
+<Step id="serve">
+  Ladle the pozole into large bowls. Pass the <Qty ref="cabbage"/>,
+  <Qty ref="onion-topping"/>, <Qty ref="oregano"/> (crumbled between the fingers) and
+  <Qty ref="lime"/> at the table, taking <Dur step="serve"/> to set them out.
+</Step>

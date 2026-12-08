@@ -1,0 +1,93 @@
+---
+label: Fresh nixtamal
+defaultServings: 12
+difficulty: Hard
+ingredients:
+  - id: corn
+    ingredientRef: dried-field-corn
+    form: white
+    amount: 300
+    unit: g
+    note: dried whole kernels, rinsed
+  - id: cal
+    ingredientRef: cal
+    form: calcium-hydroxide
+    amount: 3
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: "Nearly all the lime stays in the cooking liquid, which is poured away; the corn keeps only a trace. The fraction is an editorial estimate."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 960
+    unit: ml
+    portions:
+      - { id: nixtamal-water, amount: 900, note: for cooking the corn }
+      - { id: grinding-water, amount: 60, note: cold, for grinding }
+    consumedFraction: 0.1
+    consumedFractionNote: "Blended across both uses: most of the cooking liquid is drained away with the lime, while the grinding water stays in the dough. Water carries no calories, so the figure is an editorial estimate."
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+steps:
+  - { id: nixtamalise, durationMin: 30, type: active, phase: cook }
+  - { id: steep, durationMin: 600, type: passive }
+  - { id: rinse, durationMin: 15, type: active, phase: prep }
+  - { id: grind, durationMin: 20, type: active, phase: prep }
+  - { id: press, durationMin: 10, type: active, phase: prep }
+  - { id: cook, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Freshly ground masa is perishable; use it the same day, or keep it wrapped in the refrigerator for up to two days.
+  freezable: true
+  freezeInstructions: Freeze cooked, cooled tortillas in a stack with a sheet of baking paper between each for up to three months.
+  reheatInstructions: Warm each tortilla for a few seconds a side on a hot dry griddle, or steam a stack wrapped in a damp cloth.
+notes:
+  techniqueRationale:
+    - stepId: nixtamalise
+      text: The lime loosens the kernel skins and changes the corn's proteins and starch, which is what lets ground corn hold together as a dough; plain boiled corn ground up will not.
+  commonPitfalls:
+    - stepId: rinse
+      text: Corn left with its lime film and loose skins gives a bitter, gritty masa, so rinse until the water runs clear and the skins are gone.
+---
+
+<Step id="nixtamalise">
+  Stir the <Qty ref="cal"/> into the <Qty ref="nixtamal-water"/> in a non-reactive pot
+  and add the <Qty ref="corn"/>. Bring to a gentle simmer and cook, stirring now and then,
+  until the outer skin of a kernel slips off easily when rubbed between the fingers while the
+  centre is still firm. This takes about <Dur step="nixtamalise"/>. Take care to keep
+  the lime off the skin and out of the eyes.
+</Step>
+
+<Step id="steep">
+  Take the pot off the heat, cover it and leave the corn to steep in its liquid for
+  <Dur step="steep"/>, until the kernels are soft enough to crush between two fingers.
+</Step>
+
+<Step id="rinse">
+  Drain the corn and discard the liquid. Rinse the kernels in a colander under cold running
+  water, rubbing them between the hands, until the skins have come away and the water runs
+  clear. This takes about <Dur step="rinse"/>.
+</Step>
+
+<Step id="grind">
+  Grind the corn with the <Qty ref="salt"/> and the <Qty ref="grinding-water"/> in a hand mill or a strong
+  food processor, adding the water a little at a time, to a smooth, fine dough that holds together
+  when squeezed. This takes about <Dur step="grind"/>.
+</Step>
+
+<Step id="press">
+  Divide the dough into as many equal balls as tortillas are being made and keep
+  them covered. Press each ball between two sheets of plastic in a tortilla press,
+  or under a flat-bottomed pan, to a round about <Len cm={15}/> across and just
+  under three millimetres thick. This takes about <Dur step="press"/>.
+</Step>
+
+<Step id="cook">
+  Heat a dry comal, griddle or cast-iron pan over a medium-high heat. Peel the
+  tortilla from the plastic and lay it on the surface. Cook for half a minute,
+  turn and cook for a full minute, then turn once more and cook until the tortilla
+  puffs and carries pale brown flecks. Stack the cooked tortillas in a cloth to
+  steam and soften. Cooking the whole batch takes about <Dur step="cook"/>.
+</Step>

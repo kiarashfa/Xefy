@@ -1,0 +1,119 @@
+{
+  "sourceDataset": "USDA FDC SR Legacy",
+  "sourceId": "169398",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/169398/nutrients",
+  "description": "Epazote, raw",
+  "category": "Vegetables and Vegetable Products",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-08",
+  "nutritionPer100g": {
+    "kcal": 32,
+    "protein": 0.33,
+    "fat": 0.52,
+    "carbs": 7.44,
+    "fiber": 3.8,
+    "calcium": 275,
+    "iron": 1.88,
+    "magnesium": 121,
+    "phosphorus": 86,
+    "potassium": 633,
+    "sodium": 43,
+    "zinc": 1.1,
+    "copper": 0.19,
+    "manganese": 3.098,
+    "seleniumMcg": 0.9,
+    "vitaminC": 3.6,
+    "thiamin": 0.028,
+    "riboflavin": 0.348,
+    "niacin": 0.639,
+    "vitaminB6": 0.152,
+    "folateMcg": 215,
+    "vitaminB12Mcg": 0,
+    "vitaminAMcg": 3,
+    "vitaminDMcg": 0,
+    "transFat": 0,
+    "cholesterol": 0
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 89.21,
+      "unit": "g"
+    },
+    {
+      "number": "268",
+      "name": "Energy",
+      "amount": 134,
+      "unit": "kJ"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 2.5,
+      "unit": "g"
+    },
+    {
+      "number": "410",
+      "name": "Pantothenic acid",
+      "amount": 0.179,
+      "unit": "mg"
+    },
+    {
+      "number": "417",
+      "name": "Folate, total",
+      "amount": 215,
+      "unit": "µg"
+    },
+    {
+      "number": "431",
+      "name": "Folic acid",
+      "amount": 0,
+      "unit": "µg"
+    },
+    {
+      "number": "432",
+      "name": "Folate, food",
+      "amount": 215,
+      "unit": "µg"
+    },
+    {
+      "number": "319",
+      "name": "Retinol",
+      "amount": 0,
+      "unit": "µg"
+    },
+    {
+      "number": "321",
+      "name": "Carotene, beta",
+      "amount": 38,
+      "unit": "µg"
+    },
+    {
+      "number": "318",
+      "name": "Vitamin A, IU",
+      "amount": 57,
+      "unit": "IU"
+    },
+    {
+      "number": "324",
+      "name": "Vitamin D (D2 + D3), International Units",
+      "amount": 0,
+      "unit": "IU"
+    },
+    {
+      "number": "221",
+      "name": "Alcohol, ethyl",
+      "amount": 0,
+      "unit": "g"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": [
+    {
+      "measure": "gPerTbsp",
+      "value": 0.8,
+      "from": "1 tbsp"
+    }
+  ]
+}

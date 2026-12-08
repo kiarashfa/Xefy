@@ -1,0 +1,108 @@
+---
+title: Arepas Venezolanas
+subtitle: Thick, round cakes of precooked white corn flour, griddled then baked, split open and stuffed. This version is filled with butter and white cheese, one arepa to a serving.
+description: Venezuelan arepas from precooked corn flour, griddled until crusted, baked through, then split and filled with butter and queso blanco.
+label: Queso blanco
+defaultServings: 8
+difficulty: Easy
+tags:
+  cuisine: [venezuelan]
+  course: [breakfast, snack, bread]
+  method: [pan-frying, baking]
+relatedRecipes: [cachapa, pabellon-criollo, tequenos]
+names:
+  alsoKnownAs:
+    - { name: "Arepa rellena", region: Venezuela, lang: es }
+  notToBeConfusedWith:
+    - name: Arepas colombianas
+      note: Made the same way from similar precooked corn flour, but flatter and usually eaten plain, buttered or with cheese worked into the dough, where the Venezuelan arepa is thick and split open to be stuffed.
+      slugRef: arepas-colombianas
+    - name: Cachapa
+      note: A thin, sweet pancake of fresh corn folded over cheese, not a thick cake of precooked flour that is split and filled.
+      slugRef: cachapa
+  searchOnly: ["arepa", "arepas", "venezuelan arepas", "arepas rellenas", "harina pan arepas"]
+ingredients:
+  - id: meal
+    ingredientRef: maize-meal
+    form: precooked
+    amount: 300
+    unit: g
+    note: white
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 540
+    unit: ml
+    note: warm
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+    note: for the dough and the griddle
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 40
+    unit: g
+    note: at room temperature
+  - id: cheese
+    ingredientRef: queso-blanco
+    form: firm
+    amount: 240
+    unit: g
+    note: sliced thin
+steps:
+  - { id: make-dough, durationMin: 8, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 5, type: passive }
+  - { id: shape, durationMin: 10, type: active, phase: prep }
+  - { id: griddle, durationMin: 16, type: active, phase: cook }
+  - { id: bake, durationMin: 18, type: passive }
+  - { id: fill, durationMin: 6, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Shaped, uncooked arepas keep, covered, in the refrigerator for a day.
+  freezable: true
+  freezeInstructions: Freeze the cooked, cooled arepas, wrapped, for up to two months.
+  reheatInstructions: Toast thawed arepas on a hot griddle or in a toaster until crisp outside and hot throughout, then split and fill.
+notes:
+  techniqueRationale:
+    - stepId: bake
+      text: A griddle alone browns the outside of a thick arepa before the centre is cooked; finishing it in the oven cooks it through, so the inside is soft and steamy instead of doughy.
+  commonPitfalls:
+    - stepId: make-dough
+      text: Adding the flour to the water all at once makes lumps that never smooth out; pour the flour in a stream while stirring, then knead.
+---
+
+<Step id="make-dough">
+  Heat the oven to <Temp c={180}/>. Stir the <Qty ref="salt"/> into the <Qty ref="water"/> in a large bowl. Pour in the
+  <Qty ref="meal"/> in a steady stream, stirring, then knead the mixture for a few minutes until it forms a smooth, soft dough
+  that does not stick to the hands or crack at the edges. This takes about <Dur step="make-dough"/>.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough and leave it for <Dur step="rest-dough"/> so the flour can finish absorbing the water.
+</Step>
+
+<Step id="shape">
+  Divide the dough into as many equal balls as arepas are being made. Flatten each between oiled palms into a round about <Len cm={10}/> across and
+  two centimetres thick, smoothing the edges so they do not crack. This takes about <Dur step="shape"/>.
+</Step>
+
+<Step id="griddle">
+  Heat a griddle or heavy pan over a medium heat and brush it with a little of the <Qty ref="oil"/>. Cook the arepas, in batches, until
+  each side has a pale golden crust that sets firmly. This takes about <Dur step="griddle"/> for the batch.
+</Step>
+
+<Step id="bake">
+  Transfer the arepas to a baking tray and bake at <Temp c={180}/> for <Dur step="bake"/>, until they sound hollow when tapped.
+</Step>
+
+<Step id="fill">
+  Split each arepa open along its edge with a knife, leaving a hinge. Spread the inside with the <Qty ref="butter"/> and fill with the
+  <Qty ref="cheese"/>. Serve at once. This takes about <Dur step="fill"/>.
+</Step>

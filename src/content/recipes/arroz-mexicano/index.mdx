@@ -1,0 +1,106 @@
+---
+title: Arroz Mexicano
+subtitle: Long-grain rice fried until golden, then simmered in a blended tomato, onion and garlic sauce with stock, a dry side dish for six.
+description: Mexican red rice, with the rinsed rice fried in oil until pale gold and simmered in tomato and chicken stock until each grain is separate and tender.
+label: Red rice
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [side]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: "Arroz rojo", region: Mexico, lang: es }
+    - { name: "Sopa de arroz", region: Mexico, lang: es }
+    - { name: "Spanish rice", region: United States, lang: en }
+  notToBeConfusedWith:
+    - name: Paella
+      note: A Spanish rice dish cooked in a wide, shallow pan and coloured with saffron rather than tomato, with a toasted crust on the bottom.
+  searchOnly: ["mexican rice", "arroz a la mexicana", "red rice", "tex-mex rice"]
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 300
+    unit: g
+    note: long-grain white
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 45
+    unit: ml
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    note: ripe, roughly chopped
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 60
+    unit: g
+    note: roughly chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: peeled
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 450
+    unit: ml
+    note: hot
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+steps:
+  - { id: rinse-rice, durationMin: 10, type: passive }
+  - { id: blend-sauce, durationMin: 5, type: "parallel-with:rinse-rice", phase: prep }
+  - { id: fry-rice, durationMin: 8, type: active, phase: cook }
+  - { id: simmer, durationMin: 18, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: null
+  freezable: true
+  freezeInstructions: Cool quickly and freeze in a sealed container for up to two months.
+  reheatInstructions: Sprinkle with a little water, cover and warm gently in a pan or the microwave until steaming throughout.
+notes:
+  techniqueRationale:
+    - stepId: fry-rice
+      text: Frying the rinsed rice in oil until it turns pale gold and sounds dry in the pan seals the surface of each grain, which is what keeps the cooked rice separate rather than sticky.
+  commonPitfalls:
+    - stepId: simmer
+      text: Lifting the lid or stirring during the simmer releases steam and breaks the grains, leaving the rice gummy at the bottom and hard on top; leave it covered until the time is up.
+---
+
+<Step id="rinse-rice">
+  Rinse the <Qty ref="rice"/> in a sieve under cold running water until the water runs almost
+  clear, then leave it to drain and soak briefly for <Dur step="rinse-rice"/>.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the <Qty ref="tomato"/>, <Qty ref="onion"/> and <Qty ref="garlic"/> with the
+  <Qty ref="stock"/> and the <Qty ref="salt"/> until smooth.
+</Step>
+
+<Step id="fry-rice">
+  Heat the <Qty ref="oil"/> in a heavy lidded pan over a medium heat. Add the drained rice and
+  fry, stirring, until the grains are pale gold and translucent at the edges and rattle dryly in the pan.
+  This takes about <Dur step="fry-rice"/>.
+</Step>
+
+<Step id="simmer">
+  Pour in the blended sauce, stir once and bring to a boil. Reduce the heat to its lowest,
+  cover tightly and cook for <Dur step="simmer"/>, until the liquid is absorbed and the rice is tender.
+</Step>
+
+<Step id="rest">
+  Take the pan off the heat and leave it covered for <Dur step="rest"/>, then fluff the
+  rice with a fork.
+</Step>

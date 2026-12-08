@@ -1,0 +1,159 @@
+---
+title: Sopa de Tortilla
+subtitle: "A chicken broth thickened with charred tomato and pasilla chilli, poured over crisp fried tortilla strips and topped with avocado, cheese and cream. A serving is a large bowl."
+description: "Mexican sopa de tortilla: charred tomato, onion and garlic blended with fried pasilla chilli, fried into a base and simmered in chicken broth with epazote, poured over crisp fried tortilla strips and finished with avocado, queso fresco, soured cream and crisp pasilla."
+label: Pasilla
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [soup, starter]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: "Sopa azteca", region: Mexico, lang: es }
+  searchOnly: ["tortilla soup", "mexican tortilla soup", "sopa de tortillas"]
+ingredients:
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 400
+    unit: g
+    note: halved
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: cut into thick slices
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: unpeeled
+  - id: pasilla
+    ingredientRef: pasilla
+    form: dried
+    amount: 20
+    unit: g
+    note: stemmed and deseeded
+    portions:
+      - { id: pasilla-broth, amount: 14, note: torn, for the broth }
+      - { id: pasilla-garnish, amount: 6, note: cut into thin strips, for the topping }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 100
+    unit: ml
+    consumedFraction: 0.3
+    consumedFractionNote: Most of the frying oil is drained and left behind; the strips and the sauce keep only a share. The fraction is an editorial estimate.
+  - id: tortillas
+    ingredientRef: corn-tortilla
+    form: small
+    amount: 200
+    unit: g
+    note: cut into thin strips
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 1500
+    unit: ml
+  - id: epazote
+    ingredientRef: epazote
+    form: fresh
+    amount: 5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: avocado
+    ingredientRef: avocado
+    form: hass
+    amount: 140
+    unit: g
+    note: diced
+  - id: cheese
+    ingredientRef: queso-fresco
+    form: crumbled
+    amount: 80
+    unit: g
+    note: cut into small cubes
+  - id: cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 60
+    unit: g
+  - id: lime
+    ingredientRef: lime
+    form: fresh
+    amount: 67
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.3
+    consumedFractionNote: Only the juice squeezed from the wedge at the table is eaten; most of the peel, pith and flesh is left behind.
+steps:
+  - { id: char, durationMin: 12, type: active, phase: cook }
+  - { id: fry-pasilla, durationMin: 2, type: active, phase: cook }
+  - { id: blend, durationMin: 3, type: active, phase: prep }
+  - { id: fry-base, durationMin: 6, type: active, phase: cook }
+  - { id: simmer, durationMin: 20, type: passive }
+  - { id: fry-tortillas, durationMin: 8, type: "parallel-with:simmer", phase: cook }
+  - { id: assemble, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The broth keeps, covered and refrigerated, for up to three days. Fry the tortilla strips and cut the garnishes only when serving, so that the strips stay crisp.
+  freezable: true
+  freezeInstructions: Freeze the broth alone in a sealed container.
+  reheatInstructions: Reheat the broth to a simmer before pouring it over the strips.
+notes:
+  techniqueRationale:
+    - stepId: fry-base
+      text: Frying the blended tomato purée in oil until it darkens and thickens before the stock goes in is what gives the soup its depth; stirred in raw, the purée stays sharp and thin.
+  commonPitfalls:
+    - stepId: assemble
+      text: Strips left sitting in the soup go limp within minutes. Put the strips in the bowl and ladle the hot broth over them at the table, not before.
+---
+
+<Step id="char">
+  Set a dry cast-iron pan or griddle over a medium-high heat. Lay the
+  <Qty ref="tomatoes"/> cut side down with the <Qty ref="onion"/> and
+  <Qty ref="garlic"/>, and cook for <Dur step="char"/>, turning once, until the
+  skins have blistered and blackened in patches. Peel the garlic.
+</Step>
+
+<Step id="fry-pasilla">
+  Heat a spoonful of the <Qty ref="oil"/> in a small pan and fry the
+  <Qty ref="pasilla-broth"/> for <Dur step="fry-pasilla"/>, turning, until puffed
+  and aromatic. Fry the <Qty ref="pasilla-garnish"/> briefly in the same oil until
+  crisp, drain and set aside.
+</Step>
+
+<Step id="blend">
+  Blend the charred vegetables and garlic with the fried pasilla and a ladle of the
+  <Qty ref="stock"/> for <Dur step="blend"/>, until smooth.
+</Step>
+
+<Step id="fry-base">
+  Heat a spoonful of oil in a deep pot, pour in the purée and fry it for
+  <Dur step="fry-base"/>, stirring, until it darkens and thickens.
+</Step>
+
+<Step id="simmer">
+  Add the remaining stock, the <Qty ref="epazote"/> and the <Qty ref="salt"/> to the
+  pot. Simmer for <Dur step="simmer"/>, then remove the epazote.
+</Step>
+
+<Step id="fry-tortillas">
+  While the soup simmers, heat the rest of the oil in a wide pan and fry the
+  <Qty ref="tortillas"/> in batches for <Dur step="fry-tortillas"/> in all, until
+  golden and crisp. Drain on paper.
+</Step>
+
+<Step id="assemble">
+  Divide the tortilla strips between warm bowls and top with the <Qty ref="avocado"/>,
+  <Qty ref="cheese"/>, <Qty ref="cream"/> and the crisp pasilla. Ladle the hot broth
+  over at the table, which takes <Dur step="assemble"/>, and serve with the
+  <Qty ref="lime"/>.
+</Step>

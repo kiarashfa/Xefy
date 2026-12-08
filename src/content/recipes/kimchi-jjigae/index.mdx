@@ -1,0 +1,125 @@
+---
+title: Kimchi Jjigae
+subtitle: A Korean stew of well-aged, sour kimchi simmered with fatty pork, onion and tofu until the cabbage is soft and the broth is red and tangy. A serving is a quarter of the pot.
+label: Pork
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [soup, main-course]
+  method: [simmering, stewing, sauteing]
+names:
+  alsoKnownAs:
+    - { name: Kimchi stew, region: Korea, lang: en }
+  searchOnly: ["kimchi chigae", "kimchi jigae", "kimchi stew", "gimchi jjigae", "kimchi soup"]
+relatedRecipes: [kimchi, doenjang-jjigae]
+ingredients:
+  - id: kimchi
+    ingredientRef: kimchi
+    form: aged
+    amount: 500
+    unit: g
+    note: with its brine, cut into bite-sized pieces
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 200
+    unit: g
+    note: skinless, cut into thin slices
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 15
+    unit: ml
+  - id: gochugaru
+    ingredientRef: gochugaru
+    form: coarse
+    amount: 12
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 15
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: finely minced
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: sliced into thin half-moons
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 600
+    unit: ml
+  - id: tofu
+    ingredientRef: tofu
+    form: firm
+    amount: 300
+    unit: g
+    note: cut into thick slices
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: sliced
+steps:
+  - { id: cut-ingredients, durationMin: 10, type: active, phase: prep }
+  - { id: fry-kimchi-pork, durationMin: 8, type: active, phase: cook }
+  - { id: simmer-stew, durationMin: 20, type: active, phase: cook }
+  - { id: add-tofu, durationMin: 8, type: active, phase: cook }
+  - { id: finish-stew, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Kimchi jjigae improves overnight, as the kimchi gives up more of its flavour to the broth. Add the tofu when reheating if it is to be at its best.
+  freezable: true
+  freezeInstructions: Freeze the stew without the tofu in a sealed container, and add fresh tofu when reheating.
+  reheatInstructions: Reheat in a covered pot over a low heat until bubbling, adding a splash of water if it has reduced too far.
+notes:
+  techniqueRationale:
+    - stepId: fry-kimchi-pork
+      text: Frying the kimchi and the pork together before any water goes in softens the kimchi in the rendered fat and takes the raw edge off its acidity, and gives the broth a much deeper flavour than simmering them from the start.
+  commonPitfalls:
+    - stepId: simmer-stew
+      text: Fresh or lightly fermented kimchi makes a thin, one-note stew that lacks sourness. The dish depends on kimchi that has aged until it is properly sour, which is why it is made with kimchi that is past its best for eating raw.
+---
+
+<Step id="cut-ingredients">
+  Cut the <Qty ref="kimchi"/>, slice the <Qty ref="pork"/> and the <Qty ref="onion"/>, and
+  mince the <Qty ref="garlic"/>. Slice the <Qty ref="tofu"/> and the <Qty ref="spring-onion"/>
+  and set them aside. This takes <Dur step="cut-ingredients"/>.
+</Step>
+
+<Step id="fry-kimchi-pork">
+  Heat the <Qty ref="sesame-oil"/> in a heavy pot over a medium-high heat and fry the pork and
+  the kimchi together, stirring, for <Dur step="fry-kimchi-pork"/>, until the pork has
+  rendered some of its fat and the kimchi is soft and slightly caramelised.
+</Step>
+
+<Step id="simmer-stew">
+  Add the onion, garlic, <Qty ref="gochugaru"/>, <Qty ref="sugar"/> and <Qty ref="soy"/> and
+  stir for a moment, then pour in the <Qty ref="water"/>. Bring it to the boil, turn the heat
+  down and simmer for <Dur step="simmer-stew"/>, until the pork is tender and the broth has
+  turned a deep red.
+</Step>
+
+<Step id="add-tofu">
+  Lay the tofu on top of the stew and simmer for <Dur step="add-tofu"/>, until it is hot
+  through and has taken up the colour of the broth.
+</Step>
+
+<Step id="finish-stew">
+  Scatter in the spring onion and cook for <Dur step="finish-stew"/> more. Serve at once,
+  boiling hot, with rice.
+</Step>

@@ -1,0 +1,70 @@
+{
+  "id": "korean-pear",
+  "name": "Korean Pear",
+  "proseName": "Korean pear",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Nashi pear",
+        "region": "Japan",
+        "lang": "en",
+        "note": "The same type of round, crisp Asian pear."
+      },
+      {
+        "name": "Bae",
+        "region": "Korea",
+        "lang": "ko"
+      }
+    ]
+  },
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168177",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168177/nutrients",
+      "sourceNote": "USDA's record for raw Asian pear, the species that includes the large round, crisp Korean pear (bae).",
+      "nutritionPer100g": {
+        "kcal": 42,
+        "protein": 0.5,
+        "fat": 0.23,
+        "carbs": 10.65,
+        "fiber": 3.6,
+        "sugars": 7.05,
+        "calcium": 4,
+        "iron": 0,
+        "magnesium": 8,
+        "phosphorus": 11,
+        "potassium": 121,
+        "sodium": 0,
+        "zinc": 0.02,
+        "copper": 0.05,
+        "manganese": 0.06,
+        "seleniumMcg": 0.1,
+        "vitaminC": 3.8,
+        "thiamin": 0.009,
+        "riboflavin": 0.01,
+        "niacin": 0.219,
+        "vitaminB6": 0.022,
+        "folateMcg": 8,
+        "choline": 5.1,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.12,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 4.5,
+        "saturatedFat": 0.012,
+        "monounsaturatedFat": 0.049,
+        "polyunsaturatedFat": 0.055,
+        "transFat": 0,
+        "cholesterol": 0
+      }
+    }
+  ]
+}

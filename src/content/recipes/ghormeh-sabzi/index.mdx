@@ -1,0 +1,160 @@
+---
+title: Ghormeh Sabzi
+subtitle: Lamb and kidney beans stewed with a great quantity of herbs fried until nearly black-green, sharpened with whole dried limes; serves six with rice.
+description: "Persian ghormeh sabzi: parsley, coriander, spring onion, leek and dried fenugreek fried in oil until deep green, then stewed slowly with browned lamb, kidney beans and pierced dried limes into a thick, sour herb stew."
+label: Persian
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [persian]
+  course: [main-course]
+  method: [stewing, simmering]
+names:
+  alsoKnownAs:
+    - { name: Khoresh-e Sabzi, region: Iran, lang: fa, note: The same herb stew under the generic word for a stew, khoresh. }
+  searchOnly: ["ghormeh sabzi stew", "qormeh sabzi", "gorme sabzi", "ghorme sabzi", "ghormeh sabzi persian herb stew", "persian herb stew", "khoresh ghormeh sabzi"]
+ingredients:
+  - id: beans
+    ingredientRef: kidney-beans
+    form: dried
+    amount: 120
+    unit: g
+    note: soaked overnight in plenty of cold water, then drained
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 90
+    unit: ml
+    portions:
+      - { id: oil-meat, amount: 30 }
+      - { id: oil-herbs, amount: 60 }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 250
+    unit: g
+    note: finely chopped
+  - id: lamb
+    ingredientRef: mutton
+    form: shoulder
+    amount: 700
+    unit: g
+    note: lamb or mutton shoulder, boneless, cut into large chunks
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 4
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 9
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1300
+    unit: ml
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 200
+    unit: g
+    note: leaves and fine stalks, washed, dried and very finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 150
+    unit: g
+    note: leaves and fine stalks, washed, dried and very finely chopped
+  - id: spring-onions
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: leek
+    ingredientRef: leek
+    form: raw
+    amount: 100
+    unit: g
+    note: the green and white parts, finely chopped
+  - id: fenugreek
+    ingredientRef: kasuri-methi
+    form: dried-leaves
+    amount: 10
+    unit: g
+    note: crumbled
+  - id: dried-limes
+    ingredientRef: dried-lime
+    form: whole
+    amount: 24
+    unit: g
+    note: pierced several times with a fork
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: ml
+steps:
+  - { id: soak-beans, durationMin: 480, type: passive }
+  - { id: brown-meat, durationMin: 18, type: active, phase: cook }
+  - { id: simmer-meat, durationMin: 45, type: passive }
+  - { id: fry-herbs, durationMin: 30, type: "parallel-with:simmer-meat", phase: cook }
+  - { id: stew, durationMin: 90, type: passive }
+  - { id: finish, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The stew keeps four days in the fridge and improves each day as the herbs settle into the sauce.
+  freezable: true
+  freezeInstructions: Freeze in portions for up to three months. Thaw in the fridge and reheat gently.
+  reheatInstructions: Reheat gently over a low heat, stirring, with a splash of water.
+notes:
+  techniqueRationale:
+    - stepId: fry-herbs
+      text: The herbs are fried slowly until they are dark and have lost their raw, grassy smell. This concentrates them to the colour and savour that define the dish; herbs that are only wilted give a thin, green-tasting stew.
+  commonPitfalls:
+    - stepId: stew
+      text: Dried limes left whole and intact in a long simmer turn the stew bitter. Pierce them first, and fish them out once the stew is done if they have started to flavour it too strongly.
+---
+
+<Step id="soak-beans">
+  Soak the <Qty ref="beans"/> in plenty of cold water for <Dur step="soak-beans"/>, and drain
+  them.
+</Step>
+
+<Step id="brown-meat">
+  In a large, heavy pot, warm the <Qty ref="oil-meat"/> over a medium heat and cook the
+  <Qty ref="onion"/> until golden. Add the <Qty ref="lamb"/> and the <Qty ref="turmeric"/> and
+  turn the meat over for <Dur step="brown-meat"/>, until it has lost its raw colour on every
+  side.
+</Step>
+
+<Step id="simmer-meat">
+  Add the <Qty ref="water"/>, the <Qty ref="salt"/> and the <Qty ref="black-pepper"/>, bring to
+  the boil, skim, then cover and simmer for <Dur step="simmer-meat"/>, until the lamb is half
+  tender.
+</Step>
+
+<Step id="fry-herbs">
+  While the meat simmers, warm the <Qty ref="oil-herbs"/> in a wide pan and add the
+  <Qty ref="parsley"/>, the <Qty ref="coriander"/>, the <Qty ref="spring-onions"/> and the
+  <Qty ref="leek"/>. Fry them over a medium heat, stirring continually, for
+  <Dur step="fry-herbs"/>, until they have darkened, lost their moisture and smell deeply
+  of cooked herbs. Add the <Qty ref="fenugreek"/> for the last minute only.
+</Step>
+
+<Step id="stew">
+  Tip the fried herbs into the pot with the drained beans and the <Qty ref="dried-limes"/>. Stir,
+  cover and simmer very gently for <Dur step="stew"/>, until the beans are completely tender and
+  the oil has risen to the top of a stew thick enough to hold a spoon upright.
+</Step>
+
+<Step id="finish">
+  Stir in the <Qty ref="lemon-juice"/> and cook for <Dur step="finish"/>. Serve hot with plain
+  rice.
+</Step>

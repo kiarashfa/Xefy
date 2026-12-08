@@ -1,0 +1,71 @@
+{
+  "id": "queso-oaxaca",
+  "name": "Queso Oaxaca",
+  "proseName": "queso Oaxaca",
+  "category": "dairy",
+  "animalOrigin": "dairy",
+  "animalOriginNote": "Rennet type varies by producer; check the label if it matters to you.",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": [
+    "dairy"
+  ],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh, wound ball",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173437",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173437/nutrients",
+      "nutritionPer100g": {
+        "kcal": 356,
+        "protein": 22.6,
+        "fat": 25,
+        "carbs": 4.13,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 661,
+        "iron": 0.51,
+        "magnesium": 26,
+        "phosphorus": 443,
+        "potassium": 86,
+        "sodium": 607,
+        "zinc": 3.02,
+        "copper": 0.026,
+        "manganese": 0.036,
+        "seleniumMcg": 14.5,
+        "vitaminC": 0,
+        "thiamin": 0.021,
+        "riboflavin": 0.223,
+        "niacin": 0.181,
+        "vitaminB6": 0.053,
+        "folateMcg": 8,
+        "choline": 15.4,
+        "vitaminB12Mcg": 1,
+        "vitaminAMcg": 55,
+        "vitaminE": 0.24,
+        "vitaminDMcg": 0.5,
+        "vitaminKMcg": 2.4,
+        "saturatedFat": 14.85,
+        "monounsaturatedFat": 8.038,
+        "polyunsaturatedFat": 0.85,
+        "cholesterol": 105
+      },
+      "density": {
+        "gPerCup": 132,
+        "densitySource": "measured"
+      },
+      "sourceNote": "USDA has no queso Oaxaca record. Cited against its record for queso asadero, a Mexican semi-soft melting cheese; Oaxaca cheese is a stretched-curd cheese of similar moisture and fat."
+    }
+  ],
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Quesillo",
+        "region": "Oaxaca",
+        "lang": "es"
+      }
+    ]
+  }
+}

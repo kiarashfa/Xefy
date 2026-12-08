@@ -1,0 +1,105 @@
+{
+  "sourceDataset": "USDA FDC Foundation",
+  "sourceId": "2747662",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/2747662/nutrients",
+  "description": "Peppers, poblano, seeded, raw",
+  "category": "Vegetables and Vegetable Products",
+  "publicationDate": "12/18/2025",
+  "retrieved": "2026-12-08",
+  "nutritionPer100g": {
+    "kcal": 27.991,
+    "protein": 1.426,
+    "fat": 0.191,
+    "carbs": 5.143,
+    "fiber": 2.07,
+    "calcium": 8.366,
+    "iron": 0.117,
+    "magnesium": 10.73,
+    "phosphorus": 22.41,
+    "potassium": 191.6,
+    "sodium": 0,
+    "zinc": 0.128,
+    "copper": 0.064,
+    "manganese": 0.148,
+    "vitaminC": 128.4,
+    "niacin": 0.645,
+    "vitaminB6": 0.309,
+    "vitaminKMcg": 61.3
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 92.83,
+      "unit": "g"
+    },
+    {
+      "number": "202",
+      "name": "Nitrogen",
+      "amount": 0.2281,
+      "unit": "g"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 0.4106,
+      "unit": "g"
+    },
+    {
+      "number": "269.3",
+      "name": "Sugars, Total",
+      "amount": 2.681,
+      "unit": "g"
+    },
+    {
+      "number": "210",
+      "name": "Sucrose",
+      "amount": 0,
+      "unit": "g"
+    },
+    {
+      "number": "211",
+      "name": "Glucose",
+      "amount": 1.575,
+      "unit": "g"
+    },
+    {
+      "number": "212",
+      "name": "Fructose",
+      "amount": 1.106,
+      "unit": "g"
+    },
+    {
+      "number": "213",
+      "name": "Lactose",
+      "amount": 0,
+      "unit": "g"
+    },
+    {
+      "number": "214",
+      "name": "Maltose",
+      "amount": 0,
+      "unit": "g"
+    },
+    {
+      "number": "416",
+      "name": "Biotin",
+      "amount": 1.363,
+      "unit": "µg"
+    },
+    {
+      "number": "417",
+      "name": "Folate, total",
+      "amount": 26.05,
+      "unit": "µg"
+    },
+    {
+      "number": "428",
+      "name": "Vitamin K (Menaquinone-4)",
+      "amount": 0,
+      "unit": "µg"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": []
+}

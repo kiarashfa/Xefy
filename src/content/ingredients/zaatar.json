@@ -1,0 +1,45 @@
+{
+  "id": "zaatar",
+  "name": "Zaatar",
+  "proseName": "zaatar",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Za'atar",
+        "region": "Levant",
+        "lang": "ar"
+      }
+    ],
+    "searchOnly": ["zatar", "za'atar", "zahtar"]
+  },
+  "category": "spice",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": ["sesame"],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "blend",
+      "label": "Dried herb and sesame blend",
+      "sourceDataset": "Modelled blend of USDA FDC SR Legacy records",
+      "sourceId": "170938+170150+sumac+173468",
+      "sourceNote": "USDA publishes no record for zaatar, which is a blend and not a single food. These figures are the weighted sum of four records in the proportions 40 per cent dried thyme (USDA 170938), 30 per cent sesame seed (USDA 170150), 25 per cent ground sumac (the sumac record on this site) and 5 per cent salt (USDA 173468). The proportions are an editorial assumption, not a measured product. Sodium leaves out whatever sumac itself carries. Micronutrients are omitted rather than guessed. The density is a ground-spice class estimate.",
+      "nutritionCaveat": "Zaatar is a blend and the proportions of herb, sesame, sumac and salt vary widely between makers. These figures rest on one assumed composition, so fat and sodium in particular may be well above or below a given jar.",
+      "nutritionPer100g": {
+        "kcal": 350,
+        "protein": 9.83,
+        "carbs": 51.5,
+        "fat": 20.26,
+        "fiber": 26.64,
+        "sodium": 1963
+      },
+      "density": {
+        "gPerTsp": 1.4,
+        "gPerTbsp": 4.5,
+        "densitySource": "estimated",
+        "densityClass": "ground-spice"
+      }
+    }
+  ]
+}

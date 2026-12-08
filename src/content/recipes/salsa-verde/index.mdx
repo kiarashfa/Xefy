@@ -1,0 +1,99 @@
+---
+title: Salsa Verde
+subtitle: The Mexican green table sauce, tomatillos and serrano chillies simmered until olive-coloured and blended with raw onion, garlic and coriander. A serving is a generous few spoonfuls.
+description: "Mexican salsa verde: husked tomatillos and fresh serrano chillies simmered until soft, then blended with raw white onion, garlic, coriander and salt into a tart, green table sauce for tacos, enchiladas and chilaquiles. Not the Italian herb and anchovy sauce of the same name."
+label: Simmered
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [sauce, condiment]
+  method: [boiling]
+names:
+  notToBeConfusedWith:
+    - name: Salsa verde (Italian)
+      note: "A cold Italian sauce of chopped parsley, capers, anchovy, garlic and olive oil, served with boiled meats. It shares only the name, which means green sauce in both languages: no tomatillo, no chilli, and nothing is cooked."
+  searchOnly: ["green salsa", "mexican green sauce", "salsa de tomatillo", "tomatillo salsa"]
+ingredients:
+  - id: tomatillos
+    ingredientRef: tomatillo
+    form: raw
+    amount: 500
+    unit: g
+    note: husked and rinsed of their sticky film
+  - id: serrano
+    ingredientRef: serrano-chilli
+    form: fresh
+    amount: 24
+    unit: g
+    note: stems removed
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 50
+    unit: g
+    note: roughly chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+    note: peeled
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: leaves and tender stems
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    consumedFraction: 0.2
+    consumedFractionNote: Most of the simmering water is poured away; only the share blended into the sauce is eaten. The fraction is an editorial estimate.
+steps:
+  - { id: husk, durationMin: 5, type: active, phase: prep }
+  - { id: simmer, durationMin: 8, type: active, phase: cook }
+  - { id: cool, durationMin: 10, type: passive }
+  - { id: blend, durationMin: 3, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The finished sauce keeps, covered and refrigerated, for up to five days, though the colour dulls from bright to olive.
+  freezable: true
+  freezeInstructions: Freeze in a sealed container; thaw in the refrigerator and stir before serving.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: simmer
+      text: Simmering only until the tomatillos turn from bright to dull olive and begin to soften keeps their sharpness; cooked further they burst, lose their colour and turn the sauce dull and watery.
+  commonPitfalls:
+    - stepId: husk
+      text: Tomatillos left coated in the sticky film under the husk give the sauce a bitter, soapy edge. Rinse every one under warm water until the surface is no longer tacky.
+---
+
+<Step id="husk">
+  Peel the husks from the <Qty ref="tomatillos"/> and rinse the fruit under warm
+  running water until it no longer feels sticky, for <Dur step="husk"/>.
+</Step>
+
+<Step id="simmer">
+  Put the tomatillos and <Qty ref="serrano"/> in a saucepan with the
+  <Qty ref="water"/> and bring to a simmer. Cook for <Dur step="simmer"/>, until the
+  tomatillos have turned from bright green to a dull olive and are just soft. Lift
+  them out with a slotted spoon and keep the cooking liquid.
+</Step>
+
+<Step id="cool">
+  Leave the tomatillos and chillies to cool for <Dur step="cool"/>.
+</Step>
+
+<Step id="blend">
+  Blend the tomatillos and chillies with the <Qty ref="onion"/>, <Qty ref="garlic"/>,
+  <Qty ref="coriander"/>, <Qty ref="salt"/> and enough of the reserved cooking liquid
+  to make a pourable sauce, for <Dur step="blend"/>, until almost smooth.
+</Step>

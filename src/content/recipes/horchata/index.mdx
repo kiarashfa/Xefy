@@ -1,0 +1,103 @@
+---
+title: Horchata
+subtitle: The Mexican rice drink, white rice and cinnamon soaked, blended and strained, then sweetened and diluted with milk and water and served cold over ice, in six glasses.
+description: Horchata de arroz, the Mexican agua fresca of rice, cinnamon and milk, soaked overnight, blended, strained and sweetened, served over ice.
+label: Rice
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [drink]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: "Horchata de arroz", region: Mexico, lang: es }
+    - { name: "Agua de horchata", region: Mexico, lang: es }
+  notToBeConfusedWith:
+    - name: Horchata de chufa
+      note: The Valencian drink of Spain, made from tiger nuts (chufa) rather than rice, and traditionally served with fartons.
+  searchOnly: ["horchata de arroz", "rice horchata", "mexican horchata", "agua de horchata"]
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: long-grain white
+    consumedFraction: 0.5
+    consumedFractionNote: "The strained rice pulp is thrown away, and with it a share of the starch; the fraction is an editorial estimate, not a measurement."
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 6
+    unit: g
+    note: broken into pieces
+    consumedFraction: 0.1
+    consumedFractionNote: "The cinnamon is strained out; only the flavour it gives up reaches the glass. An editorial estimate."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1250
+    unit: ml
+    portions:
+      - { id: soaking-water, amount: 500, note: hot, for soaking }
+      - { id: dilution-water, amount: 750, note: cold, to dilute }
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 250
+    unit: ml
+    note: cold
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 100
+    unit: g
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 5
+    unit: ml
+steps:
+  - { id: soak, durationMin: 480, type: passive }
+  - { id: blend, durationMin: 5, type: active, phase: prep }
+  - { id: strain, durationMin: 12, type: active, phase: prep }
+  - { id: sweeten, durationMin: 5, type: active, phase: prep }
+  - { id: chill, durationMin: 60, type: passive }
+makeAhead:
+  aheadInstructions: Keeps for three days, covered, in the refrigerator.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: soak
+      text: Soaking softens the rice so that it blends to a fine, milky liquid, and steeping the cinnamon at the same time lets it flavour the whole batch evenly.
+  commonPitfalls:
+    - stepId: strain
+      text: Horchata that is poured out without a second straining through a cloth or very fine sieve is gritty and settles; strain it twice and stir again before each glass.
+---
+
+<Step id="soak">
+  Rinse the <Qty ref="rice"/>. Put it in a bowl with the <Qty ref="cinnamon"/> and the
+  <Qty ref="soaking-water"/>, cover, and leave it to soak for <Dur step="soak"/>, until the rice is very soft and the water is cloudy.
+</Step>
+
+<Step id="blend">
+  Blend the rice, cinnamon and soaking water in a powerful blender until the mixture is as smooth as it will go and the cinnamon is
+  broken down. This takes about <Dur step="blend"/>.
+</Step>
+
+<Step id="strain">
+  Strain the mixture through a fine sieve lined with a clean cloth, pressing out all the liquid and discarding the pulp. Strain once
+  more if any grit remains. This takes about <Dur step="strain"/>.
+</Step>
+
+<Step id="sweeten">
+  Stir the <Qty ref="sugar"/> and <Qty ref="vanilla"/> into the liquid until the sugar dissolves, then stir in the
+  <Qty ref="dilution-water"/> and <Qty ref="milk"/>. This takes about <Dur step="sweeten"/>.
+</Step>
+
+<Step id="chill">
+  Refrigerate the horchata for <Dur step="chill"/>, until thoroughly cold. Stir well and serve over ice.
+</Step>

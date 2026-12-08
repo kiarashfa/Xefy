@@ -1,0 +1,146 @@
+---
+title: Cochinita Pibil
+subtitle: "Pork shoulder marinated in achiote and sour orange, wrapped in banana leaf and slow-roasted until it shreds, served in tortillas with pickled red onion. A serving is the meat for about three tacos."
+description: "Yucatán cochinita pibil: pork shoulder marinated overnight in a paste of achiote, sour orange juice, garlic and spices, wrapped in banana leaf, roasted slowly until tender, shredded and served on corn tortillas with sour-orange pickled red onion."
+label: Yucatán
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [main-course]
+  method: [slow-cooking]
+names:
+  searchOnly: ["pibil", "cochinita pibil tacos", "pork pibil"]
+ingredients:
+  - id: pork
+    ingredientRef: pork-shoulder
+    form: raw
+    amount: 1200
+    unit: g
+    note: cut into large chunks
+  - id: achiote
+    ingredientRef: achiote
+    form: ground
+    amount: 25
+    unit: g
+  - id: sour-orange
+    ingredientRef: orange
+    form: sour
+    amount: 260
+    unit: ml
+    portions:
+      - { id: sour-orange-marinade, amount: 200 }
+      - { id: sour-orange-pickle, amount: 60 }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: peeled
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 2
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 3
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 19
+    unit: g
+    portions:
+      - { id: salt-marinade, amount: 16 }
+      - { id: salt-pickle, amount: 3 }
+  - id: red-onion
+    ingredientRef: onion
+    form: red
+    amount: 120
+    unit: g
+    note: very thinly sliced
+  - id: tortillas
+    ingredientRef: corn-tortilla
+    form: small
+    amount: 300
+    unit: g
+steps:
+  - { id: blend-marinade, durationMin: 5, type: active, phase: prep }
+  - { id: marinate, durationMin: 480, type: passive }
+  - { id: wrap, durationMin: 10, type: active, phase: prep }
+  - { id: roast, durationMin: 180, type: passive }
+  - { id: pickle-onion, durationMin: 30, type: "parallel-with:roast", phase: rest }
+  - { id: shred, durationMin: 10, type: active, phase: cook }
+  - { id: warm-tortillas, durationMin: 3, type: "parallel-with:shred", phase: cook }
+  - { id: assemble, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The pork can marinate, covered and refrigerated, for up to a day before roasting. The cooked, shredded pork keeps in its juices, covered and refrigerated, for up to three days.
+  freezable: true
+  freezeInstructions: Freeze the shredded pork with its juices in a sealed container.
+  reheatInstructions: Reheat gently in a covered pan with its juices until hot through.
+notes:
+  techniqueRationale:
+    - stepId: blend-marinade
+      text: The acid of the sour orange does two jobs. It brightens the earthy achiote and it softens the surface of the pork during the long marinade, so the finished meat takes up the colour right through.
+  commonPitfalls:
+    - stepId: roast
+      text: A loose wrapping lets the steam escape and leaves the pork dry and the juices burnt on the dish. Seal the banana leaf and the dish tightly so the meat cooks in its own steam.
+---
+
+<Step id="blend-marinade">
+  Blend the <Qty ref="achiote"/>, <Qty ref="sour-orange-marinade"/>,
+  <Qty ref="garlic"/>, <Qty ref="cumin"/>, <Qty ref="allspice"/>, <Qty ref="pepper"/>,
+  <Qty ref="oregano"/> and <Qty ref="salt-marinade"/> for <Dur step="blend-marinade"/>,
+  until smooth and brick red.
+</Step>
+
+<Step id="marinate">
+  Coat the <Qty ref="pork"/> thoroughly in the paste. Cover and marinate,
+  refrigerated, for <Dur step="marinate"/>.
+</Step>
+
+<Step id="wrap">
+  Pass banana leaves briefly over a flame until they turn glossy and pliable. Line a
+  deep baking dish with them, overlapping the pieces and leaving plenty hanging over
+  the sides. Pile in the pork with all of its marinade, fold the leaves over to
+  enclose it completely, and cover the dish tightly with foil, which takes
+  <Dur step="wrap"/>.
+</Step>
+
+<Step id="roast">
+  Roast at <Temp c={160}/> for <Dur step="roast"/>, until the pork is tender enough
+  to fall apart at the touch of a fork.
+</Step>
+
+<Step id="pickle-onion">
+  While the pork roasts, toss the <Qty ref="red-onion"/> with the
+  <Qty ref="sour-orange-pickle"/> and <Qty ref="salt-pickle"/> and leave for
+  <Dur step="pickle-onion"/>, until the onion turns bright pink and soft.
+</Step>
+
+<Step id="shred">
+  Unwrap the pork and shred it with two forks directly in the dish, mixing it
+  through the red juices, for <Dur step="shred"/>.
+</Step>
+
+<Step id="warm-tortillas">
+  Warm the <Qty ref="tortillas"/> briefly over direct heat until soft and lightly
+  charred, and keep them wrapped in a cloth.
+</Step>
+
+<Step id="assemble">
+  Fill the tortillas with the shredded pork and its juices and top with the pickled
+  onion.
+</Step>

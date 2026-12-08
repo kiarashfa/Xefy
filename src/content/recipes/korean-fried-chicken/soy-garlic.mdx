@@ -1,0 +1,172 @@
+---
+label: Soy garlic
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: wings
+    ingredientRef: chicken-wing
+    form: raw
+    amount: 1000
+    unit: g
+    consumedFraction: 0.65
+    consumedFractionNote: "The wings are weighed with their bones, which are left on the plate, so the figure counts the meat and skin that are eaten. The share is an editorial estimate, not a sourced figure."
+    note: separated into flats and drumettes at the joints
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+    portions:
+      - { id: salt-chicken, amount: 3 }
+      - { id: salt-batter, amount: 2 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 8
+    unit: g
+  - id: mirin
+    ingredientRef: mirin
+    form: standard
+    amount: 20
+    unit: ml
+  - id: starch
+    ingredientRef: potato-starch
+    form: starch
+    amount: 70
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 30
+    unit: g
+  - id: baking-powder
+    ingredientRef: baking-powder
+    form: double-acting
+    amount: 2
+    unit: g
+  - id: batter-water
+    ingredientRef: water
+    form: tap
+    amount: 100
+    unit: ml
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 1500
+    unit: ml
+    consumedFraction: 0.08
+    consumedFractionNote: Most frying oil stays in the pan; absorption varies with batter and oil temperature. The share is an editorial estimate, not a sourced figure.
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 60
+    unit: ml
+  - id: corn-syrup
+    ingredientRef: corn-syrup
+    form: light
+    amount: 50
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 20
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 45
+    unit: g
+    note: finely minced
+  - id: vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 15
+    unit: ml
+  - id: sauce-water
+    ingredientRef: water
+    form: tap
+    amount: 60
+    unit: ml
+  - id: sesame-seeds
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 6
+    unit: g
+    note: toasted
+steps:
+  - { id: season-chicken, durationMin: 8, type: active, phase: prep }
+  - { id: marinate, durationMin: 20, type: passive }
+  - { id: heat-oil, durationMin: 12, type: "parallel-with:marinate", phase: prep }
+  - { id: make-sauce, durationMin: 6, type: "parallel-with:marinate", phase: prep }
+  - { id: coat-chicken, durationMin: 8, type: active, phase: prep }
+  - { id: first-fry, durationMin: 10, type: active, phase: cook }
+  - { id: rest-chicken, durationMin: 10, type: passive }
+  - { id: second-fry, durationMin: 5, type: active, phase: cook }
+  - { id: toss-chicken, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce keeps for a week in the refrigerator. Fry and sauce the chicken just before serving, because the crust softens once it is glazed.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat leftovers on a rack in a hot oven, not in a microwave, to bring back some of the crust.
+notes:
+  techniqueRationale:
+    - stepId: make-sauce
+      text: Simmering the soy sauce with the garlic cooks out the garlic's rawness and reduces the sauce to a syrup that clings, so the glaze coats the crust rather than soaking through it.
+  commonPitfalls:
+    - stepId: toss-chicken
+      text: Chicken left in the sauce for long loses its crust. Toss it only until it is coated, and serve it at once.
+---
+
+<Step id="season-chicken">
+  Pat the <Qty ref="wings"/> dry and season them with the <Qty ref="salt-chicken"/>,
+  <Qty ref="pepper"/>, <Qty ref="ginger"/> and <Qty ref="mirin"/>, turning them to coat. This
+  takes <Dur step="season-chicken"/>.
+</Step>
+
+<Step id="marinate">
+  Leave the chicken to stand for <Dur step="marinate"/>.
+</Step>
+
+<Step id="heat-oil">
+  Pour the <Qty ref="frying-oil"/> into a deep, heavy pot, so that it is no more than half
+  full, and heat it to <Temp c={160}/>. This takes <Dur step="heat-oil"/>.
+</Step>
+
+<Step id="make-sauce">
+  Combine the <Qty ref="soy"/>, <Qty ref="corn-syrup"/>, <Qty ref="sugar"/>,
+  <Qty ref="garlic"/>, <Qty ref="vinegar"/> and <Qty ref="sauce-water"/> in a wide pan and
+  simmer, stirring, for <Dur step="make-sauce"/>, until it is glossy and thick enough to coat a
+  spoon. Keep it warm.
+</Step>
+
+<Step id="coat-chicken">
+  Whisk the <Qty ref="starch"/>, <Qty ref="flour"/>, <Qty ref="baking-powder"/> and
+  <Qty ref="salt-batter"/> with the <Qty ref="batter-water"/> into a thin batter that
+  just coats a spoon. Toss the chicken through it a few pieces at a time, letting the excess
+  drip off. This takes <Dur step="coat-chicken"/>.
+</Step>
+
+<Step id="first-fry">
+  Fry the chicken in batches in the oil at <Temp c={160}/> for <Dur step="first-fry"/> in all,
+  until pale gold and cooked through, and lift it onto a rack.
+</Step>
+
+<Step id="rest-chicken">
+  Leave the chicken to rest on the rack for <Dur step="rest-chicken"/>, and raise the oil to
+  <Temp c={180}/>.
+</Step>
+
+<Step id="second-fry">
+  Fry the chicken again in batches for <Dur step="second-fry"/> in all, until deep golden and
+  very crisp. Drain it on the rack.
+</Step>
+
+<Step id="toss-chicken">
+  Tip the hot chicken into the warm sauce and toss for <Dur step="toss-chicken"/> until every
+  piece is glazed. Scatter over the <Qty ref="sesame-seeds"/> and serve at once.
+</Step>

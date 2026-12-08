@@ -1,0 +1,106 @@
+---
+title: Tequeños
+subtitle: Sticks of firm white cheese wrapped in a thin, butter-enriched wheat dough and deep-fried until blistered and golden, one tequeño to a serving.
+description: Venezuelan tequeños, queso blanco cut into sticks, wrapped in a thin rolled flour and butter dough and deep-fried until crisp and golden.
+label: Classic
+defaultServings: 24
+difficulty: Medium
+tags:
+  cuisine: [venezuelan]
+  course: [snack, starter]
+  method: [deep-frying]
+relatedRecipes: [arepas-venezolanas, cachapa, pabellon-criollo]
+names:
+  notToBeConfusedWith:
+    - name: Mozzarella sticks
+      note: Cheese coated in egg and breadcrumbs, with a crumb crust rather than a wrapping of thin, blistered dough around firm white cheese.
+  searchOnly: ["tequeno", "tequenos", "venezuelan cheese sticks", "cheese sticks"]
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 300
+    unit: g
+    note: plus a little more for dusting
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+    note: softened
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 15
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 100
+    unit: ml
+    note: cold
+  - id: cheese
+    ingredientRef: queso-blanco
+    form: firm
+    amount: 400
+    unit: g
+    note: firm, cut into sticks
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 800
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: "Most of the frying oil stays in the pan; absorption varies with the thickness of the dough and the oil temperature. An editorial estimate."
+steps:
+  - { id: make-dough, durationMin: 12, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: cut-cheese, durationMin: 8, type: "parallel-with:rest-dough", phase: prep }
+  - { id: roll-wrap, durationMin: 30, type: active, phase: prep }
+  - { id: fry, durationMin: 20, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The wrapped, uncooked tequeños keep, covered, in the refrigerator for a day.
+  freezable: true
+  freezeInstructions: Freeze the wrapped, uncooked tequeños on a tray, then bag them for up to two months; fry directly from frozen.
+  reheatInstructions: Crisp cooked tequeños in a hot oven for a few minutes; they do not reheat well in a microwave.
+notes:
+  techniqueRationale:
+    - stepId: roll-wrap
+      text: The dough is rolled very thin so that it fries crisp and blistered around the cheese instead of baking into a thick, doughy shell.
+  commonPitfalls:
+    - stepId: fry
+      text: Gaps or thin spots in the wrapping let the cheese leak into the oil and burst the tequeño; wind the dough with an overlap and seal the ends tightly, and fry at the stated heat so the dough sets before the cheese melts through.
+---
+
+<Step id="make-dough">
+  Mix the <Qty ref="flour"/>, <Qty ref="sugar"/> and <Qty ref="salt"/>. Rub in the <Qty ref="butter"/> until the mixture is crumbly, then
+  add the <Qty ref="egg"/> and the <Qty ref="water"/> and knead until the dough is smooth and firm. This takes about <Dur step="make-dough"/>.
+</Step>
+
+<Step id="rest-dough">
+  Wrap the dough and leave it at room temperature for <Dur step="rest-dough"/>, until it is relaxed and easy to roll.
+</Step>
+
+<Step id="cut-cheese">
+  While the dough rests, cut the <Qty ref="cheese"/> into even sticks about <Len cm={1}/> thick and <Len cm={7}/> long, as many as there will be tequeños.
+</Step>
+
+<Step id="roll-wrap">
+  Roll the dough out on a floured bench, or through a pasta machine, until it is very thin, and cut it into long strips about <Len cm={3}/> wide.
+  Wind a strip around each stick of cheese in a spiral, overlapping the edges and pinching the ends tightly closed. This takes about <Dur step="roll-wrap"/>.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="frying-oil"/> in a deep pan to <Temp c={180}/>. Fry the tequeños in small batches, turning them occasionally, until
+  golden and blistered. Drain on paper towels and serve hot. Frying the whole batch takes about <Dur step="fry"/>.
+</Step>

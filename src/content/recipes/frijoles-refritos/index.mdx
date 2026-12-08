@@ -1,0 +1,98 @@
+---
+title: Frijoles Refritos
+subtitle: Pinto beans simmered until soft, then mashed and fried in lard with onion until thick and glossy, a side dish for six.
+description: Refried beans from dried pinto beans, simmered until creamy, then mashed and fried in lard with onion and garlic until they hold a soft, spoonable shape.
+label: Pinto, with lard
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [side]
+  method: [simmering, pan-frying]
+names:
+  alsoKnownAs:
+    - { name: "Refried beans", lang: en }
+  notToBeConfusedWith:
+    - name: Frijoles de olla
+      note: Whole beans simmered in a pot and served in their broth; they are the starting point for refritos but are not mashed or fried.
+  searchOnly: ["refried beans", "refritos", "mexican refried beans", "frijoles refritos con manteca"]
+ingredients:
+  - id: beans
+    ingredientRef: pinto-beans
+    form: dried
+    amount: 300
+    unit: g
+    note: picked over and rinsed
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1500
+    unit: ml
+    consumedFraction: 0.5
+    consumedFractionNote: "The dry beans take up about half of it and some is stirred back in as the beans are fried; the rest is drained away. Water carries no calories, so the figure is an editorial estimate."
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 120
+    unit: g
+    portions:
+      - { id: onion-pot, amount: 40, note: halved, for the pot }
+      - { id: onion-fry, amount: 80, note: finely chopped, for frying }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 6
+    unit: g
+    note: finely chopped
+  - id: lard
+    ingredientRef: lard
+    form: standard
+    amount: 60
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+steps:
+  - { id: simmer-beans, durationMin: 120, type: passive }
+  - { id: chop, durationMin: 8, type: "parallel-with:simmer-beans", phase: prep }
+  - { id: fry-aromatics, durationMin: 6, type: active, phase: cook }
+  - { id: mash-and-fry, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The beans can be simmered up to three days ahead and kept in their liquid in the refrigerator.
+  freezable: true
+  freezeInstructions: Freeze the finished beans in a sealed container for up to three months.
+  reheatInstructions: Warm in a pan with a splash of water, stirring, until loose and hot throughout; they thicken as they cool.
+notes:
+  techniqueRationale:
+    - stepId: mash-and-fry
+      text: Frying the mashed beans in fat concentrates them and coats the starch, so the purée turns glossy and thick instead of watery, and the lard adds the savoury depth the dish is known for.
+  commonPitfalls:
+    - stepId: simmer-beans
+      text: Salt added before the beans are tender can leave the skins tough; add it only once they are soft, and make sure the water never boils dry.
+---
+
+<Step id="simmer-beans">
+  Put the <Qty ref="beans"/> in a large pot with the <Qty ref="water"/> and the
+  <Qty ref="onion-pot"/>. Bring to a boil, then reduce the heat to a gentle simmer, partly cover
+  and cook for <Dur step="simmer-beans"/>, topping up with hot water if the level falls below the beans,
+  until the beans are completely soft and crush easily. Stir in the <Qty ref="salt"/> for the last quarter hour.
+</Step>
+
+<Step id="chop">
+  Finely chop the <Qty ref="onion-fry"/> and the <Qty ref="garlic"/>.
+</Step>
+
+<Step id="fry-aromatics">
+  Melt the <Qty ref="lard"/> in a wide heavy pan over a medium heat. Add the chopped onion and garlic
+  and fry, stirring, until the onion is soft and golden. This takes about <Dur step="fry-aromatics"/>.
+</Step>
+
+<Step id="mash-and-fry">
+  Lift the beans from the pot with a slotted spoon, keeping the cooking liquid, and add them to the pan a
+  ladleful at a time with a little of the liquid. Mash them against the pan with a potato masher or the
+  back of a spoon, and fry, stirring and scraping, until the purée is thick, glossy and
+  pulls away from the sides of the pan, loosening it with more cooking liquid if it tightens too far. This takes about
+  <Dur step="mash-and-fry"/>.
+</Step>

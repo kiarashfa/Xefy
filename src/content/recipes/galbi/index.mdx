@@ -1,0 +1,136 @@
+---
+title: Galbi
+subtitle: Bone-in beef short ribs cut flanken style, marinated overnight in soy sauce, pear and sesame and grilled over a high heat. A serving is a quarter of the ribs.
+label: Soy-marinated
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [main-course]
+  method: [grilling]
+names:
+  searchOnly: ["kalbi", "gal-bi", "korean short ribs", "korean bbq short ribs", "la galbi"]
+ingredients:
+  - id: ribs
+    ingredientRef: beef-short-rib
+    form: raw
+    amount: 1200
+    unit: g
+    consumedFraction: 0.65
+    consumedFractionNote: "The ribs are weighed with their bones, which are left on the plate, so the figure counts the meat and fat that are eaten. The share is an editorial estimate, not a sourced figure."
+    note: bone-in, cut across the bones into thin flanken-style strips
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 90
+    unit: ml
+    consumedFraction: 0.8
+    consumedFractionNote: Some of the marinade drips off the ribs and is not eaten. The share is an editorial estimate, not a sourced figure.
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 40
+    unit: g
+    consumedFraction: 0.8
+    consumedFractionNote: Some of the marinade drips off the ribs and is not eaten. The share is an editorial estimate, not a sourced figure.
+  - id: mirin
+    ingredientRef: mirin
+    form: standard
+    amount: 45
+    unit: ml
+  - id: pear
+    ingredientRef: korean-pear
+    form: raw
+    amount: 150
+    unit: g
+    note: peeled, cored and finely grated
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: finely grated
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+    note: finely minced
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 8
+    unit: g
+    note: finely grated
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 30
+    unit: ml
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: finely sliced
+  - id: soak-water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+    consumedFraction: 0.01
+    consumedFractionNote: The soaking water is poured away.
+  - id: sesame-seeds
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 8
+    unit: g
+    note: toasted
+steps:
+  - { id: soak-ribs, durationMin: 30, type: passive }
+  - { id: make-marinade, durationMin: 12, type: "parallel-with:soak-ribs", phase: prep }
+  - { id: marinate, durationMin: 480, type: passive }
+  - { id: grill-ribs, durationMin: 14, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The ribs can marinate for up to a day in the refrigerator, and the flavour deepens the longer they sit. Grill them just before serving.
+  freezable: true
+  freezeInstructions: Freeze the raw ribs in their marinade in a flat, sealed bag. Thaw them in the refrigerator overnight.
+  reheatInstructions: Reheat leftovers briefly in a hot pan so the meat does not toughen.
+notes:
+  techniqueRationale:
+    - stepId: soak-ribs
+      text: Soaking the cut ribs in cold water draws out surface blood, which would otherwise darken the marinade and give the meat a muddy, metallic taste.
+  commonPitfalls:
+    - stepId: grill-ribs
+      text: The sugar in the marinade burns quickly. Shake off the excess marinade before the ribs go on the grill, and turn them often so that they char without turning bitter.
+---
+
+<Step id="soak-ribs">
+  Put the <Qty ref="ribs"/> into the <Qty ref="soak-water"/> and leave them for
+  <Dur step="soak-ribs"/>, changing the water once, until it runs almost clear. Drain well
+  and pat dry.
+</Step>
+
+<Step id="make-marinade">
+  While the ribs soak, stir the <Qty ref="soy"/>, <Qty ref="sugar"/>, <Qty ref="mirin"/>,
+  <Qty ref="sesame-oil"/> and <Qty ref="pepper"/> together until the sugar dissolves, then
+  add the <Qty ref="pear"/>, <Qty ref="onion"/>, <Qty ref="garlic"/>, <Qty ref="ginger"/> and
+  <Qty ref="spring-onion"/>. This takes <Dur step="make-marinade"/>.
+</Step>
+
+<Step id="marinate">
+  Work the dry ribs through the marinade by hand until every piece is coated, then cover and
+  refrigerate for <Dur step="marinate"/>, turning the ribs once.
+</Step>
+
+<Step id="grill-ribs">
+  Lift the ribs from the marinade, shaking off the excess. Grill them over a hot charcoal fire,
+  or on a very hot griddle, turning often, for <Dur step="grill-ribs"/>, until the meat is
+  caramelised and charred in places and cooked through. Scatter over the
+  <Qty ref="sesame-seeds"/> and serve.
+</Step>

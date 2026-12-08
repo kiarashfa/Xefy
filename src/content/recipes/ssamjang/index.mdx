@@ -1,0 +1,96 @@
+---
+title: Ssamjang
+subtitle: A thick, savoury-sweet dipping paste of doenjang, gochujang, sesame and raw aromatics, served with leaf wraps. A serving is two tablespoons.
+label: Classic
+defaultServings: 8
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [condiment, sauce]
+  method: [no-cook]
+names:
+  searchOnly: ["samjang", "ssam jang", "korean lettuce wrap sauce"]
+ingredients:
+  - id: doenjang
+    ingredientRef: doenjang
+    form: standard
+    amount: 100
+    unit: g
+  - id: gochujang
+    ingredientRef: gochujang
+    form: standard
+    amount: 50
+    unit: g
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 15
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: finely minced
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 40
+    unit: g
+    note: very finely chopped
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: finely sliced
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 20
+    unit: ml
+  - id: sesame-seeds
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 6
+    unit: g
+    note: toasted
+steps:
+  - { id: chop-aromatics, durationMin: 8, type: active, phase: prep }
+  - { id: mix-paste, durationMin: 5, type: active, phase: cook }
+  - { id: rest-paste, durationMin: 20, type: passive }
+makeAhead:
+  aheadInstructions: The paste keeps in a covered container in the refrigerator for about two weeks, and its flavour rounds out after the first day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rest-paste
+      text: Resting lets the raw garlic and onion soften into the pastes and give up their moisture, so the sauce loosens a little and loses the sharp edge of the raw aromatics.
+  commonPitfalls:
+    - stepId: mix-paste
+      text: The water is only there to loosen the paste to a thick dip that clings to a leaf. Added any faster than it can be worked in, it turns the sauce thin and runny.
+---
+
+<Step id="chop-aromatics">
+  Mince the <Qty ref="garlic"/> and chop the <Qty ref="onion"/> and <Qty ref="spring-onion"/>
+  as finely as possible, so that nothing is felt as a piece in the paste. This takes
+  <Dur step="chop-aromatics"/>.
+</Step>
+
+<Step id="mix-paste">
+  Beat the <Qty ref="doenjang"/>, <Qty ref="gochujang"/>, <Qty ref="sesame-oil"/>,
+  <Qty ref="sugar"/> and <Qty ref="water"/> together until smooth, then fold in the chopped
+  aromatics and the <Qty ref="sesame-seeds"/>. This takes <Dur step="mix-paste"/>.
+</Step>
+
+<Step id="rest-paste">
+  Leave the paste to stand for <Dur step="rest-paste"/> before serving, with leaves of
+  lettuce or perilla to wrap round it.
+</Step>

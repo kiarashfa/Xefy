@@ -1,0 +1,75 @@
+{
+  "id": "ginseng",
+  "name": "Ginseng",
+  "proseName": "ginseng",
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Insam",
+        "region": "Korea",
+        "lang": "ko"
+      }
+    ]
+  },
+  "category": "vegetable",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh root",
+      "proseQualifier": "fresh",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169974",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169974/nutrients",
+      "sourceNote": "USDA publishes no record for ginseng root, and no published food-composition table with analytical values for the raw root was found. This is its record for raw burdock root, another starchy, fibrous, aromatic medicinal root eaten in East Asia, used only as the nearest whole-food profile. Fresh ginseng is used in samgyetang at a few grams per bowl, so the effect on a dish's figures is negligible.",
+      "nutritionCaveat": "Cited against raw burdock root; USDA publishes no ginseng record, so this is a stand-in for a different plant and the figures are indicative only.",
+      "nutritionPer100g": {
+        "kcal": 72,
+        "protein": 1.53,
+        "fat": 0.15,
+        "carbs": 17.34,
+        "fiber": 3.3,
+        "sugars": 2.9,
+        "calcium": 41,
+        "iron": 0.8,
+        "magnesium": 38,
+        "phosphorus": 51,
+        "potassium": 308,
+        "sodium": 5,
+        "zinc": 0.33,
+        "copper": 0.077,
+        "manganese": 0.232,
+        "seleniumMcg": 0.7,
+        "vitaminC": 3,
+        "thiamin": 0.01,
+        "riboflavin": 0.03,
+        "niacin": 0.3,
+        "vitaminB6": 0.24,
+        "folateMcg": 23,
+        "choline": 11.7,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.38,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 1.6,
+        "saturatedFat": 0.025,
+        "monounsaturatedFat": 0.037,
+        "polyunsaturatedFat": 0.059,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 118,
+        "densitySource": "measured"
+      },
+      "countUnit": {
+        "singular": "ginseng root",
+        "plural": "ginseng roots",
+        "grams": 15
+      }
+    }
+  ]
+}

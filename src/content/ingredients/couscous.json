@@ -1,0 +1,64 @@
+{
+  "id": "couscous",
+  "name": "Couscous",
+  "proseName": "couscous",
+  "names": {
+    "searchOnly": [
+      "cous cous",
+      "kuskus",
+      "kseksu",
+      "seksu"
+    ]
+  },
+  "category": "grain",
+  "animalOrigin": "none",
+  "containsGluten": true,
+  "containsDairy": false,
+  "allergenTags": [
+    "gluten"
+  ],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "dry",
+      "label": "Dry, medium grain",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169699",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169699/nutrients",
+      "nutritionPer100g": {
+        "kcal": 376,
+        "protein": 12.76,
+        "fat": 0.64,
+        "carbs": 77.43,
+        "fiber": 5,
+        "calcium": 24,
+        "iron": 1.08,
+        "magnesium": 44,
+        "phosphorus": 170,
+        "potassium": 166,
+        "sodium": 10,
+        "zinc": 0.83,
+        "copper": 0.247,
+        "manganese": 0.78,
+        "vitaminC": 0,
+        "thiamin": 0.163,
+        "riboflavin": 0.078,
+        "niacin": 3.49,
+        "vitaminB6": 0.11,
+        "folateMcg": 20,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminDMcg": 0,
+        "saturatedFat": 0.117,
+        "monounsaturatedFat": 0.089,
+        "polyunsaturatedFat": 0.252,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 173,
+        "densitySource": "measured"
+      },
+      "sourceNote": "USDA's record for dry couscous, which is steamed durum semolina rolled into small granules and dried. The recipe weighs the grain dry, before it is hydrated and steamed, so the figures describe the grain as bought. The existing semolina record describes the flour-like milled grain, not the rolled granule."
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+---
+title: Mole Poblano
+subtitle: "Poached chicken in a dark, glossy sauce of three dried chillies, nuts, seeds, fruit, spices and Mexican chocolate, fried together and ground smooth. A serving is a portion of chicken with its sauce."
+description: "Mole poblano from Puebla: ancho, mulato and pasilla chillies fried with almonds, peanuts, sesame, raisins, plantain, bread, tomato and spices, blended with Mexican chocolate and simmered with poached chicken into a dark, glossy sauce."
+label: Puebla
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [mexican]
+  course: [main-course, sauce]
+  method: [simmering]
+names:
+  notToBeConfusedWith:
+    - name: Mole negro Oaxaqueño
+      note: The black mole of Oaxaca, coloured by charred chilhuacle chillies and burnt tortilla, which is thinner, more bitter and more heavily spiced. Mole poblano is brown and sweeter, built on ancho, mulato and pasilla.
+  searchOnly: ["mole", "mole poblano de guajolote", "chicken mole"]
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 800
+    unit: g
+    note: whole thighs
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 900
+    unit: ml
+    consumedFraction: 0.75
+    consumedFractionNote: Most of the poaching liquid is kept and used to thin the mole; only a small share is poured away. The fraction is an editorial estimate.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    portions:
+      - { id: salt-poach, amount: 4 }
+      - { id: salt-mole, amount: 6 }
+  - id: ancho
+    ingredientRef: ancho-chilli
+    form: dried
+    amount: 45
+    unit: g
+    note: stemmed and deseeded
+  - id: mulato
+    ingredientRef: mulato
+    form: dried
+    amount: 30
+    unit: g
+    note: stemmed and deseeded
+  - id: pasilla
+    ingredientRef: pasilla
+    form: dried
+    amount: 25
+    unit: g
+    note: stemmed and deseeded
+  - id: lard
+    ingredientRef: lard
+    form: standard
+    amount: 60
+    unit: g
+  - id: almonds
+    ingredientRef: almonds
+    form: raw
+    amount: 40
+    unit: g
+  - id: peanuts
+    ingredientRef: peanut
+    form: roasted
+    amount: 30
+    unit: g
+  - id: pepitas
+    ingredientRef: squash-seeds
+    form: hulled-dried
+    amount: 20
+    unit: g
+  - id: sesame
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 35
+    unit: g
+    portions:
+      - { id: sesame-mole, amount: 25 }
+      - { id: sesame-garnish, amount: 10, note: toasted, to finish }
+  - id: raisins
+    ingredientRef: raisins
+    form: dried
+    amount: 30
+    unit: g
+  - id: plantain
+    ingredientRef: plantain
+    form: ripe
+    amount: 100
+    unit: g
+    note: peeled and sliced
+  - id: bread
+    ingredientRef: sandwich-bread
+    form: white
+    amount: 40
+    unit: g
+    note: torn into pieces
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 200
+    unit: g
+    note: quartered
+  - id: tomatillos
+    ingredientRef: tomatillo
+    form: raw
+    amount: 100
+    unit: g
+    note: husked and rinsed
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: peeled
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 3
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 0.5
+    unit: g
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 1
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 2
+    unit: g
+  - id: chocolate
+    ingredientRef: mexican-chocolate
+    form: squares
+    amount: 60
+    unit: g
+    note: chopped
+steps:
+  - { id: poach-chicken, durationMin: 25, type: passive }
+  - { id: toast-chillies, durationMin: 5, type: "parallel-with:poach-chicken", phase: prep }
+  - { id: soak-chillies, durationMin: 20, type: passive }
+  - { id: fry-nuts-and-fruit, durationMin: 15, type: active, phase: cook }
+  - { id: fry-aromatics, durationMin: 12, type: active, phase: cook }
+  - { id: blend-mole, durationMin: 10, type: active, phase: prep }
+  - { id: fry-mole, durationMin: 15, type: active, phase: cook }
+  - { id: simmer-mole, durationMin: 40, type: passive }
+  - { id: add-chicken, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The mole improves after a day and keeps, covered and refrigerated, for up to five days. Make it ahead without the chicken and combine them on reheating.
+  freezable: true
+  freezeInstructions: Freeze the finished mole without the chicken in a sealed container.
+  reheatInstructions: Thaw if frozen, then warm gently in a pan, loosening with water or stock.
+notes:
+  techniqueRationale:
+    - stepId: fry-mole
+      text: Frying the blended paste in lard before it is thinned cooks the raw edge from the ground seeds and chillies and darkens it, giving the mole its depth. Without this step the sauce tastes gritty and flat.
+  commonPitfalls:
+    - stepId: toast-chillies
+      text: Chillies that scorch in the dry pan turn the whole mole bitter, and there is no way to recover it. Toast them only until fragrant and softly pliable, and discard any that blacken.
+---
+
+<Step id="poach-chicken">
+  Put the <Qty ref="chicken"/> in a pan with the <Qty ref="water"/> and
+  <Qty ref="salt-poach"/>. Bring to a gentle simmer and poach for
+  <Dur step="poach-chicken"/>, until just cooked through. Lift out the chicken
+  and keep the poaching liquid.
+</Step>
+
+<Step id="toast-chillies">
+  Toast the <Qty ref="ancho"/>, <Qty ref="mulato"/> and <Qty ref="pasilla"/> in a
+  dry pan, a few at a time, for <Dur step="toast-chillies"/>, turning constantly,
+  until they smell fragrant and are pliable. Do not let them blacken.
+</Step>
+
+<Step id="soak-chillies">
+  Cover the toasted chillies with hot poaching liquid and leave them to soften
+  for <Dur step="soak-chillies"/>, then drain, keeping the soaking liquid.
+</Step>
+
+<Step id="fry-nuts-and-fruit">
+  Melt the <Qty ref="lard"/> in a wide, heavy pan over a medium heat. Fry each of
+  the following in turn until just golden, lifting them out into a large bowl as
+  they finish: the <Qty ref="bread"/>, the <Qty ref="plantain"/>, the
+  <Qty ref="almonds"/>, the <Qty ref="peanuts"/>, the <Qty ref="pepitas"/>, the
+  <Qty ref="raisins"/> (until they puff) and the <Qty ref="sesame-mole"/>. Keep the
+  fat in the pan. This takes <Dur step="fry-nuts-and-fruit"/>.
+</Step>
+
+<Step id="fry-aromatics">
+  In the same fat, fry the <Qty ref="tomatoes"/>, <Qty ref="tomatillos"/>,
+  <Qty ref="onion"/> and <Qty ref="garlic"/> for <Dur step="fry-aromatics"/>, until
+  softened and lightly browned. Add the <Qty ref="cinnamon"/>, <Qty ref="cloves"/>,
+  <Qty ref="allspice"/>, <Qty ref="pepper"/> and <Qty ref="oregano"/> for the last
+  moments, and tip everything into the bowl with the nuts and fruit.
+</Step>
+
+<Step id="blend-mole">
+  Blend the softened chillies, the contents of the bowl and a little poaching
+  liquid in batches for <Dur step="blend-mole"/>, until the paste is as smooth as the
+  blender will make it. Pass it through a sieve, pressing out every bit.
+</Step>
+
+<Step id="fry-mole">
+  Heat a spoonful of the reserved frying fat in a deep, heavy pot and pour in the
+  paste. Fry it for <Dur step="fry-mole"/>, stirring constantly, until it darkens
+  noticeably and thickens.
+</Step>
+
+<Step id="simmer-mole">
+  Stir in the <Qty ref="chocolate"/>, <Qty ref="salt-mole"/> and enough poaching
+  liquid to make a sauce that coats a spoon thickly. Simmer very gently, covered
+  with the lid ajar, for <Dur step="simmer-mole"/>, stirring often so it does not
+  catch.
+</Step>
+
+<Step id="add-chicken">
+  Add the poached chicken to the mole and simmer for <Dur step="add-chicken"/>
+  more, until the chicken is hot and coated. Serve scattered with the
+  <Qty ref="sesame-garnish"/>.
+</Step>

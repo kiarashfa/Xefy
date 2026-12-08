@@ -1,0 +1,140 @@
+---
+title: Pastel de Tres Leches
+subtitle: A light whisked sponge soaked through with evaporated milk, condensed milk and cream, chilled and topped with whipped cream, one square to a serving.
+description: Tres leches cake, a whisked sponge baked in a rectangular dish, pierced and soaked in evaporated milk, condensed milk and cream, then chilled and finished with whipped cream and cinnamon.
+label: Classic
+defaultServings: 12
+difficulty: Medium
+tags:
+  cuisine: [mexican]
+  course: [dessert]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: "Tres leches cake", lang: en }
+  notToBeConfusedWith:
+    - name: Cuatro leches
+      note: A Nicaraguan and wider Latin American variant that adds a fourth milk, commonly dulce de leche or coconut milk, to the soak.
+  searchOnly: ["tres leches", "3 leches cake", "three milk cake", "three milks cake"]
+ingredients:
+  - id: egg-yolk
+    ingredientRef: egg
+    form: yolk
+    amount: 85
+    unit: g
+  - id: egg-white
+    ingredientRef: egg
+    form: white
+    amount: 165
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 200
+    unit: g
+    portions:
+      - { id: sugar-yolks, amount: 100, note: beaten with the yolks }
+      - { id: sugar-whites, amount: 80, note: whisked into the whites }
+      - { id: sugar-cream, amount: 20, note: for the whipped cream }
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 125
+    unit: g
+  - id: baking-powder
+    ingredientRef: baking-powder
+    form: double-acting
+    amount: 6
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 80
+    unit: ml
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 10
+    unit: ml
+  - id: evaporated-milk
+    ingredientRef: evaporated-milk
+    form: standard
+    amount: 360
+    unit: ml
+  - id: condensed-milk
+    ingredientRef: condensed-milk
+    form: sweetened
+    amount: 395
+    unit: g
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 540
+    unit: ml
+    portions:
+      - { id: cream-soak, amount: 240, note: for the soak }
+      - { id: cream-topping, amount: 300, note: for whipping }
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+    note: for dusting
+steps:
+  - { id: make-batter, durationMin: 12, type: active, phase: prep }
+  - { id: whisk-whites, durationMin: 8, type: active, phase: prep }
+  - { id: bake, durationMin: 30, type: passive }
+  - { id: cool, durationMin: 40, type: passive }
+  - { id: soak, durationMin: 10, type: active, phase: prep }
+  - { id: chill, durationMin: 240, type: passive }
+  - { id: topping, durationMin: 8, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The soaked cake keeps, covered and without its topping, in the refrigerator for two days; whip the cream and top it on the day it is served.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: make-batter
+      text: The sponge relies on whisked egg whites rather than butter for its structure, so it is open and absorbent enough to take up the milk without collapsing into paste.
+  commonPitfalls:
+    - stepId: soak
+      text: Pouring the milks onto a cake that is still warm, or all at once, floods the bottom while the top stays dry; cool it fully and pour slowly so each addition sinks in before the next.
+---
+
+<Step id="make-batter">
+  Heat the oven to <Temp c={175}/> and line a rectangular baking dish about <Len cm={23}/> by <Len cm={33}/>
+  with baking paper. Beat the <Qty ref="egg-yolk"/> with the <Qty ref="sugar-yolks"/> until pale and thick,
+  then beat in the <Qty ref="milk"/> and <Qty ref="vanilla"/>. Sift in the <Qty ref="flour"/> and
+  <Qty ref="baking-powder"/> and fold until just combined. This takes about <Dur step="make-batter"/>.
+</Step>
+
+<Step id="whisk-whites">
+  In a clean bowl whisk the <Qty ref="egg-white"/> to soft peaks, then whisk in the <Qty ref="sugar-whites"/> a spoonful at a
+  time until the peaks are stiff and glossy. Fold the whites into the batter in three additions, keeping as much air as
+  possible, and scrape the batter into the dish. This takes about <Dur step="whisk-whites"/>.
+</Step>
+
+<Step id="bake">
+  Bake at <Temp c={175}/> for <Dur step="bake"/>, until the sponge is golden and springs back when pressed and a skewer comes
+  out clean.
+</Step>
+
+<Step id="cool">
+  Leave the cake in the dish to cool completely, about <Dur step="cool"/>.
+</Step>
+
+<Step id="soak">
+  Whisk the <Qty ref="evaporated-milk"/>, <Qty ref="condensed-milk"/> and <Qty ref="cream-soak"/> together. Pierce the cake all over
+  with a skewer and pour the milk mixture over it slowly, in stages, letting each addition sink in. This takes about
+  <Dur step="soak"/>.
+</Step>
+
+<Step id="chill">
+  Cover the cake and refrigerate it for <Dur step="chill"/>, until the milk has been absorbed throughout and the cake is cold and set.
+</Step>
+
+<Step id="topping">
+  Whip the <Qty ref="cream-topping"/> with the <Qty ref="sugar-cream"/> to soft, billowing peaks and spread it over the chilled
+  cake. Dust with the <Qty ref="cinnamon"/>. Cut into squares and serve cold. This takes about <Dur step="topping"/>.
+</Step>

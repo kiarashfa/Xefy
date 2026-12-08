@@ -1,0 +1,165 @@
+---
+title: Mansaf
+subtitle: Lamb simmered in a sauce of rehydrated dried yoghurt, served over rice on thin bread and scattered with fried almonds and pine nuts; one portion of the shared platter is a serving.
+description: "Jordanian mansaf: dried fermented yoghurt soaked and blended into a tart sauce, lamb cooked in it until tender, then served on a platter of thin bread and turmeric rice under toasted nuts."
+label: Jordanian
+defaultServings: 8
+difficulty: Hard
+tags:
+  cuisine: [levantine]
+  course: [main-course]
+  method: [simmering, boiling]
+names:
+  alsoKnownAs:
+    - { name: Al-Mansaf, region: Jordan, lang: ar, note: The form used in the UNESCO listing of the dish. }
+  searchOnly: ["mensaf", "mansaf jordanian", "jordanian mansaf", "mansaf lamb"]
+ingredients:
+  - id: jameed
+    ingredientRef: jameed
+    form: dried
+    amount: 220
+    unit: g
+    note: hard balls, broken up with a hammer
+  - id: lamb
+    ingredientRef: mutton
+    form: shoulder
+    amount: 1000
+    unit: g
+    note: lamb or mutton shoulder, boneless, cut into large chunks
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: halved
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 400
+    unit: g
+    note: rinsed until the water runs clear, then soaked
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 60
+    unit: g
+    portions:
+      - { id: ghee-rice, amount: 40 }
+      - { id: ghee-nuts, amount: 20 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+    portions:
+      - { id: salt-lamb, amount: 3 }
+      - { id: salt-rice, amount: 5 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 3000
+    unit: ml
+    consumedFraction: 0.4
+    consumedFractionNote: "The rice absorbs its water and the jameed and lamb sauce is served with the meat, but a good part of the lamb's cooking liquid is left in the pot."
+    portions:
+      - { id: water-jameed, amount: 1000 }
+      - { id: water-lamb, amount: 1300 }
+      - { id: water-rice, amount: 700 }
+  - id: lavash
+    ingredientRef: lavash
+    form: thin
+    amount: 150
+    unit: g
+    note: thin flatbread, torn into pieces to line the platter
+  - id: almonds
+    ingredientRef: almonds
+    form: blanched
+    amount: 50
+    unit: g
+  - id: pine-nuts
+    ingredientRef: pine-nuts
+    form: shelled
+    amount: 20
+    unit: g
+steps:
+  - { id: soak-jameed, durationMin: 480, type: passive }
+  - { id: blend-jameed, durationMin: 8, type: active, phase: prep }
+  - { id: boil-lamb, durationMin: 80, type: passive }
+  - { id: simmer-sauce, durationMin: 30, type: active, phase: cook }
+  - { id: cook-rice, durationMin: 22, type: "parallel-with:simmer-sauce", phase: cook }
+  - { id: toast-nuts, durationMin: 6, type: "parallel-with:simmer-sauce", phase: cook }
+  - { id: assemble, durationMin: 8, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Soak the jameed the night before, so that it is soft enough to blend. The lamb can be boiled a day ahead and kept in its broth; add it to the jameed sauce on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat the lamb in the sauce over a very low heat, stirring in one direction, and warm the rice separately.
+notes:
+  techniqueRationale:
+    - stepId: simmer-sauce
+      text: The sauce is stirred in a single direction and kept just below a boil. Heated hard or stirred back and forth, the yoghurt solids split from the whey and the sauce curdles into grains.
+  commonPitfalls:
+    - stepId: blend-jameed
+      text: Jameed that has not soaked fully through leaves hard grit in the sauce and does not dissolve later. Break the balls up before soaking and strain the blended sauce through a fine sieve.
+---
+
+<Step id="soak-jameed">
+  Put the <Qty ref="jameed"/> in a bowl with the <Qty ref="water-jameed"/>, kept warm, and leave it
+  to soak for <Dur step="soak-jameed"/>, until the pieces have softened all the way through.
+</Step>
+
+<Step id="blend-jameed">
+  Blend the jameed with its soaking liquid until it is entirely smooth, then press it through a
+  fine sieve into a clean pot. This takes <Dur step="blend-jameed"/>. The sauce is sharp, salty
+  and pale.
+</Step>
+
+<Step id="boil-lamb">
+  Put the <Qty ref="lamb"/> in a large pot with the <Qty ref="onion"/> and the
+  <Qty ref="water-lamb"/>. Bring to the boil, skim off the scum that rises, then add the
+  <Qty ref="salt-lamb"/>, the <Qty ref="allspice"/> and the <Qty ref="black-pepper"/>. Cover and
+  simmer for <Dur step="boil-lamb"/>, until the lamb is very tender. Lift the meat out and keep it
+  warm. Discard the onion and keep a ladleful of the broth.
+</Step>
+
+<Step id="simmer-sauce">
+  Set the pot of jameed sauce over a low heat and stir it in one direction only until it is
+  warm, then add the lamb and a ladleful of the lamb broth. Hold it just below a boil for
+  <Dur step="simmer-sauce"/>, stirring in the same direction, until the sauce has thickened
+  slightly and the lamb has taken on its flavour.
+</Step>
+
+<Step id="cook-rice">
+  While the sauce simmers, melt the <Qty ref="ghee-rice"/> in a pot and stir in the
+  <Qty ref="rice"/>, the <Qty ref="turmeric"/> and the <Qty ref="salt-rice"/>. Add the
+  <Qty ref="water-rice"/>, bring to the boil, cover and cook on the lowest heat for
+  <Dur step="cook-rice"/>, until the water is absorbed and the grains are separate. Leave it covered.
+</Step>
+
+<Step id="toast-nuts">
+  In a small pan, melt the <Qty ref="ghee-nuts"/> and fry the <Qty ref="almonds"/> and the
+  <Qty ref="pine-nuts"/> over a medium heat for <Dur step="toast-nuts"/>, until they are golden.
+  Drain them.
+</Step>
+
+<Step id="assemble">
+  Spread the <Qty ref="lavash"/> over a large platter and moisten it with a ladleful of the jameed
+  sauce. Spoon the rice over it in a mound, set the lamb on top, and scatter the fried nuts
+  over everything. This takes <Dur step="assemble"/>. Serve with the rest of the sauce in a jug
+  alongside, to be poured over each portion.
+</Step>

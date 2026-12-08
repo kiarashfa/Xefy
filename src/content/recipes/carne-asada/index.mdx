@@ -1,0 +1,122 @@
+---
+title: Carne Asada
+subtitle: Skirt steak marinated in lime, garlic and oil, grilled hard over a hot fire until charred outside and rare to medium inside, then sliced across the grain and served with grilled spring onions and warm tortillas.
+description: Carne asada, northern Mexican grilled beef, with a short lime and garlic marinade, a very hot fire, a rest and thin slicing against the grain, served with grilled spring onions, limes and flour tortillas.
+label: Classic
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [mexican]
+  course: [main-course]
+  method: [grilling]
+relatedRecipes: [pico-de-gallo, frijoles-refritos, flour-tortillas, corn-tortillas, arroz-mexicano, elote]
+names:
+  notToBeConfusedWith:
+    - name: Asado argentino
+      note: A South American barbecue of mixed cuts, ribs and offal cooked slowly beside embers, where carne asada is a single cut grilled quickly over a hot fire.
+      slugRef: asado-argentino
+  searchOnly: ["carne asada tacos", "grilled steak mexican", "asada"]
+ingredients:
+  - id: steak
+    ingredientRef: beef-skirt-steak
+    form: raw
+    amount: 800
+    unit: g
+    note: trimmed of the tough outer membrane
+  - id: lime-juice
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 80
+    unit: ml
+    consumedFraction: 0.3
+    consumedFractionNote: "Most of the marinade is left in the dish or drips into the fire; the meat takes up only a share. An editorial estimate."
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+    consumedFraction: 0.3
+    consumedFractionNote: "Most of the marinade oil is left in the dish or drips into the fire; the meat takes up only a share. An editorial estimate."
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 12
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: spring-onions
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 150
+    unit: g
+    note: trimmed, left whole
+  - id: tortillas
+    ingredientRef: flour-tortilla
+    form: ready-made
+    amount: 320
+    unit: g
+  - id: limes
+    ingredientRef: lime
+    form: fresh
+    amount: 134
+    unit: g
+    note: cut into wedges, to serve
+steps:
+  - { id: marinade, durationMin: 5, type: active, phase: prep }
+  - { id: marinate, durationMin: 90, type: passive }
+  - { id: grill, durationMin: 16, type: active, phase: cook }
+  - { id: rest, durationMin: 8, type: passive }
+  - { id: slice, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The steak can marinate in the refrigerator for up to four hours; any longer and the lime turns the surface mushy.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Warm leftover slices briefly in a hot dry pan, which keeps them from overcooking.
+notes:
+  techniqueRationale:
+    - stepId: grill
+      text: Skirt is thin and loose-grained, so it needs fierce, short heat to char outside before the inside overcooks; a cool grill steams it grey and tough.
+  commonPitfalls:
+    - stepId: slice
+      text: Slicing along the grain instead of across it leaves long, chewy fibres in every piece; cut across the lines of the muscle into thin strips.
+---
+
+<Step id="marinade">
+  Mix the <Qty ref="lime-juice"/>, <Qty ref="oil"/>, <Qty ref="garlic"/>, <Qty ref="cumin"/>, <Qty ref="pepper"/> and half of the
+  <Qty ref="salt"/> in a shallow dish. Cut the <Qty ref="steak"/> into manageable lengths and turn it in the marinade to coat it. This takes
+  about <Dur step="marinade"/>.
+</Step>
+
+<Step id="marinate">
+  Cover the dish and leave the steak to marinate in the refrigerator for <Dur step="marinate"/>. Take it out of the refrigerator for the last part
+  of the time so that it is not fridge-cold when it meets the fire.
+</Step>
+
+<Step id="grill">
+  Build a very hot fire, with charcoal burned down to glowing embers if possible. Lift the steak from the marinade, shake off the excess and season both sides with the rest of the
+  <Qty ref="salt"/>. Grill it for about three minutes a side, turning once, until it is deeply charred outside and rare to medium inside. Grill the
+  <Qty ref="spring-onions"/> alongside, turning, until blackened and soft, and warm the <Qty ref="tortillas"/> briefly on the edge of the fire.
+  The whole stage takes about <Dur step="grill"/>.
+</Step>
+
+<Step id="rest">
+  Move the steak to a board, cover it loosely and rest it for <Dur step="rest"/>, so that the juices settle back into the meat.
+</Step>
+
+<Step id="slice">
+  Slice the steak thinly across the grain into strips. Serve with the grilled spring onions, the warm tortillas and the <Qty ref="limes"/>.
+  This takes about <Dur step="slice"/>.
+</Step>

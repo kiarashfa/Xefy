@@ -1,0 +1,184 @@
+---
+title: Japchae
+subtitle: Springy sweet potato noodles tossed with separately stir-fried beef, mushrooms and vegetables in a sweet soy and sesame dressing. A serving is a quarter of the dish.
+label: Classic
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [korean]
+  course: [side, main-course]
+  method: [stir-frying, boiling]
+names:
+  searchOnly: ["chapchae", "jabchae", "korean glass noodles", "korean stir-fried glass noodles"]
+ingredients:
+  - id: noodles
+    ingredientRef: sweet-potato-noodles
+    form: dried
+    amount: 200
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 3000
+    unit: ml
+    consumedFraction: 0.01
+    consumedFractionNote: The blanching and boiling water is poured away.
+  - id: beef
+    ingredientRef: beef-topside
+    form: raw
+    amount: 150
+    unit: g
+    note: cut into thin strips
+  - id: shiitake
+    ingredientRef: shiitake
+    form: dried
+    amount: 10
+    unit: g
+    note: soaked in warm water until soft, stems removed, thinly sliced
+  - id: spinach
+    ingredientRef: spinach
+    form: raw
+    amount: 150
+    unit: g
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: cut into fine matchsticks
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: thinly sliced
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 55
+    unit: ml
+    portions:
+      - { id: soy-beef, amount: 10 }
+      - { id: soy-dressing, amount: 45 }
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 25
+    unit: g
+    portions:
+      - { id: sugar-beef, amount: 5 }
+      - { id: sugar-dressing, amount: 20 }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: finely minced
+    portions:
+      - { id: garlic-beef, amount: 5 }
+      - { id: garlic-spinach, amount: 5 }
+      - { id: garlic-dressing, amount: 10 }
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 30
+    unit: ml
+    portions:
+      - { id: sesame-oil-beef, amount: 5 }
+      - { id: sesame-oil-spinach, amount: 5 }
+      - { id: sesame-oil-dressing, amount: 20 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+    portions:
+      - { id: salt-spinach, amount: 2 }
+      - { id: salt-vegetables, amount: 2 }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+  - id: sesame-seeds
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 6
+    unit: g
+    note: toasted
+steps:
+  - { id: soak-mushrooms, durationMin: 20, type: passive }
+  - { id: cut-vegetables, durationMin: 12, type: "parallel-with:soak-mushrooms", phase: prep }
+  - { id: marinate-beef, durationMin: 6, type: "parallel-with:soak-mushrooms", phase: prep }
+  - { id: blanch-spinach, durationMin: 5, type: active, phase: cook }
+  - { id: stir-fry-vegetables, durationMin: 14, type: active, phase: cook }
+  - { id: cook-beef, durationMin: 4, type: active, phase: cook }
+  - { id: boil-noodles, durationMin: 8, type: active, phase: cook }
+  - { id: toss-japchae, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Japchae keeps for a day and is as good at room temperature as hot. The components can be cooked separately a few hours ahead and tossed with the noodles just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat in a hot pan with a splash of water, tossing, until the noodles loosen and are hot through.
+notes:
+  techniqueRationale:
+    - stepId: stir-fry-vegetables
+      text: Each vegetable is cooked on its own so that it keeps its colour and the right texture. A single mixed sauté would overcook the soft vegetables before the firm ones were done.
+  commonPitfalls:
+    - stepId: toss-japchae
+      text: Noodles that cool before they are dressed stiffen and do not absorb the seasoning. Season them while they are hot, and toss in the other ingredients straight away.
+---
+
+<Step id="soak-mushrooms">
+  Soak the <Qty ref="shiitake"/> in warm water for <Dur step="soak-mushrooms"/>, until soft.
+  Squeeze them dry, discard the stems and slice the caps thinly.
+</Step>
+
+<Step id="cut-vegetables">
+  While the mushrooms soak, prepare the <Qty ref="carrot"/> and <Qty ref="onion"/> and trim
+  the <Qty ref="spinach"/>. This takes <Dur step="cut-vegetables"/>.
+</Step>
+
+<Step id="marinate-beef">
+  Mix the <Qty ref="beef"/> with the <Qty ref="soy-beef"/>, <Qty ref="sugar-beef"/>,
+  <Qty ref="garlic-beef"/>, <Qty ref="sesame-oil-beef"/> and <Qty ref="pepper"/>. This takes
+  <Dur step="marinate-beef"/>, and the beef stands until needed.
+</Step>
+
+<Step id="blanch-spinach">
+  Bring the <Qty ref="water"/> to the boil in a large pot. Blanch the spinach in it for
+  <Dur step="blanch-spinach"/>, lift it into cold water, squeeze it dry and season it with the
+  <Qty ref="salt-spinach"/>, <Qty ref="garlic-spinach"/> and <Qty ref="sesame-oil-spinach"/>.
+  Keep the water at the boil.
+</Step>
+
+<Step id="stir-fry-vegetables">
+  Heat a little of the <Qty ref="oil"/> in a large frying pan and stir-fry the onion until
+  translucent, then the carrot until just tender, then the mushrooms, using a little oil for
+  each and a pinch of the <Qty ref="salt-vegetables"/> across the three. Tip each vegetable
+  onto a large tray as it is done. This takes <Dur step="stir-fry-vegetables"/>.
+</Step>
+
+<Step id="cook-beef">
+  Cook the marinated beef in the same pan over a high heat for <Dur step="cook-beef"/>, until
+  just cooked through. Add it to the tray.
+</Step>
+
+<Step id="boil-noodles">
+  Boil the <Qty ref="noodles"/> in the pot of boiling water for <Dur step="boil-noodles"/>, until
+  soft, translucent and chewy. Drain them, rinse briefly under cold water and cut them a few
+  times with kitchen scissors.
+</Step>
+
+<Step id="toss-japchae">
+  Stir the <Qty ref="soy-dressing"/>, <Qty ref="sugar-dressing"/>, <Qty ref="garlic-dressing"/>
+  and <Qty ref="sesame-oil-dressing"/> together in a large pan over a medium heat until the
+  sugar dissolves, add the noodles and toss for <Dur step="toss-japchae"/> until they have
+  absorbed the dressing. Off the heat, add the vegetables, spinach and beef, toss everything
+  together by hand, and scatter over the <Qty ref="sesame-seeds"/>.
+</Step>

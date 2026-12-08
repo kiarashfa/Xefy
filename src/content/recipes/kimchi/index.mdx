@@ -1,0 +1,179 @@
+---
+title: Baechu Kimchi
+subtitle: Napa cabbage salted, packed with a paste of chilli, garlic, ginger and salted shrimp, and fermented until sour and fizzy. A serving is a small side dish.
+label: Napa cabbage
+defaultServings: 20
+difficulty: Medium
+tags:
+  cuisine: [korean]
+  course: [side, condiment]
+  method: [fermenting, pickling]
+names:
+  alsoKnownAs:
+    - { name: Pogi-kimchi, region: Korea, lang: ko }
+  searchOnly: ["kimchi", "gimchi", "kimchee", "napa cabbage kimchi", "cabbage kimchi"]
+ingredients:
+  - id: cabbage
+    ingredientRef: napa-cabbage
+    form: raw
+    amount: 1500
+    unit: g
+    note: quartered lengthwise through the core
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 120
+    unit: g
+    consumedFraction: 0.25
+    consumedFractionNote: Most of the salt stays in the brine or is rinsed away with it. The share left in the cabbage is an editorial estimate, not a sourced figure.
+    portions:
+      - { id: salt-brine, amount: 60 }
+      - { id: salt-leaves, amount: 60, note: for between the leaves }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 800
+    unit: ml
+    consumedFraction: 0.25
+    consumedFractionNote: The brine is poured away after salting; only the water in the rice porridge is eaten. The share is an editorial estimate.
+    portions:
+      - { id: brine-water, amount: 600 }
+      - { id: porridge-water, amount: 200 }
+  - id: rice-flour
+    ingredientRef: glutinous-rice-flour
+    form: mochiko
+    amount: 20
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+  - id: gochugaru
+    ingredientRef: gochugaru
+    form: coarse
+    amount: 70
+    unit: g
+  - id: fish-sauce
+    ingredientRef: fish-sauce
+    form: standard
+    amount: 45
+    unit: ml
+  - id: saeujeot
+    ingredientRef: saeujeot
+    form: salted
+    amount: 30
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 40
+    unit: g
+    note: minced
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: minced
+  - id: pear
+    ingredientRef: korean-pear
+    form: raw
+    amount: 100
+    unit: g
+    note: peeled, cored and blended or grated
+  - id: radish
+    ingredientRef: korean-radish
+    form: raw
+    amount: 250
+    unit: g
+    note: cut into matchsticks
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 60
+    unit: g
+    note: cut into short lengths
+steps:
+  - { id: salt-cabbage, durationMin: 20, type: active, phase: prep }
+  - { id: brine-cabbage, durationMin: 300, type: passive }
+  - { id: cook-porridge, durationMin: 8, type: "parallel-with:brine-cabbage", phase: prep }
+  - { id: make-paste, durationMin: 20, type: "parallel-with:brine-cabbage", phase: prep }
+  - { id: rinse-cabbage, durationMin: 15, type: active, phase: prep }
+  - { id: drain-cabbage, durationMin: 60, type: passive }
+  - { id: stuff-cabbage, durationMin: 25, type: active, phase: cook }
+  - { id: pack-container, durationMin: 5, type: active, phase: cook }
+  - { id: ferment, durationMin: 2880, type: passive }
+  - { id: ripen, durationMin: 10080, type: passive }
+makeAhead:
+  aheadInstructions: The whole recipe is a make-ahead. Packed kimchi is eaten fresh from the first day, is at its best after the week in the refrigerator, and keeps for months, turning steadily sourer.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: brine-cabbage
+      text: Salting draws water out of the cabbage so it softens, bends without snapping and does not dilute the paste. The salt also keeps spoilage organisms down while the lactic acid bacteria that sour the kimchi get established.
+  commonPitfalls:
+    - stepId: pack-container
+      text: Fermenting kimchi gives off gas and its brine rises. A container packed to the brim overflows, so leave a clear space at the top and keep the cabbage pressed under its own liquid.
+---
+
+<Step id="salt-cabbage">
+  Dissolve the <Qty ref="salt-brine"/> in the <Qty ref="brine-water"/>. Dunk each quarter of the
+  <Qty ref="cabbage"/> in the brine, then lift it out and work the <Qty ref="salt-leaves"/> between the
+  leaves, using most of it on the thick white bases. Stack the quarters in a large bowl and
+  pour the rest of the brine over them. This takes <Dur step="salt-cabbage"/>.
+</Step>
+
+<Step id="brine-cabbage">
+  Leave the cabbage to salt for <Dur step="brine-cabbage"/>, turning the quarters over
+  halfway through, until the thick stems bend without snapping.
+</Step>
+
+<Step id="cook-porridge">
+  Meanwhile, whisk the <Qty ref="rice-flour"/> into the <Qty ref="porridge-water"/> in a small
+  pan and stir over a medium heat for <Dur step="cook-porridge"/>, until thick and
+  translucent. Stir in the <Qty ref="sugar"/> and leave the porridge to cool completely.
+</Step>
+
+<Step id="make-paste">
+  Mix the cooled porridge with the <Qty ref="gochugaru"/>, <Qty ref="fish-sauce"/>,
+  <Qty ref="saeujeot"/>, <Qty ref="garlic"/>, <Qty ref="ginger"/> and <Qty ref="pear"/>
+  until it forms a thick red paste. Fold in the <Qty ref="radish"/> and
+  <Qty ref="spring-onion"/>. This takes <Dur step="make-paste"/>, and the paste is left to
+  stand until the cabbage is ready.
+</Step>
+
+<Step id="rinse-cabbage">
+  Rinse each quarter three times under cold running water, rubbing the leaves gently to
+  wash out the salt, for <Dur step="rinse-cabbage"/> in all. Squeeze out the water.
+</Step>
+
+<Step id="drain-cabbage">
+  Stand the quarters cut side down in a colander and drain for
+  <Dur step="drain-cabbage"/>, until no more water runs from them.
+</Step>
+
+<Step id="stuff-cabbage">
+  Working over a tray, rub the paste between each leaf of every quarter, from the base to
+  the tips, and spread a little over the outside. Fold the outer leaf round each quarter to
+  make a neat parcel. This takes <Dur step="stuff-cabbage"/>.
+</Step>
+
+<Step id="pack-container">
+  Pack the parcels tightly into a clean glass or ceramic container, cut side up, pressing
+  down so that brine rises round them. Leave a clear space at the top and close the lid.
+  This takes <Dur step="pack-container"/>.
+</Step>
+
+<Step id="ferment">
+  Leave the container at cool room temperature for <Dur step="ferment"/>, until small
+  bubbles show along the sides and the kimchi smells pleasantly sour. Press the cabbage
+  down under the brine once a day.
+</Step>
+
+<Step id="ripen">
+  Move the container to the refrigerator for <Dur step="ripen"/> more. The kimchi
+  continues to sour slowly. Cut it into bite-sized pieces to serve.
+</Step>
