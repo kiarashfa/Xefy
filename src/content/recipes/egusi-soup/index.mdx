@@ -1,0 +1,160 @@
+---
+title: Egusi Soup
+subtitle: A thick Nigerian soup of ground melon seeds simmered in palm oil with tomato, pepper, beef, stockfish, smoked fish and leaves; one serving is a bowl of soup, eaten with a starchy swallow.
+label: Nigerian
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [west-african]
+  course: [main-course, soup]
+  method: [stewing, simmering]
+names:
+  alsoKnownAs:
+    - { name: Ofe egusi, region: Igbo, lang: ig }
+    - { name: Efo elegusi, region: Yoruba, lang: yo }
+    - { name: Miyan gushi, region: Hausa, lang: ha }
+    - { name: Egusi stew, lang: en }
+  notToBeConfusedWith:
+    - name: Maafe
+      note: A West African stew thickened with ground peanuts rather than melon seeds, usually served over rice; egusi soup is thickened with ground melon seeds and is eaten with a swallow such as pounded yam or eba.
+      slugRef: maafe
+  searchOnly: ["egusi", "egushi", "egusi stew", "melon seed soup", "agushi soup", "egwusi", "ofe egusi"]
+image:
+  src: images/recipes/egusi-soup.webp
+  alt: "Close view of egusi soup: golden-orange curds of ground melon seed with dark leafy greens and pieces of meat, in a dish"
+ingredients:
+  - id: beef
+    ingredientRef: beef-chuck
+    form: raw
+    amount: 400
+    unit: g
+    note: cut into bite-size cubes
+  - id: stockfish
+    ingredientRef: stockfish
+    form: dried
+    amount: 80
+    unit: g
+    note: soaked in hot water until soft, then deboned and flaked
+  - id: smoked-fish
+    ingredientRef: smoked-fish
+    form: dry-smoked
+    amount: 60
+    unit: g
+    note: washed, deboned and flaked
+  - id: boil-water
+    ingredientRef: water
+    form: tap
+    amount: 900
+    unit: ml
+  - id: bouillon
+    ingredientRef: bouillon-powder
+    form: powder
+    amount: 8
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    portions:
+      - { id: onion-boil, amount: 50, note: roughly chopped, for the meat }
+      - { id: onion-blend, amount: 100, note: roughly chopped, for the pepper base }
+      - { id: onion-fry, amount: 50, note: sliced, for frying }
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: roughly chopped
+  - id: red-pepper
+    ingredientRef: red-pepper
+    form: fresh
+    amount: 150
+    unit: g
+    note: seeded and roughly chopped
+  - id: scotch-bonnet
+    ingredientRef: scotch-bonnet
+    form: fresh
+    amount: 20
+    unit: g
+    note: stalks removed
+  - id: palm-oil
+    ingredientRef: palm-oil
+    form: red
+    amount: 80
+    unit: ml
+  - id: egusi
+    ingredientRef: egusi
+    form: ground
+    amount: 200
+    unit: g
+  - id: crayfish
+    ingredientRef: crayfish
+    form: dried-ground
+    amount: 25
+    unit: g
+  - id: spinach
+    ingredientRef: spinach
+    form: raw
+    amount: 250
+    unit: g
+    note: washed and roughly shredded
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+steps:
+  - { id: boil-meat, durationMin: 45, type: passive }
+  - { id: blend-base, durationMin: 8, type: "parallel-with:boil-meat", phase: prep }
+  - { id: fry-base, durationMin: 20, type: active, phase: cook }
+  - { id: add-egusi, durationMin: 8, type: active, phase: cook }
+  - { id: simmer-soup, durationMin: 15, type: passive }
+  - { id: add-fish-greens, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Egusi soup keeps for three days in the refrigerator and tastes better the next day; add the spinach only when reheating, if it is to stay green.
+  freezable: true
+  freezeInstructions: Freeze in portions without the leaves. Thaw overnight in the refrigerator.
+  reheatInstructions: Reheat gently over a low heat with a splash of water, stirring often, until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: add-egusi
+      text: The ground seeds are sprinkled over the hot oil and base and stirred in, so that each grain is coated in oil before it meets any liquid. Dropped into the soup dry, they clump together and cook into hard lumps.
+  commonPitfalls:
+    - stepId: simmer-soup
+      text: The seeds settle and scorch easily on the bottom of the pot as the soup thickens. Stir from the base every few minutes, keep the heat low, and add a little of the meat stock if it becomes too thick to move.
+---
+
+<Step id="boil-meat">
+  Put the <Qty ref="beef"/>, the <Qty ref="stockfish"/>, the <Qty ref="onion-boil"/>, the
+  <Qty ref="bouillon"/> and the <Qty ref="boil-water"/> in a large pot. Bring to the boil, then simmer, covered, for
+  <Dur step="boil-meat"/>, until the beef is tender. Keep the stock.
+</Step>
+
+<Step id="blend-base">
+  While the meat cooks, blend the <Qty ref="tomatoes"/>, <Qty ref="red-pepper"/>,
+  <Qty ref="scotch-bonnet"/> and <Qty ref="onion-blend"/> to a coarse purée, taking
+  <Dur step="blend-base"/>.
+</Step>
+
+<Step id="fry-base">
+  Heat the <Qty ref="palm-oil"/> in a wide heavy pot over a medium heat until it is just warm and clear, and
+  fry the <Qty ref="onion-fry"/> briefly. Add the purée and fry for <Dur step="fry-base"/>, stirring, until
+  it has reduced to a thick paste and the oil has separated.
+</Step>
+
+<Step id="add-egusi">
+  Sprinkle the <Qty ref="egusi"/> over the base a handful at a time, stirring, and fry for
+  <Dur step="add-egusi"/>. Add the <Qty ref="crayfish"/> and the <Qty ref="salt"/>, then pour in the beef, the
+  stockfish and enough of the stock to loosen the mixture.
+</Step>
+
+<Step id="simmer-soup">
+  Cover and simmer gently for <Dur step="simmer-soup"/>, stirring from the base now and then, until the
+  egusi has set into soft, oily curds and the soup is thick.
+</Step>
+
+<Step id="add-fish-greens">
+  Stir in the <Qty ref="smoked-fish"/> and the <Qty ref="spinach"/> and cook for
+  <Dur step="add-fish-greens"/>, until the leaves have wilted, adding a splash of stock if the soup is too thick. Serve with pounded yam, eba or fufu.
+</Step>

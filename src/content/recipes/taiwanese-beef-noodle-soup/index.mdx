@@ -1,0 +1,190 @@
+---
+title: Taiwanese Beef Noodle Soup
+subtitle: Beef shank braised with doubanjiang, tomato and star anise into a dark, savoury broth and served over wheat noodles; one serving is one bowl.
+label: Red braised
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [taiwanese]
+  course: [main-course, soup]
+  method: [braising, simmering]
+names:
+  alsoKnownAs:
+    - { name: Niu rou mian, region: Taiwan, lang: zh }
+    - { name: Hong shao niu rou mian, region: Taiwan, lang: zh, note: The red-braised style, with soy sauce and doubanjiang. }
+  notToBeConfusedWith:
+    - name: Pho
+      note: A Vietnamese noodle soup of rice noodles in a clear, spiced beef broth, served with fresh herbs; Taiwanese beef noodle soup uses wheat noodles and a fermented bean paste base.
+      slugRef: pho
+  searchOnly: ["beef noodle soup", "niu rou mian", "niuroumian", "taiwan beef noodle", "sichuan beef noodle soup"]
+image:
+  src: images/recipes/taiwanese-beef-noodle-soup.webp
+  alt: "Close view of Taiwanese beef noodle soup: chunks of braised beef shin, wheat noodles lifted on chopsticks, greens and spring onion in a dark broth"
+ingredients:
+  - id: beef
+    ingredientRef: beef-shank
+    form: raw
+    amount: 800
+    unit: g
+    note: trimmed and cut into large chunks
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: doubanjiang
+    ingredientRef: doubanjiang
+    form: standard
+    amount: 60
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 30
+    unit: g
+    note: sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 25
+    unit: g
+    note: smashed
+  - id: spring-onion-braise
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: cut into lengths
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    note: cut into wedges
+  - id: shaoxing-wine
+    ingredientRef: shaoxing-wine
+    form: standard
+    amount: 60
+    unit: ml
+  - id: light-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 60
+    unit: ml
+  - id: dark-soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 15
+    unit: ml
+  - id: sugar
+    ingredientRef: rock-sugar
+    form: standard
+    amount: 20
+    unit: g
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The whole pods flavour the broth and are fished out before serving; only a trace of their oil carries through, which is an editorial estimate rather than a sourced figure.
+  - id: sichuan-pepper
+    ingredientRef: sichuan-pepper
+    form: whole
+    amount: 3
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The peppercorns are strained out with the other whole spices; a small share is left in the broth, an editorial estimate rather than a sourced figure.
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 3
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The stick flavours the broth and is removed before serving; only a trace of its oil carries through, which is an editorial estimate rather than a sourced figure.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1800
+    unit: ml
+  - id: noodles
+    ingredientRef: wheat-noodles
+    form: dried
+    amount: 280
+    unit: g
+  - id: greens
+    ingredientRef: bok-choy
+    form: raw
+    amount: 200
+    unit: g
+    note: halved lengthways
+  - id: pickled-greens
+    ingredientRef: pickled-mustard-greens
+    form: sour
+    amount: 80
+    unit: g
+    note: rinsed and chopped
+  - id: spring-onion-finish
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: finely sliced
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+steps:
+  - { id: blanch-beef, durationMin: 8, type: active, phase: prep }
+  - { id: fry-paste, durationMin: 10, type: active, phase: cook }
+  - { id: braise, durationMin: 120, type: passive }
+  - { id: cook-noodles, durationMin: 8, type: active, phase: cook }
+  - { id: serve, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The braise is better after a night in the refrigerator, with the beef left in its broth. Reheat and cook the noodles and greens fresh.
+  freezable: true
+  freezeInstructions: Freeze the beef and broth together, without noodles. Thaw overnight in the refrigerator before reheating.
+  reheatInstructions: Bring the beef and broth back to a gentle simmer until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: fry-paste
+      text: Frying the doubanjiang in oil until the oil turns red is what cooks out its raw saltiness and releases the colour and flavour of the chilli. Added straight to water, it tastes harsh and the broth stays pale.
+  commonPitfalls:
+    - stepId: braise
+      text: A hard boil makes the broth cloudy and the shank stringy. Keep the surface barely moving, and cut the chunks large, because shank shrinks considerably as it cooks.
+---
+
+<Step id="blanch-beef">
+  Put the <Qty ref="beef"/> in a pot of cold water, bring to the boil and cook for
+  <Dur step="blanch-beef"/>. Drain, rinse off the scum and wash the pot.
+</Step>
+
+<Step id="fry-paste">
+  Heat the <Qty ref="oil"/> in the clean pot over a medium heat and fry the
+  <Qty ref="doubanjiang"/> for <Dur step="fry-paste"/>, stirring, until the oil turns
+  red. Add the <Qty ref="ginger"/>, <Qty ref="garlic"/>,
+  <Qty ref="spring-onion-braise"/> and <Qty ref="tomato"/> and cook until the tomato
+  collapses.
+</Step>
+
+<Step id="braise">
+  Return the beef to the pot with the <Qty ref="shaoxing-wine"/>,
+  <Qty ref="light-soy"/>, <Qty ref="dark-soy"/>, <Qty ref="sugar"/>,
+  <Qty ref="star-anise"/>, <Qty ref="sichuan-pepper"/>, <Qty ref="cinnamon"/> and
+  <Qty ref="water"/>. Bring to a bare simmer, cover with the lid slightly ajar and
+  braise for <Dur step="braise"/>, until the beef is tender enough to cut with a
+  spoon. Strain out the whole spices and the spent aromatics, keeping the beef and
+  the broth.
+</Step>
+
+<Step id="cook-noodles">
+  Boil the <Qty ref="noodles"/> in plenty of unsalted water for <Dur step="cook-noodles"/>
+  until just tender, adding the <Qty ref="greens"/> for the last minute. Drain well.
+</Step>
+
+<Step id="serve">
+  Divide the noodles and greens between bowls, add the beef and ladle over the hot
+  broth. Top with the <Qty ref="pickled-greens"/>, <Qty ref="spring-onion-finish"/> and
+  <Qty ref="coriander"/>. Allow <Dur step="serve"/> to assemble the bowls.
+</Step>

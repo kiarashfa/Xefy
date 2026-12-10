@@ -1,0 +1,179 @@
+---
+title: Maafe
+subtitle: Chicken and vegetables stewed in a thick, savoury sauce of ground peanuts and tomato and served over rice; one serving is a bowl of stew with rice.
+label: Senegalese
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [west-african]
+  course: [main-course]
+  method: [stewing, simmering]
+names:
+  alsoKnownAs:
+    - { name: Mafé, region: Senegal, lang: fr }
+    - { name: Groundnut stew, lang: en }
+    - { name: Tigadèguèna, region: Mali, lang: bm, note: "The Bambara name for the Malian peanut sauce, from which the Senegalese dish is usually distinguished." }
+  notToBeConfusedWith:
+    - name: Peanut sauce
+      note: The Indonesian satay dip, a sweet and spicy sauce of peanuts, chilli and tamarind eaten with skewers; maafe is a stew in which chicken and vegetables cook in a savoury peanut and tomato base.
+  searchOnly: ["mafe", "maffe", "maffé", "west african peanut stew", "peanut stew", "groundnut soup", "domoda", "peanut butter stew"]
+image:
+  src: images/recipes/maafe.webp
+  alt: "A bowl of orange peanut stew with chicken and sweet potato chunks, topped with chopped peanuts and green leaves"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: raw
+    amount: 900
+    unit: g
+    note: bone-in thighs and drumsticks
+    consumedFraction: 0.75
+    consumedFractionNote: Bone-in pieces are weighed with the bone, which is not eaten; about a quarter of the weight is bone, an editorial estimate rather than a sourced figure.
+  - id: oil
+    ingredientRef: peanut-oil
+    form: refined
+    amount: 60
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 250
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: crushed
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 20
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 60
+    unit: g
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    note: chopped
+  - id: peanuts
+    ingredientRef: peanut
+    form: roasted
+    amount: 200
+    unit: g
+    note: unsalted, ground to a smooth paste
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 800
+    unit: ml
+  - id: sweet-potato
+    ingredientRef: sweet-potato
+    form: raw
+    amount: 250
+    unit: g
+    note: peeled, cut into large chunks
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 150
+    unit: g
+    note: cut into large pieces
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 250
+    unit: g
+    note: cut into wedges
+  - id: scotch-bonnet
+    ingredientRef: scotch-bonnet
+    form: fresh
+    amount: 15
+    unit: g
+    note: whole, pricked
+    consumedFraction: 0.5
+    consumedFractionNote: The chilli is left whole to perfume the stew and is lifted out before serving, taking half its weight of pulp with it; an editorial estimate rather than a sourced figure.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 360
+    unit: g
+  - id: rice-water
+    ingredientRef: water
+    form: tap
+    amount: 540
+    unit: ml
+steps:
+  - { id: brown-chicken, durationMin: 12, type: active, phase: cook }
+  - { id: fry-aromatics, durationMin: 12, type: active, phase: cook }
+  - { id: make-paste, durationMin: 6, type: active, phase: cook }
+  - { id: simmer-stew, durationMin: 25, type: passive }
+  - { id: cook-rice, durationMin: 20, type: "parallel-with:simmer-stew", phase: cook }
+  - { id: add-vegetables, durationMin: 25, type: passive }
+  - { id: serve, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Maafe is better the next day. Cool it and refrigerate, then reheat gently, loosening with a splash of water, as it thickens on standing.
+  freezable: true
+  freezeInstructions: Freeze the stew without the rice. Thaw overnight in the refrigerator.
+  reheatInstructions: Reheat gently in a covered pan over a low heat, stirring, with a splash of water, until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: make-paste
+      text: Whisking the peanut paste into a ladle of hot stock before it goes into the pot lets it dissolve smoothly. Dropped in as a lump, it clumps and scorches on the bottom of the pot.
+  commonPitfalls:
+    - stepId: add-vegetables
+      text: Peanut paste scorches easily on the bottom of the pot, and the stew sticks and tastes bitter if left unattended. Stir from the base every few minutes and keep the heat at a low simmer.
+---
+
+<Step id="brown-chicken">
+  Heat the <Qty ref="oil"/> in a large heavy pot over a medium-high heat and brown the
+  <Qty ref="chicken"/> on all sides, for <Dur step="brown-chicken"/>. Remove it and set aside.
+</Step>
+
+<Step id="fry-aromatics">
+  Fry the <Qty ref="onion"/> in the same pot, with the <Qty ref="garlic"/> and <Qty ref="ginger"/>,
+  for <Dur step="fry-aromatics"/>, until soft and golden. Stir in the <Qty ref="tomato-puree"/> and
+  cook until it darkens, then add the <Qty ref="tomatoes"/> and cook until they have broken down.
+</Step>
+
+<Step id="make-paste">
+  Whisk the <Qty ref="peanuts"/> with a ladle of the <Qty ref="stock"/>, taking <Dur step="make-paste"/>,
+  until smooth, and stir it into the pot. Add the rest of the stock, the <Qty ref="salt"/>, the
+  <Qty ref="pepper"/> and the <Qty ref="scotch-bonnet"/>, and return the chicken to the pot.
+</Step>
+
+<Step id="simmer-stew">
+  Bring to a simmer, cover and cook gently for <Dur step="simmer-stew"/>, stirring from the base
+  from time to time.
+</Step>
+
+<Step id="cook-rice">
+  Rinse the <Qty ref="rice"/>, then boil it with the <Qty ref="rice-water"/> in a lidded pan, turn the heat right
+  down and cook for <Dur step="cook-rice"/>, until the water has been absorbed.
+</Step>
+
+<Step id="add-vegetables">
+  Add the <Qty ref="sweet-potato"/>, <Qty ref="carrot"/> and <Qty ref="cabbage"/> to the stew, pushing them
+  under the sauce, and cook, covered, for <Dur step="add-vegetables"/>, until the vegetables are tender and
+  a layer of red oil has risen to the surface.
+</Step>
+
+<Step id="serve">
+  Lift out the whole chilli. Spoon the stew over the rice, taking <Dur step="serve"/> to serve.
+</Step>

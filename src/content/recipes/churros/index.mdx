@@ -1,0 +1,124 @@
+---
+title: Churros con Chocolate
+subtitle: Ridged strips of choux-like flour-and-water dough fried until crisp, rolled in sugar and dipped in thick drinking chocolate; a serving is one portion of the batch with its chocolate.
+label: Chocolatería style
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [spanish]
+  course: [breakfast, snack, dessert]
+  method: [deep-frying]
+names:
+  alsoKnownAs:
+    - { name: Chocolate con churros, region: Spain, lang: es }
+  notToBeConfusedWith:
+    - name: Porras
+      note: A thicker, softer relative of the churro, usually smooth rather than ridged, with a lighter and more bread-like crumb. It is a separate fritter, not a fatter churro.
+    - name: Mexican churros
+      note: Rolled in cinnamon sugar and often filled with cajeta or dulce de leche, and eaten without a bowl of thick chocolate. A separate local tradition rather than a version of this dish.
+  searchOnly: ["churro", "chocolate con churros", "churros and chocolate"]
+image:
+  src: images/recipes/churros.webp
+  alt: "Looped, ridged golden churros dusted with sugar, piled on a white plate lined with printed paper"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 150
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 250
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.08
+    consumedFractionNote: Most frying oil stays in the pan; only what the churros absorb and carry out on their surface is eaten.
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 40
+    unit: g
+    note: for rolling
+  - id: chocolate
+    ingredientRef: dark-chocolate
+    form: dark
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 400
+    unit: ml
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 15
+    unit: g
+  - id: chocolate-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 20
+    unit: g
+steps:
+  - { id: make-dough, durationMin: 6, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 10, type: passive }
+  - { id: heat-oil, durationMin: 10, type: "parallel-with:rest-dough", phase: cook }
+  - { id: make-chocolate, durationMin: 8, type: "parallel-with:rest-dough", phase: cook }
+  - { id: pipe-and-fry, durationMin: 14, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chocolate can be made a day ahead and kept in the fridge; it sets to a pudding and loosens again when warmed with a splash of milk.
+  freezable: true
+  freezeInstructions: Pipe the raw dough in lengths onto a lined tray, freeze until solid, then bag. Fry straight from frozen at a slightly lower oil temperature so the middle cooks before the outside darkens.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: make-dough
+      text: Beating the flour into boiling water cooks the starch at once, which is what gives the dough enough body to hold its ridges in the oil instead of spreading.
+  commonPitfalls:
+    - stepId: pipe-and-fry
+      text: Oil that is not hot enough makes greasy, pale churros that go soft within minutes; oil that is too hot browns the outside before the middle has cooked through. Test with a small piece of dough first.
+---
+
+<Step id="make-dough">
+  Bring the <Qty ref="water"/> and the <Qty ref="salt"/> to a rolling boil in a saucepan.
+  Take the pan off the heat, tip in the <Qty ref="flour"/> all at once and beat hard with a
+  wooden spoon for <Dur step="make-dough"/>, until the dough is smooth, thick and comes away
+  from the sides of the pan.
+</Step>
+
+<Step id="rest-dough">
+  Spoon the dough into a piping bag fitted with a large star nozzle and leave it to cool for
+  <Dur step="rest-dough"/>, until it is warm rather than hot.
+</Step>
+
+<Step id="heat-oil">
+  While the dough cools, pour the <Qty ref="frying-oil"/> into a deep, heavy pan and heat to
+  <Temp c={180}/>. Spread the <Qty ref="sugar"/> on a wide plate beside the stove. Oil is
+  heated for <Dur step="heat-oil"/> and held at this temperature.
+</Step>
+
+<Step id="make-chocolate">
+  Whisk the <Qty ref="cornflour"/> and the <Qty ref="chocolate-sugar"/> into the cold
+  <Qty ref="milk"/> in a small pan. Warm over a low heat, then add the
+  <Qty ref="chocolate"/> and stir for <Dur step="make-chocolate"/>, until it has melted and
+  the chocolate is thick enough to coat the back of a spoon. Keep it warm.
+</Step>
+
+<Step id="pipe-and-fry">
+  Pipe lengths of dough straight into the hot oil, cutting each free with scissors at about
+  <Len cm={12}/>. Fry in batches without crowding, turning once, for a total of
+  <Dur step="pipe-and-fry"/> across the batches, until deep golden and crisp. Lift out onto
+  paper towels, roll in the sugar while still hot and serve at once with the chocolate in
+  cups for dipping.
+</Step>

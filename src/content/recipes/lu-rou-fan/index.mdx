@@ -1,0 +1,185 @@
+---
+title: Lu Rou Fan
+subtitle: Pork belly cut small and braised in soy sauce, rice wine and fried shallots until the sauce turns sticky, ladled over rice; one serving is one bowl.
+label: Taiwanese
+defaultServings: 5
+difficulty: Easy
+tags:
+  cuisine: [taiwanese]
+  course: [main-course]
+  method: [braising]
+names:
+  alsoKnownAs:
+    - { name: Rou zao fan, region: Southern Taiwan, lang: zh }
+    - { name: Braised pork rice, lang: en }
+  notToBeConfusedWith:
+    - name: Hong shao rou
+      note: Large cubes of belly caramelised with sugar and braised until mahogany, eaten as a dish in its own right; lu rou fan is cut small, built on fried shallots and made to be spooned over rice.
+      slugRef: hong-shao-rou
+  searchOnly: ["lu rou fan", "lu ro fan", "lo bah png", "minced pork rice"]
+image:
+  src: images/recipes/lu-rou-fan.webp
+  alt: "A blue and white bowl of white rice topped with glossy braised minced pork, with a soup, braised pork slices and pickled cabbage in side dishes behind"
+ingredients:
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 450
+    unit: g
+    note: skin-on if available
+  - id: shallots
+    ingredientRef: shallot
+    form: raw
+    amount: 120
+    unit: g
+    note: sliced thinly and evenly
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 45
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 12
+    unit: g
+    note: crushed
+  - id: light-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 60
+    unit: ml
+  - id: dark-soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 15
+    unit: ml
+  - id: shaoxing-wine
+    ingredientRef: shaoxing-wine
+    form: standard
+    amount: 60
+    unit: ml
+  - id: sugar
+    ingredientRef: rock-sugar
+    form: standard
+    amount: 20
+    unit: g
+  - id: five-spice
+    ingredientRef: five-spice
+    form: ground
+    amount: 1.5
+    unit: g
+  - id: white-pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 2
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The whole pods flavour the braise and are lifted out before serving; only a trace of their oil carries into the sauce, which is an editorial estimate rather than a sourced figure.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 500
+    unit: ml
+  - id: eggs
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 200
+    unit: g
+    note: boiled and peeled
+  - id: rice
+    ingredientRef: rice
+    form: sushi
+    amount: 300
+    unit: g
+  - id: rice-water
+    ingredientRef: water
+    form: tap
+    amount: 360
+    unit: ml
+  - id: greens
+    ingredientRef: bok-choy
+    form: raw
+    amount: 200
+    unit: g
+    note: halved lengthways
+steps:
+  - { id: blanch-pork, durationMin: 8, type: active, phase: prep }
+  - { id: fry-shallots, durationMin: 10, type: active, phase: cook }
+  - { id: brown-pork, durationMin: 8, type: active, phase: cook }
+  - { id: braise, durationMin: 90, type: passive }
+  - { id: boil-eggs, durationMin: 12, type: "parallel-with:braise", phase: prep }
+  - { id: cook-rice, durationMin: 25, type: "parallel-with:braise", phase: cook }
+  - { id: blanch-greens, durationMin: 3, type: active, phase: cook }
+  - { id: serve, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The braise is better the next day. Cool it, refrigerate it with its layer of fat on top, and reheat gently before serving; the rice and greens are cooked fresh.
+  freezable: true
+  freezeInstructions: Freeze the pork in its sauce, without the eggs, which turn rubbery. Thaw overnight in the refrigerator.
+  reheatInstructions: Warm gently in a covered pan with a splash of water until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: fry-shallots
+      text: Frying the shallots first gives two things at once, crisp shallot that dissolves into the sauce and an aromatic oil that the pork then browns in. Both are the signature of the dish and neither can be added at the end.
+  commonPitfalls:
+    - stepId: braise
+      text: A hard boil toughens the lean strands and breaks the fat into a greasy film. Keep the bubble lazy, and leave the golden layer of fat on top of the sauce rather than skimming it all away.
+---
+
+<Step id="blanch-pork">
+  Put the <Qty ref="pork"/> in a pan of cold water, bring to the boil and
+  cook for <Dur step="blanch-pork"/>. Drain, rinse off any scum and cut into strips
+  about <Len cm={1}/> thick.
+</Step>
+
+<Step id="fry-shallots">
+  Heat the <Qty ref="oil"/> in a heavy pot over a medium-low heat and add the
+  <Qty ref="shallots"/>. Fry, stirring, for <Dur step="fry-shallots"/>, until
+  deep gold and crisp at the edges. Lift most of the shallots out with a slotted
+  spoon and keep them aside, leaving the oil in the pot.
+</Step>
+
+<Step id="brown-pork">
+  Raise the heat to medium and add the pork and the <Qty ref="garlic"/> to the
+  shallot oil. Fry for <Dur step="brown-pork"/>, stirring, until the fat begins to
+  run and the strips take a little colour.
+</Step>
+
+<Step id="braise">
+  Return the shallots to the pot and add the <Qty ref="light-soy"/>,
+  <Qty ref="dark-soy"/>, <Qty ref="shaoxing-wine"/>, <Qty ref="sugar"/>,
+  <Qty ref="five-spice"/>, <Qty ref="white-pepper"/>, <Qty ref="star-anise"/> and
+  <Qty ref="water"/>. Bring to a bare simmer, cover with the lid slightly ajar and
+  braise for <Dur step="braise"/>, until the pork is soft and the sauce has
+  thickened to a glossy, clinging consistency. Slip the peeled <Qty ref="eggs"/>
+  into the pot for the last half hour so they take on colour, then lift out the
+  star anise.
+</Step>
+
+<Step id="boil-eggs">
+  While the pork braises, boil the eggs for <Dur step="boil-eggs"/> in a separate
+  pan, cool them under running water and peel them.
+</Step>
+
+<Step id="cook-rice">
+  Rinse the <Qty ref="rice"/> until the water runs nearly clear. Bring it to
+  the boil with the <Qty ref="rice-water"/> in a lidded pan, then turn the heat
+  right down and cook, covered, for the first part of <Dur step="cook-rice"/>.
+  Switch off the heat and leave the pan covered for the rest.
+</Step>
+
+<Step id="blanch-greens">
+  Blanch the <Qty ref="greens"/> in boiling water for <Dur step="blanch-greens"/>
+  and drain well.
+</Step>
+
+<Step id="serve">
+  Fluff the rice into bowls, spoon over the pork and plenty of its sauce, and top
+  each bowl with a halved egg and the greens. Allow <Dur step="serve"/> to
+  assemble.
+</Step>

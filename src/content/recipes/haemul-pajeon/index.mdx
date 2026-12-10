@@ -1,0 +1,155 @@
+---
+title: Haemul Pajeon
+subtitle: A crisp, chewy Korean pancake of whole spring onions and mixed seafood in a wheat and rice flour batter, fried with an egg poured over; one serving is a plate of cut squares with the dip.
+label: Seafood
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [korean]
+  course: [starter, snack]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Korean seafood pancake, lang: en }
+    - { name: Seafood scallion pancake, lang: en }
+    - { name: Dongnae pajeon, region: Busan, lang: ko, note: "The pancake of Dongnae, Busan, whose name is often used for the seafood version." }
+  notToBeConfusedWith:
+    - name: Okonomiyaki
+      note: A Japanese pancake of shredded cabbage in a thick batter, dressed with sauce and mayonnaise; pajeon is a thin, crisp pancake of whole spring onions, eaten with a soy-vinegar dip.
+      slugRef: okonomiyaki
+  searchOnly: ["pajeon", "pa jeon", "haemulpajeon", "haemul pa jeon", "korean pancake", "seafood pancake", "haemul-pajeon"]
+image:
+  src: images/recipes/haemul-pajeon.webp
+  alt: "Close view of a crisp, golden-orange seafood and spring onion pancake with a small dish of dark dipping sauce set in the middle"
+ingredients:
+  - id: spring-onions
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 300
+    unit: g
+    note: whole, trimmed to the length of the pan and halved lengthways if thick
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 120
+    unit: g
+  - id: rice-flour
+    ingredientRef: rice-flour
+    form: white
+    amount: 80
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 280
+    unit: ml
+    note: ice-cold
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+    portions:
+      - { id: egg-batter, amount: 50 }
+      - { id: egg-top, amount: 100, note: beaten, poured over the seafood }
+  - id: shrimp
+    ingredientRef: shrimp
+    form: raw
+    amount: 120
+    unit: g
+    note: peeled, halved lengthways if large
+  - id: mussels
+    ingredientRef: mussels
+    form: raw
+    amount: 120
+    unit: g
+    note: shelled meat
+  - id: octopus
+    ingredientRef: octopus
+    form: boiled
+    amount: 100
+    unit: g
+    note: sliced thinly
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 4
+    unit: g
+    note: sliced
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 60
+    unit: ml
+    consumedFraction: 0.6
+    consumedFractionNote: Shallow-frying oil is mostly left in the pan; the pancake takes up a share, an editorial estimate rather than a sourced figure.
+  - id: dip-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 30
+    unit: ml
+  - id: dip-vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 20
+    unit: ml
+  - id: dip-gochugaru
+    ingredientRef: gochugaru
+    form: fine
+    amount: 2
+    unit: g
+  - id: dip-sesame
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 2
+    unit: g
+    note: toasted
+steps:
+  - { id: make-dip, durationMin: 3, type: active, phase: prep }
+  - { id: make-batter, durationMin: 5, type: active, phase: prep }
+  - { id: prep-seafood, durationMin: 6, type: active, phase: prep }
+  - { id: fry-pancakes, durationMin: 16, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dipping sauce keeps for a week. The batter is mixed just before frying, since resting it loosens the crisp texture.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Re-crisp in a dry, hot pan; the microwave leaves the pancake limp.
+notes:
+  techniqueRationale:
+    - stepId: make-batter
+      text: Ice-cold water and a thin batter limit gluten development, which is what keeps the pancake crisp at the edges instead of bready. The rice flour adds crispness and a chewy bite.
+  commonPitfalls:
+    - stepId: fry-pancakes
+      text: A pan that is not hot enough steams the seafood and leaves the pancake pale and oily. Fry in a hot, well-oiled pan, press the pancake flat, and flip it once only.
+---
+
+<Step id="make-dip">
+  Stir the <Qty ref="dip-soy"/>, <Qty ref="dip-vinegar"/>, <Qty ref="dip-gochugaru"/> and
+  <Qty ref="dip-sesame"/> together in a small bowl, taking <Dur step="make-dip"/>.
+</Step>
+
+<Step id="make-batter">
+  Whisk the <Qty ref="flour"/>, <Qty ref="rice-flour"/> and <Qty ref="salt"/> in a bowl, then
+  whisk in the <Qty ref="water"/> and the <Qty ref="egg-batter"/>, over <Dur step="make-batter"/>,
+  until smooth and thin enough to pour like single cream.
+</Step>
+
+<Step id="prep-seafood">
+  Pat the <Qty ref="shrimp"/>, <Qty ref="mussels"/> and <Qty ref="octopus"/> dry and
+  season lightly. Trim the <Qty ref="spring-onions"/> and slice the <Qty ref="chilli"/>,
+  allowing <Dur step="prep-seafood"/>.
+</Step>
+
+<Step id="fry-pancakes">
+  Make one pancake at a time, dividing the <Qty ref="oil"/>, spring onions, batter,
+  seafood, chilli and <Qty ref="egg-top"/> into equal shares for each. Heat a share of the oil
+  in a large non-stick pan over a medium-high heat. Lay the spring onions side by side in the pan,
+  spoon over the batter so that it just coats them, scatter on the seafood and chilli and pour over the
+  egg. Cook until the underside is crisp and golden, flip, press flat and cook the second side. Fry
+  all of the pancakes in <Dur step="fry-pancakes"/>, and cut them into squares to serve with the dip.
+</Step>

@@ -1,0 +1,55 @@
+{
+  "id": "rosemary",
+  "name": "Rosemary",
+  "proseName": "rosemary",
+  "category": "herb",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh sprigs",
+      "proseQualifier": "fresh",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173473",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173473/nutrients",
+      "nutritionPer100g": {
+        "kcal": 131,
+        "protein": 3.31,
+        "fat": 5.86,
+        "carbs": 20.7,
+        "fiber": 14.1,
+        "calcium": 317,
+        "iron": 6.65,
+        "magnesium": 91,
+        "phosphorus": 66,
+        "potassium": 668,
+        "sodium": 26,
+        "zinc": 0.93,
+        "copper": 0.301,
+        "manganese": 0.96,
+        "vitaminC": 21.8,
+        "thiamin": 0.036,
+        "riboflavin": 0.152,
+        "niacin": 0.912,
+        "vitaminB6": 0.336,
+        "folateMcg": 109,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 146,
+        "vitaminDMcg": 0,
+        "saturatedFat": 2.838,
+        "monounsaturatedFat": 1.16,
+        "polyunsaturatedFat": 0.901,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerTbsp": 1.7,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/rosemary-thumb.webp"
+}

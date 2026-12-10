@@ -1,0 +1,118 @@
+---
+title: Biltong
+subtitle: Strips of beef silverside cured in salt, vinegar and coriander and dried in moving air for days, never smoked or cooked, then sliced thin to eat as a snack. One serving is about a handful of dried biltong.
+label: Silverside
+defaultServings: 10
+difficulty: Medium
+tags:
+  cuisine: [south-african]
+  course: [snack]
+  method: [curing]
+names:
+  notToBeConfusedWith:
+    - name: Beef jerky
+      note: Strips of beef marinated and dried with heat, often in an oven, dehydrator or smoker, until thin and chewy; biltong is vinegar-cured, cut thick and dried at room temperature in moving air, without heat or smoke.
+    - name: Droëwors
+      note: The dried sausage, made from boerewors-style minced meat and hung to dry until hard, where biltong is a whole muscle cut into strips.
+  searchOnly: ["south african biltong", "beef biltong", "dried beef south africa"]
+image:
+  src: images/recipes/biltong.webp
+  alt: "Thin slices of dried, spice-crusted biltong piled on a white plate"
+ingredients:
+  - id: beef
+    ingredientRef: beef-silverside
+    form: raw
+    amount: 1000
+    unit: g
+    note: trimmed of sinew, in a single piece
+  - id: vinegar
+    ingredientRef: malt-vinegar
+    form: malt
+    amount: 120
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: "Most of the vinegar is drained off the meat after the soak; the share left behind is an editorial estimate."
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: flaky
+    amount: 30
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "Part of the salt is shaken off the strips and drawn out into the vinegar before hanging; the share that stays in the meat is an editorial estimate."
+  - id: sugar
+    ingredientRef: brown-sugar
+    form: light-soft
+    amount: 15
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "Some of the sugar leaves with the cure liquid; the share that stays in the meat is an editorial estimate."
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 15
+    unit: g
+    note: toasted and coarsely crushed
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 8
+    unit: g
+    note: coarsely ground
+  - id: bicarbonate
+    ingredientRef: bicarbonate-of-soda
+    form: standard
+    amount: 2
+    unit: g
+steps:
+  - { id: slice, durationMin: 20, type: active, phase: prep }
+  - { id: vinegar-soak, durationMin: 20, type: active, phase: prep }
+  - { id: cure, durationMin: 720, type: passive }
+  - { id: hang, durationMin: 15, type: active, phase: prep }
+  - { id: dry, durationMin: 5760, type: passive }
+  - { id: slice-to-serve, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Dried biltong keeps for weeks in a paper bag in a cool, dry place, and for longer in the refrigerator.
+  freezable: true
+  freezeInstructions: Freeze whole dried strips in an airtight bag; slice them once thawed.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: vinegar-soak
+      text: Vinegar lowers the acidity of the surface and, together with the salt, keeps spoilage organisms from growing on the meat until the outside is dry enough to protect it.
+  commonPitfalls:
+    - stepId: dry
+      text: In humid or still air the strips sour or grow mould before they dry; the meat needs steady moving air, a cool dry room, and an inspection every day.
+---
+
+<Step id="slice">
+  Cut the <Qty ref="beef"/> with the grain into long, thick strips, taking
+  <Dur step="slice"/> to trim away any sinew and loose fat.
+</Step>
+
+<Step id="vinegar-soak">
+  Lay the strips in a non-reactive dish and sprinkle with the <Qty ref="vinegar"/>, turning
+  them for <Dur step="vinegar-soak"/> so every surface is wet. Drain the vinegar off.
+</Step>
+
+<Step id="cure">
+  Mix the <Qty ref="salt"/>, the <Qty ref="sugar"/>, the <Qty ref="coriander"/>, the
+  <Qty ref="pepper"/> and the <Qty ref="bicarbonate"/> and rub the cure thoroughly into
+  every side of the strips. Cover and refrigerate for <Dur step="cure"/>, turning them
+  once.
+</Step>
+
+<Step id="hang">
+  Shake off the loose cure and pat the strips dry. Thread a hook or skewer through one end
+  of each strip and hang them so none touch, over <Dur step="hang"/>.
+</Step>
+
+<Step id="dry">
+  Dry the biltong for <Dur step="dry"/>, in a ventilated box or in a cool, dry room with
+  steady moving air at about <Temp c={20}/>, until the outside is dark and firm, and the
+  inside is still red and slightly yielding. Check every day for any sign of mould.
+</Step>
+
+<Step id="slice-to-serve">
+  Slice the dried biltong thinly across the grain, taking <Dur step="slice-to-serve"/>, or
+  cut it into thick chunks for chewing.
+</Step>

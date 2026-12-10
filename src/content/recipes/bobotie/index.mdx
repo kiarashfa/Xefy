@@ -1,0 +1,158 @@
+---
+title: Bobotie
+subtitle: A South African dish of spiced, lightly sweet minced lamb with raisins and almonds, baked under a savoury egg custard. One serving is one portion from the dish.
+label: Lamb
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [south-african]
+  course: [main-course]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Moroccan tagine
+      note: A slow-cooked North African stew of meat with vegetables or fruit, simmered in a conical earthenware pot. Bobotie is a minced-meat dish baked in an ordinary dish under a set egg-and-milk custard, and nothing about it is Moroccan.
+    - name: Moussaka
+      note: A Greek baked dish of layered aubergine and minced meat under a thick béchamel; bobotie has no aubergine and its topping is a thin egg custard.
+  searchOnly: ["boboti", "south african bobotie", "bobotie recipe"]
+image:
+  src: images/recipes/bobotie.webp
+  alt: "A square portion of bobotie, spiced minced meat under a set golden egg custard with bay leaf, beside white rice, chutney and a pile of salt"
+ingredients:
+  - id: bread
+    ingredientRef: sandwich-bread
+    form: white
+    amount: 60
+    unit: g
+    note: crusts removed
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 350
+    unit: ml
+    portions:
+      - { id: milk-bread, amount: 150 }
+      - { id: milk-custard, amount: 200 }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 8
+    unit: g
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 600
+    unit: g
+  - id: curry-powder
+    ingredientRef: curry-powder
+    form: ground
+    amount: 15
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 4
+    unit: g
+  - id: jam
+    ingredientRef: jam
+    form: apricot
+    amount: 50
+    unit: g
+  - id: raisins
+    ingredientRef: raisins
+    form: dried
+    amount: 50
+    unit: g
+  - id: almonds
+    ingredientRef: almonds
+    form: blanched
+    amount: 30
+    unit: g
+    note: roughly chopped
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.8
+    unit: g
+steps:
+  - { id: soak-bread, durationMin: 10, type: passive }
+  - { id: soften-onion, durationMin: 10, type: "parallel-with:soak-bread", phase: cook }
+  - { id: cook-mince, durationMin: 15, type: active, phase: cook }
+  - { id: assemble, durationMin: 10, type: active, phase: prep }
+  - { id: bake, durationMin: 35, type: passive }
+  - { id: rest, durationMin: 5, type: passive }
+makeAhead:
+  aheadInstructions: The spiced mince can be cooked a day ahead; add the custard and bake just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat portions covered in a low oven until hot through; the custard will be slightly firmer the second day.
+notes:
+  techniqueRationale:
+    - stepId: soak-bread
+      text: Bread soaked in milk and mixed through the mince keeps the meat moist as it bakes and gives the dish its soft, almost sliceable texture.
+  commonPitfalls:
+    - stepId: bake
+      text: A very hot oven turns the custard rubbery and makes it weep; bake gently until the top is just set and wobbles slightly in the middle.
+---
+
+<Step id="soak-bread">
+  Tear the <Qty ref="bread"/> into a bowl and pour over the <Qty ref="milk-bread"/>.
+  Leave to soak for <Dur step="soak-bread"/>, then squeeze out the excess milk into the
+  bowl and mash the bread to a paste.
+</Step>
+
+<Step id="soften-onion">
+  Meanwhile, heat the <Qty ref="oil"/> in a large pan and cook the <Qty ref="onion"/>
+  and the <Qty ref="garlic"/> over a medium heat for <Dur step="soften-onion"/>, until soft
+  and golden.
+</Step>
+
+<Step id="cook-mince">
+  Stir in the <Qty ref="curry-powder"/> and the <Qty ref="turmeric"/> for a minute, then
+  add the <Qty ref="lamb"/> and cook, breaking it up, for <Dur step="cook-mince"/>, until
+  no pink remains. Off the heat, stir in the <Qty ref="jam"/>, the <Qty ref="raisins"/>,
+  the <Qty ref="almonds"/>, the <Qty ref="lemon-juice"/>, the <Qty ref="salt"/> and the
+  soaked bread.
+</Step>
+
+<Step id="assemble">
+  Press the mince into a buttered baking dish and smooth the top. Beat the
+  <Qty ref="eggs"/> with the <Qty ref="milk-custard"/> and the milk from the soaked bread,
+  and pour it over the meat. Tuck the <Qty ref="bay"/> into the surface. Assembly takes
+  <Dur step="assemble"/>.
+</Step>
+
+<Step id="bake">
+  Bake at <Temp c={170}/> for <Dur step="bake"/>, until the custard is set and lightly
+  golden on top.
+</Step>
+
+<Step id="rest">
+  Rest the bobotie for <Dur step="rest"/> before cutting, so it holds its shape.
+</Step>

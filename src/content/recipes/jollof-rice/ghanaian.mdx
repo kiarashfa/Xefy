@@ -1,0 +1,148 @@
+---
+# Ghana's version: a perfumed long-grain rice cooked in a seasoned tomato sauce with
+# ginger and garlic, with carrots and green beans cooked through it.
+label: Ghanaian
+defaultServings: 6
+difficulty: Medium
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: jasmine
+    amount: 500
+    unit: g
+    note: rinsed twice
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 350
+    unit: g
+    note: roughly chopped
+  - id: scotch-bonnet
+    ingredientRef: scotch-bonnet
+    form: fresh
+    amount: 20
+    unit: g
+    note: stalks removed
+  - id: onion
+    ingredientRef: onion
+    form: red
+    amount: 250
+    unit: g
+    portions:
+      - { id: onion-blend, amount: 100, note: roughly chopped, for the base }
+      - { id: onion-fry, amount: 150, note: finely chopped, for frying }
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 30
+    unit: g
+    note: roughly chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: peeled
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 80
+    unit: ml
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 90
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 700
+    unit: ml
+  - id: curry
+    ingredientRef: curry-powder
+    form: ground
+    amount: 6
+    unit: g
+  - id: thyme
+    ingredientRef: thyme
+    form: fresh
+    amount: 3
+    unit: g
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.6
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The leaves flavour the pot and are removed before serving; only a trace carries through, an editorial estimate rather than a sourced figure.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: diced small
+  - id: green-beans
+    ingredientRef: green-beans
+    form: raw
+    amount: 100
+    unit: g
+    note: cut into short lengths
+steps:
+  - { id: blend-base, durationMin: 8, type: active, phase: prep }
+  - { id: fry-aromatics, durationMin: 12, type: active, phase: cook }
+  - { id: cook-sauce, durationMin: 25, type: active, phase: cook }
+  - { id: cook-rice, durationMin: 30, type: passive }
+  - { id: add-vegetables, durationMin: 3, type: active, phase: cook }
+  - { id: rest, durationMin: 12, type: passive }
+makeAhead:
+  aheadInstructions: The cooked sauce keeps for three days in the refrigerator, so the rice can be cooked from that point on the day.
+  freezable: true
+  freezeInstructions: Cool the cooked rice quickly and freeze in portions. Thaw overnight in the refrigerator.
+  reheatInstructions: Reheat in a covered pan with a splash of water over a low heat until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: cook-sauce
+      text: The sauce is cooked until it is thick and the oil rises, because the rice absorbs the liquid it is given. A watery sauce makes a soft, sticky rice, and a concentrated one makes a firm, flavourful rice.
+  commonPitfalls:
+    - stepId: cook-rice
+      text: Jasmine rice is softer than parboiled rice and turns to mush if it is stirred or given too much liquid. Measure the stock, seal the pot tight, and leave the rice alone.
+---
+
+<Step id="blend-base">
+  Blend the <Qty ref="tomatoes"/>, <Qty ref="scotch-bonnet"/>, <Qty ref="onion-blend"/>,
+  <Qty ref="ginger"/> and <Qty ref="garlic"/> to a smooth purée, working for
+  <Dur step="blend-base"/>.
+</Step>
+
+<Step id="fry-aromatics">
+  Heat the <Qty ref="oil"/> in a heavy pot over a medium heat and fry the <Qty ref="onion-fry"/>
+  until soft and golden. Add the <Qty ref="tomato-puree"/> and fry for
+  <Dur step="fry-aromatics"/>, stirring, until it darkens and sticks to the pot.
+</Step>
+
+<Step id="cook-sauce">
+  Pour in the blended purée, add the <Qty ref="curry"/>, <Qty ref="thyme"/>, <Qty ref="bay-leaf"/>
+  and <Qty ref="salt"/>, and cook for <Dur step="cook-sauce"/>, stirring often, until the sauce is thick and
+  the oil has risen to the surface.
+</Step>
+
+<Step id="cook-rice">
+  Pour in the <Qty ref="stock"/> and bring to a boil. Stir in the <Qty ref="rice"/>, level it, cover
+  tightly and cook over the lowest heat for <Dur step="cook-rice"/>, undisturbed, until almost all of
+  the liquid has been absorbed.
+</Step>
+
+<Step id="add-vegetables">
+  Scatter the <Qty ref="carrot"/> and <Qty ref="green-beans"/> over the rice, replace the lid
+  and steam for <Dur step="add-vegetables"/>.
+</Step>
+
+<Step id="rest">
+  Turn off the heat and leave the pot covered for <Dur step="rest"/>. Remove the bay leaves, fold the
+  vegetables through gently and serve.
+</Step>

@@ -1,0 +1,57 @@
+{
+  "id": "schmaltz",
+  "name": "Schmaltz",
+  "proseName": "schmaltz",
+  "category": "fat",
+  "animalOrigin": "poultry",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "rendered",
+      "label": "Rendered chicken fat",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173564",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173564/nutrients",
+      "sourceNote": "USDA's record for rendered chicken fat, which is what schmaltz is: chicken fat melted down and strained, with or without onion fried in it.",
+      "nutritionPer100g": {
+        "kcal": 900,
+        "protein": 0,
+        "fat": 99.8,
+        "carbs": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 0,
+        "iron": 0,
+        "magnesium": 0,
+        "phosphorus": 0,
+        "potassium": 0,
+        "sodium": 0,
+        "zinc": 0,
+        "copper": 0,
+        "seleniumMcg": 0.2,
+        "vitaminC": 0,
+        "thiamin": 0,
+        "riboflavin": 0,
+        "niacin": 0,
+        "vitaminB6": 0,
+        "folateMcg": 0,
+        "choline": 122.4,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 2.7,
+        "vitaminDMcg": 4.8,
+        "vitaminKMcg": 0,
+        "saturatedFat": 29.8,
+        "monounsaturatedFat": 44.7,
+        "polyunsaturatedFat": 20.9,
+        "cholesterol": 85
+      },
+      "density": {
+        "gPerCup": 205,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

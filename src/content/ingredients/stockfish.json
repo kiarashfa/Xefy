@@ -1,0 +1,65 @@
+{
+  "id": "stockfish",
+  "name": "Stockfish",
+  "proseName": "stockfish",
+  "category": "fish",
+  "animalOrigin": "fish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "fish"
+  ],
+  "names": {
+    "searchOnly": [
+      "dried cod",
+      "stock fish",
+      "okporoko"
+    ]
+  },
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Air-dried cod",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174190",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174190/nutrients",
+      "sourceNote": "USDA has no record for stockfish, cod dried in cold air without salt. This is its record for Atlantic cod dried and salted, the closest dried cod it publishes.",
+      "nutritionCaveat": "Cited against dried and salted cod. Stockfish is dried without salt, so the sodium shown is far above the truth. Stockfish is also soaked and cooked before use, and the soaking rehydrates it, so the dish's protein and energy figures are overstated by this dry record; USDA publishes no record for stockfish.",
+      "nutritionPer100g": {
+        "kcal": 290,
+        "protein": 62.82,
+        "fat": 2.37,
+        "carbs": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 160,
+        "iron": 2.5,
+        "magnesium": 133,
+        "phosphorus": 950,
+        "potassium": 1458,
+        "sodium": 7027,
+        "zinc": 1.59,
+        "copper": 0.176,
+        "manganese": 0.05,
+        "seleniumMcg": 147.8,
+        "vitaminC": 3.5,
+        "thiamin": 0.268,
+        "riboflavin": 0.24,
+        "niacin": 7.5,
+        "vitaminB6": 0.864,
+        "folateMcg": 25,
+        "choline": 291.3,
+        "vitaminB12Mcg": 10,
+        "vitaminAMcg": 42,
+        "vitaminE": 2.84,
+        "vitaminDMcg": 4,
+        "vitaminKMcg": 0.4,
+        "saturatedFat": 0.462,
+        "monounsaturatedFat": 0.342,
+        "polyunsaturatedFat": 0.804,
+        "cholesterol": 152
+      }
+    }
+  ],
+  "image": "images/ingredients/stockfish-thumb.webp"
+}

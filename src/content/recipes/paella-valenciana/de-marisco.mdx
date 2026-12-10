@@ -1,0 +1,162 @@
+---
+label: De marisco
+defaultServings: 4
+difficulty: Hard
+ingredients:
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 50
+    unit: ml
+  - id: squid
+    ingredientRef: squid
+    form: raw
+    amount: 250
+    unit: g
+    note: cleaned and cut into rings
+  - id: shrimp
+    ingredientRef: shrimp
+    form: raw
+    amount: 250
+    unit: g
+    note: peeled, tails left on
+  - id: mussels
+    ingredientRef: mussels
+    form: raw
+    amount: 400
+    unit: g
+    note: in the shell, scrubbed and debearded
+    consumedFraction: 0.3
+    consumedFractionNote: The shells are left on the plate. The record is for the meat alone and the line is weighed in the shell, where the meat is under a third of the weight; this is an editorial estimate of the edible share.
+  - id: clams
+    ingredientRef: quahog-clams
+    form: raw
+    amount: 300
+    unit: g
+    note: in the shell, soaked and rinsed of grit
+    consumedFraction: 0.25
+    consumedFractionNote: The shells are left on the plate. The record is for the meat alone and the line is weighed in the shell, where the meat is about a quarter of the weight; this is an editorial estimate of the edible share.
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: ripe, grated and the skin discarded
+    consumedFraction: 0.9
+    consumedFractionNote: The grated skins are left in the hand and thrown away.
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 4
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.4
+    unit: g
+  - id: stock
+    ingredientRef: fish-stock
+    form: home-made
+    amount: 1100
+    unit: ml
+    note: hot
+  - id: rice
+    ingredientRef: bomba-rice
+    form: raw
+    amount: 360
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: lemon
+    ingredientRef: lemon
+    form: raw
+    amount: 100
+    unit: g
+    note: cut into wedges
+    consumedFraction: 0.4
+    consumedFractionNote: The wedges are squeezed over the rice and the peel and spent flesh are left behind. This is an editorial estimate of the share that is eaten as juice.
+steps:
+  - { id: fry-squid, durationMin: 5, type: active, phase: cook }
+  - { id: make-sofregit, durationMin: 8, type: active, phase: cook }
+  - { id: add-rice, durationMin: 4, type: active, phase: cook }
+  - { id: cook-rice, durationMin: 10, type: passive }
+  - { id: add-shellfish, durationMin: 3, type: active, phase: cook }
+  - { id: cook-shellfish, durationMin: 8, type: passive }
+  - { id: form-socarrat, durationMin: 2, type: active, phase: cook }
+  - { id: rest, durationMin: 5, type: passive }
+makeAhead:
+  aheadInstructions: The squid and sofregit can be cooked up to two hours ahead and left in the pan off the heat. The rice and the shellfish cannot wait and are cooked just before eating.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: add-shellfish
+      text: The prawns and shellfish go on top of the rice for the last stretch only. Cooked in from the start they would be tough long before the rice is done.
+  commonPitfalls:
+    - stepId: cook-shellfish
+      text: Any mussel or clam that has not opened by the end of the cooking is discarded. A shell that stays shut was not alive when it went into the pan.
+---
+
+<Step id="fry-squid">
+  Heat the <Qty ref="oil"/> in a wide paella pan over a medium-high flame and fry the
+  <Qty ref="squid"/> for <Dur step="fry-squid"/>, until it has lost its water and just
+  begun to colour.
+</Step>
+
+<Step id="make-sofregit">
+  Add the <Qty ref="garlic"/> and, as soon as it smells sweet, the <Qty ref="tomato"/>.
+  Cook for <Dur step="make-sofregit"/> until the water has gone and the tomato is dark and
+  jammy. Take the pan off the heat for a moment, stir in the <Qty ref="paprika"/> so that it
+  does not burn, and return it to the heat.
+</Step>
+
+<Step id="add-rice">
+  Pour in the <Qty ref="stock"/> with the <Qty ref="saffron"/> and the <Qty ref="salt"/> and
+  bring it to a full boil. Scatter the <Qty ref="rice"/> in an even layer over the pan,
+  moving it into the corners with a spoon for <Dur step="add-rice"/>. Do not stir again.
+</Step>
+
+<Step id="cook-rice">
+  Cook over a strong heat for the first half of the time, then at a gentle simmer for the
+  rest, <Dur step="cook-rice"/> in all, turning the pan on the burner so the heat reaches
+  the edges.
+</Step>
+
+<Step id="add-shellfish">
+  Press the <Qty ref="shrimp"/>, <Qty ref="mussels"/> and <Qty ref="clams"/> into the rice,
+  hinge side down, over <Dur step="add-shellfish"/>, so that they are half buried and
+  spread evenly.
+</Step>
+
+<Step id="cook-shellfish">
+  Cook for <Dur step="cook-shellfish"/> more, until the shells have opened, the prawns are
+  pink and the liquid has gone from the pan.
+</Step>
+
+<Step id="form-socarrat">
+  Raise the heat for <Dur step="form-socarrat"/> and listen for the rice at the base to
+  crackle and toast. Remove the pan from the heat the moment the smell turns from toasted to
+  sharp.
+</Step>
+
+<Step id="rest">
+  Scatter over the <Qty ref="parsley"/>, cover the pan with a clean cloth and rest it off
+  the heat for <Dur step="rest"/>. Serve from the pan with the <Qty ref="lemon"/> for
+  squeezing.
+</Step>

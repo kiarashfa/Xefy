@@ -1,0 +1,122 @@
+---
+title: Gazpacho Andaluz
+subtitle: A raw soup of ripe tomatoes, cucumber, green pepper, garlic, bread, olive oil and sherry vinegar, blended and served cold; a serving is a bowl of the batch.
+label: Andalusian
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [spanish]
+  course: [soup, starter]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: Andalusian gazpacho, lang: en }
+  notToBeConfusedWith:
+    - name: Salmorejo
+      note: The thicker soup of Córdoba, made of tomato, much more bread, oil, garlic and vinegar and no cucumber or pepper, usually topped with egg and ham. It is a separate dish.
+    - name: Ajo blanco
+      note: A white cold soup of almonds, bread, garlic, oil and vinegar with no tomato at all, from Málaga. It is a separate dish.
+  searchOnly: ["gazpacho", "spanish gazpacho", "cold tomato soup"]
+image:
+  src: images/recipes/gazpacho.webp
+  alt: "Smooth orange-red gazpacho in a glazed terracotta bowl on a saucer, over a green gingham tablecloth"
+ingredients:
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 1000
+    unit: g
+    note: very ripe, cored and roughly chopped
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 150
+    unit: g
+    note: peeled and chopped
+  - id: pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 100
+    unit: g
+    note: seeded and chopped
+    consumedFraction: 0.85
+    consumedFractionNote: The core, seeds and stem are discarded. This is an editorial estimate of the usable share of a green pepper.
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 6
+    unit: g
+    note: peeled, any green germ removed
+  - id: bread
+    ingredientRef: baguette
+    form: french
+    amount: 60
+    unit: g
+    note: stale, crust removed, torn into pieces
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 100
+    unit: ml
+    note: cold
+  - id: vinegar
+    ingredientRef: sherry-vinegar
+    form: standard
+    amount: 30
+    unit: ml
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 80
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+steps:
+  - { id: prepare-vegetables, durationMin: 10, type: active, phase: prep }
+  - { id: soak-bread, durationMin: 10, type: "parallel-with:prepare-vegetables", phase: rest }
+  - { id: blend, durationMin: 6, type: active, phase: cook }
+  - { id: chill, durationMin: 180, type: passive }
+  - { id: serve, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Gazpacho improves after a night in the fridge and keeps for two days. Whisk it again before serving, since the oil settles.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: blend
+      text: The oil goes in last and in a thin stream while the blender runs. Emulsified into the soup at speed, it turns the colour from red to a pale orange and gives the body that the bread alone cannot.
+  commonPitfalls:
+    - stepId: prepare-vegetables
+      text: Pale, out-of-season tomatoes cannot be rescued with vinegar or salt. The soup is only as good as the ripest tomatoes available, and when they are not ripe it is better left unmade.
+---
+
+<Step id="prepare-vegetables">
+  Chop the <Qty ref="tomato"/>, the <Qty ref="cucumber"/> and the <Qty ref="pepper"/> into
+  rough pieces and tip them into a large bowl with the <Qty ref="garlic"/>. This takes
+  <Dur step="prepare-vegetables"/>.
+</Step>
+
+<Step id="soak-bread">
+  Cover the <Qty ref="bread"/> with the <Qty ref="water"/> and leave it for
+  <Dur step="soak-bread"/> to soften while the vegetables are cut.
+</Step>
+
+<Step id="blend">
+  Blend the vegetables and the soaked bread with its water in batches until completely
+  smooth, taking <Dur step="blend"/>. Add the <Qty ref="vinegar"/> and the
+  <Qty ref="salt"/>, then blend again while pouring in the <Qty ref="oil"/> in a thin
+  stream. Pass the soup through a fine sieve, pressing out every drop.
+</Step>
+
+<Step id="chill">
+  Refrigerate the soup for <Dur step="chill"/> until it is thoroughly cold.
+</Step>
+
+<Step id="serve">
+  Whisk the soup, taste for salt and vinegar, and pour it into chilled bowls. This takes
+  <Dur step="serve"/> and the soup is served at once.
+</Step>

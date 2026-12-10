@@ -11,13 +11,20 @@
         "note": "Jameed from Karak, the town most associated with it."
       }
     ],
-    "searchOnly": ["jameid", "dried yoghurt", "dried fermented yoghurt", "jameed balls"]
+    "searchOnly": [
+      "jameid",
+      "dried yoghurt",
+      "dried fermented yoghurt",
+      "jameed balls"
+    ]
   },
   "category": "dairy",
   "animalOrigin": "dairy",
   "containsGluten": false,
   "containsDairy": true,
-  "allergenTags": ["dairy"],
+  "allergenTags": [
+    "dairy"
+  ],
   "pantryStaple": false,
   "forms": [
     {
@@ -36,5 +43,6 @@
         "sodium": 6168
       }
     }
-  ]
+  ],
+  "image": "images/ingredients/jameed-thumb.webp"
 }

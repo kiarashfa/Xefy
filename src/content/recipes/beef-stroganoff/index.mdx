@@ -1,0 +1,145 @@
+---
+title: Beef Stroganoff
+subtitle: Thin strips of beef seared quickly with onion and mushrooms, then finished in a soured cream and mustard sauce and served over rice.
+label: Mushroom and mustard
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [russian]
+  course: [main-course]
+  method: [sauteing]
+names:
+  alsoKnownAs:
+    - { name: Бефстроганов, region: Russia, lang: ru }
+  searchOnly: ["stroganov", "beef stroganov", "beef stroganof", "stroganoff"]
+image:
+  src: images/recipes/beef-stroganoff.webp
+  alt: "Close view of egg noodles coated in a brown creamy beef and mushroom sauce on a white plate"
+ingredients:
+  - id: beef
+    ingredientRef: beef
+    form: raw
+    amount: 600
+    unit: g
+    note: sliced across the grain into thin strips
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 50
+    unit: g
+    portions:
+      - { id: butter-beef, amount: 20 }
+      - { id: butter-vegetables, amount: 30 }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: thinly sliced
+  - id: mushrooms
+    ingredientRef: mushroom
+    form: raw
+    amount: 250
+    unit: g
+    note: sliced
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 15
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: beef
+    amount: 150
+    unit: ml
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 15
+    unit: g
+  - id: mustard
+    ingredientRef: mustard
+    form: dijon
+    amount: 15
+    unit: g
+  - id: soured-cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 200
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1.5
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 240
+    unit: g
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 10
+    unit: g
+    note: chopped
+steps:
+  - { id: prepare, durationMin: 15, type: active, phase: prep }
+  - { id: cook-rice, durationMin: 15, type: "parallel-with:prepare", phase: cook }
+  - { id: sear-beef, durationMin: 8, type: active, phase: cook }
+  - { id: cook-vegetables, durationMin: 12, type: active, phase: cook }
+  - { id: make-sauce, durationMin: 8, type: active, phase: cook }
+  - { id: finish, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce and vegetables can be made a day ahead without the beef and soured cream; sear the beef and add the soured cream only when reheating.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat gently without boiling, since soured cream splits at a rolling boil.
+notes:
+  techniqueRationale:
+    - stepId: sear-beef
+      text: Thin strips seared hard in a hot pan and then set aside cook in a minute or two and stay tender; returned to the sauce only at the end, they do not stew.
+  commonPitfalls:
+    - stepId: finish
+      text: Boiling the sauce after the soured cream goes in curdles it; take the pan off the heat before stirring it in.
+---
+
+<Step id="prepare">
+  Season the <Qty ref="beef"/> with the <Qty ref="salt"/> and the <Qty ref="pepper"/>.
+  Slice the <Qty ref="onion"/> and the <Qty ref="mushrooms"/>, which takes
+  <Dur step="prepare"/>.
+</Step>
+
+<Step id="cook-rice">
+  Meanwhile, cook the <Qty ref="rice"/> in a large pan of boiling salted water for
+  <Dur step="cook-rice"/>, until tender. Drain and keep warm.
+</Step>
+
+<Step id="sear-beef">
+  Heat the <Qty ref="butter-beef"/> in a large, heavy frying pan until it foams and
+  sear the beef strips in two batches, taking <Dur step="sear-beef"/> in all, until
+  browned outside and still pink within. Lift them onto a plate.
+</Step>
+
+<Step id="cook-vegetables">
+  Add the <Qty ref="butter-vegetables"/> to the pan and cook the onion for a few
+  minutes, then add the mushrooms and cook for <Dur step="cook-vegetables"/>, until
+  golden and their liquid has evaporated.
+</Step>
+
+<Step id="make-sauce">
+  Stir in the <Qty ref="flour"/> and the <Qty ref="tomato-puree"/> and cook for a minute.
+  Pour in the <Qty ref="stock"/> and bring to a simmer for <Dur step="make-sauce"/>,
+  stirring until it thickens, then stir in the <Qty ref="mustard"/>.
+</Step>
+
+<Step id="finish">
+  Take the pan off the heat and stir in the <Qty ref="soured-cream"/>. Return the beef
+  and its juices to the pan and warm through for <Dur step="finish"/> without boiling.
+  Serve over the rice, scattered with the <Qty ref="parsley"/>.
+</Step>

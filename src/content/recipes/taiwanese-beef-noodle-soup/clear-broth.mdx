@@ -1,0 +1,144 @@
+---
+# A different broth rather than a different dish: beef and bones simmered with
+# daikon, ginger and spring onion, seasoned with salt, with no bean paste or soy.
+label: Clear broth
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: beef
+    ingredientRef: beef-shank
+    form: raw
+    amount: 800
+    unit: g
+    note: trimmed and cut into large chunks
+  - id: bones
+    ingredientRef: beef-bones
+    form: raw
+    amount: 700
+    unit: g
+    note: bone-in, cracked
+    consumedFraction: 0.2
+    consumedFractionNote: The bones are simmered for the broth and discarded. The share of meat and marrow that is eaten is an editorial estimate, not a sourced figure.
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 40
+    unit: g
+    note: sliced
+  - id: spring-onion-broth
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: cut into lengths
+  - id: shaoxing-wine
+    ingredientRef: shaoxing-wine
+    form: standard
+    amount: 60
+    unit: ml
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 3
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The whole pods flavour the broth and are fished out before serving; only a trace of their oil carries through, which is an editorial estimate rather than a sourced figure.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2400
+    unit: ml
+  - id: daikon
+    ingredientRef: daikon
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and cut into thick chunks
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+  - id: white-pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: noodles
+    ingredientRef: wheat-noodles
+    form: dried
+    amount: 280
+    unit: g
+  - id: greens
+    ingredientRef: bok-choy
+    form: raw
+    amount: 200
+    unit: g
+    note: halved lengthways
+  - id: spring-onion-finish
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: finely sliced
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+steps:
+  - { id: blanch, durationMin: 10, type: active, phase: prep }
+  - { id: simmer, durationMin: 120, type: passive }
+  - { id: add-daikon, durationMin: 5, type: active, phase: cook }
+  - { id: simmer-daikon, durationMin: 40, type: passive }
+  - { id: cook-noodles, durationMin: 8, type: active, phase: cook }
+  - { id: serve, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth and beef keep for two days in the refrigerator, and the fat sets on top, where it can be lifted off or left for richness. Cook the noodles and greens fresh.
+  freezable: true
+  freezeInstructions: Freeze the beef and broth together, without noodles. Thaw overnight in the refrigerator before reheating.
+  reheatInstructions: Bring the beef and broth back to a gentle simmer until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: blanch
+      text: Starting the beef and bones in cold water and bringing them to the boil draws out the blood and scum, which is what keeps this broth clear. Skipping it leaves a murky, bitter pot that no amount of skimming rescues.
+  commonPitfalls:
+    - stepId: simmer
+      text: The broth turns cloudy at a rolling boil, because the fat emulsifies into it. Keep the surface barely trembling, and skim whatever rises.
+---
+
+<Step id="blanch">
+  Put the <Qty ref="beef"/> and <Qty ref="bones"/> in a large pot of cold water, bring
+  to the boil and cook for <Dur step="blanch"/>. Drain, rinse everything under
+  running water to remove the scum, and wash the pot.
+</Step>
+
+<Step id="simmer">
+  Return the beef and bones to the clean pot with the <Qty ref="ginger"/>,
+  <Qty ref="spring-onion-broth"/>, <Qty ref="shaoxing-wine"/>,
+  <Qty ref="star-anise"/> and <Qty ref="water"/>. Bring to the boil, skim, then lower
+  the heat until the surface barely trembles and simmer uncovered for
+  <Dur step="simmer"/>, skimming now and then.
+</Step>
+
+<Step id="add-daikon">
+  Add the <Qty ref="daikon"/> to the pot and bring back to a simmer, working for
+  <Dur step="add-daikon"/>.
+</Step>
+
+<Step id="simmer-daikon">
+  Simmer for a further <Dur step="simmer-daikon"/>, until the daikon is translucent
+  and the beef is tender. Lift out the bones, the spent ginger and onion and the star anise. Season the broth
+  with the <Qty ref="salt"/> and the <Qty ref="white-pepper"/>.
+</Step>
+
+<Step id="cook-noodles">
+  Boil the <Qty ref="noodles"/> in plenty of unsalted water for <Dur step="cook-noodles"/>
+  until just tender, adding the <Qty ref="greens"/> for the last minute. Drain well.
+</Step>
+
+<Step id="serve">
+  Divide the noodles and greens between bowls, slice the beef and add it with the
+  daikon, then ladle over the hot broth. Finish with the <Qty ref="spring-onion-finish"/> and
+  <Qty ref="coriander"/>. Allow <Dur step="serve"/> to assemble the bowls.
+</Step>

@@ -1,0 +1,146 @@
+---
+label: Green
+defaultServings: 6
+difficulty: Easy
+ingredients:
+  - id: beef
+    ingredientRef: beef-shank
+    form: raw
+    amount: 400
+    unit: g
+    note: boneless shin, in one piece
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 14
+    unit: g
+    portions:
+      - { id: salt-broth, amount: 8 }
+      - { id: salt-finish, amount: 6 }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 25
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 120
+    unit: g
+    note: finely chopped
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: coarsely grated
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 400
+    unit: g
+    note: peeled and diced
+  - id: sorrel
+    ingredientRef: sorrel
+    form: fresh
+    amount: 300
+    unit: g
+    note: stems removed, leaves shredded
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped
+    portions:
+      - { id: dill-soup, amount: 10 }
+      - { id: dill-serve, amount: 10 }
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: thinly sliced
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1.5
+    unit: g
+  - id: soured-cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 150
+    unit: g
+    note: to serve
+steps:
+  - { id: simmer-broth, durationMin: 95, type: passive }
+  - { id: boil-eggs, durationMin: 12, type: "parallel-with:simmer-broth", phase: cook }
+  - { id: fry-base, durationMin: 12, type: active, phase: cook }
+  - { id: add-potato, durationMin: 18, type: passive }
+  - { id: add-sorrel, durationMin: 6, type: active, phase: cook }
+  - { id: serve, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The soup is best the day it is made, while the sorrel is still bright; the broth and potatoes can be cooked ahead and the sorrel added when reheating.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat the broth and add the sorrel only for the last few minutes, or it turns drab.
+notes:
+  techniqueRationale:
+    - stepId: add-sorrel
+      text: Sorrel is the sour in the soup, and its acid softens into the broth in minutes; added at the end it keeps its flavour, and cooked longer it turns olive brown.
+  commonPitfalls:
+    - stepId: add-sorrel
+      text: Sorrel's acid reacts with aluminium and cast iron, turning the soup grey and giving it a metallic taste; cook it in an enamelled or stainless steel pot.
+---
+
+<Step id="simmer-broth">
+  Put the <Qty ref="beef"/>, the <Qty ref="water"/>, the <Qty ref="bay"/> and the
+  <Qty ref="salt-broth"/> in a large pot. Bring slowly to the boil, skim the foam, then
+  simmer gently, partly covered, for <Dur step="simmer-broth"/>, until the beef is
+  tender.
+</Step>
+
+<Step id="boil-eggs">
+  While the broth cooks, cover the <Qty ref="eggs"/> with cold water, bring to the boil
+  and cook for <Dur step="boil-eggs"/>. Cool under cold water, peel and chop.
+</Step>
+
+<Step id="fry-base">
+  Heat the <Qty ref="oil"/> in a pan and cook the <Qty ref="onion"/> and
+  <Qty ref="carrot"/> for <Dur step="fry-base"/>, until soft and lightly golden.
+</Step>
+
+<Step id="add-potato">
+  Lift the beef out of the broth and keep it warm. Add the <Qty ref="potato"/> and the
+  fried onion and carrot to the broth and simmer for <Dur step="add-potato"/>, until the
+  potato is tender.
+</Step>
+
+<Step id="add-sorrel">
+  Cut the beef into pieces and return it to the pot. Stir in the <Qty ref="sorrel"/>, the
+  <Qty ref="salt-finish"/>, the <Qty ref="pepper"/> and half of the
+  <Qty ref="spring-onion"/> and simmer for <Dur step="add-sorrel"/>, until the sorrel has
+  wilted and turned an olive green.
+</Step>
+
+<Step id="serve">
+  Add the chopped eggs and the <Qty ref="dill-soup"/>, then serve the soup within
+  <Dur step="serve"/> in warm bowls, each with a spoonful of the
+  <Qty ref="soured-cream"/> and a scatter of the <Qty ref="dill-serve"/> and the rest of
+  the spring onion.
+</Step>

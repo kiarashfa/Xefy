@@ -1,0 +1,166 @@
+---
+title: Gulyás
+subtitle: Hungary's herdsmen's soup of beef shin, onion and paprika, thickened only by potato and finished with pinched noodles. One serving is one bowl.
+label: Beef soup
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [hungarian]
+  course: [soup, main-course]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Gulyásleves, region: Hungary, lang: hu }
+  notToBeConfusedWith:
+    - name: Pörkölt
+      note: The Hungarian stew from the same ingredients, cooked down with little liquid to a thick, rich sauce, and served with noodles, dumplings or potatoes. Gulyás is the soup; pörkölt is not.
+    - name: Wiener Gulasch
+      note: The Austrian stew, a thick beef dish built on a large weight of onions and seasoned with paprika, marjoram and caraway. It is cooked like pörkölt, not like a soup.
+  searchOnly: ["goulash", "gulyas", "gulyasleves", "hungarian goulash soup"]
+image:
+  src: images/recipes/gulyas.webp
+  alt: "A white bowl of red paprika goulash soup with beef, potato, red pepper and pinched dumpling noodles, on a red checked cloth"
+ingredients:
+  - id: beef
+    ingredientRef: beef-shank
+    form: raw
+    amount: 700
+    unit: g
+    note: boneless shin, cut into small cubes
+  - id: lard
+    ingredientRef: lard
+    form: standard
+    amount: 40
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 300
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 10
+    unit: g
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 25
+    unit: g
+  - id: caraway
+    ingredientRef: caraway
+    form: whole
+    amount: 3
+    unit: g
+    note: lightly crushed
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 14
+    unit: g
+    portions:
+      - { id: salt-soup, amount: 12 }
+      - { id: salt-dough, amount: 2 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 500
+    unit: g
+    note: waxy, peeled and diced
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 150
+    unit: g
+    note: sliced
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: chopped
+  - id: pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 100
+    unit: g
+    note: seeded and sliced
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 100
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+steps:
+  - { id: soften-onion, durationMin: 15, type: active, phase: cook }
+  - { id: add-beef, durationMin: 10, type: active, phase: cook }
+  - { id: simmer-beef, durationMin: 75, type: passive }
+  - { id: prepare-vegetables, durationMin: 15, type: "parallel-with:simmer-beef", phase: prep }
+  - { id: add-vegetables, durationMin: 25, type: passive }
+  - { id: make-csipetke, durationMin: 10, type: "parallel-with:add-vegetables", phase: prep }
+  - { id: cook-csipetke, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The soup without its noodles keeps for several days in the refrigerator and is better the next day; cook the csipetke fresh in the reheated soup.
+  freezable: true
+  freezeInstructions: Freeze the soup before the potatoes and noodles are added, since both turn soft and grainy; add them fresh when it is reheated.
+  reheatInstructions: Bring to a simmer, add the csipetke and cook as in the last step.
+notes:
+  techniqueRationale:
+    - stepId: add-beef
+      text: Paprika is stirred in off the heat because its sugars scorch within seconds in hot fat, turning the whole pot bitter; the liquid goes in before the pan can recover its heat.
+  commonPitfalls:
+    - stepId: simmer-beef
+      text: A hard boil toughens the shin instead of melting its collagen; the surface of the soup should barely tremble.
+---
+
+<Step id="soften-onion">
+  Melt the <Qty ref="lard"/> in a heavy pot over a low heat and cook the
+  <Qty ref="onion"/> gently for <Dur step="soften-onion"/>, until soft and
+  golden but not browned.
+</Step>
+
+<Step id="add-beef">
+  Take the pot off the heat and stir in the <Qty ref="paprika"/>, the
+  <Qty ref="caraway"/> and the <Qty ref="garlic"/>. Add the <Qty ref="beef"/> and
+  <Qty ref="salt-soup"/>, return to a low heat and turn the meat for
+  <Dur step="add-beef"/> until it has taken colour and its own juices run. Pour in
+  the <Qty ref="water"/> and bring to a gentle boil.
+</Step>
+
+<Step id="simmer-beef">
+  Skim the surface, then cover and simmer very gently for <Dur step="simmer-beef"/>,
+  until the beef is nearly tender.
+</Step>
+
+<Step id="prepare-vegetables">
+  While the beef simmers, prepare the <Qty ref="potato"/>, the
+  <Qty ref="carrot"/>, the <Qty ref="tomato"/> and the <Qty ref="pepper"/>,
+  over <Dur step="prepare-vegetables"/>.
+</Step>
+
+<Step id="add-vegetables">
+  Add the prepared vegetables to the pot and simmer for <Dur step="add-vegetables"/>,
+  until the potato is tender and the beef falls apart under a spoon.
+</Step>
+
+<Step id="make-csipetke">
+  Meanwhile, work the <Qty ref="flour"/> and the <Qty ref="egg"/> with the <Qty ref="salt-dough"/>
+  into a stiff dough over <Dur step="make-csipetke"/>, then flatten it into a thick
+  sheet.
+</Step>
+
+<Step id="cook-csipetke">
+  Pinch off small pieces of the dough, each about the size of a fingernail, and drop
+  them straight into the simmering soup. Cook for <Dur step="cook-csipetke"/>, until
+  they float and are tender. Serve at once.
+</Step>

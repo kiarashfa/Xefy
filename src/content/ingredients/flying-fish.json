@@ -6,7 +6,9 @@
   "animalOrigin": "fish",
   "containsGluten": false,
   "containsDairy": false,
-  "allergenTags": ["fish"],
+  "allergenTags": [
+    "fish"
+  ],
   "pantryStaple": false,
   "forms": [
     {
@@ -51,5 +53,6 @@
         "cholesterol": 67
       }
     }
-  ]
+  ],
+  "image": "images/ingredients/flying-fish-thumb.webp"
 }

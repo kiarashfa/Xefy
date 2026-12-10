@@ -1,0 +1,264 @@
+---
+title: Gua Bao
+subtitle: A folded steamed bun filled with soy-braised pork belly, pickled mustard greens, peanut sugar and coriander; one serving is one filled bun.
+label: Taiwanese
+defaultServings: 12
+difficulty: Medium
+tags:
+  cuisine: [taiwanese]
+  course: [snack]
+  method: [steaming, braising]
+names:
+  alsoKnownAs:
+    - { name: Hu yao zhu, region: Taiwan, lang: zh, note: "\"Tiger bites pig\", the Taiwanese variant of the Quanzhou name hu yao shi." }
+    - { name: Taiwanese hamburger, lang: en }
+  notToBeConfusedWith:
+    - name: Baozi
+      note: A round, closed, filled bun, with the filling sealed inside the dough; gua bao is a plain flat bun folded open around a braised-pork filling.
+      slugRef: baozi
+  searchOnly: ["kong bak pau", "taiwanese pork belly bun", "guabao", "gua bao buns", "pork belly buns", "pork buns", "lotus leaf bun"]
+image:
+  src: images/recipes/gua-bao.webp
+  alt: "A folded white steamed bun holding a slab of braised pork belly topped with crushed peanuts, coriander and a glossy sauce"
+ingredients:
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 700
+    unit: g
+    note: in one slab, skin-on if available
+  - id: braise-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 25
+    unit: g
+    note: sliced
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: cut into lengths
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: smashed
+  - id: shaoxing-wine
+    ingredientRef: shaoxing-wine
+    form: standard
+    amount: 60
+    unit: ml
+  - id: light-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 60
+    unit: ml
+  - id: dark-soy
+    ingredientRef: soy-sauce
+    form: dark
+    amount: 20
+    unit: ml
+  - id: rock-sugar
+    ingredientRef: rock-sugar
+    form: standard
+    amount: 30
+    unit: g
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 3
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The whole pods flavour the braise and are removed before serving; only a trace of their oil carries into the sauce, which is an editorial estimate rather than a sourced figure.
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 3
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The stick flavours the braise and is removed before serving; only a trace of its oil carries through, which is an editorial estimate rather than a sourced figure.
+  - id: white-pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: braise-water
+    ingredientRef: water
+    form: tap
+    amount: 600
+    unit: ml
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 320
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 300 }
+      - { id: flour-bench, amount: 20, note: for shaping }
+  - id: dough-water
+    ingredientRef: water
+    form: tap
+    amount: 90
+    unit: ml
+    note: lukewarm
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 60
+    unit: ml
+    note: lukewarm
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 4
+    unit: g
+  - id: dough-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 30
+    unit: g
+  - id: baking-powder
+    ingredientRef: baking-powder
+    form: double-acting
+    amount: 4
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+  - id: bun-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 25
+    unit: ml
+    portions:
+      - { id: bun-oil-dough, amount: 15 }
+      - { id: bun-oil-fold, amount: 10, note: for brushing the buns before folding }
+  - id: greens
+    ingredientRef: pickled-mustard-greens
+    form: sour
+    amount: 120
+    unit: g
+    note: rinsed, squeezed dry and chopped
+  - id: greens-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 8
+    unit: g
+  - id: peanuts
+    ingredientRef: peanut
+    form: roasted
+    amount: 60
+    unit: g
+  - id: peanut-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 25
+    unit: g
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 25
+    unit: g
+    note: leaves and tender stems
+steps:
+  - { id: sear-pork, durationMin: 10, type: active, phase: cook }
+  - { id: braise, durationMin: 120, type: passive }
+  - { id: mix-dough, durationMin: 10, type: "parallel-with:braise", phase: prep }
+  - { id: knead, durationMin: 10, type: "parallel-with:braise", phase: prep }
+  - { id: first-prove, durationMin: 60, type: "parallel-with:braise", phase: rest }
+  - { id: shape, durationMin: 15, type: "parallel-with:braise", phase: prep }
+  - { id: second-prove, durationMin: 20, type: "parallel-with:braise", phase: rest }
+  - { id: cook-greens, durationMin: 6, type: "parallel-with:braise", phase: cook }
+  - { id: peanut-sugar-powder, durationMin: 4, type: "parallel-with:braise", phase: prep }
+  - { id: steam, durationMin: 12, type: active, phase: cook }
+  - { id: assemble, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The pork can be braised up to two days ahead and kept in its sauce in the refrigerator; slice it cold and rewarm the slices in the sauce. The buns are steamed fresh.
+  freezable: true
+  freezeInstructions: Freeze the steamed, cooled buns in a bag, and the braised pork separately in its sauce. Thaw both before reheating.
+  reheatInstructions: Re-steam the buns until soft and hot through, and warm the pork gently in its sauce.
+notes:
+  techniqueRationale:
+    - stepId: shape
+      text: Brushing each flattened round with oil before folding it is what lets the steamed bun peel open along the fold, instead of fusing shut into a closed roll.
+  commonPitfalls:
+    - stepId: steam
+      text: Lifting the lid straight away lets cold air hit the buns, and they wrinkle and sink. Turn off the heat, let the steam settle briefly, then uncover.
+---
+
+<Step id="sear-pork">
+  Heat the <Qty ref="braise-oil"/> in a heavy pot over a medium heat and sear the
+  <Qty ref="pork"/> on every side until lightly coloured, about
+  <Dur step="sear-pork"/>. Add the <Qty ref="ginger"/>, <Qty ref="spring-onion"/>
+  and <Qty ref="garlic"/> and stir briefly.
+</Step>
+
+<Step id="braise">
+  Add the <Qty ref="shaoxing-wine"/>, <Qty ref="light-soy"/>, <Qty ref="dark-soy"/>,
+  <Qty ref="rock-sugar"/>, <Qty ref="star-anise"/>, <Qty ref="cinnamon"/>,
+  <Qty ref="white-pepper"/> and <Qty ref="braise-water"/>. Bring to a bare simmer,
+  cover with the lid slightly ajar and braise for <Dur step="braise"/>, turning the
+  pork once or twice, until a skewer meets no resistance. Lift out the spices.
+</Step>
+
+<Step id="mix-dough">
+  While the pork braises, combine the <Qty ref="flour-dough"/>, <Qty ref="dough-sugar"/>,
+  <Qty ref="yeast"/>, <Qty ref="baking-powder"/> and <Qty ref="salt"/> in a large bowl.
+  Add the <Qty ref="dough-water"/>, <Qty ref="milk"/> and <Qty ref="bun-oil-dough"/> and
+  bring together into a shaggy dough, working for <Dur step="mix-dough"/>.
+</Step>
+
+<Step id="knead">
+  Turn the dough out onto the <Qty ref="flour-bench"/> and knead for
+  <Dur step="knead"/>, until smooth, elastic and no longer tacky.
+</Step>
+
+<Step id="first-prove">
+  Return the dough to the bowl, cover and leave somewhere warm for
+  <Dur step="first-prove"/>, until doubled in size.
+</Step>
+
+<Step id="shape">
+  Knock the dough back, roll it into a log and divide it into even pieces, one for each bun.
+  Roll each into an oval about <Len cm={10}/> long, brush one side with the
+  <Qty ref="bun-oil-fold"/>, and fold in half with the oil inside. Set each on a
+  small square of baking paper. Allow <Dur step="shape"/> to shape all of them.
+</Step>
+
+<Step id="second-prove">
+  Cover the buns loosely and leave to prove for <Dur step="second-prove"/>, until
+  visibly puffed.
+</Step>
+
+<Step id="cook-greens">
+  Fry the <Qty ref="greens"/> with the <Qty ref="greens-sugar"/> in a dry pan over
+  a medium heat for <Dur step="cook-greens"/>, until the sharpness has softened and
+  the pan is dry. Set aside.
+</Step>
+
+<Step id="peanut-sugar-powder">
+  Crush the <Qty ref="peanuts"/> with the <Qty ref="peanut-sugar"/> to a coarse,
+  sandy powder, working for <Dur step="peanut-sugar-powder"/>.
+</Step>
+
+<Step id="steam">
+  Arrange the buns in a steamer with space between them and steam over simmering
+  water for <Dur step="steam"/>, until risen and firm. Turn off the heat and let the
+  steam settle briefly before lifting the lid.
+</Step>
+
+<Step id="assemble">
+  Slice the pork into thick slices, one for each bun, and warm them in the braising liquid.
+  Open each bun, sprinkle in a little peanut powder, then add a slice of pork, some
+  of the greens, more peanut powder and the <Qty ref="coriander"/>. Allow
+  <Dur step="assemble"/> to fill them all.
+</Step>

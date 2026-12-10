@@ -1,0 +1,91 @@
+---
+label: Without onion
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 700
+    unit: g
+    note: peeled and sliced thinly
+    consumedFraction: 0.85
+    consumedFractionNote: Peeling and trimming discards part of the weight. This is an editorial estimate of the share that is eaten.
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 200
+    unit: ml
+    consumedFraction: 0.3
+    consumedFractionNote: The potatoes are poached in a bath of oil that is drained off and kept; only what they absorb is eaten. The share is an editorial estimate.
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 300
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+steps:
+  - { id: slice, durationMin: 8, type: active, phase: prep }
+  - { id: poach, durationMin: 25, type: active, phase: cook }
+  - { id: mix, durationMin: 4, type: active, phase: prep }
+  - { id: rest-mixture, durationMin: 10, type: passive }
+  - { id: set-base, durationMin: 5, type: active, phase: cook }
+  - { id: turn, durationMin: 4, type: active, phase: cook }
+  - { id: rest, durationMin: 5, type: passive }
+makeAhead:
+  aheadInstructions: The tortilla is as good at room temperature as it is hot, and keeps for a day or two covered in the fridge. Bring it to room temperature before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rest-mixture
+      text: Leaving the potatoes in the egg before cooking lets the egg soak into the slices, which is what makes the tortilla cohere and keeps the centre creamy rather than separated into potato and omelette.
+  commonPitfalls:
+    - stepId: poach
+      text: Potatoes fried hot go brown and crisp at the edges and stay hard in the middle. They are meant to cook in a bath of oil at a gentle heat until they collapse when pressed with a spoon, with no colour.
+---
+
+<Step id="slice">
+  Slice the <Qty ref="potato"/> thinly and evenly, so that the slices cook at the same rate.
+  This takes <Dur step="slice"/>.
+</Step>
+
+<Step id="poach">
+  Warm the <Qty ref="oil"/> in a deep nonstick frying pan to a low heat, around
+  <Temp c={120}/>. Add the potatoes and cook them gently, turning now and then, for
+  <Dur step="poach"/>, until they are tender and collapse when pressed with a spoon but
+  have taken no colour. Drain them in a colander set over a bowl, keeping the oil.
+</Step>
+
+<Step id="mix">
+  Beat the <Qty ref="eggs"/> with the <Qty ref="salt"/> in a large bowl, fold in the warm
+  potatoes, and press them down gently so that they are covered. This takes
+  <Dur step="mix"/>.
+</Step>
+
+<Step id="rest-mixture">
+  Leave the mixture to stand for <Dur step="rest-mixture"/>, so that the egg soaks into the
+  potato.
+</Step>
+
+<Step id="set-base">
+  Return a little of the reserved oil to the pan and heat it over a medium flame. Pour in the
+  mixture, spread it level and cook for <Dur step="set-base"/>, shaking the pan now and then,
+  until the base is golden and the edges are set but the top is still wet.
+</Step>
+
+<Step id="turn">
+  Place a flat plate wider than the pan over the tortilla and turn the pan over onto it in
+  one movement. Slide the tortilla back into the pan, tuck in the edges and cook the second
+  side for <Dur step="turn"/>, until set at the edge and still soft at the centre.
+</Step>
+
+<Step id="rest">
+  Slide the tortilla onto a plate and leave it for <Dur step="rest"/> to settle before
+  cutting into wedges.
+</Step>

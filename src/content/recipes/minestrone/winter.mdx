@@ -1,0 +1,186 @@
+---
+label: Winter
+defaultServings: 4
+difficulty: Easy
+ingredients:
+  - id: beans
+    ingredientRef: haricot-beans
+    form: dried
+    amount: 100
+    unit: g
+    note: soaked overnight in plenty of cold water and drained
+  - id: water-beans
+    ingredientRef: water
+    form: tap
+    amount: 600
+    unit: ml
+    note: for cooking the beans
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 45
+    unit: ml
+    portions:
+      - { id: oil-soffritto, amount: 30 }
+      - { id: oil-finish, amount: 15, note: for drizzling }
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: finely chopped
+    consumedFraction: 0.9
+    consumedFractionNote: The skin and root end are discarded. This is an editorial estimate of the peeled share.
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: diced
+  - id: celery
+    ingredientRef: celery
+    form: raw
+    amount: 60
+    unit: g
+    note: diced
+  - id: leek
+    ingredientRef: leek
+    form: raw
+    amount: 150
+    unit: g
+    note: washed well and sliced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 200
+    unit: g
+    note: peeled and diced
+    consumedFraction: 0.85
+    consumedFractionNote: Peeling and trimming discards part of the weight. This is an editorial estimate of the share that is eaten.
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 250
+    unit: g
+    note: cored and shredded
+    consumedFraction: 0.9
+    consumedFractionNote: The core is cut out and discarded. This is an editorial estimate of the usable share.
+  - id: pumpkin
+    ingredientRef: pumpkin
+    form: raw
+    amount: 200
+    unit: g
+    note: peeled and diced
+  - id: tomatoes
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 200
+    unit: g
+    note: crushed by hand
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The leaves flavour the soup and are picked out before serving, so almost none of them is eaten.
+  - id: rosemary
+    ingredientRef: rosemary
+    form: fresh
+    amount: 3
+    unit: g
+    note: one sprig, left whole
+    consumedFraction: 0.1
+    consumedFractionNote: The sprig flavours the soup and is taken out before serving rather than eaten.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1400
+    unit: ml
+  - id: pasta
+    ingredientRef: macaroni
+    form: dry
+    amount: 80
+    unit: g
+  - id: parmesan
+    ingredientRef: parmigiano-reggiano
+    form: aged
+    amount: 30
+    unit: g
+    note: finely grated, to serve
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: soak-beans, durationMin: 480, type: passive }
+  - { id: cook-beans, durationMin: 50, type: passive }
+  - { id: cut-vegetables, durationMin: 18, type: "parallel-with:cook-beans", phase: prep }
+  - { id: soffritto, durationMin: 10, type: "parallel-with:cook-beans", phase: cook }
+  - { id: simmer-vegetables, durationMin: 30, type: passive }
+  - { id: add-pasta, durationMin: 10, type: passive }
+  - { id: finish, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Minestrone is better the day after it is made. Cook it without the pasta and add the pasta only when reheating, since it swells and thickens the soup as it stands.
+  freezable: true
+  freezeInstructions: Freeze the soup before the pasta goes in, in portions. Thaw overnight in the fridge.
+  reheatInstructions: Bring to a simmer with a splash of water and cook the pasta in it until tender.
+notes:
+  techniqueRationale:
+    - stepId: simmer-vegetables
+      text: The winter vegetables are firm and need long, gentle cooking, which is why the soup simmers for half an hour before the pasta goes in. Cabbage and pumpkin turn sweet and soft as they cook and thicken the broth.
+  commonPitfalls:
+    - stepId: add-pasta
+      text: Pasta left in the soup soaks up broth and turns soft. It goes in only for the last few minutes, and any soup that will be reheated is made without it.
+---
+
+<Step id="soak-beans">
+  Leave the <Qty ref="beans"/> to soak in cold water overnight, for <Dur step="soak-beans"/>,
+  then drain them.
+</Step>
+
+<Step id="cook-beans">
+  Cover the soaked beans with the <Qty ref="water-beans"/>, bring to the boil and simmer for
+  <Dur step="cook-beans"/>, until tender, keeping their cooking water.
+</Step>
+
+<Step id="cut-vegetables">
+  While the beans cook, cut the <Qty ref="onion"/>, <Qty ref="carrot"/>, <Qty ref="celery"/>,
+  <Qty ref="leek"/>, <Qty ref="garlic"/>, <Qty ref="potato"/>, <Qty ref="cabbage"/> and
+  <Qty ref="pumpkin"/> into small, even pieces, which takes <Dur step="cut-vegetables"/>.
+</Step>
+
+<Step id="soffritto">
+  Warm the <Qty ref="oil-soffritto"/> in a large pot and cook the onion, carrot, celery, leek
+  and garlic gently for <Dur step="soffritto"/>, until soft and sweet without any colour.
+</Step>
+
+<Step id="simmer-vegetables">
+  Add the potato, cabbage and pumpkin to the pot, with the <Qty ref="tomatoes"/>, the
+  <Qty ref="bay"/>, the <Qty ref="rosemary"/>, the cooked beans and their cooking water, the
+  <Qty ref="water"/> and the <Qty ref="salt"/>. Bring to the boil, then simmer for
+  <Dur step="simmer-vegetables"/>, until the vegetables are soft.
+</Step>
+
+<Step id="add-pasta">
+  Remove the bay and the rosemary, then add the <Qty ref="pasta"/> and simmer for
+  <Dur step="add-pasta"/>, until the pasta is tender and the soup is thick.
+</Step>
+
+<Step id="finish">
+  Stir in the <Qty ref="pepper"/> and rest the soup briefly. Serve in deep bowls, drizzled
+  with the <Qty ref="oil-finish"/> and topped with the <Qty ref="parmesan"/>. This takes
+  <Dur step="finish"/>.
+</Step>

@@ -1,0 +1,124 @@
+---
+title: Frango Piri-Piri
+subtitle: A spatchcocked chicken marinated in a sauce of small hot chillies, garlic, lemon and paprika, roasted and charred; a serving is a quarter of the bird.
+label: Oven-roasted
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [portuguese]
+  course: [main-course]
+  method: [roasting, grilling]
+names:
+  alsoKnownAs:
+    - { name: Piri-piri chicken, lang: en }
+    - { name: Peri-peri chicken, region: South Africa, lang: en }
+  searchOnly: ["piripiri chicken", "frango piripiri", "peri peri chicken", "pili pili chicken"]
+image:
+  src: images/recipes/frango-piri-piri.webp
+  alt: "A whole spatchcocked roast chicken, glossy and charred in places, flattened on a wooden board"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: whole
+    amount: 1600
+    unit: g
+    note: whole bird, spatchcocked
+    consumedFraction: 0.65
+    consumedFractionNote: The carcass is not eaten. Roughly a third of the raw weight of a whole bird is bone and carcass; this is an editorial estimate of the edible share, not a measured yield.
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 30
+    unit: g
+    note: stalks removed
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: peeled
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 60
+    unit: ml
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 45
+    unit: ml
+  - id: vinegar
+    ingredientRef: red-wine-vinegar
+    form: standard
+    amount: 30
+    unit: ml
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 8
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 12
+    unit: g
+steps:
+  - { id: spatchcock, durationMin: 8, type: active, phase: prep }
+  - { id: blend-sauce, durationMin: 5, type: active, phase: prep }
+  - { id: marinate, durationMin: 240, type: passive }
+  - { id: roast, durationMin: 40, type: passive }
+  - { id: char, durationMin: 6, type: active, phase: cook }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The sauce keeps for a week in a jar in the fridge. The chicken can marinate overnight, which deepens the flavour, as long as it stays refrigerated.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: spatchcock
+      text: Flattening the bird exposes the legs and breast to the same heat, so the thighs finish at about the time the breast does and the skin crisps over the whole surface.
+  commonPitfalls:
+    - stepId: char
+      text: The sauce contains sugars from the chillies and lemon and burns quickly under a strong heat. Watch the bird continuously and take it out as soon as the skin blisters in dark flecks.
+substitutions:
+  - lineRef: chilli
+    substitute: malagueta
+    ratio: "1:1"
+    note: The Brazilian malagueta is a close relative, a small, thin-fleshed hot chilli of the same species group. The sauce will be a little milder and fruitier.
+    impact: { flavor: minor change }
+---
+
+<Step id="spatchcock">
+  Turn the <Qty ref="chicken"/> breast side down and cut along both sides of the backbone with strong
+  scissors, then lift it out. Turn the bird over and press hard on the breastbone to flatten
+  it. Slash the thickest part of each thigh. This takes <Dur step="spatchcock"/>.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the <Qty ref="chilli"/>, <Qty ref="garlic"/>, <Qty ref="oil"/>,
+  <Qty ref="lemon-juice"/>, <Qty ref="vinegar"/>, <Qty ref="paprika"/> and
+  <Qty ref="salt"/> to a coarse, loose paste, which takes <Dur step="blend-sauce"/>. Rub
+  about two thirds of it over the chicken, under the skin where it will lift, and keep the
+  rest in the fridge.
+</Step>
+
+<Step id="marinate">
+  Cover the chicken and marinate it in the fridge for <Dur step="marinate"/>. Take it out
+  to come to room temperature while the oven heats.
+</Step>
+
+<Step id="roast">
+  Heat the oven to <Temp c={220}/> and lay the chicken skin side up on a rack set in a
+  roasting tin. Roast for <Dur step="roast"/>, until the skin is browning and the juices
+  from the thickest part of the thigh run clear.
+</Step>
+
+<Step id="char">
+  Brush the chicken with the reserved sauce and put it under a hot grill for
+  <Dur step="char"/>, turning the tin so that the skin blisters and chars in patches.
+</Step>
+
+<Step id="rest">
+  Rest the chicken for <Dur step="rest"/> in a warm place before cutting it into quarters.
+</Step>

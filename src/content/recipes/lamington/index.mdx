@@ -1,0 +1,143 @@
+---
+title: Lamington
+subtitle: Squares of butter sponge dipped in thin chocolate icing and rolled in desiccated coconut. One serving is one lamington.
+label: Classic
+defaultServings: 16
+difficulty: Medium
+tags:
+  cuisine: [oceanian]
+  course: [dessert, snack]
+  method: [baking]
+names:
+  searchOnly: ["lamingtons", "lamington cake"]
+image:
+  src: images/recipes/lamington.webp
+  alt: "Square lamingtons coated in chocolate and desiccated coconut on a wooden board, one bitten to show the pale sponge inside"
+ingredients:
+  - id: butter-sponge
+    ingredientRef: butter
+    form: unsalted
+    amount: 125
+    unit: g
+    note: soft
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 170
+    unit: g
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+    note: at room temperature
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 5
+    unit: ml
+  - id: flour
+    ingredientRef: wheat-flour
+    form: self-raising
+    amount: 225
+    unit: g
+  - id: milk-sponge
+    ingredientRef: milk
+    form: whole
+    amount: 125
+    unit: ml
+  - id: icing-sugar
+    ingredientRef: icing-sugar
+    form: white
+    amount: 400
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "Dipping leaves a share of the icing in the bowl, taken here across the sugar and cocoa only; this is an editorial estimate."
+  - id: cocoa
+    ingredientRef: cocoa-powder
+    form: unsweetened
+    amount: 40
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "Dipping leaves a share of the icing in the bowl, taken here across the sugar and cocoa only; this is an editorial estimate."
+  - id: butter-icing
+    ingredientRef: butter
+    form: unsalted
+    amount: 20
+    unit: g
+  - id: milk-icing
+    ingredientRef: milk
+    form: whole
+    amount: 120
+    unit: ml
+    note: hot
+  - id: coconut
+    ingredientRef: desiccated-coconut
+    form: desiccated
+    amount: 200
+    unit: g
+    consumedFraction: 0.85
+    consumedFractionNote: "Some of the coconut stays in the tray after rolling; this is an editorial estimate."
+steps:
+  - { id: cream, durationMin: 10, type: active, phase: prep }
+  - { id: fold, durationMin: 5, type: active, phase: prep }
+  - { id: bake, durationMin: 35, type: passive }
+  - { id: firm, durationMin: 180, type: passive }
+  - { id: make-icing, durationMin: 8, type: "parallel-with:firm", phase: prep }
+  - { id: cut, durationMin: 8, type: active, phase: prep }
+  - { id: dip, durationMin: 25, type: active, phase: cook }
+  - { id: set, durationMin: 30, type: passive }
+makeAhead:
+  aheadInstructions: The sponge is better a day old, when it is firm enough to dip without crumbling; bake it the day before and keep it wrapped.
+  freezable: true
+  freezeInstructions: Freeze the plain sponge squares, wrapped, and dip them while still frozen or partly thawed.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: firm
+      text: A fresh, tender sponge soaks up the icing and falls apart on the fork; a day-old or chilled one stays intact while it takes a thin, even coat.
+  commonPitfalls:
+    - stepId: dip
+      text: Icing that has cooled and thickened leaves a heavy, uneven coat; keep the bowl over hot water so the icing stays thin enough to run off.
+---
+
+<Step id="cream">
+  Grease and line a deep square cake tin. Beat the <Qty ref="butter-sponge"/> with the
+  <Qty ref="sugar"/> for <Dur step="cream"/>, until pale and creamy. Beat in the
+  <Qty ref="eggs"/> a little at a time, then the <Qty ref="vanilla"/>.
+</Step>
+
+<Step id="fold">
+  Fold the <Qty ref="flour"/> into the creamed mixture alternately with the
+  <Qty ref="milk-sponge"/> over <Dur step="fold"/>, until just combined.
+</Step>
+
+<Step id="bake">
+  Spread the batter into the tin and bake at <Temp c={180}/> for <Dur step="bake"/>,
+  until golden and a skewer comes out clean. Turn out onto a rack.
+</Step>
+
+<Step id="firm">
+  Cool the cake completely, then wrap it and chill it for <Dur step="firm"/>, until firm.
+</Step>
+
+<Step id="make-icing">
+  Meanwhile, sift the <Qty ref="icing-sugar"/> and the <Qty ref="cocoa"/> into a heatproof
+  bowl. Stir in the <Qty ref="butter-icing"/> and the <Qty ref="milk-icing"/> until
+  smooth and the consistency of thin cream, over <Dur step="make-icing"/>. Keep the bowl
+  over a pan of hot water.
+</Step>
+
+<Step id="cut">
+  Trim the edges of the cake and cut it into even squares, over <Dur step="cut"/>.
+</Step>
+
+<Step id="dip">
+  Spread the <Qty ref="coconut"/> on a tray. Dip each square into the icing, turning it
+  with two forks and letting the excess run off, then roll it in the coconut until
+  covered. Work through all the squares over <Dur step="dip"/>.
+</Step>
+
+<Step id="set">
+  Leave the lamingtons on a rack for <Dur step="set"/>, until the icing has set.
+</Step>

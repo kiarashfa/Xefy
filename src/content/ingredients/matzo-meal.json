@@ -1,0 +1,61 @@
+{
+  "id": "matzo-meal",
+  "name": "Matzo Meal",
+  "proseName": "matzo meal",
+  "category": "flour",
+  "animalOrigin": "none",
+  "containsGluten": true,
+  "containsDairy": false,
+  "allergenTags": [
+    "gluten"
+  ],
+  "forms": [
+    {
+      "id": "fine",
+      "label": "Plain, ground",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172740",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172740/nutrients",
+      "sourceNote": "USDA publishes no matzo meal record. This is its record for plain matzo, the unleavened flatbread that matzo meal is made by grinding, so the composition is that of the same food before milling.",
+      "nutritionPer100g": {
+        "kcal": 395,
+        "protein": 10,
+        "fat": 1.4,
+        "carbs": 83.7,
+        "fiber": 3,
+        "sugars": 0.29,
+        "calcium": 13,
+        "iron": 3.16,
+        "magnesium": 25,
+        "phosphorus": 89,
+        "potassium": 112,
+        "sodium": 0,
+        "zinc": 0.68,
+        "copper": 0.06,
+        "manganese": 0.65,
+        "seleniumMcg": 36.9,
+        "vitaminC": 0,
+        "thiamin": 0.387,
+        "riboflavin": 0.291,
+        "niacin": 3.892,
+        "vitaminB6": 0.115,
+        "folateMcg": 17,
+        "choline": 10.8,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.06,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.3,
+        "saturatedFat": 0.226,
+        "monounsaturatedFat": 0.127,
+        "polyunsaturatedFat": 0.603,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 125,
+        "densitySource": "estimated",
+        "densityClass": "flour-like"
+      }
+    }
+  ]
+}

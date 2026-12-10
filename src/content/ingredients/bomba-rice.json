@@ -1,0 +1,52 @@
+{
+  "id": "bomba-rice",
+  "name": "Bomba Rice",
+  "proseName": "bomba rice",
+  "category": "grain",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, short-grain (Bomba, Calasparra)",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168931",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168931/nutrients",
+      "sourceNote": "USDA publishes no record for the Spanish bomba or Calasparra varieties. This is its record for raw short-grain white rice, the same class of grain: short, round and able to absorb well over its own volume of stock without breaking.",
+      "nutritionPer100g": {
+        "kcal": 358,
+        "protein": 6.5,
+        "fat": 0.52,
+        "carbs": 79.15,
+        "calcium": 3,
+        "iron": 0.8,
+        "magnesium": 23,
+        "phosphorus": 95,
+        "potassium": 76,
+        "sodium": 1,
+        "zinc": 1.1,
+        "copper": 0.21,
+        "manganese": 1.037,
+        "vitaminC": 0,
+        "thiamin": 0.07,
+        "riboflavin": 0.048,
+        "niacin": 1.6,
+        "vitaminB6": 0.171,
+        "folateMcg": 6,
+        "vitaminB12Mcg": 0,
+        "vitaminDMcg": 0,
+        "saturatedFat": 0.14,
+        "monounsaturatedFat": 0.161,
+        "polyunsaturatedFat": 0.138,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 200,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/bomba-rice-thumb.webp"
+}

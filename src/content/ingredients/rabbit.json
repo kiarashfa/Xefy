@@ -1,0 +1,50 @@
+{
+  "id": "rabbit",
+  "name": "Rabbit",
+  "proseName": "rabbit",
+  "category": "meat",
+  "animalOrigin": "meat",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, jointed",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172521",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172521/nutrients",
+      "sourceNote": "USDA's composite-of-cuts record for domesticated rabbit, per 100 g of meat without the bone. A line weighed with the bones in must declare a consumedFraction.",
+      "nutritionPer100g": {
+        "kcal": 136,
+        "protein": 20.05,
+        "fat": 5.55,
+        "carbs": 0,
+        "fiber": 0,
+        "calcium": 13,
+        "iron": 1.57,
+        "magnesium": 19,
+        "phosphorus": 213,
+        "potassium": 330,
+        "sodium": 41,
+        "zinc": 1.57,
+        "copper": 0.145,
+        "manganese": 0.026,
+        "seleniumMcg": 23.7,
+        "vitaminC": 0,
+        "thiamin": 0.1,
+        "riboflavin": 0.15,
+        "niacin": 7.27,
+        "vitaminB6": 0.5,
+        "folateMcg": 8,
+        "vitaminB12Mcg": 7.16,
+        "vitaminAMcg": 0,
+        "saturatedFat": 1.66,
+        "monounsaturatedFat": 1.5,
+        "polyunsaturatedFat": 1.08,
+        "cholesterol": 57
+      }
+    }
+  ],
+  "image": "images/ingredients/rabbit-thumb.webp"
+}

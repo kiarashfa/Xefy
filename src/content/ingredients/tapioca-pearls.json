@@ -1,0 +1,81 @@
+{
+  "id": "tapioca-pearls",
+  "name": "Tapioca Pearls",
+  "proseName": "tapioca pearls",
+  "category": "starch",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Boba"
+      },
+      {
+        "name": "Bubble tea pearls"
+      }
+    ],
+    "notToBeConfusedWith": [
+      {
+        "name": "Tapioca starch",
+        "note": "The fine powder the pearls are made from, sold for thickening and baking rather than as chewy spheres."
+      }
+    ],
+    "searchOnly": [
+      "boba pearls",
+      "tapioca balls",
+      "fen yuan",
+      "zhen zhu"
+    ]
+  },
+  "forms": [
+    {
+      "id": "dry",
+      "label": "Dry pearls",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169717",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169717/nutrients",
+      "sourceNote": "USDA's record for dry pearl tapioca. Black boba pearls are the same starch, usually darkened with brown sugar or caramel, which adds a little sugar this record does not carry. The pearls are boiled and take up several times their dry weight in water, so the figures are per 100 g of dry pearls as weighed into the pot.",
+      "nutritionPer100g": {
+        "kcal": 358,
+        "protein": 0.19,
+        "fat": 0.02,
+        "carbs": 88.69,
+        "fiber": 0.9,
+        "sugars": 3.35,
+        "calcium": 20,
+        "iron": 1.58,
+        "magnesium": 1,
+        "phosphorus": 7,
+        "potassium": 11,
+        "sodium": 1,
+        "zinc": 0.12,
+        "copper": 0.02,
+        "manganese": 0.11,
+        "seleniumMcg": 0.8,
+        "vitaminC": 0,
+        "thiamin": 0.004,
+        "riboflavin": 0,
+        "niacin": 0,
+        "vitaminB6": 0.008,
+        "folateMcg": 4,
+        "choline": 1.2,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 0.005,
+        "monounsaturatedFat": 0.005,
+        "polyunsaturatedFat": 0.003,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 152,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/tapioca-pearls-thumb.webp"
+}

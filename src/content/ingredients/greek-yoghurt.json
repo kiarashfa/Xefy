@@ -1,0 +1,58 @@
+{
+  "id": "greek-yoghurt",
+  "name": "Greek Yoghurt",
+  "proseName": "Greek yoghurt",
+  "category": "dairy",
+  "animalOrigin": "dairy",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": [
+    "dairy"
+  ],
+  "forms": [
+    {
+      "id": "strained",
+      "label": "Strained, whole milk",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "171304",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171304/nutrients",
+      "sourceNote": "USDA's record for plain whole-milk Greek-style yoghurt, a strained yoghurt: roughly twice the protein of the ordinary plain yoghurt, which is why it is a separate record.",
+      "nutritionPer100g": {
+        "kcal": 97,
+        "protein": 9,
+        "fat": 5,
+        "carbs": 3.98,
+        "fiber": 0,
+        "sugars": 4,
+        "calcium": 100,
+        "iron": 0,
+        "magnesium": 11,
+        "phosphorus": 135,
+        "potassium": 141,
+        "sodium": 35,
+        "zinc": 0.52,
+        "copper": 0.017,
+        "manganese": 0.009,
+        "seleniumMcg": 9.7,
+        "vitaminC": 0,
+        "thiamin": 0.023,
+        "riboflavin": 0.278,
+        "niacin": 0.208,
+        "vitaminB6": 0.063,
+        "folateMcg": 5,
+        "choline": 15.1,
+        "vitaminB12Mcg": 0.75,
+        "vitaminAMcg": 2,
+        "vitaminE": 0.01,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 2.395,
+        "monounsaturatedFat": 2.136,
+        "polyunsaturatedFat": 0.469,
+        "transFat": 0,
+        "cholesterol": 13
+      }
+    }
+  ],
+  "image": "images/ingredients/greek-yoghurt-thumb.webp"
+}

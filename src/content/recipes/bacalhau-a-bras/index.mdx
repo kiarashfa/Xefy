@@ -1,0 +1,142 @@
+---
+title: Bacalhau à Brás
+subtitle: Soaked salt cod shredded and folded with onion, fried matchstick potatoes and softly scrambled egg, finished with black olives and parsley; a serving is a quarter of the pan.
+label: Lisbon
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [portuguese]
+  course: [main-course]
+  method: [sauteing, deep-frying]
+names:
+  alsoKnownAs:
+    - { name: Bacalhau à Brás, region: Portugal, lang: pt }
+  notToBeConfusedWith:
+    - name: Bacalhau à Gomes de Sá
+      note: A baked dish of layered salt cod, boiled potato slices, onion, boiled egg and black olives, with no scrambled egg and no fried potato. A separate dish.
+  searchOnly: ["bacalhau a bras", "bacalao a bras", "salt cod and egg", "portuguese salt cod scramble"]
+image:
+  src: images/recipes/bacalhau-a-bras.webp
+  alt: "Shredded salt cod, matchstick fried potato and soft scrambled egg on a white plate, topped with black olives and chopped parsley"
+ingredients:
+  - id: cod
+    ingredientRef: cod
+    form: salt-dried
+    amount: 300
+    unit: g
+    note: a thick centre cut
+    consumedFraction: 0.95
+    consumedFractionNote: Soaking draws the curing salt and a little soluble protein out of the cod and into the water, which is thrown away. The sodium figure still counts the whole of the curing salt and so overstates what is eaten by a wide margin; the loss of protein is small.
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 400
+    unit: g
+    note: peeled and cut into very thin matchsticks
+    consumedFraction: 0.85
+    consumedFractionNote: Peeling and trimming discards part of the weight. This is an editorial estimate of the share that is eaten.
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 600
+    unit: ml
+    consumedFraction: 0.08
+    consumedFractionNote: Most frying oil stays in the pan; only what the potatoes absorb and carry out on their surface is eaten.
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 60
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 250
+    unit: g
+    note: halved and sliced thinly
+    consumedFraction: 0.9
+    consumedFractionNote: The skin and root end are discarded. This is an editorial estimate of the peeled share.
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 300
+    unit: g
+    note: beaten
+  - id: olives
+    ingredientRef: olives
+    form: black
+    amount: 50
+    unit: g
+    note: stoned
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: soak-cod, durationMin: 1440, type: passive }
+  - { id: poach-cod, durationMin: 10, type: active, phase: cook }
+  - { id: fry-potatoes, durationMin: 10, type: active, phase: cook }
+  - { id: soften-onion, durationMin: 12, type: "parallel-with:fry-potatoes", phase: cook }
+  - { id: add-cod, durationMin: 4, type: active, phase: cook }
+  - { id: add-egg, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The cod can be soaked, poached and flaked a day ahead and kept in the fridge. The potatoes are best fried on the day, and the eggs are added only when the dish is to be eaten.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: add-egg
+      text: The eggs are stirred in off a low heat, so that they set only from the warmth of the cod and potatoes. The dish should be creamy and moist, with the egg a soft sauce binding the other ingredients and not a dry scramble.
+  commonPitfalls:
+    - stepId: soak-cod
+      text: Salt cod that has not soaked long enough makes the whole dish too salty to eat, and no seasoning can fix that. If a corner of the cooked fish tastes sharply salty, soak it further before it goes into the eggs.
+---
+
+<Step id="soak-cod">
+  Cover the <Qty ref="cod"/> with cold water in a bowl and leave it in the fridge for
+  <Dur step="soak-cod"/>, changing the water several times, to draw out the curing salt.
+</Step>
+
+<Step id="poach-cod">
+  Drain the cod, cover it with fresh cold water in a pan and heat gently until the water just
+  trembles. Poach for <Dur step="poach-cod"/> without boiling, then lift out the cod, remove
+  the skin and bones and shred it into small flakes.
+</Step>
+
+<Step id="fry-potatoes">
+  Heat the <Qty ref="frying-oil"/> to <Temp c={180}/> and fry the <Qty ref="potato"/> in
+  small batches for <Dur step="fry-potatoes"/> in all, until pale gold and crisp. Drain on
+  paper towels.
+</Step>
+
+<Step id="soften-onion">
+  While the potatoes fry, warm the <Qty ref="olive-oil"/> in a wide, deep frying pan and
+  cook the <Qty ref="onion"/> over a gentle heat for <Dur step="soften-onion"/>, stirring
+  now and then, until soft and translucent but not coloured. Add the <Qty ref="garlic"/> for
+  the last minute.
+</Step>
+
+<Step id="add-cod">
+  Stir the flaked cod into the onion and warm it through for <Dur step="add-cod"/>, then
+  take the pan off the heat and stir in most of the fried potatoes.
+</Step>
+
+<Step id="add-egg">
+  Pour the <Qty ref="eggs"/> over the mixture and return the pan to a very low heat. Stir
+  continuously for <Dur step="add-egg"/>, until the egg is just set but still creamy. Fold in
+  the <Qty ref="olives"/>, <Qty ref="parsley"/> and <Qty ref="pepper"/>, and serve at once,
+  topped with the rest of the potatoes.
+</Step>

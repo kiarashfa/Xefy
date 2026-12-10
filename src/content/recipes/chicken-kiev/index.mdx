@@ -1,0 +1,159 @@
+---
+title: Chicken Kyiv
+subtitle: A breast of chicken rolled around a core of garlic and herb butter, crumbed, fried until golden, and baked so that it spurts butter when cut. One serving is one breast.
+label: Deep-fried
+defaultServings: 4
+difficulty: Hard
+tags:
+  cuisine: [ukrainian]
+  course: [main-course]
+  method: [deep-frying]
+names:
+  alsoKnownAs:
+    - { name: Chicken Kiev, region: United Kingdom, lang: en }
+    - { name: Котлета по-київськи, region: Ukraine, lang: uk }
+  notToBeConfusedWith:
+    - name: Wiener Schnitzel
+      note: A thin veal cutlet, breaded and fried flat with nothing inside it; Chicken Kyiv is a rolled chicken breast enclosing a butter filling.
+      slugRef: wiener-schnitzel
+    - name: Chicken cordon bleu
+      note: A breaded chicken breast filled with ham and cheese, where Chicken Kyiv is filled with melted garlic butter alone.
+  searchOnly: ["kotleta po kyivsky", "kotlet po kiyivsky", "chicken kiev recipe"]
+image:
+  src: images/recipes/chicken-kiev.webp
+  alt: "A breadcrumbed chicken Kiev with a paper frill on the bone end, on a floral-rimmed plate with broccoli, roasted pepper strips and two potato croquettes"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-breast
+    form: raw
+    amount: 700
+    unit: g
+    note: skinless, boneless breasts
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 130
+    unit: g
+    note: very soft
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 12
+    unit: g
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 12
+    unit: g
+    note: finely chopped
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 6
+    unit: g
+    note: finely chopped
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 9
+    unit: g
+    portions:
+      - { id: salt-butter, amount: 2 }
+      - { id: salt-chicken, amount: 5 }
+      - { id: salt-coating, amount: 2 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 50
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: breadcrumbs
+    ingredientRef: breadcrumbs
+    form: dried-plain
+    amount: 120
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.08
+    consumedFractionNote: "Most deep-frying oil stays in the pan; the crumb coating absorbs only a small fraction, which is an editorial estimate."
+steps:
+  - { id: make-butter, durationMin: 8, type: active, phase: prep }
+  - { id: chill-butter, durationMin: 60, type: passive }
+  - { id: stuff-chicken, durationMin: 20, type: active, phase: prep }
+  - { id: coat, durationMin: 12, type: active, phase: prep }
+  - { id: chill-coated, durationMin: 30, type: passive }
+  - { id: fry, durationMin: 8, type: active, phase: cook }
+  - { id: bake, durationMin: 12, type: passive }
+makeAhead:
+  aheadInstructions: The coated, uncooked breasts can be refrigerated overnight and fried straight from the cold; the cold butter is what keeps the filling from leaking.
+  freezable: true
+  freezeInstructions: Freeze the coated, uncooked breasts on a tray, then bag them. Fry from frozen, then bake for a few minutes longer.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: chill-butter
+      text: A frozen-hard core of butter takes longest to melt in the frying, which gives the crust time to set before the butter is liquid enough to push through it.
+  commonPitfalls:
+    - stepId: stuff-chicken
+      text: Any gap in the seal lets the butter escape into the oil as soon as it melts; press the edges of the chicken firmly around the filling and check for holes before crumbing.
+---
+
+<Step id="make-butter">
+  Mix the <Qty ref="butter"/> with the <Qty ref="garlic"/>, the <Qty ref="parsley"/>,
+  the <Qty ref="dill"/>, the <Qty ref="lemon-juice"/> and the <Qty ref="salt-butter"/>
+  until even, over <Dur step="make-butter"/>. Shape it into short, thick logs, one for
+  each breast, wrap them and put them in the freezer.
+</Step>
+
+<Step id="chill-butter">
+  Freeze the butter for <Dur step="chill-butter"/>, until solid.
+</Step>
+
+<Step id="stuff-chicken">
+  Take the <Qty ref="chicken"/> and cut each breast open horizontally, leaving one side
+  joined, then open it out like a book. Beat each between two sheets of film to an even, thin escalope, taking
+  <Dur step="stuff-chicken"/> in all, and season with the <Qty ref="salt-chicken"/> and
+  the <Qty ref="pepper"/>. Put a log of the frozen butter on each, fold in the sides and
+  roll up tightly, pressing the edges to seal the butter completely inside.
+</Step>
+
+<Step id="coat">
+  Roll each stuffed breast in the <Qty ref="flour"/> mixed with the
+  <Qty ref="salt-coating"/>, then dip in the <Qty ref="egg"/>, then coat firmly in the
+  <Qty ref="breadcrumbs"/>. Dip once more in any egg left and coat again in crumbs,
+  taking <Dur step="coat"/> in all, to make a thick seal.
+</Step>
+
+<Step id="chill-coated">
+  Refrigerate the breasts on a tray for <Dur step="chill-coated"/>, until the coating
+  has set.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="frying-oil"/> to <Temp c={170}/> in a deep pan. Fry the breasts in
+  batches for <Dur step="fry"/>, turning once, until deep golden. Lift out onto a rack.
+</Step>
+
+<Step id="bake">
+  Finish the breasts on a baking tray at <Temp c={180}/> for <Dur step="bake"/>, until
+  cooked through. Rest them for a few minutes before serving, so the butter is liquid
+  but not scalding.
+</Step>

@@ -1,0 +1,131 @@
+---
+title: Blini
+subtitle: Small, yeast-raised pancakes of buckwheat and wheat flour, fried in butter and served with more melted butter and soured cream. One serving is one plate of blini.
+label: Yeasted buckwheat
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [russian]
+  course: [starter, breakfast]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Блины, region: Russia, lang: ru }
+  notToBeConfusedWith:
+    - name: Crêpes
+      note: The French thin, unleavened batter pancake, rolled or folded, where blini are small, thick and raised with yeast.
+      slugRef: crepes-sucrees
+  searchOnly: ["bliny", "blinis", "russian pancakes", "buckwheat blini"]
+image:
+  src: images/recipes/blini.webp
+  alt: "A stack of golden, finely holed Russian pancakes on a patterned plate, on a daisy-print tablecloth"
+ingredients:
+  - id: buckwheat
+    ingredientRef: buckwheat-flour
+    form: whole
+    amount: 100
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 100
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 400
+    unit: ml
+    note: warmed
+    portions:
+      - { id: milk-sponge, amount: 200 }
+      - { id: milk-batter, amount: 200 }
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 5
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 90
+    unit: g
+    portions:
+      - { id: butter-batter, amount: 20, note: melted }
+      - { id: butter-frying, amount: 30 }
+      - { id: butter-serving, amount: 40, note: melted, to serve }
+  - id: soured-cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 160
+    unit: g
+    note: to serve
+steps:
+  - { id: make-sponge, durationMin: 5, type: active, phase: prep }
+  - { id: rest-sponge, durationMin: 60, type: passive }
+  - { id: make-batter, durationMin: 6, type: active, phase: prep }
+  - { id: rise-batter, durationMin: 40, type: passive }
+  - { id: fry, durationMin: 25, type: active, phase: cook }
+  - { id: serve, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The batter can be left to rise slowly in the refrigerator overnight; let it come back to room temperature before frying.
+  freezable: true
+  freezeInstructions: Freeze cooled blini in a stack with paper between the layers, then bag them.
+  reheatInstructions: Warm them briefly in a low oven or a dry pan before serving.
+notes:
+  techniqueRationale:
+    - stepId: rest-sponge
+      text: Starting the yeast in a loose sponge of buckwheat flour and milk gives it time to develop flavour before the wheat flour is added, which is what gives blini their faintly sour taste and light crumb.
+  commonPitfalls:
+    - stepId: fry
+      text: Stirring the risen batter knocks out the air that makes the blini fluffy; ladle it from the surface and do not mix it again.
+---
+
+<Step id="make-sponge">
+  Stir the <Qty ref="yeast"/> and the <Qty ref="sugar"/> into the <Qty ref="milk-sponge"/>
+  in a large bowl, then beat in the <Qty ref="buckwheat"/> until smooth, taking
+  <Dur step="make-sponge"/>.
+</Step>
+
+<Step id="rest-sponge">
+  Cover the bowl and leave the sponge in a warm place for <Dur step="rest-sponge"/>,
+  until bubbling and risen.
+</Step>
+
+<Step id="make-batter">
+  Beat the <Qty ref="flour"/>, the <Qty ref="salt"/>, the <Qty ref="egg"/>, the
+  <Qty ref="butter-batter"/> and the <Qty ref="milk-batter"/> into the sponge over
+  <Dur step="make-batter"/>, to a smooth, thick batter.
+</Step>
+
+<Step id="rise-batter">
+  Cover the batter and leave it again for <Dur step="rise-batter"/>, until it has risen
+  and is full of bubbles.
+</Step>
+
+<Step id="fry">
+  Heat a heavy frying pan over a medium heat and brush with a little of the
+  <Qty ref="butter-frying"/>. Ladle in small rounds of batter and cook until bubbles
+  break the surface and the underside is golden, then turn and cook the other side,
+  working through all the batter over <Dur step="fry"/>. Keep the blini warm under a
+  cloth.
+</Step>
+
+<Step id="serve">
+  Serve the blini hot, with the <Qty ref="butter-serving"/> and the
+  <Qty ref="soured-cream"/>, in <Dur step="serve"/>.
+</Step>

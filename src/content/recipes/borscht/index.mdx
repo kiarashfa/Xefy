@@ -1,0 +1,178 @@
+---
+title: Borshch
+subtitle: Ukraine's beetroot soup, built on a meat broth with a fried base of beetroot, carrot and onion, then cabbage and potato, and served with soured cream and dill. One serving is one bowl.
+label: Ukrainian
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [ukrainian]
+  course: [soup, main-course]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Борщ, region: Ukraine, lang: uk }
+  notToBeConfusedWith:
+    - name: Barszcz czysty
+      note: The Polish clear beetroot broth, strained and soured to a ruby-red consommé, drunk from a cup or served with small filled dumplings; borshch is a thick soup of vegetables and meat.
+  searchOnly: ["borscht", "borsch", "borsht", "ukrainian borscht", "beetroot soup"]
+image:
+  src: images/recipes/borscht.webp
+  alt: "Deep red beetroot soup in a white bowl, topped with a spoonful of soured cream and a sprig of parsley"
+ingredients:
+  - id: beef
+    ingredientRef: beef-shank
+    form: raw
+    amount: 500
+    unit: g
+    note: boneless shin, in one piece
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2200
+    unit: ml
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 15
+    unit: g
+    portions:
+      - { id: salt-broth, amount: 8 }
+      - { id: salt-finish, amount: 7 }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 35
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 150
+    unit: g
+    note: coarsely grated
+  - id: beetroot
+    ingredientRef: beetroot
+    form: raw
+    amount: 400
+    unit: g
+    note: peeled and coarsely grated
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 30
+    unit: g
+  - id: vinegar
+    ingredientRef: white-vinegar
+    form: distilled
+    amount: 15
+    unit: ml
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and diced
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 250
+    unit: g
+    note: finely shredded
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 10
+    unit: g
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+    portions:
+      - { id: dill-soup, amount: 7 }
+      - { id: dill-serve, amount: 8 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1.5
+    unit: g
+  - id: soured-cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 150
+    unit: g
+    note: to serve
+steps:
+  - { id: simmer-broth, durationMin: 105, type: passive }
+  - { id: prepare-vegetables, durationMin: 25, type: "parallel-with:simmer-broth", phase: prep }
+  - { id: fry-base, durationMin: 18, type: active, phase: cook }
+  - { id: add-potato, durationMin: 15, type: passive }
+  - { id: add-cabbage, durationMin: 15, type: passive }
+  - { id: finish, durationMin: 8, type: active, phase: cook }
+  - { id: rest, durationMin: 20, type: passive }
+makeAhead:
+  aheadInstructions: Borshch is better the next day, when the flavours have settled; keep the soured cream and dill separate until serving.
+  freezable: true
+  freezeInstructions: Freeze the soup without the potato, which turns grainy, and without the soured cream and dill.
+  reheatInstructions: Reheat gently to a simmer, stirring in freshly diced boiled potato if it was left out.
+notes:
+  techniqueRationale:
+    - stepId: fry-base
+      text: A little vinegar added to the frying beetroot keeps its pigment red; left neutral, the colour fades to brown during the long cook.
+  commonPitfalls:
+    - stepId: finish
+      text: Boiling the soup hard after the beetroot is in dulls its colour and toughens the vegetables; the pot should only simmer.
+---
+
+<Step id="simmer-broth">
+  Put the <Qty ref="beef"/>, the <Qty ref="water"/>, the <Qty ref="bay"/> and the
+  <Qty ref="salt-broth"/> in a large pot. Bring slowly to the boil, skim the foam, then
+  simmer gently, partly covered, for <Dur step="simmer-broth"/>, until the beef is
+  tender.
+</Step>
+
+<Step id="prepare-vegetables">
+  While the broth cooks, chop the <Qty ref="onion"/>, grate the <Qty ref="carrot"/> and
+  the <Qty ref="beetroot"/>, dice the <Qty ref="potato"/> and shred the
+  <Qty ref="cabbage"/>, over <Dur step="prepare-vegetables"/>.
+</Step>
+
+<Step id="fry-base">
+  Heat the <Qty ref="oil"/> in a wide pan and cook the onion and carrot for a few
+  minutes. Add the beetroot, the <Qty ref="tomato-puree"/> and the <Qty ref="vinegar"/>
+  and fry gently for <Dur step="fry-base"/>, stirring often, until the beetroot has
+  softened and the base is glossy.
+</Step>
+
+<Step id="add-potato">
+  Lift the beef out of the broth and keep it warm. Add the diced potato to the broth and
+  simmer for <Dur step="add-potato"/>, until just beginning to soften.
+</Step>
+
+<Step id="add-cabbage">
+  Add the shredded cabbage and the fried base to the pot and simmer for
+  <Dur step="add-cabbage"/>, until the cabbage and potato are tender.
+</Step>
+
+<Step id="finish">
+  Cut the beef into pieces and return it to the pot. Stir in the <Qty ref="garlic"/>, the
+  <Qty ref="pepper"/>, the <Qty ref="salt-finish"/> and the <Qty ref="dill-soup"/>. Simmer for
+  <Dur step="finish"/>, taste for seasoning and take the pot off the heat.
+</Step>
+
+<Step id="rest">
+  Cover the pot and leave the borshch to stand for <Dur step="rest"/>. Serve in warm
+  bowls, each with a spoonful of the <Qty ref="soured-cream"/> and a scatter of the
+  <Qty ref="dill-serve"/>.
+</Step>

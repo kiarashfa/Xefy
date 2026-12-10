@@ -1,0 +1,136 @@
+---
+# Raw, cold and uncooked: very lean lamb pounded or minced to a paste with fine bulgur.
+# This version carries a food-safety note because it contains no cooked step at all.
+label: Nayyeh
+defaultServings: 4
+difficulty: Hard
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-leg
+    form: raw
+    amount: 400
+    unit: g
+    note: the freshest, leanest leg meat, trimmed of all fat and sinew
+  - id: bulgur
+    ingredientRef: bulgur
+    form: fine
+    amount: 100
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 180
+    unit: ml
+    portions:
+      - { id: water-soak, amount: 150, note: cold, for soaking the bulgur }
+      - { id: water-ice, amount: 30, note: iced, for working the paste }
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 60
+    unit: g
+    note: grated
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 1
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1.5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 15
+    unit: g
+    portions:
+      - { id: mint-mix, amount: 8, note: finely chopped }
+      - { id: mint-serve, amount: 7, note: whole leaves, to serve }
+  - id: basil
+    ingredientRef: basil
+    form: fresh
+    amount: 8
+    unit: g
+    note: finely chopped
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 30
+    unit: ml
+  - id: spring-onions
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 60
+    unit: g
+    note: trimmed, to serve
+  - id: pita
+    ingredientRef: pita-bread
+    form: white
+    amount: 160
+    unit: g
+    note: to serve
+steps:
+  - { id: source-lamb, durationMin: 8, type: active, phase: prep }
+  - { id: soak-bulgur, durationMin: 15, type: "parallel-with:source-lamb", phase: rest }
+  - { id: mince-lamb, durationMin: 15, type: active, phase: prep }
+  - { id: work-paste, durationMin: 12, type: active, phase: prep }
+  - { id: plate, durationMin: 5, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: Not suitable for making ahead. The raw mixture is prepared and eaten on the same day, and not kept.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: work-paste
+      text: Working the meat with a little iced water and the soaked bulgur binds it into a smooth, cohesive paste that holds a shape on the plate. The iced water also keeps the meat cold while it is worked.
+  commonPitfalls:
+    - stepId: source-lamb
+      text: "Safety: this dish is raw lamb and is never cooked. Raw meat can carry bacteria such as Salmonella and E. coli and parasites such as Toxoplasma, which cooking would destroy and this recipe does not. Pregnant women, young children, older adults and anyone with a weakened immune system should not eat it. Buy the lamb fresh from a butcher who knows it is for eating raw, mince it yourself, keep it cold throughout, and eat it the day it is made."
+---
+
+<Step id="source-lamb">
+  Food safety first: this dish is made from raw lamb that is not cooked at any point, and
+  it should be prepared and eaten only by healthy adults. Use the <Qty ref="lamb"/> the same
+  day it is bought, from a butcher who knows it is for eating raw. Trim away every scrap
+  of fat and sinew, and keep the meat in the refrigerator, below <Temp c={5}/>, until the moment
+  it is minced. Work on clean, chilled equipment and a scrubbed board. Allow
+  <Dur step="source-lamb"/> for trimming.
+</Step>
+
+<Step id="soak-bulgur">
+  Meanwhile, rinse the <Qty ref="bulgur"/> and cover it with the <Qty ref="water-soak"/>. After
+  <Dur step="soak-bulgur"/>, drain it and squeeze out as much water as you can.
+</Step>
+
+<Step id="mince-lamb">
+  Cut the cold lamb into small cubes and mince it twice through the finest plate of a
+  chilled grinder, or chop it with a heavy knife until it is paste-like, taking
+  <Dur step="mince-lamb"/> in all. Return it to the refrigerator if it warms at any point.
+</Step>
+
+<Step id="work-paste">
+  Work the minced lamb with the <Qty ref="onion"/>, <Qty ref="allspice"/>,
+  <Qty ref="cinnamon"/>, <Qty ref="pepper"/>, <Qty ref="salt"/>, <Qty ref="mint-mix"/>,
+  <Qty ref="basil"/> and the squeezed bulgur, adding the <Qty ref="water-ice"/> a little at
+  a time. Knead for <Dur step="work-paste"/>, until smooth, pale and cohesive.
+</Step>
+
+<Step id="plate">
+  Spread or mound the kibbeh on a plate, make a shallow well in the centre and fill it with
+  the <Qty ref="olive-oil"/>. Surround with the <Qty ref="spring-onions"/>, the
+  <Qty ref="mint-serve"/> and the warm <Qty ref="pita"/>, and serve at once, chilled, in
+  <Dur step="plate"/>.
+</Step>

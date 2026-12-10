@@ -1,0 +1,57 @@
+{
+  "id": "lima-beans",
+  "name": "Lima Beans",
+  "proseName": "lima beans",
+  "category": "pulse",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "tinned",
+      "label": "Tinned or jarred, large",
+      "proseQualifier": "tinned",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174254",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174254/nutrients",
+      "sourceNote": "USDA's record for large lima beans, canned, which is the closest published match to the large white lima bean sold jarred or tinned in Spain as garrofón.",
+      "nutritionPer100g": {
+        "kcal": 79,
+        "protein": 4.93,
+        "fat": 0.17,
+        "carbs": 14.91,
+        "fiber": 4.8,
+        "calcium": 21,
+        "iron": 1.81,
+        "magnesium": 39,
+        "phosphorus": 74,
+        "potassium": 220,
+        "sodium": 336,
+        "zinc": 0.65,
+        "copper": 0.18,
+        "manganese": 0.363,
+        "seleniumMcg": 4.5,
+        "vitaminC": 0,
+        "thiamin": 0.055,
+        "riboflavin": 0.034,
+        "niacin": 0.261,
+        "vitaminB6": 0.091,
+        "folateMcg": 50,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminDMcg": 0,
+        "saturatedFat": 0.039,
+        "monounsaturatedFat": 0.015,
+        "polyunsaturatedFat": 0.074,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 241,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/lima-beans-thumb.webp"
+}

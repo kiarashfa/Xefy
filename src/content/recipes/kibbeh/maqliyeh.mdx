@@ -1,0 +1,158 @@
+---
+# The same bulgur shell and lamb filling as the baked tray, shaped by hand into hollow
+# torpedoes and deep-fried until the outside is crisp.
+label: Maqliyeh
+defaultServings: 6
+difficulty: Hard
+ingredients:
+  - id: bulgur
+    ingredientRef: bulgur
+    form: fine
+    amount: 250
+    unit: g
+  - id: shell-lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 400
+    unit: g
+    note: lean, from the leg or shoulder, minced twice
+  - id: shell-onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: grated
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 5
+    unit: g
+    portions:
+      - { id: allspice-shell, amount: 3 }
+      - { id: allspice-filling, amount: 2 }
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2.5
+    unit: g
+    portions:
+      - { id: cinnamon-shell, amount: 1.5 }
+      - { id: cinnamon-filling, amount: 1 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2.5
+    unit: g
+    portions:
+      - { id: pepper-shell, amount: 1.5 }
+      - { id: pepper-filling, amount: 1 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 11
+    unit: g
+    portions:
+      - { id: salt-shell, amount: 8 }
+      - { id: salt-filling, amount: 3 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 360
+    unit: ml
+    portions:
+      - { id: water-soak, amount: 300, note: cold, for soaking the bulgur }
+      - { id: water-ice, amount: 60, note: iced, for working the shell paste }
+  - id: filling-lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 250
+    unit: g
+  - id: filling-onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: pine-nuts
+    ingredientRef: pine-nuts
+    form: shelled
+    amount: 40
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 25
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 1000
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: Most deep-frying oil stays in the pan; absorption into the shell varies with the oil temperature. This is an editorial estimate rather than a sourced figure.
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 250
+    unit: g
+    note: to serve, cold
+steps:
+  - { id: soak-bulgur, durationMin: 15, type: passive }
+  - { id: cook-filling, durationMin: 15, type: "parallel-with:soak-bulgur", phase: cook }
+  - { id: make-shell, durationMin: 15, type: active, phase: prep }
+  - { id: shape, durationMin: 30, type: active, phase: prep }
+  - { id: chill, durationMin: 30, type: passive }
+  - { id: fry, durationMin: 20, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The shaped, unfried kibbeh keep for a day in the refrigerator, loosely covered, and are best fried straight from the cold.
+  freezable: true
+  freezeInstructions: Freeze the shaped, unfried kibbeh on a tray, then bag them. Fry from frozen at a slightly lower temperature, for a little longer.
+  reheatInstructions: Reheat on a rack in a hot oven until crisp and hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: chill
+      text: Chilling the shaped kibbeh firms the shell before it meets the hot oil, so it sets on contact instead of slumping or bursting.
+  commonPitfalls:
+    - stepId: fry
+      text: Oil that is too cool lets the shell soak and fall apart; oil that is too hot browns the outside before the centre is hot. Keep it steady, fry a few at a time, and do not crowd the pan.
+---
+
+<Step id="soak-bulgur">
+  Rinse the <Qty ref="bulgur"/> in a sieve, then cover with the <Qty ref="water-soak"/>
+  and leave for <Dur step="soak-bulgur"/>. Drain, then squeeze out as much water as you
+  can with your hands.
+</Step>
+
+<Step id="cook-filling">
+  Melt the <Qty ref="ghee"/> in a pan over a medium heat and soften the
+  <Qty ref="filling-onion"/> for a few minutes. Add the <Qty ref="pine-nuts"/> and fry
+  until golden, then the <Qty ref="filling-lamb"/>, and cook for <Dur step="cook-filling"/>
+  until browned and dry, breaking it up. Season with the <Qty ref="allspice-filling"/>,
+  <Qty ref="cinnamon-filling"/>, <Qty ref="pepper-filling"/> and <Qty ref="salt-filling"/>.
+  Cool completely.
+</Step>
+
+<Step id="make-shell">
+  In a food processor, work the <Qty ref="shell-lamb"/>, <Qty ref="shell-onion"/>,
+  <Qty ref="allspice-shell"/>, <Qty ref="cinnamon-shell"/>, <Qty ref="pepper-shell"/> and
+  <Qty ref="salt-shell"/> to a smooth paste in batches, adding the squeezed bulgur and a splash of
+  the <Qty ref="water-ice"/> as needed. Allow <Dur step="make-shell"/> to bring it to a smooth, sticky consistency.
+</Step>
+
+<Step id="shape">
+  With wet hands, take a small ball of the paste, make a hole in it with a wet finger and
+  work the walls thin around it, turning it into a cup. Fill with a spoonful of the filling,
+  pinch the opening closed and roll gently into a torpedo about <Len cm={9}/> long, pointed at
+  both ends. Shape all of the kibbeh over <Dur step="shape"/>.
+</Step>
+
+<Step id="chill">
+  Arrange the shaped kibbeh on a tray without touching and refrigerate for
+  <Dur step="chill"/> to firm up.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pan to <Temp c={180}/>. Fry the
+  kibbeh a few at a time for <Dur step="fry"/> in all, turning once or twice, until deep
+  brown and crisp. Drain on paper and serve hot with the <Qty ref="yoghurt"/>.
+</Step>

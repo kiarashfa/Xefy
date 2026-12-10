@@ -1,0 +1,124 @@
+---
+title: Patatas Bravas
+subtitle: Cubes of potato fried in olive oil until crisp and covered with a hot, smoky paprika sauce, served as a tapa; a serving is a quarter of the plate.
+label: Madrid bar style
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [spanish]
+  course: [starter, snack, side]
+  method: [deep-frying, simmering]
+names:
+  notToBeConfusedWith:
+    - name: Patatas alioli
+      note: Fried potatoes with garlic mayonnaise in place of the red sauce, the form in which the dish is often served in Barcelona and Valencia. It has no paprika heat.
+  searchOnly: ["bravas", "spicy potatoes", "patata brava", "spanish potatoes"]
+image:
+  src: images/recipes/patatas-bravas.webp
+  alt: "Close view of golden fried potato chunks in a green-rimmed dish, topped with a spoonful of white garlic mayonnaise and a spicy orange dusting"
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 800
+    unit: g
+    note: peeled and cut into even cubes
+    consumedFraction: 0.85
+    consumedFractionNote: Peeling and trimming discards part of the weight. This is an editorial estimate of the share that is eaten.
+  - id: frying-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 600
+    unit: ml
+    consumedFraction: 0.15
+    consumedFractionNote: Most frying oil stays in the pan; what is eaten is what the potatoes absorb and carry out on their surface, plus the few spoonfuls drawn off to make the sauce.
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 6
+    unit: g
+    note: finely chopped
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 15
+    unit: g
+  - id: smoked-paprika
+    ingredientRef: paprika
+    form: smoked
+    amount: 6
+    unit: g
+  - id: cayenne
+    ingredientRef: cayenne-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 250
+    unit: ml
+    note: hot
+  - id: vinegar
+    ingredientRef: sherry-vinegar
+    form: standard
+    amount: 10
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: salt-sauce, amount: 2 }
+      - { id: salt-potatoes, amount: 4 }
+steps:
+  - { id: cut-potatoes, durationMin: 8, type: active, phase: prep }
+  - { id: fry-first, durationMin: 14, type: active, phase: cook }
+  - { id: make-sauce, durationMin: 12, type: "parallel-with:fry-first", phase: cook }
+  - { id: fry-second, durationMin: 6, type: active, phase: cook }
+  - { id: combine, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce keeps for three days in the fridge and reheats in a small pan with a splash of water. The potatoes can be fried the first time up to two hours ahead and left to cool on a rack.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: fry-first
+      text: Frying twice, first gently and then hot, cooks the potato through at the lower temperature and leaves the surface to crisp at the higher one, so the cubes stay fluffy inside and stay crisp under the sauce.
+  commonPitfalls:
+    - stepId: make-sauce
+      text: Paprika burns in seconds and turns the whole sauce bitter. It goes into the roux off the heat and the stock follows immediately.
+---
+
+<Step id="cut-potatoes">
+  Cut the <Qty ref="potato"/> into cubes of about <Len cm={3}/>, rinse them briefly under
+  cold water and dry them thoroughly. This takes <Dur step="cut-potatoes"/>.
+</Step>
+
+<Step id="fry-first">
+  Heat the <Qty ref="frying-oil"/> in a deep pan to <Temp c={140}/>. Fry the potatoes in
+  batches for <Dur step="fry-first"/> in all, until tender when pierced and only just
+  coloured. Lift them onto a rack to drain.
+</Step>
+
+<Step id="make-sauce">
+  While the potatoes cook, spoon a little of the hot frying oil into a small pan and warm it with the
+  <Qty ref="garlic"/> until it smells sweet. Stir in the <Qty ref="flour"/> for a minute,
+  then take the pan off the heat and stir in the <Qty ref="smoked-paprika"/> and the
+  <Qty ref="cayenne"/>. Pour in the <Qty ref="stock"/> at once, whisking, return to the heat
+  and simmer for <Dur step="make-sauce"/>, until thick and glossy. Stir in the
+  <Qty ref="vinegar"/> and <Qty ref="salt-sauce"/>, and keep warm.
+</Step>
+
+<Step id="fry-second">
+  Raise the oil to <Temp c={190}/> and fry the potatoes again in batches for
+  <Dur step="fry-second"/> in all, until deep golden and crisp. Drain well.
+</Step>
+
+<Step id="combine">
+  Toss the potatoes with <Qty ref="salt-potatoes"/>, pile them on a warm plate and pour over
+  the sauce, or serve it alongside. Eat at once, while the potatoes are crisp, which takes
+  <Dur step="combine"/> to plate.
+</Step>

@@ -1,0 +1,125 @@
+---
+title: Boerewors
+subtitle: South Africa's coarse, coriander-spiced beef and pork sausage, stuffed into a long natural casing, coiled and grilled whole over a fire. One serving is one portion of the sausage.
+label: Beef and pork
+defaultServings: 8
+difficulty: Medium
+tags:
+  cuisine: [south-african]
+  course: [main-course]
+  method: [grilling]
+names:
+  alsoKnownAs:
+    - { name: Boerie, region: South Africa, lang: af }
+  notToBeConfusedWith:
+    - name: Droëwors
+      note: The air-dried version of the sausage, hung until hard and eaten as a snack like biltong; boerewors is fresh and cooked before eating.
+  searchOnly: ["boerewors sausage", "south african sausage", "farmers sausage", "boerie roll"]
+image:
+  src: images/recipes/boerewors.webp
+  alt: "Coiled raw boerewors sausages cooking on a grill over glowing coals"
+ingredients:
+  - id: beef
+    ingredientRef: beef-chuck
+    form: raw
+    amount: 800
+    unit: g
+    note: cold, minced coarsely
+  - id: pork
+    ingredientRef: pork-belly
+    form: raw
+    amount: 400
+    unit: g
+    note: cold, skinned and minced coarsely
+  - id: coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 12
+    unit: g
+    note: toasted and coarsely ground
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 5
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 2
+    unit: g
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 2
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    note: ground
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 22
+    unit: g
+  - id: vinegar
+    ingredientRef: malt-vinegar
+    form: malt
+    amount: 60
+    unit: ml
+steps:
+  - { id: mince, durationMin: 20, type: active, phase: prep }
+  - { id: season, durationMin: 10, type: active, phase: prep }
+  - { id: chill, durationMin: 60, type: passive }
+  - { id: stuff, durationMin: 30, type: active, phase: prep }
+  - { id: rest, durationMin: 480, type: passive }
+  - { id: grill, durationMin: 25, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The stuffed sausage matures in the refrigerator for a day or two before cooking, and the flavour of the spices deepens.
+  freezable: true
+  freezeInstructions: Freeze the raw, coiled sausage tightly wrapped. Thaw overnight in the refrigerator before cooking.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: chill
+      text: Keeping the meat and fat very cold while it is mixed stops the fat from smearing, which is what gives boerewors its coarse, open texture and keeps it juicy on the fire.
+  commonPitfalls:
+    - stepId: grill
+      text: Pricking the casing or cutting the coil before it is cooked lets the fat and juices run out and leaves the sausage dry; cook it whole and turn it gently.
+---
+
+<Step id="mince">
+  Cut the <Qty ref="beef"/> and the <Qty ref="pork"/> into strips and put them in the
+  freezer until stiff but not frozen. Mince them through the coarse plate of a mincer in
+  <Dur step="mince"/>, collecting them in a cold bowl.
+</Step>
+
+<Step id="season">
+  Mix the <Qty ref="coriander"/>, the <Qty ref="pepper"/>, the <Qty ref="nutmeg"/>, the
+  <Qty ref="allspice"/>, the <Qty ref="cloves"/> and the <Qty ref="salt"/> into the meat
+  with the <Qty ref="vinegar"/>, working it with cold hands for <Dur step="season"/> until
+  the mixture is just sticky.
+</Step>
+
+<Step id="chill">
+  Cover the mixture and refrigerate it for <Dur step="chill"/>, until very cold.
+</Step>
+
+<Step id="stuff">
+  Soak and rinse natural sausage casing, then slide it onto the nozzle of a sausage stuffer.
+  Fill the casing evenly and loosely, in one continuous length, without tying it into
+  links, over <Dur step="stuff"/>. Prick any trapped air bubbles with a pin and coil the
+  sausage into a flat spiral.
+</Step>
+
+<Step id="rest">
+  Refrigerate the coiled sausage uncovered for <Dur step="rest"/>, so that the casing dries
+  slightly and the flavours settle.
+</Step>
+
+<Step id="grill">
+  Cook the coil whole over medium coals, or in a heavy pan or an oven at
+  <Temp c={200}/>, for <Dur step="grill"/>, turning it once and gently, until browned all
+  over and cooked through. Cut into lengths to serve.
+</Step>

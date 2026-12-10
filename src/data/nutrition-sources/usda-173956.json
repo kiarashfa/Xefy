@@ -1,0 +1,145 @@
+{
+  "sourceDataset": "USDA FDC SR Legacy",
+  "sourceId": "173956",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/173956/nutrients",
+  "description": "Cherries, sour, red, canned, light syrup pack, solids and liquids",
+  "category": "Fruits and Fruit Juices",
+  "publicationDate": "4/1/2019",
+  "retrieved": "2026-12-09",
+  "nutritionPer100g": {
+    "kcal": 75,
+    "protein": 0.74,
+    "fat": 0.1,
+    "carbs": 19.3,
+    "fiber": 0.8,
+    "calcium": 10,
+    "iron": 1.32,
+    "magnesium": 6,
+    "phosphorus": 10,
+    "potassium": 95,
+    "sodium": 7,
+    "zinc": 0.07,
+    "copper": 0.068,
+    "manganese": 0.073,
+    "vitaminC": 2,
+    "thiamin": 0.016,
+    "riboflavin": 0.039,
+    "niacin": 0.17,
+    "vitaminB6": 0.044,
+    "folateMcg": 8,
+    "vitaminB12Mcg": 0,
+    "vitaminAMcg": 36,
+    "vitaminDMcg": 0,
+    "saturatedFat": 0.022,
+    "monounsaturatedFat": 0.026,
+    "polyunsaturatedFat": 0.029,
+    "transFat": 0,
+    "cholesterol": 0
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 79.62,
+      "unit": "g"
+    },
+    {
+      "number": "268",
+      "name": "Energy",
+      "amount": 314,
+      "unit": "kJ"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 0.25,
+      "unit": "g"
+    },
+    {
+      "number": "410",
+      "name": "Pantothenic acid",
+      "amount": 0.105,
+      "unit": "mg"
+    },
+    {
+      "number": "417",
+      "name": "Folate, total",
+      "amount": 8,
+      "unit": "µg"
+    },
+    {
+      "number": "431",
+      "name": "Folic acid",
+      "amount": 0,
+      "unit": "µg"
+    },
+    {
+      "number": "432",
+      "name": "Folate, food",
+      "amount": 8,
+      "unit": "µg"
+    },
+    {
+      "number": "319",
+      "name": "Retinol",
+      "amount": 0,
+      "unit": "µg"
+    },
+    {
+      "number": "318",
+      "name": "Vitamin A, IU",
+      "amount": 726,
+      "unit": "IU"
+    },
+    {
+      "number": "324",
+      "name": "Vitamin D (D2 + D3), International Units",
+      "amount": 0,
+      "unit": "IU"
+    },
+    {
+      "number": "612",
+      "name": "SFA 14:0",
+      "amount": 0.001,
+      "unit": "g"
+    },
+    {
+      "number": "613",
+      "name": "SFA 16:0",
+      "amount": 0.015,
+      "unit": "g"
+    },
+    {
+      "number": "614",
+      "name": "SFA 18:0",
+      "amount": 0.005,
+      "unit": "g"
+    },
+    {
+      "number": "617",
+      "name": "MUFA 18:1",
+      "amount": 0.026,
+      "unit": "g"
+    },
+    {
+      "number": "618",
+      "name": "PUFA 18:2",
+      "amount": 0.015,
+      "unit": "g"
+    },
+    {
+      "number": "619",
+      "name": "PUFA 18:3",
+      "amount": 0.014,
+      "unit": "g"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": [
+    {
+      "measure": "gPerCup",
+      "value": 252,
+      "from": "1 cup"
+    }
+  ]
+}

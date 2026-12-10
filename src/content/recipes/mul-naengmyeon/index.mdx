@@ -1,0 +1,191 @@
+---
+title: Mul Naengmyeon
+subtitle: Chewy buckwheat noodles in an icy, lightly sour beef broth with pear, cucumber, pickled radish and egg; one serving is one bowl.
+label: Mul
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [korean]
+  course: [main-course, soup]
+  method: [simmering, no-cook]
+names:
+  alsoKnownAs:
+    - { name: Cold noodle soup, lang: en }
+    - { name: Pyongyang naengmyeon, region: Pyongyang, lang: ko, note: The northern style of the dish, in a mild beef broth. }
+  notToBeConfusedWith:
+    - name: Soba
+      note: Japanese buckwheat noodles, served cold with a dipping sauce and no broth; naengmyeon noodles are thinner, chewier and made with a high proportion of starch, and are served in an icy broth.
+      slugRef: zaru-soba
+  searchOnly: ["naengmyeon", "naengmyun", "naeng myeon", "korean cold noodles", "mul naengmyun", "cold noodle soup"]
+image:
+  src: images/recipes/mul-naengmyeon.webp
+  alt: "A steel bowl of cold mul-naengmyeon: a nest of thin pale noodles in clear icy broth with sliced beef, cucumber and radish"
+ingredients:
+  - id: beef
+    ingredientRef: beef-shank
+    form: raw
+    amount: 400
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: halved
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: smashed
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 20
+    unit: g
+    note: sliced
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    note: cut into lengths
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 20
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    portions:
+      - { id: salt-broth, amount: 6 }
+      - { id: salt-radish, amount: 4, note: for the radish }
+  - id: broth-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 25
+    unit: g
+    portions:
+      - { id: sugar-broth, amount: 15 }
+      - { id: sugar-radish, amount: 10, note: for the radish }
+  - id: vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 75
+    unit: ml
+    portions:
+      - { id: vinegar-broth, amount: 45 }
+      - { id: vinegar-radish, amount: 30, note: for the radish }
+  - id: radish
+    ingredientRef: korean-radish
+    form: raw
+    amount: 200
+    unit: g
+    note: sliced paper-thin
+  - id: noodles
+    ingredientRef: naengmyeon-noodles
+    form: dried
+    amount: 300
+    unit: g
+  - id: pear
+    ingredientRef: korean-pear
+    form: raw
+    amount: 150
+    unit: g
+    note: peeled and cut into thin slices
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 150
+    unit: g
+    note: cut into thin half-moons
+  - id: eggs
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 200
+    unit: g
+    note: boiled, peeled and halved
+  - id: mustard
+    ingredientRef: mustard-powder
+    form: ground
+    amount: 8
+    unit: g
+    note: mixed with a little water to a paste
+  - id: sesame
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 4
+    unit: g
+    note: toasted
+steps:
+  - { id: simmer-broth, durationMin: 90, type: passive }
+  - { id: pickle-radish, durationMin: 8, type: "parallel-with:simmer-broth", phase: prep }
+  - { id: boil-eggs, durationMin: 12, type: "parallel-with:simmer-broth", phase: prep }
+  - { id: chill-broth, durationMin: 180, type: passive }
+  - { id: prep-toppings, durationMin: 12, type: "parallel-with:chill-broth", phase: prep }
+  - { id: cook-noodles, durationMin: 6, type: active, phase: cook }
+  - { id: assemble, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The broth keeps for two days in the refrigerator, and is better the second day. The noodles must be boiled and rinsed just before serving.
+  freezable: true
+  freezeInstructions: Freeze the seasoned broth in a shallow tray, to be broken up into slush at serving. The noodles and toppings are not frozen.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: chill-broth
+      text: Cold dulls salt and sweetness, so the broth is seasoned noticeably stronger than a hot soup would be and tasted only once it is properly cold. Seasoned warm, it turns out flat in the bowl.
+  commonPitfalls:
+    - stepId: cook-noodles
+      text: Naengmyeon noodles go limp quickly and turn gluey if left in warm water. Rinse them in plenty of cold running water, rubbing them to wash off the surface starch, and drain well so the broth is not diluted.
+---
+
+<Step id="simmer-broth">
+  Put the <Qty ref="beef"/>, <Qty ref="onion"/>, <Qty ref="garlic"/>,
+  <Qty ref="ginger"/>, <Qty ref="spring-onion"/> and <Qty ref="water"/> in a pot and bring to the boil.
+  Skim, then lower the heat and simmer, partly covered, for <Dur step="simmer-broth"/>, until the
+  beef is tender. Lift out the beef and set it aside to cool, then strain the broth.
+</Step>
+
+<Step id="pickle-radish">
+  Toss the <Qty ref="radish"/> with the <Qty ref="salt-radish"/>, <Qty ref="sugar-radish"/>
+  and <Qty ref="vinegar-radish"/>, then leave it to pickle while the broth simmers. Allow
+  <Dur step="pickle-radish"/> to slice and season it.
+</Step>
+
+<Step id="boil-eggs">
+  Boil the <Qty ref="eggs"/> for <Dur step="boil-eggs"/>, cool them under running water, peel and
+  halve them.
+</Step>
+
+<Step id="chill-broth">
+  Stir the <Qty ref="soy"/>, <Qty ref="salt-broth"/>, <Qty ref="sugar-broth"/> and
+  <Qty ref="vinegar-broth"/> into the strained broth. Cool it, then refrigerate for
+  <Dur step="chill-broth"/>, until icy cold. Skim off the fat that sets on the surface.
+</Step>
+
+<Step id="prep-toppings">
+  While the broth chills, slice the cooled beef thinly against the grain, and cut the
+  <Qty ref="pear"/> and <Qty ref="cucumber"/>. Drain the pickled radish. Work for
+  <Dur step="prep-toppings"/>.
+</Step>
+
+<Step id="cook-noodles">
+  Boil the <Qty ref="noodles"/> in plenty of unsalted water for <Dur step="cook-noodles"/>, or until
+  chewy but cooked through. Drain, rinse under cold running water while rubbing the
+  noodles, and drain very well.
+</Step>
+
+<Step id="assemble">
+  Divide the noodles between chilled bowls and arrange the beef, pear, cucumber,
+  radish and eggs on top. Ladle over the cold broth and scatter with the
+  <Qty ref="sesame"/>. Serve with the <Qty ref="mustard"/> on the side, taking
+  <Dur step="assemble"/> to assemble.
+</Step>

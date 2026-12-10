@@ -1,0 +1,116 @@
+---
+title: Latkes
+subtitle: Grated potato and onion bound with egg and matzo meal, fried in shallow oil into crisp-edged pancakes, and served with soured cream. One serving is one plate of latkes.
+label: Potato
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [jewish]
+  course: [side, snack]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Potato pancakes, region: United States, lang: en }
+    - { name: Levivot, region: Israel, lang: he }
+  notToBeConfusedWith:
+    - name: Rösti
+      note: The Swiss grated-potato cake, cooked as one large round in butter, with no egg, onion or binder.
+      slugRef: rosti
+  searchOnly: ["latka", "latkas", "potato latkes", "hanukkah latkes"]
+image:
+  src: images/recipes/latkes.webp
+  alt: "Crisp, lacy golden-brown potato latkes on a white plate beside a small ramekin of chunky cooked apple"
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 800
+    unit: g
+    note: floury, peeled
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: matzo-meal
+    ingredientRef: matzo-meal
+    form: fine
+    amount: 40
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 250
+    unit: ml
+    consumedFraction: 0.2
+    consumedFractionNote: "Most of the shallow-frying oil stays in the pan; the latkes absorb only a fraction, which is an editorial estimate."
+  - id: soured-cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 120
+    unit: g
+    note: to serve
+steps:
+  - { id: grate, durationMin: 15, type: active, phase: prep }
+  - { id: drain, durationMin: 5, type: active, phase: prep }
+  - { id: mix, durationMin: 3, type: active, phase: prep }
+  - { id: fry, durationMin: 25, type: active, phase: cook }
+  - { id: serve, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The grated mixture discolours and weeps within minutes, so it is not made ahead. Fried latkes can be kept warm in a low oven on a rack.
+  freezable: true
+  freezeInstructions: Freeze fried, cooled latkes in a single layer, then bag them.
+  reheatInstructions: Reheat from frozen on a rack in a hot oven until crisp again.
+notes:
+  techniqueRationale:
+    - stepId: drain
+      text: Wrung dry, the grated potato fries to a crisp lace; left wet, it steams in the pan and turns grey and soft.
+  commonPitfalls:
+    - stepId: fry
+      text: Oil that is too cool lets the latkes soak it up and fall apart; wait until a shred of potato sizzles hard as soon as it goes in.
+---
+
+<Step id="grate">
+  Coarsely grate the <Qty ref="potato"/> and the <Qty ref="onion"/> into a large bowl,
+  working quickly over <Dur step="grate"/> so that the potato does not darken.
+</Step>
+
+<Step id="drain">
+  Tip the grated mixture into a clean cloth and wring out as much liquid as possible
+  over <Dur step="drain"/>. Pour off the liquid, keeping the starch that settles at the
+  bottom, and return the starch to the potato.
+</Step>
+
+<Step id="mix">
+  Stir the <Qty ref="egg"/>, the <Qty ref="matzo-meal"/>, the <Qty ref="salt"/> and the
+  <Qty ref="pepper"/> through the potato until evenly combined, over
+  <Dur step="mix"/>.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="oil"/> in a wide, heavy pan until shimmering. Drop in heaped
+  spoonfuls of the mixture, flatten each into a thin disc, and fry until deep golden
+  and crisp on both sides, turning once. Work in batches over <Dur step="fry"/>,
+  draining each batch on a rack so the crust stays crisp.
+</Step>
+
+<Step id="serve">
+  Serve the latkes straight from the pan, with the <Qty ref="soured-cream"/>, within
+  <Dur step="serve"/> of the last batch.
+</Step>

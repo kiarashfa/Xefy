@@ -1,0 +1,149 @@
+---
+# Senegal's one-pot rice, benachin in Wolof: broken rice cooked with chicken and
+# vegetables in a tomato and onion sauce, in peanut oil.
+label: Senegalese
+defaultServings: 6
+difficulty: Medium
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: broken
+    amount: 500
+    unit: g
+    note: rinsed until the water runs clear
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 450
+    unit: g
+    note: boneless, cut into large pieces
+  - id: oil
+    ingredientRef: peanut-oil
+    form: refined
+    amount: 70
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 250
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 25
+    unit: g
+    note: crushed
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 90
+    unit: g
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 200
+    unit: g
+    note: chopped
+  - id: scotch-bonnet
+    ingredientRef: scotch-bonnet
+    form: fresh
+    amount: 15
+    unit: g
+    note: whole, pricked
+    consumedFraction: 0.5
+    consumedFractionNote: The chilli is left whole to perfume the pot and is lifted out before serving, taking half its weight of pulp with it; an editorial estimate rather than a sourced figure.
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 900
+    unit: ml
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 150
+    unit: g
+    note: cut into large pieces
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 200
+    unit: g
+    note: cut into wedges
+  - id: aubergine
+    ingredientRef: aubergine
+    form: raw
+    amount: 150
+    unit: g
+    note: cut into large chunks
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.6
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The leaves flavour the pot and are removed before serving; only a trace carries through, an editorial estimate rather than a sourced figure.
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+steps:
+  - { id: brown-chicken, durationMin: 12, type: active, phase: cook }
+  - { id: fry-onion, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-stew, durationMin: 25, type: passive }
+  - { id: lift-out, durationMin: 5, type: active, phase: cook }
+  - { id: cook-rice, durationMin: 25, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The stew can be cooked up to the point where the rice goes in a day ahead and refrigerated.
+  freezable: true
+  freezeInstructions: Cool the cooked rice quickly and freeze it in portions with the chicken and vegetables. Thaw overnight in the refrigerator.
+  reheatInstructions: Reheat in a covered pan with a splash of water over a low heat until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: lift-out
+      text: The chicken and vegetables are lifted out so that they do not overcook while the rice absorbs the broth, and the rice is cooked in the stewing liquid, which has taken all of their flavour. They are returned to the top to finish.
+  commonPitfalls:
+    - stepId: cook-rice
+      text: Broken rice cooks fast and turns to porridge if overcooked or stirred. Measure the liquid, keep the heat very low and the lid on, and stir only to level the surface.
+---
+
+<Step id="brown-chicken">
+  Heat half of the <Qty ref="oil"/> in a large heavy pot over a medium-high heat and brown the
+  <Qty ref="chicken"/> on all sides for <Dur step="brown-chicken"/>. Remove it and set aside.
+</Step>
+
+<Step id="fry-onion">
+  Add the rest of the oil to the pot and fry the <Qty ref="onion"/> and <Qty ref="garlic"/> for
+  <Dur step="fry-onion"/>, until golden. Stir in the <Qty ref="tomato-puree"/> and cook until it
+  darkens, then add the <Qty ref="tomatoes"/>.
+</Step>
+
+<Step id="simmer-stew">
+  Return the chicken to the pot with the <Qty ref="scotch-bonnet"/>, <Qty ref="bay-leaf"/>,
+  <Qty ref="pepper"/>, <Qty ref="salt"/> and <Qty ref="stock"/>. Add the <Qty ref="carrot"/>,
+  <Qty ref="cabbage"/> and <Qty ref="aubergine"/>, bring to the boil and simmer, covered, for
+  <Dur step="simmer-stew"/>, until the vegetables are tender.
+</Step>
+
+<Step id="lift-out">
+  Lift the chicken and vegetables out onto a plate, with the whole chilli and the bay leaves, and
+  keep them warm. This takes <Dur step="lift-out"/>. Measure the liquid left in the pot, which should
+  just cover the rice; add water if it is short.
+</Step>
+
+<Step id="cook-rice">
+  Bring the liquid to the boil, stir in the <Qty ref="rice"/> and level it. Cover tightly, lower the
+  heat as far as it will go and cook for <Dur step="cook-rice"/>, until the liquid has been absorbed.
+</Step>
+
+<Step id="rest">
+  Leave the rice off the heat, covered, for <Dur step="rest"/>. Fluff it with a fork and serve
+  with the chicken and vegetables arranged on top.
+</Step>

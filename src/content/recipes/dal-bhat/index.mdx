@@ -1,0 +1,252 @@
+---
+title: Dal Bhat Tarkari
+subtitle: Nepal's everyday plate of rice, a thin spiced lentil soup, a dry vegetable curry, a fresh tomato pickle and sautéed greens; one serving is one full plate.
+label: Nepali
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [nepali]
+  course: [main-course]
+  method: [simmering, sauteing]
+names:
+  alsoKnownAs:
+    - { name: Dal bhat, region: Nepal, lang: ne }
+    - { name: Dal bhat tarkari, region: Nepal, lang: ne }
+  searchOnly: ["daal bhat", "dhal bhat", "dal bhaat", "nepali thali", "dal bhat power"]
+image:
+  src: images/recipes/dal-bhat.webp
+  alt: "A brass thali with white rice, a papad, lentil soup, vegetable curry, stir-fried greens, yoghurt and cut fruit in small brass bowls"
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 300
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1600
+    unit: ml
+    portions:
+      - { id: water-rice, amount: 450, note: for the rice }
+      - { id: water-dal, amount: 1000, note: for the lentils }
+      - { id: water-tarkari, amount: 150, note: for the curry }
+  - id: lentils
+    ingredientRef: lentils
+    form: red
+    amount: 200
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 4
+    unit: g
+    portions:
+      - { id: turmeric-dal, amount: 2 }
+      - { id: turmeric-tarkari, amount: 2 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 17
+    unit: g
+    portions:
+      - { id: salt-dal, amount: 6 }
+      - { id: salt-tarkari, amount: 5 }
+      - { id: salt-achar, amount: 2 }
+      - { id: salt-saag, amount: 2 }
+      - { id: salt-rice, amount: 2 }
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 30
+    unit: g
+  - id: cumin-seed
+    ingredientRef: cumin
+    form: whole
+    amount: 3
+    unit: g
+  - id: dried-chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 2
+    unit: g
+  - id: dal-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: sliced
+  - id: dal-onion
+    ingredientRef: onion
+    form: yellow
+    amount: 80
+    unit: g
+    note: finely chopped
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and cut into bite-size pieces
+  - id: cauliflower
+    ingredientRef: cauliflower
+    form: raw
+    amount: 250
+    unit: g
+    note: cut into small florets
+  - id: curry-onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: sliced
+  - id: curry-tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 15
+    unit: g
+  - id: ground-cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: ground-coriander
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 3
+    unit: g
+  - id: cayenne
+    ingredientRef: cayenne-pepper
+    form: ground
+    amount: 1.5
+    unit: g
+  - id: mustard-oil
+    ingredientRef: mustard-oil
+    form: oil
+    amount: 50
+    unit: ml
+    portions:
+      - { id: oil-tarkari, amount: 30 }
+      - { id: oil-achar, amount: 10 }
+      - { id: oil-saag, amount: 10 }
+  - id: achar-tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+  - id: achar-chilli
+    ingredientRef: bird-eye-chilli
+    form: red
+    amount: 6
+    unit: g
+  - id: achar-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+  - id: sesame
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 10
+    unit: g
+    note: toasted
+  - id: lime-juice
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 15
+    unit: ml
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    portions:
+      - { id: coriander-achar, amount: 10, note: chopped, for the pickle }
+      - { id: coriander-dal, amount: 10, note: chopped, to finish the lentils }
+  - id: spinach
+    ingredientRef: spinach
+    form: raw
+    amount: 200
+    unit: g
+  - id: saag-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 5
+    unit: g
+    note: sliced
+steps:
+  - { id: prep-veg, durationMin: 15, type: active, phase: prep }
+  - { id: make-achar, durationMin: 12, type: active, phase: prep }
+  - { id: simmer-dal, durationMin: 30, type: passive }
+  - { id: cook-rice, durationMin: 20, type: "parallel-with:simmer-dal", phase: cook }
+  - { id: cook-tarkari, durationMin: 25, type: "parallel-with:simmer-dal", phase: cook }
+  - { id: temper-dal, durationMin: 5, type: active, phase: cook }
+  - { id: cook-saag, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dal and the tomato pickle keep for two days in the refrigerator, and the dal thickens as it cools; loosen it with a little water when reheating. The rice and the greens are best cooked fresh.
+  freezable: true
+  freezeInstructions: The dal freezes well without its final tempering. Thaw overnight in the refrigerator and temper it fresh.
+  reheatInstructions: Reheat the dal and the curry gently on the hob, adding a splash of water, until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: temper-dal
+      text: Frying the whole spices in ghee at the very end and pouring them over the finished dal keeps their aroma sharp, where spices simmered with the lentils would be dull by the time the dal is served.
+  commonPitfalls:
+    - stepId: simmer-dal
+      text: Lentils scorch quickly on the base of the pot as they break down. Stir regularly towards the end of the simmer and add hot water if the dal becomes too thick; it should pour from a ladle, as a soup.
+---
+
+<Step id="prep-veg">
+  Wash the <Qty ref="rice"/> and drain it. Peel and cut the <Qty ref="potato"/>, break the
+  <Qty ref="cauliflower"/> into florets, and chop the <Qty ref="dal-onion"/>,
+  <Qty ref="curry-onion"/> and <Qty ref="curry-tomato"/>. Allow <Dur step="prep-veg"/>.
+</Step>
+
+<Step id="make-achar">
+  Dry-roast the <Qty ref="achar-tomato"/> and <Qty ref="achar-chilli"/> in a heavy pan over a high
+  heat, turning, until blistered and softened, taking <Dur step="make-achar"/>. Crush them to a rough
+  paste with the <Qty ref="achar-garlic"/>, <Qty ref="sesame"/>, <Qty ref="salt-achar"/>, the
+  <Qty ref="lime-juice"/> and <Qty ref="coriander-achar"/>, then stir in the <Qty ref="oil-achar"/>.
+</Step>
+
+<Step id="simmer-dal">
+  Rinse the <Qty ref="lentils"/> and put them in a pot with the <Qty ref="water-dal"/>,
+  <Qty ref="turmeric-dal"/>, the <Qty ref="dal-onion"/> and the <Qty ref="salt-dal"/>. Bring to the
+  boil, skim, then simmer for <Dur step="simmer-dal"/>, stirring now and then, until the lentils
+  have dissolved into a smooth, pourable soup.
+</Step>
+
+<Step id="cook-rice">
+  Put the rice in a lidded pan with the <Qty ref="water-rice"/> and the <Qty ref="salt-rice"/>.
+  Bring to the boil, cover, lower the heat as far as it will go and cook for
+  <Dur step="cook-rice"/>, until the water is absorbed. Leave covered off the heat.
+</Step>
+
+<Step id="cook-tarkari">
+  Heat the <Qty ref="oil-tarkari"/> in a wide pan over a medium-high heat until it shimmers, then fry the
+  <Qty ref="curry-onion"/> until golden. Add the <Qty ref="ginger"/>, <Qty ref="ground-cumin"/>,
+  <Qty ref="ground-coriander"/>, <Qty ref="turmeric-tarkari"/> and <Qty ref="cayenne"/>, stir for a
+  moment, then add the <Qty ref="curry-tomato"/> and cook until it breaks down. Add the potato,
+  cauliflower, <Qty ref="salt-tarkari"/> and <Qty ref="water-tarkari"/>, cover and cook for
+  <Dur step="cook-tarkari"/>, until the potato is tender and the liquid has reduced to a dry
+  coating.
+</Step>
+
+<Step id="temper-dal">
+  Melt the <Qty ref="ghee"/> in a small pan over a medium heat and add the
+  <Qty ref="cumin-seed"/>, <Qty ref="dried-chilli"/> and <Qty ref="dal-garlic"/>. When the garlic is
+  golden, which takes <Dur step="temper-dal"/>, pour the sizzling mixture over the dal and stir in the
+  <Qty ref="coriander-dal"/>.
+</Step>
+
+<Step id="cook-saag">
+  Heat the <Qty ref="oil-saag"/> in a wide pan, fry the <Qty ref="saag-garlic"/> briefly and add the
+  <Qty ref="spinach"/> and <Qty ref="salt-saag"/>. Toss for <Dur step="cook-saag"/> until just wilted. Serve
+  the rice with the dal, curry, pickle and greens on the same plate.
+</Step>

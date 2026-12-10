@@ -1,0 +1,53 @@
+{
+  "id": "sorrel",
+  "name": "Sorrel",
+  "proseName": "sorrel",
+  "category": "vegetable",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh leaves",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170076",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170076/nutrients",
+      "sourceNote": "USDA files sorrel under its other common name, dock (the genus Rumex); this is its record for the raw leaves.",
+      "nutritionPer100g": {
+        "kcal": 22,
+        "protein": 2,
+        "fat": 0.7,
+        "carbs": 3.2,
+        "fiber": 2.9,
+        "calcium": 44,
+        "iron": 2.4,
+        "magnesium": 103,
+        "phosphorus": 63,
+        "potassium": 390,
+        "sodium": 4,
+        "zinc": 0.2,
+        "copper": 0.131,
+        "manganese": 0.349,
+        "seleniumMcg": 0.9,
+        "vitaminC": 48,
+        "thiamin": 0.04,
+        "riboflavin": 0.1,
+        "niacin": 0.5,
+        "vitaminB6": 0.122,
+        "folateMcg": 13,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 200,
+        "vitaminDMcg": 0,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 133,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/sorrel-thumb.webp"
+}

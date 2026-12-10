@@ -1,0 +1,95 @@
+---
+title: Sauerkraut
+subtitle: Shredded white cabbage salted and left to ferment in its own brine until sour, a two-week job with a few minutes of work at either end. One serving is one portion of side dish.
+label: Crock-fermented
+defaultServings: 8
+difficulty: Easy
+tags:
+  cuisine: [german]
+  course: [side, condiment]
+  method: [fermenting]
+names:
+  notToBeConfusedWith:
+    - name: Kimchi
+      note: Korean fermented vegetables, usually napa cabbage, seasoned with chilli, garlic, ginger and fish sauce or fermented shrimp; sauerkraut uses only cabbage, salt and a little caraway.
+      slugRef: kimchi
+    - name: Choucroute garnie
+      note: The Alsatian dish of sauerkraut braised and served with pork and sausages. It is a way of cooking sauerkraut, not the ferment itself.
+  searchOnly: ["sour cabbage", "fermented cabbage", "lacto-fermented cabbage"]
+image:
+  src: images/recipes/sauerkraut.webp
+  alt: "A glass bowl of finely shredded pale sauerkraut with flecks of grated carrot, with a black-handled spoon, on a grey woven cloth"
+ingredients:
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 1000
+    unit: g
+    note: weighed after the outer leaves and core are removed
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 20
+    unit: g
+  - id: caraway
+    ingredientRef: caraway
+    form: whole
+    amount: 4
+    unit: g
+steps:
+  - { id: shred, durationMin: 15, type: active, phase: prep }
+  - { id: salt-and-massage, durationMin: 10, type: active, phase: prep }
+  - { id: rest, durationMin: 30, type: passive }
+  - { id: pack, durationMin: 10, type: active, phase: prep }
+  - { id: ferment, durationMin: 20160, type: passive }
+  - { id: store, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The whole dish is made ahead; it is ready to eat from the first day it is moved to the cold and improves for several weeks there.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: salt-and-massage
+      text: Salt at about two per cent of the cabbage's weight draws out enough liquid to cover it and, at that strength, lets lactic acid bacteria outgrow the organisms that would spoil it.
+  commonPitfalls:
+    - stepId: pack
+      text: Cabbage left poking above the brine is exposed to air and will mould; keep every shred pressed under the liquid for the whole ferment.
+---
+
+<Step id="shred">
+  Peel away the damaged outer leaves of the cabbage, cut it into quarters, cut out the
+  core and shred it as finely as possible with a sharp knife or a mandoline, over
+  <Dur step="shred"/>. Weigh out the <Qty ref="cabbage"/>.
+</Step>
+
+<Step id="salt-and-massage">
+  Put the shredded cabbage in a large bowl with the <Qty ref="salt"/> and the
+  <Qty ref="caraway"/>. Squeeze and knead the cabbage firmly for
+  <Dur step="salt-and-massage"/>, until it has softened and is visibly wet.
+</Step>
+
+<Step id="rest">
+  Leave the bowl, covered, for <Dur step="rest"/>, so that the salt draws out more
+  liquid.
+</Step>
+
+<Step id="pack">
+  Pack the cabbage a handful at a time into a clean crock or large jar, pressing down
+  hard after each addition so that air is forced out and the liquid rises. Pour in all
+  the liquid from the bowl, which should cover the cabbage. Weigh the cabbage under the
+  surface with a clean plate, a glass weight or a bag of brine, and cover the vessel
+  loosely so that gas can escape, over <Dur step="pack"/>.
+</Step>
+
+<Step id="ferment">
+  Keep the vessel out of direct sun at <Temp c={18}/>–<Temp c={21}/> for
+  <Dur step="ferment"/>. Press the cabbage back under the brine whenever it floats up,
+  and skim off any scum. The kraut is ready when it tastes pleasantly sour and the
+  bubbling has slowed.
+</Step>
+
+<Step id="store">
+  Seal the vessel and move it to the refrigerator, taking <Dur step="store"/> to tidy
+  the surface and top the cabbage up with brine, where it keeps for months.
+</Step>

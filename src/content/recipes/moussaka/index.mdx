@@ -1,0 +1,224 @@
+---
+title: Moussaka
+subtitle: Layers of roasted aubergine and cinnamon-scented minced lamb under a thick béchamel crust, baked until golden and cut into squares; a serving is one square of the dish.
+label: Greek
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [greek]
+  course: [main-course]
+  method: [baking, roasting]
+names:
+  alsoKnownAs:
+    - { name: Μουσακάς, region: Greece, lang: el }
+  notToBeConfusedWith:
+    - name: Turkish musakka
+      note: Fried or baked aubergine with minced meat and tomato, served without a béchamel crust. A separate dish with the same Arabic-derived name.
+    - name: Balkan musaka
+      note: A baked dish of layered potato and minced meat finished with an egg-and-yoghurt topping, eaten in Bulgaria and Serbia. It is not made with aubergine or béchamel.
+  searchOnly: ["mousaka", "mousakas", "musaka", "greek moussaka", "aubergine moussaka"]
+image:
+  src: images/recipes/moussaka.webp
+  alt: "A wedge of moussaka with a golden browned béchamel top over aubergine and meat layers, on a white plate beside Greek salad and bulgur salad"
+ingredients:
+  - id: aubergine
+    ingredientRef: aubergine
+    form: raw
+    amount: 900
+    unit: g
+    note: sliced across into rounds
+    consumedFraction: 0.95
+    consumedFractionNote: The stalk end and the trimmed ends are discarded. This is an editorial estimate of the usable share.
+  - id: aubergine-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 60
+    unit: ml
+    note: for brushing the slices
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 600
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: finely chopped
+    consumedFraction: 0.9
+    consumedFractionNote: The skin and root end are discarded. This is an editorial estimate of the peeled share.
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: finely chopped
+  - id: sauce-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 30
+    unit: ml
+  - id: red-wine
+    ingredientRef: red-wine
+    form: table
+    amount: 150
+    unit: ml
+  - id: tomatoes
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 400
+    unit: g
+    note: crushed by hand
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 20
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 1
+    unit: g
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The leaves flavour the sauce and are picked out before assembly, so almost none of them is eaten.
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 2
+    unit: g
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 15
+    unit: g
+    note: finely chopped
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 80
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 80
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 800
+    unit: ml
+  - id: yolks
+    ingredientRef: egg
+    form: yolk
+    amount: 34
+    unit: g
+  - id: cheese
+    ingredientRef: kefalotyri
+    form: aged
+    amount: 60
+    unit: g
+    note: finely grated
+    portions:
+      - { id: cheese-bechamel, amount: 30 }
+      - { id: cheese-top, amount: 30, note: for the top }
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 1
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 12
+    unit: g
+    portions:
+      - { id: salt-aubergine, amount: 2 }
+      - { id: salt-meat, amount: 6 }
+      - { id: salt-bechamel, amount: 4 }
+steps:
+  - { id: slice-aubergine, durationMin: 10, type: active, phase: prep }
+  - { id: roast-aubergine, durationMin: 30, type: passive }
+  - { id: brown-meat, durationMin: 15, type: "parallel-with:roast-aubergine", phase: cook }
+  - { id: simmer-meat, durationMin: 35, type: passive }
+  - { id: make-bechamel, durationMin: 15, type: "parallel-with:simmer-meat", phase: cook }
+  - { id: assemble, durationMin: 10, type: active, phase: prep }
+  - { id: bake, durationMin: 45, type: passive }
+  - { id: rest, durationMin: 20, type: passive }
+makeAhead:
+  aheadInstructions: Moussaka can be assembled completely a day ahead, covered and refrigerated, and baked from cold with a few extra minutes in the oven. It also cuts more cleanly after a night in the fridge.
+  freezable: true
+  freezeInstructions: Freeze the baked and fully cooled moussaka in portions, wrapped tightly. Thaw overnight in the fridge.
+  reheatInstructions: Reheat portions covered in a moderate oven until hot in the centre, removing the cover for the last few minutes to crisp the top.
+notes:
+  techniqueRationale:
+    - stepId: roast-aubergine
+      text: Roasting the slices in a little oil, instead of frying them in a pan of it, keeps the aubergine from soaking up fat while still browning and softening it. Aubergine layered raw would give off water in the oven and flood the dish.
+  commonPitfalls:
+    - stepId: rest
+      text: Cut straight from the oven, moussaka collapses into a loose pile of layers. A rest of twenty minutes lets the béchamel and the meat sauce set so that it slices into clean squares.
+---
+
+<Step id="slice-aubergine">
+  Slice the <Qty ref="aubergine"/> into rounds, lay them on lined baking trays and brush
+  both sides with the <Qty ref="aubergine-oil"/>. Season with <Qty ref="salt-aubergine"/>.
+  This takes <Dur step="slice-aubergine"/>.
+</Step>
+
+<Step id="roast-aubergine">
+  Roast the slices at <Temp c={220}/> for <Dur step="roast-aubergine"/>, turning them once,
+  until golden brown and soft.
+</Step>
+
+<Step id="brown-meat">
+  Warm the <Qty ref="sauce-oil"/> in a wide, deep pan and soften the <Qty ref="onion"/>.
+  Add the <Qty ref="garlic"/> and the <Qty ref="lamb"/> and brown the meat, breaking it up,
+  for <Dur step="brown-meat"/>, until the juices have cooked off.
+</Step>
+
+<Step id="simmer-meat">
+  Pour in the <Qty ref="red-wine"/> and let it bubble away. Add the <Qty ref="tomatoes"/>,
+  the <Qty ref="tomato-puree"/>, the <Qty ref="cinnamon"/>, the <Qty ref="allspice"/>, the
+  <Qty ref="bay"/>, the <Qty ref="oregano"/> and <Qty ref="salt-meat"/>. Simmer, stirring
+  now and then, for <Dur step="simmer-meat"/>, until thick with no liquid pooling. Stir in
+  the <Qty ref="parsley"/>, take out the bay and set aside.
+</Step>
+
+<Step id="make-bechamel">
+  Melt the <Qty ref="butter"/> in a saucepan, stir in the <Qty ref="flour"/> and cook it for
+  a minute without colour. Whisk in the <Qty ref="milk"/> a little at a time and stir over
+  a medium heat until thick, <Dur step="make-bechamel"/> in all. Off the heat, whisk in
+  <Qty ref="cheese-bechamel"/>, the <Qty ref="nutmeg"/>, the <Qty ref="pepper"/>,
+  <Qty ref="salt-bechamel"/> and, once the sauce has cooled slightly, the
+  <Qty ref="yolks"/>.
+</Step>
+
+<Step id="assemble">
+  Layer half of the aubergine in a large baking dish, spread over the meat sauce in an even
+  layer and cover with the remaining aubergine. Pour over the béchamel, level it and scatter
+  with <Qty ref="cheese-top"/>. This takes <Dur step="assemble"/>.
+</Step>
+
+<Step id="bake">
+  Bake at <Temp c={190}/> for <Dur step="bake"/>, until the top is deep golden brown and the
+  edges are bubbling.
+</Step>
+
+<Step id="rest">
+  Rest the moussaka for <Dur step="rest"/> before cutting it into squares.
+</Step>

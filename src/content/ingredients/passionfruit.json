@@ -1,0 +1,59 @@
+{
+  "id": "passionfruit",
+  "name": "Passionfruit",
+  "proseName": "passionfruit",
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "pulp",
+      "label": "Pulp and seeds",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169108",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169108/nutrients",
+      "sourceNote": "USDA's record for raw purple passion fruit (granadilla), the edible pulp and seeds without the rind.",
+      "nutritionPer100g": {
+        "kcal": 97,
+        "protein": 2.2,
+        "fat": 0.7,
+        "carbs": 23.38,
+        "fiber": 10.4,
+        "sugars": 11.2,
+        "calcium": 12,
+        "iron": 1.6,
+        "magnesium": 29,
+        "phosphorus": 68,
+        "potassium": 348,
+        "sodium": 28,
+        "zinc": 0.1,
+        "copper": 0.086,
+        "seleniumMcg": 0.6,
+        "vitaminC": 30,
+        "thiamin": 0,
+        "riboflavin": 0.13,
+        "niacin": 1.5,
+        "vitaminB6": 0.1,
+        "folateMcg": 14,
+        "choline": 7.6,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 64,
+        "vitaminE": 0.02,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.7,
+        "saturatedFat": 0.059,
+        "monounsaturatedFat": 0.086,
+        "polyunsaturatedFat": 0.411,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 236,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/passionfruit-thumb.webp"
+}

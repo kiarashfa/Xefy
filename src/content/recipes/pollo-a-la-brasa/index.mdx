@@ -1,0 +1,122 @@
+---
+title: Pollo a la Brasa
+subtitle: A whole chicken marinated in soy sauce, ají panca, garlic, cumin and beer and roasted until the skin is dark and crisp, as sold in Peruvian pollerías; a serving is a quarter of the bird.
+label: Oven-roasted
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [peruvian]
+  course: [main-course]
+  method: [roasting]
+names:
+  alsoKnownAs:
+    - { name: Peruvian rotisserie chicken, lang: en }
+  searchOnly: ["pollo a la brasa", "peruvian chicken", "pollo brasa", "peruvian roast chicken"]
+image:
+  src: images/recipes/pollo-a-la-brasa.webp
+  alt: "A rotisserie chicken leg quarter with crisp, deeply browned skin on a white plate heaped with thick-cut fried potatoes"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: whole
+    amount: 1700
+    unit: g
+    note: whole bird, patted dry
+    consumedFraction: 0.65
+    consumedFractionNote: The carcass is not eaten. Roughly a third of the raw weight of a whole bird is bone and carcass; this is an editorial estimate of the edible share, not a measured yield.
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 20
+    unit: g
+  - id: aji-panca
+    ingredientRef: aji-panca
+    form: paste
+    amount: 30
+    unit: g
+  - id: soy-sauce
+    ingredientRef: soy-sauce
+    form: light
+    amount: 30
+    unit: ml
+  - id: vinegar
+    ingredientRef: red-wine-vinegar
+    form: standard
+    amount: 30
+    unit: ml
+  - id: beer
+    ingredientRef: beer
+    form: lager
+    amount: 60
+    unit: ml
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 3
+    unit: g
+  - id: rosemary
+    ingredientRef: rosemary
+    form: fresh
+    amount: 3
+    unit: g
+    note: leaves stripped and finely chopped
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+steps:
+  - { id: make-marinade, durationMin: 6, type: active, phase: prep }
+  - { id: marinate, durationMin: 480, type: passive }
+  - { id: roast, durationMin: 55, type: passive }
+  - { id: crisp, durationMin: 12, type: passive }
+  - { id: rest, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: The chicken can marinate for up to a day in the fridge, which deepens the flavour. Bring it to room temperature for an hour before roasting.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat leftover pieces on a rack in a hot oven until the skin crisps again.
+notes:
+  techniqueRationale:
+    - stepId: crisp
+      text: The final blast of heat is what imitates the char of a wood-fired rotisserie. A chicken roasted only at a steady medium heat cooks through but has pale, soft skin.
+  commonPitfalls:
+    - stepId: roast
+      text: Soy sauce and the sugars in the chilli paste scorch on skin that is too close to the heat. If the skin darkens well before the juices run clear, cover the breast loosely with foil and finish cooking.
+---
+
+<Step id="make-marinade">
+  Mix the <Qty ref="garlic"/>, <Qty ref="aji-panca"/>, <Qty ref="soy-sauce"/>,
+  <Qty ref="vinegar"/>, <Qty ref="beer"/>, <Qty ref="oil"/>, <Qty ref="cumin"/>,
+  <Qty ref="pepper"/>, <Qty ref="rosemary"/> and <Qty ref="salt"/> into a loose paste, which
+  takes <Dur step="make-marinade"/>.
+</Step>
+
+<Step id="marinate">
+  Rub the paste over the <Qty ref="chicken"/>, inside the cavity and under the skin of the
+  breast. Cover and refrigerate for <Dur step="marinate"/>.
+</Step>
+
+<Step id="roast">
+  Heat the oven to <Temp c={200}/>. Set the chicken breast side up on a rack in a roasting
+  tin and roast for <Dur step="roast"/>, until the skin is deep brown.
+</Step>
+
+<Step id="crisp">
+  Raise the oven to <Temp c={230}/> and roast for <Dur step="crisp"/> more, until the skin is
+  dark and crisp and the juices from the thickest part of the thigh run clear.
+</Step>
+
+<Step id="rest">
+  Rest the chicken for <Dur step="rest"/> before carving it into quarters.
+</Step>

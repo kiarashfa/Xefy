@@ -1,0 +1,56 @@
+{
+  "id": "sour-cherries",
+  "name": "Sour Cherries",
+  "proseName": "sour cherries",
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "jarred",
+      "label": "Jarred in light syrup, with the syrup",
+      "proseQualifier": "jarred",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173956",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173956/nutrients",
+      "sourceNote": "USDA's record for canned sour red cherries in light syrup, solids and liquids together. It stands for a jar of morello cherries, which are sold in a light syrup or juice of similar sugar content.",
+      "nutritionPer100g": {
+        "kcal": 75,
+        "protein": 0.74,
+        "fat": 0.1,
+        "carbs": 19.3,
+        "fiber": 0.8,
+        "calcium": 10,
+        "iron": 1.32,
+        "magnesium": 6,
+        "phosphorus": 10,
+        "potassium": 95,
+        "sodium": 7,
+        "zinc": 0.07,
+        "copper": 0.068,
+        "manganese": 0.073,
+        "vitaminC": 2,
+        "thiamin": 0.016,
+        "riboflavin": 0.039,
+        "niacin": 0.17,
+        "vitaminB6": 0.044,
+        "folateMcg": 8,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 36,
+        "vitaminDMcg": 0,
+        "saturatedFat": 0.022,
+        "monounsaturatedFat": 0.026,
+        "polyunsaturatedFat": 0.029,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 252,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/sour-cherries-thumb.webp"
+}

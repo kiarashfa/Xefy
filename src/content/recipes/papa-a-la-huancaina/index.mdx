@@ -1,0 +1,134 @@
+---
+title: Papa a la Huancaína
+subtitle: Boiled potatoes under a cold, creamy sauce of yellow chilli and fresh cheese, served on lettuce with egg and black olive as a starter; a serving is a quarter of the plate.
+label: Huancayo
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [peruvian]
+  course: [starter]
+  method: [boiling, no-cook]
+names:
+  alsoKnownAs:
+    - { name: Papas a la huancaína, region: Peru, lang: es }
+    - { name: Huancaína potatoes, lang: en }
+  notToBeConfusedWith:
+    - name: Ocopa arequipeña
+      note: Potatoes in a sauce of huacatay, chilli, nuts and cheese from Arequipa, a green-brown sauce rather than a yellow one. A separate dish.
+  searchOnly: ["papa a la huancaina", "potatoes in spicy cheese sauce", "peruvian potatoes cheese sauce", "huancayo potatoes"]
+image:
+  src: images/recipes/papa-a-la-huancaina.webp
+  alt: "Boiled potato slices smothered in bright yellow huancaína cheese sauce on a white plate, with a boiled egg, black olives and lettuce leaves"
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 600
+    unit: g
+    note: waxy, left whole in their skins
+    consumedFraction: 0.9
+    consumedFractionNote: The skins are peeled off after boiling and discarded. This is an editorial estimate of the share that is eaten.
+  - id: aji
+    ingredientRef: aji-amarillo
+    form: fresh
+    amount: 60
+    unit: g
+    note: stalks removed, halved and seeded
+    consumedFraction: 0.9
+    consumedFractionNote: The stalks and seeds are discarded. This is an editorial estimate of the usable share.
+  - id: cheese
+    ingredientRef: queso-fresco
+    form: crumbled
+    amount: 200
+    unit: g
+  - id: evaporated-milk
+    ingredientRef: evaporated-milk
+    form: standard
+    amount: 120
+    unit: ml
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 45
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 6
+    unit: g
+    note: peeled
+  - id: lime-juice
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 10
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: eggs
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 100
+    unit: g
+    note: shelled and halved
+  - id: olives
+    ingredientRef: olives
+    form: black
+    amount: 40
+    unit: g
+  - id: lettuce
+    ingredientRef: romaine-lettuce
+    form: raw
+    amount: 80
+    unit: g
+    note: leaves separated
+steps:
+  - { id: boil-potatoes, durationMin: 25, type: passive }
+  - { id: boil-eggs, durationMin: 10, type: "parallel-with:boil-potatoes", phase: cook }
+  - { id: cook-aji, durationMin: 6, type: "parallel-with:boil-potatoes", phase: cook }
+  - { id: blend-sauce, durationMin: 5, type: active, phase: cook }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce keeps for two days in a covered jar in the fridge and thickens as it chills. Loosen it with a splash of evaporated milk before using. The potatoes are best boiled on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cook-aji
+      text: Frying the chilli briefly with the garlic takes away its raw edge and brings out its fruitiness before it is blended into the cheese, which would otherwise mute it.
+  commonPitfalls:
+    - stepId: blend-sauce
+      text: Too much milk makes the sauce thin and watery, and it cannot be rescued once it is blended. Add the milk gradually and stop as soon as the sauce coats the back of a spoon.
+---
+
+<Step id="boil-potatoes">
+  Boil the <Qty ref="potato"/> in their skins in plenty of salted water for
+  <Dur step="boil-potatoes"/>, until a knife slips in without resistance. Drain, peel
+  while still warm and leave to cool.
+</Step>
+
+<Step id="boil-eggs">
+  While the potatoes cook, boil the <Qty ref="eggs"/> for <Dur step="boil-eggs"/> until hard,
+  then cool them in cold water and shell them.
+</Step>
+
+<Step id="cook-aji">
+  Warm the <Qty ref="oil"/> in a small pan and fry the <Qty ref="aji"/> and the
+  <Qty ref="garlic"/> for <Dur step="cook-aji"/>, turning, until soft and fragrant.
+</Step>
+
+<Step id="blend-sauce">
+  Blend the chilli and garlic with the <Qty ref="cheese"/>, the <Qty ref="lime-juice"/>, the
+  <Qty ref="salt"/> and half of the <Qty ref="evaporated-milk"/>, then add the rest of the
+  milk a little at a time until the sauce is smooth and thick. This takes
+  <Dur step="blend-sauce"/>.
+</Step>
+
+<Step id="assemble">
+  Slice the cooled potatoes and lay them on the <Qty ref="lettuce"/>. Spoon the sauce over
+  them and garnish with the halved eggs and the <Qty ref="olives"/>. Serve at once, taking
+  <Dur step="assemble"/>.
+</Step>

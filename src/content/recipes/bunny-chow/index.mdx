@@ -1,0 +1,177 @@
+---
+title: Bunny Chow
+subtitle: Durban's street food of a hot, fiery mutton curry with potatoes served inside a hollowed-out loaf of white bread and eaten by hand. One serving is one quarter loaf of curry.
+label: Mutton
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [south-african]
+  course: [main-course]
+  method: [stewing]
+names:
+  alsoKnownAs:
+    - { name: Bunny, region: Durban, lang: en }
+  notToBeConfusedWith:
+    - name: Kota
+      note: A hollowed quarter loaf from Gauteng's townships, filled with chips, polony, egg and sauces rather than curry.
+  searchOnly: ["bunny chow", "bunnychow", "durban curry", "curry in a loaf"]
+image:
+  src: images/recipes/bunny-chow.webp
+  alt: "A hollowed white loaf filled with lamb and potato curry, its bread lid propped on top, served on a blue plate with grated carrot and tomato-onion salad"
+ingredients:
+  - id: bread
+    ingredientRef: sandwich-bread
+    form: white
+    amount: 700
+    unit: g
+    note: one unsliced white loaf, cut into quarters across and hollowed
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 50
+    unit: ml
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 3
+    unit: g
+  - id: star-anise
+    ingredientRef: star-anise
+    form: whole
+    amount: 1
+    unit: g
+  - id: curry-leaves
+    ingredientRef: curry-leaves
+    form: fresh
+    amount: 3
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 15
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 20
+    unit: g
+  - id: curry-powder
+    ingredientRef: curry-powder
+    form: ground
+    amount: 25
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: cayenne
+    ingredientRef: cayenne-pepper
+    form: ground
+    amount: 4
+    unit: g
+  - id: mutton
+    ingredientRef: mutton
+    form: shoulder
+    amount: 500
+    unit: g
+    note: boneless, cut into small cubes
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    note: chopped
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and cut into large chunks
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+steps:
+  - { id: prepare, durationMin: 20, type: active, phase: prep }
+  - { id: fry-spices, durationMin: 14, type: active, phase: cook }
+  - { id: brown-mutton, durationMin: 10, type: active, phase: cook }
+  - { id: simmer-curry, durationMin: 60, type: passive }
+  - { id: add-potato, durationMin: 25, type: passive }
+  - { id: prepare-loaves, durationMin: 8, type: "parallel-with:add-potato", phase: prep }
+  - { id: assemble, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The curry is better made a day ahead and reheated; fill the loaves only when serving.
+  freezable: true
+  freezeInstructions: Freeze the curry alone in a sealed container. The bread must be fresh.
+  reheatInstructions: Reheat the curry gently on the hob until simmering, adding a splash of water if it has thickened.
+notes:
+  techniqueRationale:
+    - stepId: fry-spices
+      text: Frying the curry powder in oil before the meat goes in cooks out the raw taste of the spices and is what gives a Durban curry its deep, red colour.
+  commonPitfalls:
+    - stepId: assemble
+      text: A curry that is too thin soaks through the bread and collapses the loaf in the hand; reduce it until it is thick enough to cling to a spoon before filling.
+---
+
+<Step id="prepare">
+  Chop the <Qty ref="onion"/>, crush the <Qty ref="garlic"/> and grate the
+  <Qty ref="ginger"/>, cut the <Qty ref="mutton"/> into small cubes, and chop the
+  <Qty ref="tomato"/>, over <Dur step="prepare"/>.
+</Step>
+
+<Step id="fry-spices">
+  Heat the <Qty ref="oil"/> in a heavy pot over a medium heat and fry the
+  <Qty ref="cinnamon"/>, the <Qty ref="star-anise"/> and the <Qty ref="curry-leaves"/> for
+  a few seconds. Add the onion and cook for <Dur step="fry-spices"/>, until deep golden.
+  Stir in the garlic and ginger, then the <Qty ref="curry-powder"/>, the
+  <Qty ref="turmeric"/> and the <Qty ref="cayenne"/>, and fry for a minute until the oil
+  separates.
+</Step>
+
+<Step id="brown-mutton">
+  Add the mutton and the <Qty ref="salt"/> and turn it in the spices for
+  <Dur step="brown-mutton"/>, until the meat is sealed and well coated. Stir in the chopped
+  tomato until it collapses.
+</Step>
+
+<Step id="simmer-curry">
+  Pour in the <Qty ref="water"/>, bring to the boil, then cover and simmer gently for
+  <Dur step="simmer-curry"/>, until the mutton is nearly tender.
+</Step>
+
+<Step id="add-potato">
+  Add the <Qty ref="potato"/> and continue cooking, covered, for
+  <Dur step="add-potato"/>, until the potato is soft and the gravy is thick. Remove the
+  cinnamon stick and the star anise.
+</Step>
+
+<Step id="prepare-loaves">
+  Meanwhile, cut the <Qty ref="bread"/> across into quarters. Hollow out each quarter,
+  keeping the soft crumb you remove as a plug, over <Dur step="prepare-loaves"/>.
+</Step>
+
+<Step id="assemble">
+  Stir the <Qty ref="coriander"/> into the curry. Ladle it into the hollowed loaves,
+  piling it high, and set the plugs on top. Serve straight away, taking
+  <Dur step="assemble"/> to fill them, and eat with the hands, using the plug to scoop the
+  gravy.
+</Step>

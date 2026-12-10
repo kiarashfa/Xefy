@@ -1,0 +1,180 @@
+---
+title: Köttbullar
+subtitle: Small, soft meatballs of pork and beef scented with allspice, fried in butter and served with cream gravy, mashed potato and lingonberry jam. One serving is one plate.
+label: Cream gravy
+defaultServings: 5
+difficulty: Medium
+tags:
+  cuisine: [nordic]
+  course: [main-course]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Swedish meatballs, region: United Kingdom, lang: en }
+  notToBeConfusedWith:
+    - name: Spaghetti and meatballs
+      note: The Italian-American dish of larger beef meatballs cooked in tomato sauce and served over pasta, with garlic, parsley and cheese in the mix.
+      slugRef: spaghetti-and-meatballs
+  searchOnly: ["kottbullar", "kottbulle", "swedish meatball"]
+image:
+  src: images/recipes/kottbullar.webp
+  alt: "Swedish meatballs on a flower-patterned plate with mashed potato, brown gravy, lingonberry jam and sliced pickled cucumber"
+ingredients:
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 250
+    unit: g
+  - id: beef
+    ingredientRef: beef-mince
+    form: raw
+    amount: 250
+    unit: g
+  - id: breadcrumbs
+    ingredientRef: breadcrumbs
+    form: dried-plain
+    amount: 40
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 200
+    unit: ml
+    portions:
+      - { id: milk-meatballs, amount: 120 }
+      - { id: milk-mash, amount: 80 }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: very finely chopped
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 2
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1.5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 14
+    unit: g
+    portions:
+      - { id: salt-meatballs, amount: 7 }
+      - { id: salt-gravy, amount: 3 }
+      - { id: salt-mash, amount: 4 }
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 90
+    unit: g
+    portions:
+      - { id: butter-onion, amount: 10 }
+      - { id: butter-frying, amount: 30 }
+      - { id: butter-gravy, amount: 30 }
+      - { id: butter-mash, amount: 20 }
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 30
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: beef
+    amount: 300
+    unit: ml
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 150
+    unit: ml
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 600
+    unit: g
+    note: floury, boiled in their skins and peeled
+  - id: lingonberry-jam
+    ingredientRef: lingonberry-jam
+    form: sweetened
+    amount: 80
+    unit: g
+    note: to serve
+steps:
+  - { id: soak-crumbs, durationMin: 10, type: passive }
+  - { id: soften-onion, durationMin: 8, type: "parallel-with:soak-crumbs", phase: cook }
+  - { id: mix-and-shape, durationMin: 18, type: active, phase: prep }
+  - { id: boil-potatoes, durationMin: 25, type: "parallel-with:mix-and-shape", phase: cook }
+  - { id: fry-meatballs, durationMin: 15, type: active, phase: cook }
+  - { id: make-gravy, durationMin: 10, type: active, phase: cook }
+  - { id: mash, durationMin: 6, type: "parallel-with:make-gravy", phase: prep }
+makeAhead:
+  aheadInstructions: The raw mixture can be shaped and refrigerated for several hours before frying.
+  freezable: true
+  freezeInstructions: Freeze the fried meatballs without gravy in a single layer, then bag them.
+  reheatInstructions: Warm the meatballs through in the gravy over a low heat.
+notes:
+  techniqueRationale:
+    - stepId: soak-crumbs
+      text: Crumbs swollen with milk hold moisture inside the meat as it cooks, which is what keeps the meatballs soft instead of dense.
+  commonPitfalls:
+    - stepId: mix-and-shape
+      text: Overworking the mixture packs the meat tight and makes the meatballs rubbery; mix only until the ingredients are evenly combined.
+---
+
+<Step id="soak-crumbs">
+  Stir the <Qty ref="breadcrumbs"/> into the <Qty ref="milk-meatballs"/> and leave for
+  <Dur step="soak-crumbs"/>, until the crumbs have swollen into a paste.
+</Step>
+
+<Step id="soften-onion">
+  Meanwhile, melt the <Qty ref="butter-onion"/> in a small pan and cook the
+  <Qty ref="onion"/> over a low heat for <Dur step="soften-onion"/> until soft and
+  translucent but not coloured. Cool.
+</Step>
+
+<Step id="mix-and-shape">
+  Put the <Qty ref="pork"/> and the <Qty ref="beef"/> in a bowl with the soaked crumbs,
+  the cooled onion, the <Qty ref="egg"/>, the <Qty ref="allspice"/>, the
+  <Qty ref="pepper"/> and the <Qty ref="salt-meatballs"/>. Mix lightly until just
+  combined, then wet your hands and roll into small, even balls, over
+  <Dur step="mix-and-shape"/>.
+</Step>
+
+<Step id="boil-potatoes">
+  In a large pan of cold water, put the unpeeled <Qty ref="potato"/> and bring to the
+  boil, simmering for <Dur step="boil-potatoes"/> until tender through the middle.
+  Drain and peel while hot.
+</Step>
+
+<Step id="fry-meatballs">
+  Melt the <Qty ref="butter-frying"/> in a wide frying pan over a medium heat and fry
+  the meatballs in batches, shaking the pan so they stay round, for
+  <Dur step="fry-meatballs"/> in all, until browned all over and cooked through. Lift
+  them out onto a plate, leaving the fat in the pan.
+</Step>
+
+<Step id="make-gravy">
+  In the same pan, melt the <Qty ref="butter-gravy"/>, stir in the <Qty ref="flour"/>
+  and cook for a minute. Whisk in the <Qty ref="stock"/> and the <Qty ref="cream"/>,
+  scraping up the browned bits, and simmer for <Dur step="make-gravy"/> until the gravy
+  coats a spoon. Season with the <Qty ref="salt-gravy"/> and return the meatballs to
+  the pan to warm through.
+</Step>
+
+<Step id="mash">
+  Mash the peeled potatoes with the <Qty ref="butter-mash"/>, the
+  <Qty ref="milk-mash"/> and the <Qty ref="salt-mash"/> until smooth, in
+  <Dur step="mash"/>. Serve the meatballs and gravy on the mash, with the
+  <Qty ref="lingonberry-jam"/> alongside.
+</Step>

@@ -10,13 +10,19 @@
         "lang": "ar"
       }
     ],
-    "searchOnly": ["zatar", "za'atar", "zahtar"]
+    "searchOnly": [
+      "zatar",
+      "za'atar",
+      "zahtar"
+    ]
   },
   "category": "spice",
   "animalOrigin": "none",
   "containsGluten": false,
   "containsDairy": false,
-  "allergenTags": ["sesame"],
+  "allergenTags": [
+    "sesame"
+  ],
   "pantryStaple": false,
   "forms": [
     {
@@ -41,5 +47,6 @@
         "densityClass": "ground-spice"
       }
     }
-  ]
+  ],
+  "image": "images/ingredients/zaatar-thumb.webp"
 }

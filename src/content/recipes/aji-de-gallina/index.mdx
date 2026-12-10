@@ -1,0 +1,187 @@
+---
+title: Ají de Gallina
+subtitle: Shredded chicken in a creamy, yellow chilli sauce thickened with bread and walnuts and served with potatoes, rice, egg and olives; a serving is a quarter of the pot with its garnishes.
+label: Lima
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [peruvian]
+  course: [main-course]
+  method: [simmering, boiling]
+names:
+  alsoKnownAs:
+    - { name: Ají de gallina, region: Peru, lang: es }
+  searchOnly: ["aji de gallina", "peruvian chicken stew", "peruvian chilli chicken"]
+image:
+  src: images/recipes/aji-de-gallina.webp
+  alt: "Aji de gallina in a dark bowl-plate: shredded chicken in a yellow cream sauce with halved boiled eggs, an olive and a mound of white rice"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-breast
+    form: raw
+    amount: 500
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 900
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: red
+    amount: 150
+    unit: g
+    note: finely chopped
+    consumedFraction: 0.9
+    consumedFractionNote: The skin and root end are discarded. This is an editorial estimate of the peeled share.
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: finely chopped
+  - id: aji
+    ingredientRef: aji-amarillo
+    form: fresh
+    amount: 120
+    unit: g
+    note: stalks removed, halved and seeded
+    consumedFraction: 0.9
+    consumedFractionNote: The stalks and seeds are discarded. This is an editorial estimate of the usable share.
+  - id: bread
+    ingredientRef: sandwich-bread
+    form: white
+    amount: 80
+    unit: g
+    note: crusts removed, torn into pieces
+  - id: evaporated-milk
+    ingredientRef: evaporated-milk
+    form: standard
+    amount: 250
+    unit: ml
+  - id: walnuts
+    ingredientRef: walnut
+    form: chopped
+    amount: 40
+    unit: g
+  - id: parmesan
+    ingredientRef: parmigiano-reggiano
+    form: aged
+    amount: 30
+    unit: g
+    note: finely grated
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 45
+    unit: ml
+  - id: potatoes
+    ingredientRef: potato
+    form: raw
+    amount: 500
+    unit: g
+    note: peeled and halved
+    consumedFraction: 0.85
+    consumedFractionNote: Peeling and trimming discards part of the weight. This is an editorial estimate of the share that is eaten.
+  - id: eggs
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 100
+    unit: g
+    note: shelled and halved
+  - id: olives
+    ingredientRef: olives
+    form: black
+    amount: 40
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 240
+    unit: g
+  - id: rice-water
+    ingredientRef: water
+    form: tap
+    amount: 480
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    portions:
+      - { id: salt-chicken, amount: 3 }
+      - { id: salt-sauce, amount: 3 }
+      - { id: salt-rice, amount: 2 }
+      - { id: salt-potatoes, amount: 2 }
+steps:
+  - { id: poach-chicken, durationMin: 22, type: passive }
+  - { id: boil-potatoes-and-eggs, durationMin: 20, type: "parallel-with:poach-chicken", phase: cook }
+  - { id: cook-rice, durationMin: 18, type: "parallel-with:poach-chicken", phase: rest }
+  - { id: shred-chicken, durationMin: 6, type: active, phase: prep }
+  - { id: blend-paste, durationMin: 6, type: active, phase: prep }
+  - { id: cook-base, durationMin: 10, type: active, phase: cook }
+  - { id: simmer-sauce, durationMin: 12, type: active, phase: cook }
+  - { id: serve, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce keeps for two days in the fridge and tastes better once it has rested. Reheat it gently with a splash of water, adding the chicken only at the end.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: blend-paste
+      text: Bread soaked in milk is what thickens the sauce and gives it a creamy body without any flour or roux. The chilli goes through the blender with it, so the sauce is smooth and a single even yellow.
+  commonPitfalls:
+    - stepId: simmer-sauce
+      text: Boiling the sauce hard after the milk has gone in makes it split into oil and curds. Keep it at a low simmer, stirring often so that the bread paste does not catch on the base of the pan.
+---
+
+<Step id="poach-chicken">
+  Put the <Qty ref="chicken"/> into a pan with the <Qty ref="water"/> and
+  <Qty ref="salt-chicken"/> and bring to a gentle simmer. Poach for
+  <Dur step="poach-chicken"/>, until cooked through. Lift out the chicken and keep a
+  ladleful of the poaching liquid.
+</Step>
+
+<Step id="boil-potatoes-and-eggs">
+  While the chicken poaches, boil the <Qty ref="potatoes"/> in salted water with
+  <Qty ref="salt-potatoes"/> for <Dur step="boil-potatoes-and-eggs"/>, until tender. Boil the
+  <Qty ref="eggs"/> separately until hard, then shell and halve them.
+</Step>
+
+<Step id="cook-rice">
+  Cook the <Qty ref="rice"/> with the <Qty ref="rice-water"/> and <Qty ref="salt-rice"/>,
+  covered over a low heat, for <Dur step="cook-rice"/>, until the water is absorbed. Leave
+  it covered until needed.
+</Step>
+
+<Step id="shred-chicken">
+  Shred the poached chicken into fine strands with two forks, which takes
+  <Dur step="shred-chicken"/>.
+</Step>
+
+<Step id="blend-paste">
+  Soak the <Qty ref="bread"/> in the <Qty ref="evaporated-milk"/>. Blanch the
+  <Qty ref="aji"/> in boiling water for a minute to temper its heat, then blend it to a
+  smooth paste with the soaked bread and its milk, taking <Dur step="blend-paste"/>.
+</Step>
+
+<Step id="cook-base">
+  Warm the <Qty ref="oil"/> in a wide pan and soften the <Qty ref="onion"/> in it over a
+  gentle heat for <Dur step="cook-base"/>, adding the <Qty ref="garlic"/> for the last
+  minute. Stir in the chilli paste and cook, stirring, until it darkens a shade and smells
+  sweet.
+</Step>
+
+<Step id="simmer-sauce">
+  Stir in the <Qty ref="walnuts"/>, the <Qty ref="parmesan"/>, <Qty ref="salt-sauce"/> and
+  a ladleful of the poaching liquid. Simmer for <Dur step="simmer-sauce"/>, adding the
+  shredded chicken after the first few minutes, until the sauce is thick and creamy and
+  coats the chicken.
+</Step>
+
+<Step id="serve">
+  Serve the chicken over the rice and potatoes, with the halved eggs and the
+  <Qty ref="olives"/> on top. Plating takes <Dur step="serve"/>.
+</Step>

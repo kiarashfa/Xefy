@@ -1,0 +1,59 @@
+{
+  "id": "lingonberry-jam",
+  "name": "Lingonberry Jam",
+  "proseName": "lingonberry jam",
+  "category": "preserve",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "sweetened",
+      "label": "Sweetened",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173961",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173961/nutrients",
+      "sourceNote": "USDA has no lingonberry record. This is its record for canned sweetened cranberry sauce, the closest published profile: lingonberries are a close relative of the cranberry and are preserved with a similar weight of sugar.",
+      "nutritionPer100g": {
+        "kcal": 159,
+        "protein": 0.9,
+        "fat": 0.15,
+        "carbs": 40.4,
+        "fiber": 1.1,
+        "sugars": 31.75,
+        "calcium": 3,
+        "iron": 0.41,
+        "magnesium": 2,
+        "phosphorus": 4,
+        "potassium": 28,
+        "sodium": 5,
+        "zinc": 0.03,
+        "copper": 0.026,
+        "manganese": 0.073,
+        "seleniumMcg": 0.4,
+        "vitaminC": 1,
+        "thiamin": 0.015,
+        "riboflavin": 0.021,
+        "niacin": 0.1,
+        "vitaminB6": 0.014,
+        "folateMcg": 1,
+        "choline": 3.8,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 2,
+        "vitaminE": 0.93,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 1.4,
+        "saturatedFat": 0.007,
+        "monounsaturatedFat": 0.007,
+        "polyunsaturatedFat": 0.031,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 277,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

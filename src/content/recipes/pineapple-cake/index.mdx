@@ -1,0 +1,129 @@
+---
+title: Pineapple Cake
+subtitle: A small, rectangular shortcake of buttery pastry around a dense filling of cooked-down pineapple; one serving is one cake.
+label: Taiwanese
+defaultServings: 12
+difficulty: Medium
+tags:
+  cuisine: [taiwanese]
+  course: [pastry, dessert]
+  method: [baking, simmering]
+names:
+  alsoKnownAs:
+    - { name: Fenglisu, region: Taiwan, lang: zh }
+    - { name: Taiwanese pineapple cake, lang: en }
+  notToBeConfusedWith:
+    - name: Pineapple upside-down cake
+      note: An American sponge baked with caramelised pineapple rings on the bottom and turned out to serve; Taiwanese pineapple cake is a small, individually moulded pastry with a jam filling sealed inside a short crust.
+  searchOnly: ["fengli su", "feng li su", "fenglisu", "pineapple cakes", "taiwan pineapple cake"]
+image:
+  src: images/recipes/pineapple-cake.webp
+  alt: "Two small square pineapple cakes on a white background, one cut open to show the dense jam filling inside a golden shortcrust"
+ingredients:
+  - id: pineapple
+    ingredientRef: pineapple
+    form: fresh
+    amount: 700
+    unit: g
+    note: ripe, peeled, cored and finely grated
+  - id: filling-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 70
+    unit: g
+  - id: maltose
+    ingredientRef: maltose
+    form: syrup
+    amount: 30
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 110
+    unit: g
+    note: softened
+  - id: icing-sugar
+    ingredientRef: icing-sugar
+    form: white
+    amount: 40
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 1
+    unit: g
+  - id: egg-yolk
+    ingredientRef: egg
+    form: yolk
+    amount: 34
+    unit: g
+    portions:
+      - { id: yolk-dough, amount: 17 }
+      - { id: yolk-glaze, amount: 17, note: beaten, for glazing }
+  - id: milk-powder
+    ingredientRef: milk-powder
+    form: whole
+    amount: 20
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 200
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 180 }
+      - { id: flour-bench, amount: 20, note: for dusting }
+steps:
+  - { id: cook-filling, durationMin: 50, type: active, phase: cook }
+  - { id: cool-filling, durationMin: 30, type: passive }
+  - { id: make-dough, durationMin: 15, type: active, phase: prep }
+  - { id: chill-dough, durationMin: 30, type: "parallel-with:cool-filling", phase: rest }
+  - { id: shape, durationMin: 25, type: active, phase: prep }
+  - { id: bake, durationMin: 25, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The filling keeps for a week in the refrigerator, and the cakes keep in an airtight tin for several days and soften and mellow after the first.
+  freezable: true
+  freezeInstructions: Freeze the shaped, unbaked cakes in their moulds, then bake from frozen with a few extra minutes. Baked cakes also freeze well, wrapped.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cook-filling
+      text: Cooking the grated pineapple down until it is a stiff, glossy paste drives off the water that would otherwise leak through the pastry and make it soggy. The maltose keeps the finished jam smooth and sticky rather than grainy.
+  commonPitfalls:
+    - stepId: make-dough
+      text: Overworking the dough once the flour has gone in develops gluten and makes the crust tough instead of short. Stop mixing as soon as it comes together into a soft, even dough.
+---
+
+<Step id="cook-filling">
+  Put the <Qty ref="pineapple"/>, <Qty ref="filling-sugar"/> and <Qty ref="maltose"/> in a wide, heavy pan over a
+  medium heat. Cook for <Dur step="cook-filling"/>, stirring more and more often as it thickens, until the
+  juice has cooked away and the pineapple is a stiff, glossy paste that holds its shape on the spoon.
+</Step>
+
+<Step id="cool-filling">
+  Spread the filling on a tray and leave it to cool completely for <Dur step="cool-filling"/>. Roll it into
+  equal balls, one for each cake.
+</Step>
+
+<Step id="make-dough">
+  Beat the <Qty ref="butter"/>, <Qty ref="icing-sugar"/> and <Qty ref="salt"/> together until smooth and
+  pale, then beat in the <Qty ref="yolk-dough"/>. Sift in the <Qty ref="flour-dough"/> and the
+  <Qty ref="milk-powder"/> and fold gently, taking <Dur step="make-dough"/>, until a soft dough forms.
+</Step>
+
+<Step id="chill-dough">
+  Wrap the dough and chill it for <Dur step="chill-dough"/>, until firm enough to handle.
+</Step>
+
+<Step id="shape">
+  Heat the oven to <Temp c={170}/>. Divide the dough into equal pieces, one for each ball of filling.
+  Dust the pieces lightly with the <Qty ref="flour-bench"/>, flatten each, wrap it around a ball of
+  filling, seal, and press into an unlined rectangular cake mould about <Len cm={5}/> long, working
+  for <Dur step="shape"/>. Place the moulds on a tray.
+</Step>
+
+<Step id="bake">
+  Bake for <Dur step="bake"/> in all, flipping the moulds over halfway so the cakes colour on both sides.
+  For the last few minutes, brush the tops with the <Qty ref="yolk-glaze"/> and return them to the oven.
+  Cool in the moulds for a few minutes, then turn out onto a rack.
+</Step>

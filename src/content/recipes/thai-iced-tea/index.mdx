@@ -1,0 +1,91 @@
+---
+title: Cha Yen
+subtitle: Strong, spiced black tea sweetened with sugar and condensed milk, poured over crushed ice and finished with a float of evaporated milk; one serving is one tall glass.
+label: Classic
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [thai]
+  course: [drink]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Thai iced tea, lang: en }
+    - { name: Cha yen, region: Thailand, lang: th }
+    - { name: Cha thai, region: Thailand, lang: th }
+  searchOnly: ["thai tea", "thai ice tea", "chayen", "cha yen", "thai milk tea", "orange tea"]
+image:
+  src: images/recipes/thai-iced-tea.webp
+  alt: "A tall glass of orange Thai iced milk tea with ice cubes and a white foamy cap, with a black straw"
+ingredients:
+  - id: tea
+    ingredientRef: thai-tea-mix
+    form: mix
+    amount: 30
+    unit: g
+  - id: hot-water
+    ingredientRef: water
+    form: tap
+    amount: 500
+    unit: ml
+    note: just off the boil
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 30
+    unit: g
+  - id: condensed-milk
+    ingredientRef: condensed-milk
+    form: sweetened
+    amount: 60
+    unit: g
+  - id: evaporated-milk
+    ingredientRef: evaporated-milk
+    form: standard
+    amount: 60
+    unit: ml
+  - id: ice
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    note: as crushed ice
+steps:
+  - { id: brew-tea, durationMin: 5, type: passive }
+  - { id: sweeten, durationMin: 3, type: active, phase: cook }
+  - { id: chill-tea, durationMin: 10, type: passive }
+  - { id: assemble, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sweetened tea concentrate keeps for two days, covered, in the refrigerator; add the ice and milks only when serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: brew-tea
+      text: The tea is brewed far stronger than a drinking cup, because ice and two kinds of milk dilute it and a weak infusion vanishes behind the sweetness.
+  commonPitfalls:
+    - stepId: brew-tea
+      text: Steeping the tea past the point of strength draws out tannins, and the drink turns astringent and bitter instead of rich. Strain it on time and do not squeeze the leaves.
+---
+
+<Step id="brew-tea">
+  Pour the <Qty ref="hot-water"/> over the <Qty ref="tea"/> in a heatproof jug and steep
+  for <Dur step="brew-tea"/>. Strain through a fine sieve or cloth filter.
+</Step>
+
+<Step id="sweeten">
+  Stir the <Qty ref="sugar"/> and the <Qty ref="condensed-milk"/> into the hot tea until
+  dissolved, taking <Dur step="sweeten"/>.
+</Step>
+
+<Step id="chill-tea">
+  Leave the sweetened tea to cool for <Dur step="chill-tea"/>, then refrigerate it until you are
+  ready to serve.
+</Step>
+
+<Step id="assemble">
+  Fill tall glasses with the <Qty ref="ice"/> and pour the chilled tea over it. Pour
+  the <Qty ref="evaporated-milk"/> slowly over the top so that it forms a cloud, and serve
+  without stirring, taking <Dur step="assemble"/>.
+</Step>

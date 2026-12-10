@@ -1,0 +1,141 @@
+---
+title: Pastel de Nata
+subtitle: A small tart of flaking pastry filled with a cinnamon- and lemon-scented egg custard and baked until the top blisters dark; a serving is one tart.
+label: Home oven
+defaultServings: 12
+difficulty: Hard
+tags:
+  cuisine: [portuguese]
+  course: [dessert, pastry]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: Portuguese custard tart, lang: en }
+    - { name: Pastéis de nata, region: Portugal, lang: pt }
+  notToBeConfusedWith:
+    - name: Pastel de Belém
+      note: The name of the tart sold by the Fábrica de Pastéis de Belém in Lisbon, made to that bakery's own closely held recipe. It is a branded version of the same kind of tart, not a different method from this one.
+    - name: Hong Kong egg tart
+      note: A Cantonese tart with a plain, smooth egg custard in a shortcrust or puff shell, baked without the blistered, caramelised top.
+      slugRef: egg-tart
+  searchOnly: ["pasteis de nata", "pastel de nata", "portuguese egg tart", "custard tarts"]
+image:
+  src: images/recipes/pastel-de-nata.webp
+  alt: "A tray of freshly baked pastéis de nata with flaky rims and glossy yellow custard scorched with dark spots"
+ingredients:
+  - id: pastry
+    ingredientRef: puff-pastry
+    form: raw
+    amount: 250
+    unit: g
+    note: all-butter, ready-rolled sheet, thawed
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 250
+    unit: ml
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 25
+    unit: g
+  - id: yolks
+    ingredientRef: egg
+    form: yolk
+    amount: 100
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 150
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 90
+    unit: ml
+  - id: cinnamon-stick
+    ingredientRef: cinnamon
+    form: stick
+    amount: 3
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The stick scents the syrup and is lifted out before the custard is made, so almost none of it is eaten.
+  - id: lemon
+    ingredientRef: lemon
+    form: raw
+    amount: 15
+    unit: g
+    note: one wide strip of peel, pith kept to a minimum
+    consumedFraction: 0.1
+    consumedFractionNote: The strip of peel scents the syrup and is lifted out before the custard is made, so almost none of it is eaten.
+  - id: ground-cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+    note: for dusting
+steps:
+  - { id: make-syrup, durationMin: 8, type: active, phase: cook }
+  - { id: make-custard, durationMin: 10, type: active, phase: cook }
+  - { id: shape-pastry, durationMin: 15, type: "parallel-with:cool-custard", phase: prep }
+  - { id: cool-custard, durationMin: 20, type: passive }
+  - { id: fill, durationMin: 5, type: active, phase: prep }
+  - { id: bake, durationMin: 12, type: passive }
+  - { id: cool, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The custard can be made a day ahead, covered with cling film pressed onto the surface and kept in the fridge. Bring it to room temperature and stir before filling. The tarts are best eaten the day they are baked.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Refresh a day-old tart in a hot oven for a few minutes to bring back the crispness of the pastry.
+notes:
+  techniqueRationale:
+    - stepId: shape-pastry
+      text: Ready-made puff pastry is a stand-in for the Portuguese pastry, which is laminated and rolled to its own method. Rolled into a log and sliced across, any laminated dough puts its layers on edge, so that pressing each disc into the tin thins the centre while the walls keep their flakes.
+  commonPitfalls:
+    - stepId: bake
+      text: A hot oven is the whole point, because it blisters the top before the custard curdles. In an oven that cannot reach a very high heat the custard sets pale and firm and the pastry turns tough, so bake on the top shelf of the hottest oven available.
+---
+
+<Step id="make-syrup">
+  Put the <Qty ref="sugar"/>, <Qty ref="water"/>, <Qty ref="cinnamon-stick"/> and
+  <Qty ref="lemon"/> into a small saucepan, stir until the sugar has dissolved and boil
+  without stirring for <Dur step="make-syrup"/>, until the syrup reaches
+  <Temp c={105}/>. Take it off the heat and lift out the cinnamon and peel.
+</Step>
+
+<Step id="make-custard">
+  Whisk the <Qty ref="flour"/> into a little of the cold <Qty ref="milk"/> until smooth,
+  then whisk in the rest and cook over a medium heat, stirring constantly, for
+  <Dur step="make-custard"/>, until it thickens and comes to a gentle boil. Pour in the
+  warm syrup in a thin stream, whisking. Whisk in the <Qty ref="yolks"/> one at a time and
+  strain the custard through a fine sieve into a jug.
+</Step>
+
+<Step id="shape-pastry">
+  Unroll the <Qty ref="pastry"/>, roll it up tightly from one short side into a log and
+  cut it across into twelve equal discs. Dip a thumb in cold water and press each disc,
+  cut side up, into a muffin tin cup, thinning the centre and pushing the pastry up the sides
+  so that it stands just above the rim. The shaping takes <Dur step="shape-pastry"/>, and the
+  tin is kept in the fridge. Heat the oven to <Temp c={260}/> with a shelf near the top.
+</Step>
+
+<Step id="cool-custard">
+  Leave the custard to cool to warm for <Dur step="cool-custard"/>, stirring occasionally so
+  that no skin forms.
+</Step>
+
+<Step id="fill">
+  Pour the custard into the pastry shells to just below the rim. This takes
+  <Dur step="fill"/>.
+</Step>
+
+<Step id="bake">
+  Bake on the top shelf for <Dur step="bake"/>, until the pastry is deep golden and the top
+  of each custard is blistered with dark brown spots.
+</Step>
+
+<Step id="cool">
+  Leave the tarts in the tin for <Dur step="cool"/>, then lift them out. Dust with the
+  <Qty ref="ground-cinnamon"/> and serve warm.
+</Step>

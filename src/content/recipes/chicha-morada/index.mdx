@@ -1,0 +1,116 @@
+---
+title: Chicha Morada
+subtitle: A non-alcoholic Peruvian drink of purple corn simmered with pineapple, apple, cinnamon and cloves, sweetened, soured with lime and served cold; a serving is a glass.
+label: Peruvian refresco
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [peruvian]
+  course: [drink]
+  method: [simmering]
+names:
+  notToBeConfusedWith:
+    - name: Chicha de jora
+      note: The fermented, alcoholic maize beer of the Andes, made from germinated yellow corn. Chicha morada is boiled and never fermented.
+    - name: Mazamorra morada
+      note: A purple corn pudding made with the same flavourings and thickened with starch until spoonable. It is a dessert, not a drink.
+  searchOnly: ["peruvian purple corn drink", "chicha morada recipe", "purple corn drink", "maiz morado"]
+image:
+  src: images/recipes/chicha-morada.webp
+  alt: "A glass mug of deep purple-red chicha morada garnished with a lime slice on the rim"
+ingredients:
+  - id: corn
+    ingredientRef: purple-corn
+    form: dried
+    amount: 250
+    unit: g
+    note: kernels and cobs, rinsed
+    consumedFraction: 0.05
+    consumedFractionNote: The corn is simmered for its colour and flavour and then strained out and thrown away, so almost none of it is drunk. The share is an editorial estimate of what dissolves into the liquid.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+  - id: pineapple
+    ingredientRef: pineapple
+    form: fresh
+    amount: 300
+    unit: g
+    consumedFraction: 0.5
+    consumedFractionNote: The peel and core are simmered with the corn and strained out, while the diced flesh stirred in at the end is eaten. The figure blends the two uses and is an editorial estimate.
+    portions:
+      - { id: pineapple-peel, amount: 200, note: the peel and core, with a little flesh left on them }
+      - { id: pineapple-dice, amount: 100, note: peeled flesh, finely diced, for serving }
+  - id: apple
+    ingredientRef: apple
+    form: raw
+    amount: 150
+    unit: g
+    note: unpeeled, cored and chopped
+    consumedFraction: 0.3
+    consumedFractionNote: The apple is simmered and strained out, so only the sweetness and flavour that dissolve into the liquid are drunk. The share is an editorial estimate.
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 6
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The sticks flavour the liquid and are strained out, so almost none of them is eaten.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: The cloves flavour the liquid and are strained out, so almost none of them is eaten.
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 150
+    unit: g
+  - id: lime-juice
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 60
+    unit: ml
+steps:
+  - { id: simmer, durationMin: 50, type: passive }
+  - { id: strain, durationMin: 60, type: passive }
+  - { id: sweeten, durationMin: 5, type: active, phase: cook }
+  - { id: chill, durationMin: 120, type: passive }
+makeAhead:
+  aheadInstructions: The drink keeps for three days in a covered jug in the fridge. Stir before pouring, since the fruit settles.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: sweeten
+      text: Sugar and lime juice go in after the liquid has been strained and cooled. Heat dulls the freshness of the lime, and sweetening cold lets the balance of sweet and sour be set precisely.
+  commonPitfalls:
+    - stepId: simmer
+      text: A hard boil clouds the drink and pulls out a harsh, tannic bitterness from the cobs. Keep the pot at a steady, gentle simmer.
+---
+
+<Step id="simmer">
+  Rinse the <Qty ref="corn"/> and put it in a large pot with the <Qty ref="water"/>, the
+  <Qty ref="pineapple-peel"/>, the <Qty ref="apple"/>, the <Qty ref="cinnamon"/> and the
+  <Qty ref="cloves"/>. Bring to the boil, then reduce to a gentle simmer for
+  <Dur step="simmer"/>, until the liquid is a deep, opaque purple.
+</Step>
+
+<Step id="strain">
+  Strain the liquid through a fine sieve into a large jug, pressing the solids to extract the
+  colour, and discard them. Leave it to cool for <Dur step="strain"/>.
+</Step>
+
+<Step id="sweeten">
+  Stir the <Qty ref="sugar"/> into the cooled liquid until it dissolves, then add the
+  <Qty ref="lime-juice"/> and the <Qty ref="pineapple-dice"/>. This takes
+  <Dur step="sweeten"/>.
+</Step>
+
+<Step id="chill">
+  Refrigerate for <Dur step="chill"/> until thoroughly cold, and serve over ice.
+</Step>

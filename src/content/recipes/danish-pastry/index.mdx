@@ -1,0 +1,208 @@
+---
+title: Wienerbrød
+subtitle: A rich, egg-enriched yeast dough laminated with butter, folded into squares around vanilla custard and glazed with apricot. One serving is one pastry.
+label: Spandauer
+defaultServings: 12
+difficulty: Hard
+tags:
+  cuisine: [nordic]
+  course: [pastry, breakfast]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: Danish pastry, region: United Kingdom, lang: en }
+  notToBeConfusedWith:
+    - name: Croissant
+      note: The French laminated pastry, made from a leaner dough without egg and with little sugar, rolled into a crescent and usually eaten plain.
+      slugRef: croissant
+  searchOnly: ["wienerbrod", "danish pastries", "danishes", "spandauer"]
+image:
+  src: images/recipes/danish-pastry.webp
+  alt: "A laminated Danish pastry with a golden, flaky folded rim, filled in the centre with custard and topped with blueberries, raspberry and kiwi"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: bread
+    amount: 530
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 500 }
+      - { id: flour-bench, amount: 30, note: for dusting }
+  - id: milk-dough
+    ingredientRef: milk
+    form: whole
+    amount: 200
+    unit: ml
+    note: cold
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    portions:
+      - { id: egg-dough, amount: 50 }
+      - { id: egg-wash, amount: 50, note: beaten, for glazing }
+  - id: sugar-dough
+    ingredientRef: caster-sugar
+    form: white
+    amount: 60
+    unit: g
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 8
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 3
+    unit: g
+    note: seeds ground from the pods
+  - id: butter-block
+    ingredientRef: butter
+    form: unsalted
+    amount: 260
+    unit: g
+    note: cold
+  - id: milk-custard
+    ingredientRef: milk
+    form: whole
+    amount: 250
+    unit: ml
+  - id: yolks
+    ingredientRef: egg
+    form: yolk
+    amount: 60
+    unit: g
+  - id: sugar-custard
+    ingredientRef: caster-sugar
+    form: white
+    amount: 50
+    unit: g
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 20
+    unit: g
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 5
+    unit: ml
+  - id: jam
+    ingredientRef: jam
+    form: apricot
+    amount: 60
+    unit: g
+    note: warmed and sieved
+steps:
+  - { id: make-dough, durationMin: 12, type: active, phase: prep }
+  - { id: chill-dough, durationMin: 40, type: passive }
+  - { id: shape-butter, durationMin: 6, type: "parallel-with:chill-dough", phase: prep }
+  - { id: enclose-butter, durationMin: 10, type: active, phase: prep }
+  - { id: chill-first, durationMin: 30, type: passive }
+  - { id: second-turn, durationMin: 8, type: active, phase: prep }
+  - { id: chill-second, durationMin: 30, type: passive }
+  - { id: third-turn, durationMin: 8, type: active, phase: prep }
+  - { id: chill-third, durationMin: 40, type: passive }
+  - { id: make-custard, durationMin: 12, type: "parallel-with:chill-third", phase: cook }
+  - { id: shape, durationMin: 25, type: active, phase: prep }
+  - { id: prove, durationMin: 60, type: passive }
+  - { id: bake, durationMin: 18, type: passive }
+  - { id: glaze, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The laminated dough keeps wrapped in the refrigerator overnight after the last turn, or the shaped pastries can be proved slowly in the refrigerator and baked in the morning.
+  freezable: true
+  freezeInstructions: Freeze the finished, cooled pastries in a single layer and then bag them, or freeze the unproved shaped squares and let them thaw and prove before baking.
+  reheatInstructions: Warm a day-old pastry in a low oven until the layers crisp; the custard should be only just warm.
+notes:
+  techniqueRationale:
+    - stepId: enclose-butter
+      text: The butter and the dough must be the same firmness when they are rolled together; butter that is harder than the dough shatters into pieces, and butter that is softer escapes at the edges, and either spoils the layers.
+  commonPitfalls:
+    - stepId: shape
+      text: Custard piped onto the dough while still warm melts the butter layers before they reach the oven; cool it fully first.
+---
+
+<Step id="make-dough">
+  Mix the <Qty ref="flour-dough"/>, the <Qty ref="sugar-dough"/>, the
+  <Qty ref="yeast"/>, the <Qty ref="salt"/> and the <Qty ref="cardamom"/> in a large
+  bowl. Add the <Qty ref="milk-dough"/> and the <Qty ref="egg-dough"/> and knead for
+  <Dur step="make-dough"/> to a smooth, soft dough. Flatten it into a square, wrap it
+  and chill.
+</Step>
+
+<Step id="chill-dough">
+  Refrigerate the dough for <Dur step="chill-dough"/>, until firm and cold.
+</Step>
+
+<Step id="shape-butter">
+  Meanwhile, beat the <Qty ref="butter-block"/> between two sheets of baking paper
+  into a flat square about half as wide as the rolled dough, taking
+  <Dur step="shape-butter"/>. Chill until it is firm but still pliable.
+</Step>
+
+<Step id="enclose-butter">
+  Roll the chilled dough on a surface dusted with the <Qty ref="flour-bench"/> into a
+  rectangle twice as wide as the butter. Place the butter on one half, fold the other
+  half over and seal all the edges. Roll out gently to a long rectangle, then fold it in
+  three like a letter, working for <Dur step="enclose-butter"/>. Wrap and chill.
+</Step>
+
+<Step id="chill-first">
+  Chill the dough for <Dur step="chill-first"/>, until firm.
+</Step>
+
+<Step id="second-turn">
+  Roll the dough out to a long rectangle, turn it a quarter to the side so the folded
+  edge is to your left, and fold it in three again over <Dur step="second-turn"/>.
+  Wrap it.
+</Step>
+
+<Step id="chill-second">
+  Chill the dough for <Dur step="chill-second"/>.
+</Step>
+
+<Step id="third-turn">
+  Make a third and final fold in three in the same way, taking
+  <Dur step="third-turn"/>. Wrap it.
+</Step>
+
+<Step id="chill-third">
+  Chill the dough for <Dur step="chill-third"/> before shaping.
+</Step>
+
+<Step id="make-custard">
+  While the dough chills, heat the <Qty ref="milk-custard"/> to just below a simmer.
+  Whisk the <Qty ref="yolks"/>, the <Qty ref="sugar-custard"/> and the
+  <Qty ref="cornflour"/> together, pour in the hot milk, return the mixture to the pan
+  and stir over a medium heat for <Dur step="make-custard"/> until it thickens and
+  boils. Stir in the <Qty ref="vanilla"/>, press cling film on the surface and leave
+  it to cool completely.
+</Step>
+
+<Step id="shape">
+  Roll the chilled dough into a large rectangle and cut it into even squares, spending
+  <Dur step="shape"/> in all. Put a spoonful of the cooled custard in the centre of each
+  square, fold the four corners to the middle and press them down firmly. Set the
+  pastries well apart on lined trays and brush them with the <Qty ref="egg-wash"/>.
+</Step>
+
+<Step id="prove">
+  Leave the pastries to prove for <Dur step="prove"/> in a cool room, until puffy and
+  visibly lighter but not warm to the touch.
+</Step>
+
+<Step id="bake">
+  Bake at <Temp c={200}/> for <Dur step="bake"/>, until deep golden and well risen.
+</Step>
+
+<Step id="glaze">
+  Brush the pastries with the warm <Qty ref="jam"/> as soon as they come out of the
+  oven, over <Dur step="glaze"/>, and cool on a rack.
+</Step>

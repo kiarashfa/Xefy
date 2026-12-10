@@ -1,0 +1,62 @@
+{
+  "id": "egusi",
+  "name": "Egusi",
+  "proseName": "egusi",
+  "category": "seed",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Melon seeds"
+      }
+    ],
+    "searchOnly": [
+      "egusi seeds",
+      "ground egusi",
+      "agushi",
+      "egwusi"
+    ]
+  },
+  "forms": [
+    {
+      "id": "ground",
+      "label": "Shelled seeds, ground",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169407",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169407/nutrients",
+      "sourceNote": "USDA has no record for egusi, the shelled seeds of certain melons (Citrullus species) that are grown for the seed. This is its record for dried watermelon seed kernels, a closely related seed of the same genus, with a similar high-oil, high-protein profile.",
+      "nutritionPer100g": {
+        "kcal": 557,
+        "protein": 28.33,
+        "fat": 47.37,
+        "carbs": 15.31,
+        "calcium": 54,
+        "iron": 7.28,
+        "magnesium": 515,
+        "phosphorus": 755,
+        "potassium": 648,
+        "sodium": 99,
+        "zinc": 10.24,
+        "copper": 0.686,
+        "manganese": 1.614,
+        "vitaminC": 0,
+        "thiamin": 0.19,
+        "riboflavin": 0.145,
+        "niacin": 3.55,
+        "vitaminB6": 0.089,
+        "folateMcg": 58,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminDMcg": 0,
+        "saturatedFat": 9.779,
+        "monounsaturatedFat": 7.407,
+        "polyunsaturatedFat": 28.094,
+        "cholesterol": 0
+      }
+    }
+  ],
+  "image": "images/ingredients/egusi-thumb.webp"
+}

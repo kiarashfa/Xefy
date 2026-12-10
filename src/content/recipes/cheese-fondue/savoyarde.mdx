@@ -1,0 +1,98 @@
+---
+label: Savoyarde
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: comte
+    ingredientRef: comte
+    form: aged
+    amount: 200
+    unit: g
+    note: coarsely grated
+  - id: beaufort
+    ingredientRef: beaufort
+    form: aged
+    amount: 200
+    unit: g
+    note: coarsely grated
+  - id: emmental
+    ingredientRef: swiss-cheese
+    form: sliced
+    amount: 200
+    unit: g
+    note: Emmental, coarsely grated
+  - id: wine
+    ingredientRef: white-wine
+    form: table
+    amount: 300
+    unit: ml
+    note: dry and acidic, ideally a Savoie white
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 5
+    unit: g
+    note: one clove, halved
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 15
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: bread
+    ingredientRef: baguette
+    form: french
+    amount: 350
+    unit: g
+    note: a day old, cut into bite-sized cubes with some crust on each
+steps:
+  - { id: prepare, durationMin: 15, type: active, phase: prep }
+  - { id: heat-wine, durationMin: 5, type: active, phase: cook }
+  - { id: melt-cheese, durationMin: 12, type: active, phase: cook }
+  - { id: finish, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The cheese can be grated and the bread cubed a few hours ahead; the fondue itself is made just before eating.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Left-over fondue can be reheated gently with a splash of wine, whisking until smooth.
+notes:
+  techniqueRationale:
+    - stepId: heat-wine
+      text: Wine's acidity holds the cheese's proteins apart as they melt; this is why a dry, acidic wine is used, and why cheese stirred into plain milk or water would turn into a stringy lump.
+  commonPitfalls:
+    - stepId: melt-cheese
+      text: Overheating splits the cheese into oil and rubber; keep the pot at a gentle heat, never boiling, and add the cheese in small handfuls.
+---
+
+<Step id="prepare">
+  Grate the <Qty ref="comte"/>, the <Qty ref="beaufort"/> and the <Qty ref="emmental"/>
+  and toss them together with the <Qty ref="cornflour"/>. Cut the <Qty ref="bread"/>
+  into cubes, over <Dur step="prepare"/>, and leave them out to dry a little.
+</Step>
+
+<Step id="heat-wine">
+  Rub the inside of a heavy fondue pot or caquelon with the cut side of the
+  <Qty ref="garlic"/>, then discard it. Pour in the <Qty ref="wine"/> and heat over a
+  medium flame for <Dur step="heat-wine"/>, until steaming but not boiling.
+</Step>
+
+<Step id="melt-cheese">
+  Add the cheese a handful at a time, stirring in a figure of eight and waiting until
+  each addition has melted before the next. Keep the heat gentle for
+  <Dur step="melt-cheese"/>, until the fondue is smooth and bubbles slowly.
+</Step>
+
+<Step id="finish">
+  Season with the <Qty ref="nutmeg"/> and the <Qty ref="pepper"/> and stir for
+  <Dur step="finish"/> until thick and glossy. Move the pot to a burner at the table,
+  and serve with the bread cubes on long forks.
+</Step>

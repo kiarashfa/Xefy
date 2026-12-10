@@ -1,0 +1,57 @@
+{
+  "id": "squid",
+  "name": "Squid",
+  "proseName": "squid",
+  "category": "shellfish",
+  "animalOrigin": "shellfish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "molluscs"
+  ],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, cleaned",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174223",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174223/nutrients",
+      "sourceNote": "USDA's mixed-species record for raw squid, cleaned of the quill, ink sac and entrails: the body tubes, fins and tentacles.",
+      "nutritionPer100g": {
+        "kcal": 92,
+        "protein": 15.58,
+        "fat": 1.38,
+        "carbs": 3.08,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 32,
+        "iron": 0.68,
+        "magnesium": 33,
+        "phosphorus": 221,
+        "potassium": 246,
+        "sodium": 44,
+        "zinc": 1.53,
+        "copper": 1.891,
+        "manganese": 0.035,
+        "seleniumMcg": 44.8,
+        "vitaminC": 4.7,
+        "thiamin": 0.02,
+        "riboflavin": 0.412,
+        "niacin": 2.175,
+        "vitaminB6": 0.056,
+        "folateMcg": 5,
+        "choline": 65,
+        "vitaminB12Mcg": 1.3,
+        "vitaminAMcg": 10,
+        "vitaminE": 1.2,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 0.358,
+        "monounsaturatedFat": 0.107,
+        "polyunsaturatedFat": 0.524,
+        "cholesterol": 233
+      }
+    }
+  ],
+  "image": "images/ingredients/squid-thumb.webp"
+}

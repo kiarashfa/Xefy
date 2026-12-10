@@ -1,0 +1,142 @@
+---
+label: Al burro
+defaultServings: 12
+difficulty: Hard
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: risotto
+    amount: 400
+    unit: g
+  - id: chicken-stock
+    ingredientRef: stock
+    form: chicken
+    amount: 1100
+    unit: ml
+    note: hot
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.5
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 65
+    unit: g
+    portions:
+      - { id: butter-toast, amount: 20 }
+      - { id: butter-finish, amount: 20 }
+      - { id: butter-bechamel, amount: 25 }
+  - id: parmesan
+    ingredientRef: parmigiano-reggiano
+    form: aged
+    amount: 60
+    unit: g
+    note: finely grated
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 125
+    unit: g
+    portions:
+      - { id: flour-bechamel, amount: 25 }
+      - { id: flour-batter, amount: 100 }
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 250
+    unit: ml
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.5
+    unit: g
+  - id: ham
+    ingredientRef: ham
+    form: sliced
+    amount: 120
+    unit: g
+    note: cooked, cut into small dice
+  - id: mozzarella
+    ingredientRef: mozzarella
+    form: fresh
+    amount: 120
+    unit: g
+    note: cut into small cubes and drained well
+  - id: batter-water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+  - id: breadcrumbs
+    ingredientRef: breadcrumbs
+    form: dried-plain
+    amount: 200
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 1200
+    unit: ml
+    consumedFraction: 0.08
+    consumedFractionNote: Most frying oil stays in the pan; only what the crumb coating absorbs is eaten.
+steps:
+  - { id: cook-risotto, durationMin: 22, type: active, phase: cook }
+  - { id: cool-rice, durationMin: 75, type: passive }
+  - { id: make-filling, durationMin: 12, type: "parallel-with:cool-rice", phase: cook }
+  - { id: shape, durationMin: 30, type: active, phase: prep }
+  - { id: coat, durationMin: 10, type: active, phase: prep }
+  - { id: fry, durationMin: 14, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The risotto and the filling can be made a day ahead and kept in the fridge, and the shaped, crumbed arancini can wait on a tray in the fridge for several hours before frying.
+  freezable: true
+  freezeInstructions: Freeze the shaped and crumbed arancini on a tray, then bag them. Fry from frozen at a slightly lower oil temperature so the middle warms through before the crumb darkens.
+  reheatInstructions: Reheat cooked arancini on a rack in a hot oven until the crumb is crisp and the centre is hot.
+notes:
+  techniqueRationale:
+    - stepId: make-filling
+      text: The béchamel is cooked until it is very thick, a paste that holds the ham and cheese together and stays inside the ball. Thinner, it would melt in the oil and run out through the rice.
+  commonPitfalls:
+    - stepId: shape
+      text: Warm rice does not hold. The risotto must be cold and set before it is shaped and the filling cold, or the arancini will split in the oil.
+---
+
+<Step id="cook-risotto">
+  Warm the <Qty ref="butter-toast"/> in a wide pan, add the <Qty ref="rice"/> and stir for a
+  minute until the grains are glossy. Stir the <Qty ref="saffron"/> into the
+  <Qty ref="chicken-stock"/> and add it a ladleful at a time, stirring and waiting until each
+  is absorbed, for <Dur step="cook-risotto"/> in all, until the rice is just tender. Stir in
+  the <Qty ref="butter-finish"/> and the <Qty ref="parmesan"/>.
+</Step>
+
+<Step id="cool-rice">
+  Spread the risotto in a thin layer on a tray and leave it to cool, then chill it, for
+  <Dur step="cool-rice"/>, until completely cold and firm.
+</Step>
+
+<Step id="make-filling">
+  While the rice cools, melt the <Qty ref="butter-bechamel"/> in a small pan, stir in the
+  <Qty ref="flour-bechamel"/> and cook for a minute. Whisk in the <Qty ref="milk"/> and stir
+  for <Dur step="make-filling"/>, until the sauce is very thick. Season with the
+  <Qty ref="nutmeg"/> and salt, fold in the <Qty ref="ham"/> and the <Qty ref="mozzarella"/>
+  and leave to cool completely.
+</Step>
+
+<Step id="shape">
+  Take a handful of the cold rice, press it into a hollow in the palm, fill it with a spoonful
+  of the filling and close the rice over it, shaping a firm ball. Continue until the rice is
+  used up, which takes <Dur step="shape"/>.
+</Step>
+
+<Step id="coat">
+  Whisk the <Qty ref="flour-batter"/> and the <Qty ref="batter-water"/> into a loose, smooth
+  batter. Dip each ball in the batter, drain it and roll it in the <Qty ref="breadcrumbs"/>.
+  This takes <Dur step="coat"/>.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pan to <Temp c={170}/>. Fry the
+  arancini a few at a time for <Dur step="fry"/> in all, turning once, until deep golden. Lift
+  out onto paper towels and serve hot.
+</Step>

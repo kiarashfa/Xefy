@@ -1,0 +1,160 @@
+---
+title: Kibbeh
+subtitle: Fine bulgur and lamb worked to a smooth paste around a spiced lamb and pine nut filling, then baked in a tray, fried or eaten raw; one serving is a portion of the tray.
+label: Bil sanieh
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [levantine]
+  course: [main-course]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: Baked kibbeh, lang: en }
+  searchOnly: ["kibbeh bil siniyeh", "kibbe", "kibe", "kebbe", "kubbeh", "kibbeh sanieh", "kibbeh bil sineyeh", "kibbeh bi sanieh"]
+image:
+  src: images/recipes/kibbeh.webp
+  alt: "Two baked bulgur kibbeh pieces on a white plate with roasted potato wedges, beside a small pot of tahini sauce and a bowl of diced salad"
+ingredients:
+  - id: bulgur
+    ingredientRef: bulgur
+    form: fine
+    amount: 250
+    unit: g
+  - id: shell-lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 400
+    unit: g
+    note: lean, from the leg or shoulder, minced twice
+  - id: shell-onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: grated
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 5
+    unit: g
+    portions:
+      - { id: allspice-shell, amount: 3 }
+      - { id: allspice-filling, amount: 2 }
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2.5
+    unit: g
+    portions:
+      - { id: cinnamon-shell, amount: 1.5 }
+      - { id: cinnamon-filling, amount: 1 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2.5
+    unit: g
+    portions:
+      - { id: pepper-shell, amount: 1.5 }
+      - { id: pepper-filling, amount: 1 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 11
+    unit: g
+    portions:
+      - { id: salt-shell, amount: 8 }
+      - { id: salt-filling, amount: 3 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 360
+    unit: ml
+    portions:
+      - { id: water-soak, amount: 300, note: cold, for soaking the bulgur }
+      - { id: water-ice, amount: 60, note: iced, for working the shell paste }
+  - id: filling-lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 250
+    unit: g
+  - id: filling-onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: pine-nuts
+    ingredientRef: pine-nuts
+    form: shelled
+    amount: 40
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 70
+    unit: g
+    portions:
+      - { id: ghee-filling, amount: 25 }
+      - { id: ghee-tray, amount: 45, note: for greasing the tray and pouring over the top }
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 250
+    unit: g
+    note: to serve, cold
+steps:
+  - { id: soak-bulgur, durationMin: 15, type: passive }
+  - { id: cook-filling, durationMin: 15, type: "parallel-with:soak-bulgur", phase: cook }
+  - { id: make-shell, durationMin: 15, type: active, phase: prep }
+  - { id: assemble, durationMin: 15, type: active, phase: prep }
+  - { id: bake, durationMin: 40, type: passive }
+makeAhead:
+  aheadInstructions: The assembled tray can be covered and refrigerated for a day before baking, and the baked kibbeh reheats well.
+  freezable: true
+  freezeInstructions: Freeze the tray unbaked, cut into portions and wrapped. Bake from frozen, allowing extra time.
+  reheatInstructions: Reheat, covered, in a moderate oven until hot throughout, then uncover for a few minutes to crisp the top.
+notes:
+  techniqueRationale:
+    - stepId: make-shell
+      text: Working the lamb and bulgur with ice-cold water keeps the fat firm while the proteins bind, giving a smooth, cohesive paste that holds its shape. Warm hands and warm meat turn the shell crumbly and greasy.
+  commonPitfalls:
+    - stepId: assemble
+      text: A shell pressed too thin tears over the filling and leaks, and one pressed too thick bakes into a dense, doughy block. Aim for even layers and wet the palms each time so the paste does not stick.
+---
+
+<Step id="soak-bulgur">
+  Rinse the <Qty ref="bulgur"/> in a sieve, then cover with the <Qty ref="water-soak"/>
+  and leave for <Dur step="soak-bulgur"/>. Drain, then squeeze out as much water as you
+  can with your hands.
+</Step>
+
+<Step id="cook-filling">
+  Melt the <Qty ref="ghee-filling"/> in a pan over a medium heat and soften the
+  <Qty ref="filling-onion"/> for a few minutes. Add the <Qty ref="pine-nuts"/> and fry
+  until golden, then the <Qty ref="filling-lamb"/>, and cook for <Dur step="cook-filling"/>
+  until browned and dry, breaking it up. Season with the <Qty ref="allspice-filling"/>,
+  <Qty ref="cinnamon-filling"/>, <Qty ref="pepper-filling"/> and <Qty ref="salt-filling"/>.
+  Cool completely.
+</Step>
+
+<Step id="make-shell">
+  Heat the oven to <Temp c={200}/>. In a food processor, work the <Qty ref="shell-lamb"/>,
+  <Qty ref="shell-onion"/>, <Qty ref="allspice-shell"/>, <Qty ref="cinnamon-shell"/>,
+  <Qty ref="pepper-shell"/> and <Qty ref="salt-shell"/> to a smooth paste in batches,
+  adding the squeezed bulgur and a splash of the <Qty ref="water-ice"/> as needed. Allow
+  <Dur step="make-shell"/> for working the paste to a smooth, sticky consistency.
+</Step>
+
+<Step id="assemble">
+  Grease a large baking tray with some of the <Qty ref="ghee-tray"/>. With wet hands,
+  press half of the paste into an even layer over the base of the tray, spread over the
+  cooled filling, and flatten the remaining paste in small portions between wet palms to
+  cover it. Smooth the top and score into diamonds. Take <Dur step="assemble"/> to build the tray.
+</Step>
+
+<Step id="bake">
+  Melt the rest of the ghee and pour it over the scored top, letting it sink into the cuts.
+  Bake for <Dur step="bake"/>, until deep golden and crisp at the edges. Cut along the
+  scored lines and serve hot with the <Qty ref="yoghurt"/>.
+</Step>

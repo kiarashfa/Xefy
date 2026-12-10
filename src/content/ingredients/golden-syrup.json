@@ -1,0 +1,58 @@
+{
+  "id": "golden-syrup",
+  "name": "Golden Syrup",
+  "proseName": "golden syrup",
+  "category": "sweetener",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Golden syrup",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "167743",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/167743/nutrients",
+      "sourceNote": "USDA has no golden syrup record. This is its record for cane syrup, a comparable pale invert-sugar syrup of roughly the same sugar content; golden syrup is a refined invert syrup, so the figures are a close stand-in rather than a match.",
+      "nutritionPer100g": {
+        "kcal": 269,
+        "protein": 0,
+        "fat": 0,
+        "carbs": 73.14,
+        "fiber": 0,
+        "sugars": 73.2,
+        "calcium": 13,
+        "iron": 3.6,
+        "magnesium": 10,
+        "phosphorus": 8,
+        "potassium": 63,
+        "sodium": 58,
+        "zinc": 0.19,
+        "copper": 0.02,
+        "seleniumMcg": 0.7,
+        "vitaminC": 0,
+        "thiamin": 0.13,
+        "riboflavin": 0.06,
+        "niacin": 0.1,
+        "vitaminB6": 0,
+        "folateMcg": 0,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 0,
+        "monounsaturatedFat": 0,
+        "polyunsaturatedFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerMl": 1.42,
+        "densitySource": "estimated",
+        "densityClass": "honey-syrup-like"
+      }
+    }
+  ],
+  "image": "images/ingredients/golden-syrup-thumb.webp"
+}

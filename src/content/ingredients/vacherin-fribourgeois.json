@@ -1,0 +1,63 @@
+{
+  "id": "vacherin-fribourgeois",
+  "name": "Vacherin Fribourgeois",
+  "proseName": "Vacherin Fribourgeois",
+  "category": "cheese",
+  "animalOrigin": "dairy",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": [
+    "dairy"
+  ],
+  "forms": [
+    {
+      "id": "semi-hard",
+      "label": "Semi-hard, washed rind",
+      "animalOrigin": "meat",
+      "animalOriginNote": "Vacherin Fribourgeois is traditionally set with animal rennet, so this form is not vegetarian.",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "170843",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170843/nutrients",
+      "sourceNote": "USDA has no Vacherin Fribourgeois record. This is its record for fontina, the closest published profile: an Alpine, semi-hard, washed-rind cow's-milk cheese of similar fat and protein. The figures are a stand-in rather than a match.",
+      "nutritionPer100g": {
+        "kcal": 389,
+        "protein": 25.6,
+        "fat": 31.14,
+        "carbs": 1.55,
+        "fiber": 0,
+        "sugars": 1.55,
+        "calcium": 550,
+        "iron": 0.23,
+        "magnesium": 14,
+        "phosphorus": 346,
+        "potassium": 64,
+        "sodium": 800,
+        "zinc": 3.5,
+        "copper": 0.025,
+        "manganese": 0.014,
+        "seleniumMcg": 14.5,
+        "vitaminC": 0,
+        "thiamin": 0.021,
+        "riboflavin": 0.204,
+        "niacin": 0.15,
+        "vitaminB6": 0.083,
+        "folateMcg": 6,
+        "choline": 15.4,
+        "vitaminB12Mcg": 1.68,
+        "vitaminAMcg": 261,
+        "vitaminE": 0.27,
+        "vitaminDMcg": 0.6,
+        "vitaminKMcg": 2.6,
+        "saturatedFat": 19.196,
+        "monounsaturatedFat": 8.687,
+        "polyunsaturatedFat": 1.654,
+        "cholesterol": 116
+      },
+      "density": {
+        "gPerCup": 108,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/vacherin-fribourgeois-thumb.webp"
+}

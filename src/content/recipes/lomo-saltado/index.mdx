@@ -1,0 +1,180 @@
+---
+title: Lomo Saltado
+subtitle: Strips of beef stir-fried over a fierce heat with red onion, tomato and yellow chilli, splashed with soy sauce and vinegar and folded with fried potatoes, served over rice; a serving is a quarter of the batch with its rice.
+label: Chifa style
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [peruvian]
+  course: [main-course]
+  method: [stir-frying, deep-frying]
+names:
+  notToBeConfusedWith:
+    - name: Tallarín saltado
+      note: The same stir-fry tossed with noodles instead of being served over rice with fried potatoes. A separate chifa dish, not a version of this one.
+  searchOnly: ["peruvian beef stir fry", "beef stir fry peru", "saltado de lomo", "lomo saltado peruano"]
+image:
+  src: images/recipes/lomo-saltado.webp
+  alt: "Stir-fried beef with red onion wedges, tomato, chilli and chips beside a mound of white rice, on a plate over a red check cloth"
+ingredients:
+  - id: beef
+    ingredientRef: beef
+    form: raw
+    amount: 500
+    unit: g
+    note: sliced across the grain into thin strips
+  - id: soy-sauce
+    ingredientRef: soy-sauce
+    form: light
+    amount: 45
+    unit: ml
+    portions:
+      - { id: soy-marinade, amount: 15 }
+      - { id: soy-sauce-wok, amount: 30 }
+  - id: vinegar
+    ingredientRef: red-wine-vinegar
+    form: standard
+    amount: 30
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: red
+    amount: 200
+    unit: g
+    note: cut into thick wedges and the layers separated
+    consumedFraction: 0.9
+    consumedFractionNote: The skin and root end are discarded. This is an editorial estimate of the peeled share.
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    note: firm, cut into thick wedges
+  - id: aji
+    ingredientRef: aji-amarillo
+    form: fresh
+    amount: 40
+    unit: g
+    note: seeded and cut into strips
+    consumedFraction: 0.9
+    consumedFractionNote: The stalks and seeds are discarded. This is an editorial estimate of the usable share.
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 600
+    unit: g
+    note: peeled and cut into thick chips
+    consumedFraction: 0.85
+    consumedFractionNote: Peeling and trimming discards part of the weight. This is an editorial estimate of the share that is eaten.
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 800
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: Most frying oil stays in the pan; what is eaten is what the chips absorb and carry out on their surface, plus the few spoonfuls taken from the pan to stir-fry the beef.
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 240
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 480
+    unit: ml
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: roughly chopped
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: salt-rice, amount: 2 }
+      - { id: salt-chips, amount: 2 }
+      - { id: salt-wok, amount: 2 }
+steps:
+  - { id: cut-vegetables, durationMin: 10, type: active, phase: prep }
+  - { id: marinate, durationMin: 15, type: "parallel-with:cut-vegetables", phase: rest }
+  - { id: cook-rice, durationMin: 18, type: "parallel-with:fry-chips", phase: rest }
+  - { id: fry-chips, durationMin: 15, type: active, phase: cook }
+  - { id: stir-fry-beef, durationMin: 4, type: active, phase: cook }
+  - { id: stir-fry-vegetables, durationMin: 3, type: active, phase: cook }
+  - { id: finish, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The beef can marinate and the vegetables can be cut a few hours ahead and kept in the fridge. The stir-fry itself takes minutes and is cooked just before eating.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: stir-fry-beef
+      text: The beef is cooked in small batches in a pan at the highest heat so that it sears and browns instead of stewing in its own juices. The brief cooking leaves the centre of each strip juicy.
+  commonPitfalls:
+    - stepId: finish
+      text: The fried potatoes are folded in at the last moment. Left in the sauce they soften and lose the crisp edge that contrasts with the soft vegetables, so the stir-fry is served as soon as it is combined.
+---
+
+<Step id="cut-vegetables">
+  Cut the <Qty ref="onion"/>, <Qty ref="tomato"/> and <Qty ref="aji"/> and set them
+  together beside the stove. This takes <Dur step="cut-vegetables"/>.
+</Step>
+
+<Step id="marinate">
+  Toss the <Qty ref="beef"/> with the <Qty ref="garlic"/>, <Qty ref="soy-marinade"/>, the
+  <Qty ref="cumin"/> and the <Qty ref="pepper"/> and leave it for <Dur step="marinate"/>.
+</Step>
+
+<Step id="cook-rice">
+  Cook the <Qty ref="rice"/> with the <Qty ref="water"/> and <Qty ref="salt-rice"/>,
+  covered over a low heat, for <Dur step="cook-rice"/>, until the water is absorbed. Leave
+  it covered until needed.
+</Step>
+
+<Step id="fry-chips">
+  Heat the <Qty ref="frying-oil"/> to <Temp c={180}/> and fry the <Qty ref="potato"/> in
+  batches for <Dur step="fry-chips"/> in all, until golden and crisp. Drain, season with
+  <Qty ref="salt-chips"/> and keep warm. Spoon a few tablespoons of the hot oil into a wok
+  or a large, heavy frying pan.
+</Step>
+
+<Step id="stir-fry-beef">
+  Heat the oil in the wok until it smokes. Fry the beef in batches, spread out in a single
+  layer and left undisturbed until seared, for <Dur step="stir-fry-beef"/> in all, then set
+  it aside.
+</Step>
+
+<Step id="stir-fry-vegetables">
+  In the same wok over the highest heat, toss the onion, tomato and chilli strips for
+  <Dur step="stir-fry-vegetables"/>, until the onion has charred at the edges but the
+  tomato still holds its shape. Return the beef with its juices, and pour in the
+  <Qty ref="soy-sauce-wok"/> and the <Qty ref="vinegar"/> around the edge of the pan so that
+  they sizzle.
+</Step>
+
+<Step id="finish">
+  Season with <Qty ref="salt-wok"/>, fold in the fried potatoes and the
+  <Qty ref="coriander"/>, and serve over the rice at once. The final toss takes
+  <Dur step="finish"/>.
+</Step>

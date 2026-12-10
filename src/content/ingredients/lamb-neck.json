@@ -1,0 +1,53 @@
+{
+  "id": "lamb-neck",
+  "name": "Lamb Neck",
+  "proseName": "lamb neck",
+  "category": "meat",
+  "animalOrigin": "meat",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, boneless, lean and fat",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172637",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172637/nutrients",
+      "sourceNote": "USDA's record for raw lamb neck chops, separable lean and fat, which excludes the bone. It is cited for boneless lamb neck fillet.",
+      "nutritionPer100g": {
+        "kcal": 231,
+        "protein": 17.43,
+        "fat": 17.9,
+        "carbs": 0.14,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 20,
+        "iron": 1.14,
+        "magnesium": 18,
+        "phosphorus": 156,
+        "potassium": 290,
+        "sodium": 73,
+        "zinc": 3.05,
+        "copper": 0.077,
+        "manganese": 0.006,
+        "seleniumMcg": 4.3,
+        "vitaminC": 0,
+        "thiamin": 0.082,
+        "riboflavin": 0.128,
+        "niacin": 3.801,
+        "vitaminB6": 0.109,
+        "vitaminB12Mcg": 2.51,
+        "vitaminAMcg": 11,
+        "vitaminE": 0.36,
+        "vitaminDMcg": 0,
+        "saturatedFat": 7.514,
+        "monounsaturatedFat": 4.988,
+        "polyunsaturatedFat": 0.683,
+        "transFat": 0.849,
+        "cholesterol": 72
+      }
+    }
+  ],
+  "image": "images/ingredients/lamb-neck-thumb.webp"
+}

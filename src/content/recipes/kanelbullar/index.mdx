@@ -1,0 +1,157 @@
+---
+title: Kanelbullar
+subtitle: Swedish cardamom-scented yeast buns rolled around cinnamon butter, cut into spirals, glazed and finished with pearl sugar rather than icing. One serving is one bun.
+label: Pearl sugar
+defaultServings: 12
+difficulty: Medium
+tags:
+  cuisine: [nordic]
+  course: [pastry, breakfast, snack]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: Kanelbulle, region: Sweden, lang: sv }
+    - { name: Swedish cinnamon buns, region: United States, lang: en }
+  notToBeConfusedWith:
+    - name: American cinnamon rolls
+      note: Larger, richer rolls made with eggs and brown sugar and finished with a cream cheese frosting, where the Swedish bun is leaner, scented with cardamom and topped with pearl sugar.
+      slugRef: cinnamon-rolls
+  searchOnly: ["kanelbulle", "swedish cinnamon rolls", "kanelbullar recipe"]
+image:
+  src: images/recipes/kanelbullar.webp
+  alt: "A twisted, knotted Swedish cinnamon bun glazed and scattered with pearl sugar, on a white plate"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 530
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 500 }
+      - { id: flour-bench, amount: 30, note: for the bench }
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 250
+    unit: ml
+    note: warmed
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 8
+    unit: g
+  - id: sugar-dough
+    ingredientRef: caster-sugar
+    form: white
+    amount: 60
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    note: seeds ground from the pods
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: butter-dough
+    ingredientRef: butter
+    form: unsalted
+    amount: 75
+    unit: g
+    note: melted and cooled
+  - id: butter-filling
+    ingredientRef: butter
+    form: unsalted
+    amount: 75
+    unit: g
+    note: very soft
+  - id: sugar-filling
+    ingredientRef: caster-sugar
+    form: white
+    amount: 70
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 12
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+    note: beaten, for glazing
+  - id: pearl-sugar
+    ingredientRef: pearl-sugar
+    form: coarse
+    amount: 25
+    unit: g
+steps:
+  - { id: make-dough, durationMin: 10, type: active, phase: prep }
+  - { id: knead, durationMin: 10, type: active, phase: prep }
+  - { id: first-prove, durationMin: 60, type: passive }
+  - { id: mix-filling, durationMin: 4, type: "parallel-with:first-prove", phase: prep }
+  - { id: roll-and-fill, durationMin: 12, type: active, phase: prep }
+  - { id: cut-and-shape, durationMin: 12, type: active, phase: prep }
+  - { id: second-prove, durationMin: 35, type: passive }
+  - { id: bake, durationMin: 12, type: passive }
+makeAhead:
+  aheadInstructions: The shaped buns can be proved slowly in the refrigerator overnight and baked straight from the cold with a few extra minutes in the oven.
+  freezable: true
+  freezeInstructions: Freeze the baked, cooled buns in a bag; the Swedish habit is to bake in bulk and keep them for the afternoon coffee break.
+  reheatInstructions: Warm from frozen in a low oven until soft and fragrant.
+notes:
+  techniqueRationale:
+    - stepId: bake
+      text: A hot oven and a short bake keep the leaner dough soft; left in longer, the buns dry out quickly because there is no egg or icing to hold moisture.
+  commonPitfalls:
+    - stepId: roll-and-fill
+      text: Butter that is cold tears the dough as it is spread, and butter that is melted runs out of the roll in the oven; it should be soft like mayonnaise.
+---
+
+<Step id="make-dough">
+  Stir the <Qty ref="yeast"/> into the warm <Qty ref="milk"/> and leave for a few
+  minutes. Add the <Qty ref="sugar-dough"/>, the <Qty ref="cardamom"/>, the
+  <Qty ref="salt"/> and the <Qty ref="butter-dough"/>, then work in the
+  <Qty ref="flour-dough"/> a little at a time into a soft dough, over
+  <Dur step="make-dough"/>.
+</Step>
+
+<Step id="knead">
+  Knead the dough on a lightly floured surface for <Dur step="knead"/>, until it is
+  smooth, elastic and only slightly sticky.
+</Step>
+
+<Step id="first-prove">
+  Put the dough in a bowl, cover, and leave in a warm place for <Dur step="first-prove"/>,
+  until doubled in size.
+</Step>
+
+<Step id="mix-filling">
+  While the dough rises, beat the <Qty ref="butter-filling"/> with the
+  <Qty ref="sugar-filling"/> and the <Qty ref="cinnamon"/> to a smooth paste, in
+  <Dur step="mix-filling"/>.
+</Step>
+
+<Step id="roll-and-fill">
+  Turn the risen dough onto a bench dusted with the <Qty ref="flour-bench"/> and roll it
+  into a large rectangle. Spread the filling right to the edges and roll the dough up
+  tightly from a long side into a log, taking <Dur step="roll-and-fill"/>.
+</Step>
+
+<Step id="cut-and-shape">
+  Cut the log into even slices, spending <Dur step="cut-and-shape"/>, and set each slice
+  cut-side up in a paper case or on a lined tray with a little space around it.
+</Step>
+
+<Step id="second-prove">
+  Cover the buns loosely and leave them for <Dur step="second-prove"/> until puffy.
+  Brush with the <Qty ref="egg"/> and scatter the <Qty ref="pearl-sugar"/> over.
+</Step>
+
+<Step id="bake">
+  Bake at <Temp c={220}/> for <Dur step="bake"/>, until golden brown. Cool on a rack.
+</Step>

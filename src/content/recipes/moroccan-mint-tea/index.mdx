@@ -1,0 +1,89 @@
+---
+title: Atay bi Naana
+subtitle: Gunpowder green tea brewed with a bunch of fresh spearmint and a large measure of sugar, rinsed once and poured from a height into glasses; a serving is one glass.
+label: Moroccan
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [moroccan]
+  course: [drink]
+  method: [boiling]
+names:
+  alsoKnownAs:
+    - { name: Moroccan mint tea, lang: en }
+    - { name: Maghrebi mint tea, lang: en }
+  searchOnly: ["moroccan mint tea", "moroccan tea", "atay", "atay b naana", "mint green tea", "maghrebi tea"]
+image:
+  src: images/recipes/moroccan-mint-tea.webp
+  alt: "A frothy glass of Moroccan mint tea on a steel tray beside a glass of fresh mint, an enamel teapot and a plate of small biscuits"
+ingredients:
+  - id: tea
+    ingredientRef: gunpowder-green-tea
+    form: leaves
+    amount: 10
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The leaves are infused and left in the pot, not drunk, so almost none of them is eaten.
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 20
+    unit: g
+    note: a large bunch, stems and leaves, rinsed
+    consumedFraction: 0.1
+    consumedFractionNote: The mint steeps in the pot and is left in it, not eaten.
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 60
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 950
+    unit: ml
+    consumedFraction: 0.84
+    consumedFractionNote: The first, rinsing portion of water is poured away. Water carries no energy, so the share is only for the record.
+    portions:
+      - { id: water-rinse, amount: 150 }
+      - { id: water-brew, amount: 800 }
+steps:
+  - { id: boil-water, durationMin: 6, type: active, phase: prep }
+  - { id: rinse-tea, durationMin: 2, type: active, phase: cook }
+  - { id: brew, durationMin: 5, type: passive }
+  - { id: pour, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rinse-tea
+      text: The first brief rinse washes the dust and the sharpest bitterness off the leaves. What stays in the pot is a smoother, sweeter tea.
+  commonPitfalls:
+    - stepId: brew
+      text: Boiling the pot hard or leaving the leaves in boiling water for too long turns the tea bitter and the mint flat. Keep the heat low and brew only until the colour has turned to deep gold.
+---
+
+<Step id="boil-water">
+  Bring the <Qty ref="water-rinse"/> and the <Qty ref="water-brew"/> together to a rolling
+  boil in a kettle, taking <Dur step="boil-water"/>.
+</Step>
+
+<Step id="rinse-tea">
+  Put the <Qty ref="tea"/> in a teapot, pour in the rinsing portion of boiling water, swirl it
+  for <Dur step="rinse-tea"/> and pour the liquid away, keeping the leaves in the pot.
+</Step>
+
+<Step id="brew">
+  Add the <Qty ref="mint"/> and the <Qty ref="sugar"/> to the pot, pour in the rest of the
+  boiling water and set it over the lowest heat for <Dur step="brew"/>, until the tea has
+  turned a deep gold. Do not let it boil hard.
+</Step>
+
+<Step id="pour">
+  Pour a glass and tip it back into the pot, twice, to mix the tea and the sugar. Then pour
+  into small glasses from a height, which takes <Dur step="pour"/>, so that the tea gains a
+  froth on top.
+</Step>

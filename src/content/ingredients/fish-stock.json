@@ -1,0 +1,59 @@
+{
+  "id": "fish-stock",
+  "name": "Fish Stock",
+  "proseName": "fish stock",
+  "category": "stock",
+  "animalOrigin": "fish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "fish"
+  ],
+  "forms": [
+    {
+      "id": "home-made",
+      "label": "Home-prepared",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "171606",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171606/nutrients",
+      "sourceNote": "USDA's record for fish broth.",
+      "nutritionPer100g": {
+        "kcal": 16,
+        "protein": 2,
+        "fat": 0.6,
+        "carbs": 0.4,
+        "fiber": 0,
+        "sugars": 0.09,
+        "calcium": 30,
+        "iron": 0.21,
+        "magnesium": 1,
+        "phosphorus": 30,
+        "potassium": 86,
+        "sodium": 200,
+        "zinc": 0.1,
+        "copper": 0.051,
+        "seleniumMcg": 0.7,
+        "vitaminC": 0,
+        "thiamin": 0,
+        "riboflavin": 0.03,
+        "niacin": 1.37,
+        "vitaminB6": 0.01,
+        "folateMcg": 4,
+        "choline": 9.2,
+        "vitaminB12Mcg": 0.1,
+        "vitaminAMcg": 1,
+        "vitaminE": 0.15,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.2,
+        "saturatedFat": 0.133,
+        "monounsaturatedFat": 0.108,
+        "polyunsaturatedFat": 0.245,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 244,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

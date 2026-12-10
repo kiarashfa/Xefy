@@ -1,0 +1,117 @@
+---
+title: Caldo Verde
+subtitle: A smooth soup of potato and onion with finely shredded greens and slices of smoked sausage, finished with olive oil; a serving is a bowl of the batch.
+label: Minho
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [portuguese]
+  course: [soup, starter]
+  method: [simmering]
+names:
+  searchOnly: ["portuguese kale soup", "portuguese green soup", "green broth", "caldo verde soup"]
+image:
+  src: images/recipes/caldo-verde.webp
+  alt: "Smooth yellow-green potato soup with shredded dark kale and a single slice of chorizo, in a white bowl with a spoon beside it"
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 500
+    unit: g
+    note: peeled and cut into chunks
+    consumedFraction: 0.85
+    consumedFractionNote: Peeling and trimming discards part of the weight. This is an editorial estimate of the share that is eaten.
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: peeled and roughly chopped
+    consumedFraction: 0.9
+    consumedFractionNote: The skin and root end are discarded. This is an editorial estimate of the peeled share.
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: peeled
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1200
+    unit: ml
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 60
+    unit: ml
+    portions:
+      - { id: oil-soup, amount: 30 }
+      - { id: oil-finish, amount: 30, note: for drizzling }
+  - id: greens
+    ingredientRef: collard-greens
+    form: raw
+    amount: 200
+    unit: g
+    note: thick stems removed, leaves rolled and shredded as finely as possible
+    consumedFraction: 0.85
+    consumedFractionNote: The thick central ribs are cut away and discarded. This is an editorial estimate of the leaf share.
+  - id: sausage
+    ingredientRef: linguica
+    form: smoked
+    amount: 120
+    unit: g
+    note: cut into thin rounds
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+steps:
+  - { id: simmer-base, durationMin: 25, type: passive }
+  - { id: shred-greens, durationMin: 10, type: "parallel-with:simmer-base", phase: prep }
+  - { id: blend, durationMin: 4, type: active, phase: cook }
+  - { id: add-greens, durationMin: 6, type: active, phase: cook }
+  - { id: serve, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The soup base can be made, blended and chilled a day ahead. Reheat it to a simmer and add the greens and sausage only then, so that the greens stay bright.
+  freezable: true
+  freezeInstructions: Freeze the blended base without the greens or the sausage. Thaw overnight in the fridge.
+  reheatInstructions: Bring the base to a simmer in a pan, then cook the greens and sausage in it as in the recipe.
+notes:
+  techniqueRationale:
+    - stepId: shred-greens
+      text: The greens are cut into ribbons as fine as thread, so that they cook through in minutes and stay green and tender, as the soup's name and character require, instead of turning to a coarse, chewy cabbage.
+  commonPitfalls:
+    - stepId: add-greens
+      text: Greens cooked for longer than the stated time turn from bright to dull olive and take on a strong cabbage flavour. They go in at the end and come out of the heat as soon as they are tender.
+---
+
+<Step id="simmer-base">
+  Put the <Qty ref="potato"/>, <Qty ref="onion"/>, <Qty ref="garlic"/>, <Qty ref="water"/>,
+  <Qty ref="oil-soup"/> and half of the <Qty ref="salt"/> into a large pot. Bring to the
+  boil, then cover and simmer for <Dur step="simmer-base"/>, until the potato is completely
+  soft.
+</Step>
+
+<Step id="shred-greens">
+  While the soup simmers, stack the leaves of the <Qty ref="greens"/>, roll them tightly and
+  slice them as thinly as you can into fine ribbons. This takes <Dur step="shred-greens"/>.
+</Step>
+
+<Step id="blend">
+  Purée the soup in the pot with a stick blender for <Dur step="blend"/>, until perfectly
+  smooth, and bring it back to a gentle simmer.
+</Step>
+
+<Step id="add-greens">
+  Stir in the shredded greens and the <Qty ref="sausage"/> and simmer for
+  <Dur step="add-greens"/>, until the greens are tender and still bright. Season with the
+  rest of the salt.
+</Step>
+
+<Step id="serve">
+  Ladle the soup into bowls and drizzle each with the <Qty ref="oil-finish"/>, taking
+  <Dur step="serve"/> in all.
+</Step>

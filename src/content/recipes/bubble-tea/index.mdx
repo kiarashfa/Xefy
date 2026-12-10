@@ -1,0 +1,112 @@
+---
+title: Bubble Tea
+subtitle: Strong black tea shaken with milk and brown-sugar syrup over chewy tapioca pearls; one serving is one tall glass.
+label: Milk tea
+defaultServings: 2
+difficulty: Medium
+tags:
+  cuisine: [taiwanese]
+  course: [drink]
+  method: [boiling, simmering]
+names:
+  alsoKnownAs:
+    - { name: Boba, lang: en }
+    - { name: Pearl milk tea, lang: en }
+    - { name: Boba milk tea, lang: en }
+    - { name: Zhen zhu nai cha, region: Taiwan, lang: zh }
+  notToBeConfusedWith:
+    - name: Cendol
+      note: A Southeast Asian iced dessert drink of pandan jelly, coconut milk and palm sugar syrup, with no tea; it is sometimes cited as a distant relative of the pearls.
+      slugRef: cendol
+  searchOnly: ["bubble tea", "boba tea", "tapioca tea", "pearl tea", "bobba tea", "bubble milk tea"]
+image:
+  src: images/recipes/bubble-tea.webp
+  alt: "A tall footed glass of milk tea with dark tapioca pearls settled in the lower half, on a paper coaster beside a wrapped straw"
+ingredients:
+  - id: pearls
+    ingredientRef: tapioca-pearls
+    form: dry
+    amount: 70
+    unit: g
+    note: black, dried, the kind that takes the better part of half an hour to boil
+  - id: sugar
+    ingredientRef: brown-sugar
+    form: light-soft
+    amount: 60
+    unit: g
+  - id: syrup-water
+    ingredientRef: water
+    form: tap
+    amount: 60
+    unit: ml
+  - id: tea
+    ingredientRef: assam-tea
+    form: leaves
+    amount: 8
+    unit: g
+  - id: tea-water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    note: just off the boil
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 200
+    unit: ml
+  - id: ice
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+    note: as ice cubes
+steps:
+  - { id: make-syrup, durationMin: 8, type: active, phase: cook }
+  - { id: boil-pearls, durationMin: 25, type: active, phase: cook }
+  - { id: rest-pearls, durationMin: 20, type: passive }
+  - { id: brew-tea, durationMin: 8, type: "parallel-with:rest-pearls", phase: cook }
+  - { id: assemble, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The syrup keeps for a week in the refrigerator, and the brewed tea for a day. The pearls are best within a few hours of cooking and stiffen if refrigerated.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rest-pearls
+      text: The pearls are boiled until they are soft at the edge and then left covered off the heat, so that the centre finishes cooking gently. Boiled continuously until fully soft they burst and turn gluey.
+  commonPitfalls:
+    - stepId: assemble
+      text: Pearls are at their best only for a short window after cooking; once they cool and sit in the cold drink they set hard in the centre. Cook them close to serving time.
+---
+
+<Step id="make-syrup">
+  Warm the <Qty ref="sugar"/> and <Qty ref="syrup-water"/> in a small pan over a
+  medium heat for <Dur step="make-syrup"/>, stirring until the sugar has dissolved
+  and the syrup is slightly thick. Take it off the heat.
+</Step>
+
+<Step id="boil-pearls">
+  Bring a large pan of water to a rolling boil, add the <Qty ref="pearls"/> and stir
+  so they do not stick. When they float, lower the heat to a steady simmer and cook for
+  <Dur step="boil-pearls"/>, stirring now and then.
+</Step>
+
+<Step id="rest-pearls">
+  Take the pan off the heat, cover it and leave the pearls in their water for
+  <Dur step="rest-pearls"/>. Drain, rinse briefly under cold water and stir them
+  through half of the warm syrup.
+</Step>
+
+<Step id="brew-tea">
+  Pour the <Qty ref="tea-water"/> over the <Qty ref="tea"/> and steep for
+  <Dur step="brew-tea"/>, then strain. The tea should be strong enough to stand up to
+  the milk and ice.
+</Step>
+
+<Step id="assemble">
+  Spoon the syrup-coated pearls into tall glasses, add the <Qty ref="ice"/> and pour
+  in the hot tea, the <Qty ref="milk"/> and the rest of the syrup. Stir for
+  <Dur step="assemble"/> and serve with a wide straw.
+</Step>

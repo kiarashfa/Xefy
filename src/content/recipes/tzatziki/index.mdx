@@ -1,0 +1,103 @@
+---
+title: Tzatziki
+subtitle: Thick strained yoghurt mixed with grated, drained cucumber, garlic, olive oil, vinegar and dill, served cold as a dip or with grilled meat; a serving is a quarter of the bowl.
+label: Greek
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [greek]
+  course: [condiment, starter]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: Τζατζίκι, region: Greece, lang: el }
+  notToBeConfusedWith:
+    - name: Cacık
+      note: The Turkish relation, made with a looser yoghurt thinned with cold water and flavoured with dried mint, often eaten with a spoon as a cold soup or side. A separate dish.
+  searchOnly: ["tsatsiki", "zaziki", "tzaziki", "greek yoghurt dip", "cucumber yoghurt dip"]
+image:
+  src: images/recipes/tzatziki.webp
+  alt: "A white dish of tzatziki, creamy yoghurt flecked with grated cucumber, topped with a black olive and mint leaves and finished with olive oil, with sliced bread and an oil bottle behind"
+ingredients:
+  - id: yoghurt
+    ingredientRef: greek-yoghurt
+    form: strained
+    amount: 400
+    unit: g
+    note: thick, whole milk
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 200
+    unit: g
+    note: peeled
+    consumedFraction: 0.7
+    consumedFractionNote: A good part of the cucumber's weight is water, which is salted out and squeezed away and thrown out. This is an editorial estimate of the share that stays in the dip.
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 6
+    unit: g
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 30
+    unit: ml
+  - id: vinegar
+    ingredientRef: red-wine-vinegar
+    form: standard
+    amount: 10
+    unit: ml
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 5
+    unit: g
+    note: finely chopped
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+    portions:
+      - { id: salt-cucumber, amount: 2 }
+      - { id: salt-dip, amount: 3 }
+steps:
+  - { id: grate-cucumber, durationMin: 5, type: active, phase: prep }
+  - { id: drain-cucumber, durationMin: 15, type: passive }
+  - { id: combine, durationMin: 4, type: active, phase: prep }
+  - { id: chill, durationMin: 30, type: passive }
+makeAhead:
+  aheadInstructions: Tzatziki keeps for two days in the fridge and the garlic mellows overnight. Stir before serving and pour off any liquid that has collected on the surface.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: drain-cucumber
+      text: Salting draws the water out of the cucumber, and squeezing finishes the job. Cucumber added without this step would release its water into the yoghurt within the hour and turn the dip thin.
+  commonPitfalls:
+    - stepId: combine
+      text: A very thin, runny yoghurt cannot be corrected once mixed. Start with a yoghurt that is already thick, and use a food processor on the cucumber only briefly if at all, since it makes the pieces watery.
+---
+
+<Step id="grate-cucumber">
+  Coarsely grate the <Qty ref="cucumber"/> into a sieve set over a bowl and toss it with
+  <Qty ref="salt-cucumber"/>. This takes <Dur step="grate-cucumber"/>.
+</Step>
+
+<Step id="drain-cucumber">
+  Leave the cucumber to drain for <Dur step="drain-cucumber"/>, then squeeze it hard in a
+  clean cloth, a handful at a time, until it is dry.
+</Step>
+
+<Step id="combine">
+  Stir the cucumber into the <Qty ref="yoghurt"/> with the <Qty ref="garlic"/>, the
+  <Qty ref="oil"/>, the <Qty ref="vinegar"/>, the <Qty ref="dill"/> and
+  <Qty ref="salt-dip"/>. This takes <Dur step="combine"/>.
+</Step>
+
+<Step id="chill">
+  Cover and refrigerate for <Dur step="chill"/>, so that the garlic mellows and the flavours
+  join. Serve cold with a trickle of olive oil over it.
+</Step>

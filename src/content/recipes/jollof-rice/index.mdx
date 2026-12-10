@@ -1,0 +1,146 @@
+---
+title: Jollof Rice
+subtitle: Parboiled long-grain rice steamed in a reduced sauce of tomato, red pepper and scotch bonnet until every grain is red and separate, with a faint smokiness from the bottom of the pot; one serving is one plate.
+label: Nigerian
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [west-african]
+  course: [main-course, side]
+  method: [simmering, steaming]
+names:
+  alsoKnownAs:
+    - { name: Party jollof, region: Nigeria, lang: en }
+    - { name: Nigerian jollof, lang: en }
+  notToBeConfusedWith:
+    - name: Thieboudienne
+      note: The Senegalese fish and vegetable rice dish that is the ancestor of jollof; it is built on broken rice, a stuffed whole fish and a tomato-rich stew, and is a separate dish rather than another version of jollof.
+      slugRef: thieboudienne
+  searchOnly: ["jollof", "jolof rice", "jolof", "jollof rice nigeria", "party jollof rice", "ceebu jen"]
+image:
+  src: images/recipes/jollof-rice.webp
+  alt: "Close view of reddish-orange jollof rice, the separate grains coated in tomato-and-pepper base"
+ingredients:
+  - id: rice
+    ingredientRef: parboiled-rice
+    form: dry
+    amount: 500
+    unit: g
+    note: washed until the water runs clear
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 400
+    unit: g
+    note: roughly chopped
+  - id: red-pepper
+    ingredientRef: red-pepper
+    form: fresh
+    amount: 250
+    unit: g
+    note: seeded and roughly chopped
+  - id: scotch-bonnet
+    ingredientRef: scotch-bonnet
+    form: fresh
+    amount: 30
+    unit: g
+    note: stalks removed
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 250
+    unit: g
+    portions:
+      - { id: onion-blend, amount: 100, note: roughly chopped, for the base }
+      - { id: onion-fry, amount: 150, note: sliced, for frying }
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 90
+    unit: ml
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 70
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 650
+    unit: ml
+  - id: curry
+    ingredientRef: curry-powder
+    form: ground
+    amount: 6
+    unit: g
+  - id: thyme
+    ingredientRef: thyme
+    form: fresh
+    amount: 3
+    unit: g
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.6
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The leaves flavour the pot and are removed before serving; only a trace carries through, an editorial estimate rather than a sourced figure.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+steps:
+  - { id: blend-base, durationMin: 8, type: active, phase: prep }
+  - { id: reduce-base, durationMin: 25, type: active, phase: cook }
+  - { id: fry-paste, durationMin: 15, type: active, phase: cook }
+  - { id: cook-sauce, durationMin: 10, type: active, phase: cook }
+  - { id: cook-rice, durationMin: 35, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The reduced pepper base keeps for three days in the refrigerator, so the dish can be started from the frying stage.
+  freezable: true
+  freezeInstructions: Cool the cooked rice quickly and freeze in portions. Thaw overnight in the refrigerator.
+  reheatInstructions: Reheat in a covered pan with a splash of water over a low heat until piping hot, or microwave covered until steaming throughout.
+notes:
+  techniqueRationale:
+    - stepId: reduce-base
+      text: Cooking the blended peppers and tomatoes down until the water has gone and the oil separates is what gives party jollof its deep, concentrated red colour, and it keeps the rice from steaming into a soggy mass.
+  commonPitfalls:
+    - stepId: cook-rice
+      text: Lifting the lid or stirring while the rice steams breaks the grains and lets out the steam that cooks them. Seal the pot, keep the heat low, and stir only once, towards the end.
+---
+
+<Step id="blend-base">
+  Blend the <Qty ref="tomatoes"/>, <Qty ref="red-pepper"/>, <Qty ref="scotch-bonnet"/> and
+  <Qty ref="onion-blend"/> to a coarse purée, working for <Dur step="blend-base"/>.
+</Step>
+
+<Step id="reduce-base">
+  Pour the purée into a wide pot and boil it hard for <Dur step="reduce-base"/>, stirring, until
+  most of the water has cooked off and it is a thick, dark paste.
+</Step>
+
+<Step id="fry-paste">
+  Heat the <Qty ref="oil"/> in a large heavy pot with a tight lid over a medium heat and fry the
+  <Qty ref="onion-fry"/> until golden. Add the <Qty ref="tomato-puree"/> and fry for
+  <Dur step="fry-paste"/>, stirring, until it darkens and the oil separates around the edges.
+</Step>
+
+<Step id="cook-sauce">
+  Stir in the reduced base, the <Qty ref="curry"/>, <Qty ref="thyme"/>, <Qty ref="bay-leaf"/> and
+  <Qty ref="salt"/>, and cook for <Dur step="cook-sauce"/> until the oil floats on top. Pour in the
+  <Qty ref="stock"/> and bring to a boil.
+</Step>
+
+<Step id="cook-rice">
+  Stir in the <Qty ref="rice"/>, making sure it is covered by the liquid. Cover the pot with a sheet of
+  foil under the lid to seal it, lower the heat as far as it will go and cook for
+  <Dur step="cook-rice"/>, stirring once about halfway through. Let the bottom of the pot take on a
+  little colour, which gives the characteristic smokiness.
+</Step>
+
+<Step id="rest">
+  Turn off the heat and leave the pot sealed for <Dur step="rest"/>. Remove the bay
+  leaves, fluff the rice with a fork and serve hot.
+</Step>

@@ -1,0 +1,161 @@
+---
+title: Matzo Ball Soup
+subtitle: Clear chicken soup with carrot, celery and dill, holding dumplings of matzo meal, egg and schmaltz. One serving is one bowl with its matzo balls.
+label: Floating dumplings
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [jewish]
+  course: [soup, main-course]
+  method: [simmering]
+names:
+  searchOnly: ["matzah ball soup", "matzoh ball soup", "matza ball soup", "kneidlach soup"]
+image:
+  src: images/recipes/matzo-ball-soup.webp
+  alt: "Overhead view of a single herb-flecked matzo ball in a white bowl of brown broth, with a spoon, knife and fork on a printed paper placemat"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: thigh
+    amount: 800
+    unit: g
+    note: bone-in thighs, skin removed
+    consumedFraction: 0.8
+    consumedFractionNote: "Weighed with the bone, which is discarded after the soup is made; the edible share of a bone-in thigh is an estimate."
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 2200
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: halved
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 250
+    unit: g
+    note: sliced into coins
+  - id: celery
+    ingredientRef: celery
+    form: raw
+    amount: 120
+    unit: g
+    note: sliced
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 18
+    unit: g
+    portions:
+      - { id: salt-soup, amount: 14 }
+      - { id: salt-balls, amount: 4 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+    note: beaten
+  - id: schmaltz
+    ingredientRef: schmaltz
+    form: rendered
+    amount: 60
+    unit: g
+    note: melted and cooled slightly
+  - id: matzo-meal
+    ingredientRef: matzo-meal
+    form: fine
+    amount: 130
+    unit: g
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+    portions:
+      - { id: dill-balls, amount: 7 }
+      - { id: dill-serve, amount: 8 }
+  - id: ball-water
+    ingredientRef: water
+    form: tap
+    amount: 60
+    unit: ml
+    note: cold
+steps:
+  - { id: start-soup, durationMin: 15, type: active, phase: cook }
+  - { id: simmer-soup, durationMin: 80, type: passive }
+  - { id: mix-balls, durationMin: 8, type: "parallel-with:simmer-soup", phase: prep }
+  - { id: chill-balls, durationMin: 45, type: "parallel-with:simmer-soup", phase: rest }
+  - { id: shred-chicken, durationMin: 12, type: active, phase: cook }
+  - { id: shape-balls, durationMin: 10, type: active, phase: prep }
+  - { id: cook-balls, durationMin: 35, type: passive }
+makeAhead:
+  aheadInstructions: The soup and the matzo balls keep best stored separately, since the balls go on absorbing broth; reheat them together shortly before serving.
+  freezable: true
+  freezeInstructions: Freeze the soup and the cooked balls in separate containers. Thaw both in the refrigerator.
+  reheatInstructions: Bring the soup to a simmer, add the balls and warm them for a few minutes until hot through.
+notes:
+  techniqueRationale:
+    - stepId: chill-balls
+      text: Chilling lets the matzo meal absorb the egg and fat, so the mixture firms enough to roll and the balls hold together while they swell in the soup.
+  commonPitfalls:
+    - stepId: cook-balls
+      text: Lifting the lid during cooking lets the steam out and the balls turn dense; keep it covered and the simmer gentle.
+---
+
+<Step id="start-soup">
+  Put the <Qty ref="chicken"/>, the <Qty ref="onion"/>, the <Qty ref="carrot"/>, the
+  <Qty ref="celery"/>, the <Qty ref="bay"/>, the <Qty ref="salt-soup"/> and the
+  <Qty ref="pepper"/> into a large pot with the <Qty ref="water"/>. Bring slowly to a
+  simmer over <Dur step="start-soup"/>, skimming the grey foam from the surface as it
+  rises.
+</Step>
+
+<Step id="simmer-soup">
+  Simmer gently, partly covered, for <Dur step="simmer-soup"/>, until the chicken is
+  falling from the bone and the broth is golden.
+</Step>
+
+<Step id="mix-balls">
+  While the soup cooks, stir the <Qty ref="eggs"/>, the <Qty ref="schmaltz"/>, the
+  <Qty ref="ball-water"/> and the <Qty ref="salt-balls"/> together, then fold in the
+  <Qty ref="matzo-meal"/> and the <Qty ref="dill-balls"/>, over
+  <Dur step="mix-balls"/>.
+</Step>
+
+<Step id="chill-balls">
+  Cover the mixture and refrigerate it for <Dur step="chill-balls"/>, until firm enough
+  to roll.
+</Step>
+
+<Step id="shred-chicken">
+  Lift the chicken out of the soup and discard the bones and the bay. Shred the meat
+  and return it to the pot, taking <Dur step="shred-chicken"/> in all. Bring the soup
+  back to a gentle simmer.
+</Step>
+
+<Step id="shape-balls">
+  With wet hands, roll the chilled mixture into smooth, even balls, working for
+  <Dur step="shape-balls"/>; they will swell as they cook.
+</Step>
+
+<Step id="cook-balls">
+  Lower the balls into the simmering soup, cover tightly and cook for
+  <Dur step="cook-balls"/> without lifting the lid, until they are puffed and cooked
+  through, with no dense core when one is cut open. Serve in warm bowls, scattered with
+  the <Qty ref="dill-serve"/>.
+</Step>

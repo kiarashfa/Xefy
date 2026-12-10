@@ -1,0 +1,184 @@
+---
+title: Minestrone
+subtitle: A thick Italian vegetable soup with beans and a little rice, built from whatever vegetables are in season; this version is the summer one, with courgette, green beans, peas, tomato and basil. A serving is a bowl.
+label: Summer
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [italian]
+  course: [soup, main-course]
+  method: [simmering, boiling]
+names:
+  notToBeConfusedWith:
+    - name: Pasta e fagioli
+      note: A much thicker soup of beans and pasta with little else besides a soffritto. It lacks the mixed vegetables that define minestrone.
+    - name: Ribollita
+      note: The Tuscan bread soup of beans and black cabbage, thickened with stale bread and boiled a second time. A separate dish.
+  searchOnly: ["minestrone soup", "italian vegetable soup", "summer minestrone"]
+image:
+  src: images/recipes/minestrone.webp
+  alt: "Overhead view of minestrone in a wide white bowl: small macaroni, white beans, diced carrot, courgette and celery in a tomato broth"
+ingredients:
+  - id: beans
+    ingredientRef: haricot-beans
+    form: dried
+    amount: 100
+    unit: g
+    note: soaked overnight in plenty of cold water and drained
+  - id: water-beans
+    ingredientRef: water
+    form: tap
+    amount: 600
+    unit: ml
+    note: for cooking the beans
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 45
+    unit: ml
+    portions:
+      - { id: oil-soffritto, amount: 30 }
+      - { id: oil-finish, amount: 15, note: for drizzling }
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: finely chopped
+    consumedFraction: 0.9
+    consumedFractionNote: The skin and root end are discarded. This is an editorial estimate of the peeled share.
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: diced
+  - id: celery
+    ingredientRef: celery
+    form: raw
+    amount: 60
+    unit: g
+    note: diced
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 200
+    unit: g
+    note: peeled and diced
+    consumedFraction: 0.85
+    consumedFractionNote: Peeling and trimming discards part of the weight. This is an editorial estimate of the share that is eaten.
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: ripe, chopped
+  - id: green-beans
+    ingredientRef: green-beans
+    form: raw
+    amount: 150
+    unit: g
+    note: topped and cut into short lengths
+  - id: courgette
+    ingredientRef: courgette
+    form: raw
+    amount: 200
+    unit: g
+    note: diced
+  - id: peas
+    ingredientRef: peas
+    form: garden
+    amount: 100
+    unit: g
+    note: shelled, fresh or frozen
+  - id: rice
+    ingredientRef: rice
+    form: risotto
+    amount: 80
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1200
+    unit: ml
+  - id: basil
+    ingredientRef: basil
+    form: fresh
+    amount: 15
+    unit: g
+    note: torn
+  - id: parmesan
+    ingredientRef: parmigiano-reggiano
+    form: aged
+    amount: 30
+    unit: g
+    note: finely grated, to serve
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: soak-beans, durationMin: 480, type: passive }
+  - { id: cook-beans, durationMin: 50, type: passive }
+  - { id: cut-vegetables, durationMin: 15, type: "parallel-with:cook-beans", phase: prep }
+  - { id: soffritto, durationMin: 8, type: "parallel-with:cook-beans", phase: cook }
+  - { id: simmer-vegetables, durationMin: 20, type: passive }
+  - { id: add-rice, durationMin: 15, type: passive }
+  - { id: finish, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Minestrone is better the day after it is made. Cook it without the rice and add the rice only when reheating, since the grains swell and thicken the soup as it stands.
+  freezable: true
+  freezeInstructions: Freeze the soup before the rice and the basil go in, in portions. Thaw overnight in the fridge.
+  reheatInstructions: Bring to a simmer with a splash of water, cook the rice in it until tender and finish with fresh basil.
+notes:
+  techniqueRationale:
+    - stepId: simmer-vegetables
+      text: The firm vegetables go in first and the soft ones later, so that the potato is tender without the courgette and peas dissolving into the broth. Each vegetable is cooked until it is just right, rather than all for the same time.
+  commonPitfalls:
+    - stepId: finish
+      text: Basil that cooks in the soup turns dark and loses its scent. It goes in off the heat, at the very end.
+---
+
+<Step id="soak-beans">
+  Leave the <Qty ref="beans"/> to soak in cold water overnight, for <Dur step="soak-beans"/>,
+  then drain them.
+</Step>
+
+<Step id="cook-beans">
+  Cover the soaked beans with the <Qty ref="water-beans"/>, bring to the boil and simmer for
+  <Dur step="cook-beans"/>, until tender, keeping their cooking water.
+</Step>
+
+<Step id="cut-vegetables">
+  While the beans cook, cut the <Qty ref="onion"/>, <Qty ref="carrot"/>, <Qty ref="celery"/>,
+  <Qty ref="potato"/>, <Qty ref="tomatoes"/>, <Qty ref="green-beans"/> and
+  <Qty ref="courgette"/> into small, even pieces, which takes <Dur step="cut-vegetables"/>.
+</Step>
+
+<Step id="soffritto">
+  Warm the <Qty ref="oil-soffritto"/> in a large pot and cook the onion, carrot and celery
+  gently for <Dur step="soffritto"/>, until soft and sweet without any colour.
+</Step>
+
+<Step id="simmer-vegetables">
+  Add the potato, the tomatoes and the green beans to the pot, with the cooked beans and
+  their cooking water, the <Qty ref="water"/> and the <Qty ref="salt"/>. Bring to the boil,
+  then simmer for <Dur step="simmer-vegetables"/>, until the potato is nearly tender.
+</Step>
+
+<Step id="add-rice">
+  Stir in the <Qty ref="rice"/>, the courgette and the <Qty ref="peas"/> and simmer for
+  <Dur step="add-rice"/>, until the rice is tender and the soup is thick.
+</Step>
+
+<Step id="finish">
+  Take the pot off the heat, stir in the <Qty ref="basil"/> and the <Qty ref="pepper"/> and
+  rest the soup briefly. Serve in deep bowls, drizzled with the <Qty ref="oil-finish"/> and
+  topped with the <Qty ref="parmesan"/>. This takes <Dur step="finish"/>.
+</Step>

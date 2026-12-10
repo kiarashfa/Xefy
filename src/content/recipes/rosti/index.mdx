@@ -1,0 +1,95 @@
+---
+title: Rösti
+subtitle: Coarsely grated, par-boiled potato pressed into one cake and fried in butter until the underside is a deep golden crust. One serving is one wedge.
+label: Par-boiled
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [swiss]
+  course: [side, breakfast]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Röschti, region: Switzerland, lang: de }
+  notToBeConfusedWith:
+    - name: Latkes
+      note: Jewish potato pancakes of raw grated potato and onion, bound with egg and matzo meal and fried as small discs in oil.
+      slugRef: latkes
+  searchOnly: ["rosti", "roesti", "swiss rosti", "swiss potato rosti"]
+image:
+  src: images/recipes/rosti.webp
+  alt: "A round golden-brown rösti of grated potato on a blue plate, with three small whole cooked beetroots beside it"
+ingredients:
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 800
+    unit: g
+    note: waxy or all-purpose, boiled in their skins and cooled
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+    portions:
+      - { id: butter-first, amount: 35, note: for the first side }
+      - { id: butter-second, amount: 25, note: for the second side }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: boil, durationMin: 25, type: passive }
+  - { id: cool, durationMin: 240, type: passive }
+  - { id: grate, durationMin: 10, type: active, phase: prep }
+  - { id: fry-first, durationMin: 14, type: active, phase: cook }
+  - { id: fry-second, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The potatoes are boiled and chilled a day ahead, which is the best way to make them; the rösti itself is cooked just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat a left-over wedge in a dry frying pan or a hot oven until the crust crisps again.
+notes:
+  techniqueRationale:
+    - stepId: cool
+      text: Par-boiled potatoes that are chilled until cold hold their starch in firm, separate shreds; grated warm or raw, they turn gluey or release water and stick in the pan.
+  commonPitfalls:
+    - stepId: fry-first
+      text: Pressing and moving the cake while the butter is still setting the crust makes it break; leave it alone until it moves freely when the pan is shaken.
+---
+
+<Step id="boil">
+  Put the whole, unpeeled potatoes in a pan of cold water, bring to the boil, and cook
+  for <Dur step="boil"/>, until a knife enters the outside but the centre is still firm.
+  Drain.
+</Step>
+
+<Step id="cool">
+  Leave the potatoes to cool, then refrigerate them for <Dur step="cool"/>, or
+  overnight, until they are cold and firm all the way through.
+</Step>
+
+<Step id="grate">
+  Peel the cold <Qty ref="potato"/> and grate them coarsely into a bowl over
+  <Dur step="grate"/>, handling the shreds lightly. Toss with the <Qty ref="salt"/> and
+  the <Qty ref="pepper"/>.
+</Step>
+
+<Step id="fry-first">
+  Melt the <Qty ref="butter-first"/> in a heavy non-stick pan over a medium heat. Add
+  the potato, spread it into an even cake and press down gently, then fry for
+  <Dur step="fry-first"/> without turning, until the underside is deep golden and the
+  cake moves freely.
+</Step>
+
+<Step id="fry-second">
+  Slide the cake onto a plate, add the <Qty ref="butter-second"/> to the pan and invert
+  the rösti back into it. Fry for <Dur step="fry-second"/> until the second side is
+  crisp and golden. Cut into wedges to serve.
+</Step>

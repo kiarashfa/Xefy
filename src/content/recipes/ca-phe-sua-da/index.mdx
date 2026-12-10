@@ -1,0 +1,82 @@
+---
+title: Cà Phê Sữa Đá
+subtitle: Dark robusta coffee dripped slowly through a small metal phin onto sweetened condensed milk, stirred and poured over ice; one serving is one glass.
+label: Phin
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [vietnamese]
+  course: [drink]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: Vietnamese iced coffee, lang: en }
+    - { name: Cà phê sữa đá, region: Vietnam, lang: vi }
+  searchOnly: ["ca phe sua da", "ca phe da", "vietnamese coffee", "viet coffee", "ca phe sua", "iced vietnamese coffee", "phin coffee"]
+image:
+  src: images/recipes/ca-phe-sua-da.webp
+  alt: "A small glass of Vietnamese coffee with a layer of condensed milk at the bottom, dark coffee above and a frothy top, with a long spoon, on a dark table"
+ingredients:
+  - id: coffee
+    ingredientRef: ground-coffee
+    form: robusta
+    amount: 36
+    unit: g
+    note: medium-coarse, dark-roasted
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 160
+    unit: ml
+    note: just off the boil
+  - id: condensed-milk
+    ingredientRef: condensed-milk
+    form: sweetened
+    amount: 50
+    unit: g
+  - id: ice
+    ingredientRef: water
+    form: tap
+    amount: 250
+    unit: ml
+    note: as ice cubes
+steps:
+  - { id: prepare-phin, durationMin: 2, type: active, phase: prep }
+  - { id: bloom, durationMin: 1, type: passive }
+  - { id: drip, durationMin: 6, type: passive }
+  - { id: serve, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: bloom
+      text: Wetting the grounds with a small amount of water first and letting them swell opens the bed, so the rest of the water drips through evenly and slowly. This slow drip is what gives the strong, syrupy brew that the milk and ice are built to balance.
+  commonPitfalls:
+    - stepId: prepare-phin
+      text: Pressing the coffee bed too hard chokes the phin, and it stops dripping or takes far too long. Too loose and the water runs straight through weak. Settle the grounds lightly, with the lightest pressure of the press.
+---
+
+<Step id="prepare-phin">
+  Put the <Qty ref="condensed-milk"/> in the bottom of heatproof glasses, one for each drink. Set a phin
+  on top of each glass, fill its chamber with the <Qty ref="coffee"/>, shake it level and
+  settle the filter press on top, taking <Dur step="prepare-phin"/>. Keep the <Qty ref="ice"/> to hand.
+</Step>
+
+<Step id="bloom">
+  Pour a splash of the <Qty ref="water"/>, about a fifth of it, into each phin to wet the grounds, and
+  leave for <Dur step="bloom"/> so that they swell.
+</Step>
+
+<Step id="drip">
+  Fill each phin with the remaining water, cover with the lid and let the coffee drip into the
+  glasses for <Dur step="drip"/>, until the last drops have fallen.
+</Step>
+
+<Step id="serve">
+  Stir the coffee and milk together until the milk has dissolved. Fill tall glasses
+  with the ice, pour the coffee over it and serve straight away, in
+  <Dur step="serve"/>.
+</Step>

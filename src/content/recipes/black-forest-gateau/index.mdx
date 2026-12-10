@@ -1,0 +1,170 @@
+---
+title: Schwarzwälder Kirschtorte
+subtitle: A chocolate whisked sponge, split into layers, soaked in kirsch and filled with sour cherries and whipped cream. One serving is one slice.
+label: Classic
+defaultServings: 12
+difficulty: Medium
+tags:
+  cuisine: [german]
+  course: [dessert]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: "Black Forest gateau", region: United Kingdom, lang: en }
+    - { name: "Black Forest cake", region: United States, lang: en }
+  searchOnly: ["schwarzwalder kirschtorte", "schwarzwaelder kirschtorte", "black forest torte"]
+image:
+  src: images/recipes/black-forest-gateau.webp
+  alt: "A Black Forest gateau with a slice removed, showing layers of chocolate sponge, cream and cherries, topped with whipped cream rosettes, chocolate shavings and cherries"
+ingredients:
+  - id: eggs
+    ingredientRef: egg
+    form: whole
+    amount: 300
+    unit: g
+    note: at room temperature
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 150
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 100
+    unit: g
+  - id: cocoa
+    ingredientRef: cocoa-powder
+    form: unsweetened
+    amount: 45
+    unit: g
+  - id: cornflour-sponge
+    ingredientRef: cornflour
+    form: standard
+    amount: 20
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 50
+    unit: g
+    note: melted and cooled
+  - id: cherries
+    ingredientRef: sour-cherries
+    form: jarred
+    amount: 700
+    unit: g
+    note: in their syrup
+  - id: cornflour-cherries
+    ingredientRef: cornflour
+    form: standard
+    amount: 15
+    unit: g
+  - id: kirsch
+    ingredientRef: kirsch
+    form: spirit
+    amount: 100
+    unit: ml
+    portions:
+      - { id: kirsch-soak, amount: 70, note: for the sponge }
+      - { id: kirsch-cream, amount: 30, note: whipped into the cream }
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 600
+    unit: ml
+    note: cold
+  - id: icing-sugar
+    ingredientRef: icing-sugar
+    form: white
+    amount: 40
+    unit: g
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 5
+    unit: ml
+  - id: chocolate
+    ingredientRef: dark-chocolate
+    form: dark
+    amount: 100
+    unit: g
+    note: at room temperature, for shaving
+steps:
+  - { id: whisk-eggs, durationMin: 12, type: active, phase: prep }
+  - { id: fold-dry, durationMin: 6, type: active, phase: prep }
+  - { id: bake, durationMin: 35, type: passive }
+  - { id: cool, durationMin: 60, type: passive }
+  - { id: cherry-filling, durationMin: 12, type: "parallel-with:cool", phase: cook }
+  - { id: whip-cream, durationMin: 6, type: active, phase: prep }
+  - { id: assemble, durationMin: 25, type: active, phase: prep }
+  - { id: chill, durationMin: 180, type: passive }
+makeAhead:
+  aheadInstructions: The sponge keeps well wrapped for a day before it is split, and the finished cake holds in the refrigerator for a day or two; the cream is at its best soon after assembly.
+  freezable: true
+  freezeInstructions: Freeze the cooled sponge, wrapped, without any cream or cherries. Thaw it fully before splitting and filling.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: whisk-eggs
+      text: The sponge has no raising agent and almost no fat, so its height comes entirely from air whisked into the eggs; this is why the whisking is long and the folding gentle.
+  commonPitfalls:
+    - stepId: assemble
+      text: Soaking the sponge too freely makes the layers collapse when the cake is cut; brush the kirsch syrup on in even coats rather than pouring it.
+---
+
+<Step id="whisk-eggs">
+  Line the base of a deep round cake tin with paper and grease the sides. Whisk the
+  <Qty ref="eggs"/> with the <Qty ref="sugar"/> in a large bowl for
+  <Dur step="whisk-eggs"/>, until the mixture is pale, thick and leaves a ribbon on
+  the surface when the whisk is lifted.
+</Step>
+
+<Step id="fold-dry">
+  Sift the <Qty ref="flour"/>, <Qty ref="cocoa"/> and <Qty ref="cornflour-sponge"/>
+  over the foam in two additions, folding with a large spoon over <Dur step="fold-dry"/>.
+  Fold a spoonful of the batter through the <Qty ref="butter"/>, then fold that back
+  into the bowl, taking care not to knock out the air.
+</Step>
+
+<Step id="bake">
+  Scrape the batter into the tin and bake at <Temp c={180}/> for
+  <Dur step="bake"/>, until the sponge springs back when pressed and shrinks slightly
+  from the sides.
+</Step>
+
+<Step id="cool">
+  Turn the sponge out onto a rack and leave it to cool completely for
+  <Dur step="cool"/>.
+</Step>
+
+<Step id="cherry-filling">
+  While the sponge cools, drain the <Qty ref="cherries"/>, keeping the syrup. Set a
+  handful of the best cherries aside for the top. Whisk the
+  <Qty ref="cornflour-cherries"/> into a ladleful of cold syrup, stir it into the
+  remaining syrup in a small pan and bring to the boil, cooking for
+  <Dur step="cherry-filling"/> until clear and thick. Fold in the rest of the
+  cherries and leave to cool. Stir a little of the thin syrup that remains into the
+  <Qty ref="kirsch-soak"/> to make the soaking syrup.
+</Step>
+
+<Step id="whip-cream">
+  Whip the <Qty ref="cream"/> with the <Qty ref="icing-sugar"/>, the
+  <Qty ref="vanilla"/> and the <Qty ref="kirsch-cream"/> for <Dur step="whip-cream"/>,
+  until it holds soft peaks. Stop before it turns grainy.
+</Step>
+
+<Step id="assemble">
+  Split the cooled sponge into three even layers. Lay the first on a plate and brush it
+  with the soaking syrup. Spread a ring of cream around the edge and fill the middle
+  with half of the cherry filling. Cover with the second layer, soak it, and repeat.
+  Set the last layer on top, soak it, and coat the whole cake with the remaining cream,
+  spending <Dur step="assemble"/> on a smooth finish. Press shavings from the
+  <Qty ref="chocolate"/> onto the sides and heap them on top, then finish with the
+  reserved cherries.
+</Step>
+
+<Step id="chill">
+  Refrigerate the cake for <Dur step="chill"/> so the layers set and the sponge takes
+  up the kirsch before slicing.
+</Step>

@@ -1,0 +1,150 @@
+---
+# The brothless version: the same noodles tossed in a sweet-hot gochujang sauce, with
+# the pear, cucumber, pickled radish and egg of the soup version.
+label: Bibim
+defaultServings: 4
+difficulty: Easy
+ingredients:
+  - id: noodles
+    ingredientRef: naengmyeon-noodles
+    form: dried
+    amount: 300
+    unit: g
+  - id: gochujang
+    ingredientRef: gochujang
+    form: standard
+    amount: 70
+    unit: g
+  - id: gochugaru
+    ingredientRef: gochugaru
+    form: fine
+    amount: 12
+    unit: g
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 20
+    unit: ml
+  - id: sauce-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 25
+    unit: g
+  - id: sauce-vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 40
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: finely grated
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 15
+    unit: ml
+  - id: pear
+    ingredientRef: korean-pear
+    form: raw
+    amount: 230
+    unit: g
+    portions:
+      - { id: pear-sauce, amount: 100, note: grated into the sauce }
+      - { id: pear-topping, amount: 130, note: peeled and cut into thin slices }
+  - id: radish
+    ingredientRef: korean-radish
+    form: raw
+    amount: 200
+    unit: g
+    note: sliced paper-thin
+  - id: radish-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: radish-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+  - id: radish-vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 30
+    unit: ml
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 150
+    unit: g
+    note: cut into thin half-moons
+  - id: eggs
+    ingredientRef: egg
+    form: hard-boiled
+    amount: 200
+    unit: g
+    note: boiled, peeled and halved
+  - id: sesame
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 5
+    unit: g
+    note: toasted
+steps:
+  - { id: pickle-radish, durationMin: 8, type: active, phase: prep }
+  - { id: boil-eggs, durationMin: 12, type: "parallel-with:pickle-radish", phase: prep }
+  - { id: make-sauce, durationMin: 6, type: active, phase: prep }
+  - { id: prep-toppings, durationMin: 8, type: active, phase: prep }
+  - { id: cook-noodles, durationMin: 6, type: active, phase: cook }
+  - { id: toss, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce keeps for a week in the refrigerator. The noodles must be boiled and rinsed just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: make-sauce
+      text: Grated pear in the sauce softens the bite of the chilli and vinegar and adds sweetness that does not taste of sugar, which is how the sauce stays lively against the neutral noodles.
+  commonPitfalls:
+    - stepId: toss
+      text: Noodles that are not drained thoroughly will water down the sauce and leave it pooled in the bowl. Shake them dry before tossing, and dress them only at the table.
+---
+
+<Step id="pickle-radish">
+  Toss the <Qty ref="radish"/> with the <Qty ref="radish-salt"/>, <Qty ref="radish-sugar"/>
+  and <Qty ref="radish-vinegar"/>, then leave it to pickle while the rest is prepared. Allow
+  <Dur step="pickle-radish"/> to slice and season it.
+</Step>
+
+<Step id="boil-eggs">
+  Boil the <Qty ref="eggs"/> for <Dur step="boil-eggs"/>, cool them under running water, peel and
+  halve them.
+</Step>
+
+<Step id="make-sauce">
+  Stir together the <Qty ref="gochujang"/>, <Qty ref="gochugaru"/>, <Qty ref="soy"/>,
+  <Qty ref="sauce-sugar"/>, <Qty ref="sauce-vinegar"/>, <Qty ref="garlic"/>,
+  <Qty ref="sesame-oil"/> and the <Qty ref="pear-sauce"/>, grated, and
+  work them smooth in <Dur step="make-sauce"/>.
+</Step>
+
+<Step id="prep-toppings">
+  Cut the <Qty ref="pear-topping"/> and <Qty ref="cucumber"/> and drain the radish.
+  Chill everything together with the eggs for <Dur step="prep-toppings"/> until the noodles are ready.
+</Step>
+
+<Step id="cook-noodles">
+  Boil the <Qty ref="noodles"/> in plenty of unsalted water for <Dur step="cook-noodles"/>, or until
+  chewy but cooked through. Drain, rinse under cold running water while rubbing the
+  noodles, and drain very well.
+</Step>
+
+<Step id="toss">
+  Toss the noodles with the sauce until evenly coated, divide between bowls and arrange
+  the pear, cucumber, radish and eggs on top. Finish with the <Qty ref="sesame"/>, working
+  for <Dur step="toss"/>.
+</Step>

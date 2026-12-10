@@ -1,0 +1,113 @@
+---
+title: Horiatiki Salata
+subtitle: A Greek village salad of ripe tomatoes, cucumber, red onion, green pepper and olives, crowned with a slab of feta and dressed with olive oil and oregano, with no lettuce; a serving is a quarter of the bowl.
+label: Greek
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [greek]
+  course: [salad, side]
+  method: [no-cook]
+names:
+  alsoKnownAs:
+    - { name: Greek salad, lang: en }
+    - { name: Village salad, lang: en }
+    - { name: Χωριάτικη σαλάτα, region: Greece, lang: el }
+  notToBeConfusedWith:
+    - name: American diner Greek salad
+      note: A tossed salad built on iceberg or other lettuce, with the same toppings and a vinaigrette, that Greek-owned diners developed for American customers. It is a separate dish from the Greek original.
+  searchOnly: ["horiatiki", "choriatiki", "horiatiki salad", "greek village salad", "xoriatiki"]
+image:
+  src: images/recipes/horiatiki.webp
+  alt: "Greek village salad of tomato wedges, cucumber, green pepper, red onion rings and olives, topped with a slab of feta dusted with oregano"
+ingredients:
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 600
+    unit: g
+    note: very ripe, cut into thick wedges
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 200
+    unit: g
+    note: peeled in stripes and cut into thick half-moons
+  - id: onion
+    ingredientRef: onion
+    form: red
+    amount: 80
+    unit: g
+    note: sliced into thin rings
+    consumedFraction: 0.9
+    consumedFractionNote: The skin and root end are discarded. This is an editorial estimate of the peeled share.
+  - id: pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 80
+    unit: g
+    note: seeded and cut into rings
+    consumedFraction: 0.85
+    consumedFractionNote: The core, seeds and stem are discarded. This is an editorial estimate of the usable share.
+  - id: olives
+    ingredientRef: olives
+    form: black
+    amount: 60
+    unit: g
+    note: whole, with their stones
+    consumedFraction: 0.85
+    consumedFractionNote: The stones are left on the plate. This is an editorial estimate of the flesh share of a whole olive.
+  - id: feta
+    ingredientRef: feta
+    form: brined
+    amount: 200
+    unit: g
+    note: in one slab
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 60
+    unit: ml
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+steps:
+  - { id: cut-vegetables, durationMin: 10, type: active, phase: prep }
+  - { id: dress, durationMin: 4, type: active, phase: prep }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The vegetables can be cut a couple of hours ahead and kept cool, but the salad is dressed and salted only shortly before it is eaten, since the tomatoes and cucumber give off water.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rest
+      text: The salad stands briefly so that the salted tomatoes release their juice, which mixes with the olive oil to make the dressing. A salad that is eaten at once has oil but no juice, and one that stands for much longer turns soggy.
+  commonPitfalls:
+    - stepId: dress
+      text: Tomatoes that are cold from the fridge taste of little. They are kept at room temperature, and in the season when they are not ripe the salad should not be made.
+---
+
+<Step id="cut-vegetables">
+  Cut the <Qty ref="tomatoes"/>, <Qty ref="cucumber"/>, <Qty ref="onion"/> and
+  <Qty ref="pepper"/> and put them in a wide bowl. This takes <Dur step="cut-vegetables"/>.
+</Step>
+
+<Step id="dress">
+  Add the <Qty ref="olives"/> and season the vegetables with the <Qty ref="salt"/>. Lay the
+  <Qty ref="feta"/> on top in one piece, scatter over the <Qty ref="oregano"/> and pour the
+  <Qty ref="oil"/> over the cheese and the salad. This takes <Dur step="dress"/>.
+</Step>
+
+<Step id="rest">
+  Leave the salad for <Dur step="rest"/> at room temperature so that the juices run, and
+  serve it with bread to mop up the dressing.
+</Step>

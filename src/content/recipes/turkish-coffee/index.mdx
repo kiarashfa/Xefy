@@ -1,0 +1,74 @@
+---
+title: Türk Kahvesi
+subtitle: Powder-fine coffee brewed unfiltered with sugar in a small long-handled pot, raised twice to a foam and served in small cups with the grounds left to settle; one serving is one small cup.
+label: Classic
+defaultServings: 2
+difficulty: Medium
+tags:
+  cuisine: [turkish]
+  course: [drink]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Turkish coffee, lang: en }
+    - { name: Türk kahvesi, region: Türkiye, lang: tr }
+  notToBeConfusedWith:
+    - name: Espresso
+      note: Coffee ground to a fine, gritty texture and forced through by pressure at high temperature; Turkish coffee is ground to a powder and brewed unfiltered by slow heat, with the grounds left in the cup.
+  searchOnly: ["turkish coffee", "turk kahvesi", "turkish coffee cezve", "cezve coffee", "kahve", "turkish kahve"]
+image:
+  src: images/recipes/turkish-coffee.webp
+  alt: "Overhead view of a small cup of Turkish coffee with a foamy surface, on a blue and red patterned saucer on a wooden table"
+ingredients:
+  - id: coffee
+    ingredientRef: ground-coffee
+    form: fine
+    amount: 14
+    unit: g
+    note: freshly ground to a powder
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+    note: cold
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 10
+    unit: g
+steps:
+  - { id: combine, durationMin: 2, type: active, phase: prep }
+  - { id: heat, durationMin: 6, type: active, phase: cook }
+  - { id: rest, durationMin: 1, type: passive }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: heat
+      text: Heating the pot slowly lets the foam form and hold. Coffee brought up quickly over a high flame boils over at once, and the foam, which is the sign of a good cup, collapses.
+  commonPitfalls:
+    - stepId: heat
+      text: Letting the coffee boil rather than just rise to the foam makes it bitter and flat. Take the pot off the heat the moment the foam climbs the neck, and do not stir after the foam forms.
+---
+
+<Step id="combine">
+  Put the <Qty ref="coffee"/>, the <Qty ref="sugar"/> and the <Qty ref="water"/> in a small
+  long-handled pot, a cezve, and stir briefly until the coffee is wet and no dry
+  powder remains. Allow <Dur step="combine"/>.
+</Step>
+
+<Step id="heat">
+  Set the pot over a low heat and do not stir again. Over <Dur step="heat"/> the coffee will
+  warm and a dark foam will gather at the surface and begin to rise. Just before it boils over,
+  lift the pot off the heat and spoon a little foam into each cup. Return the pot to the heat
+  until it rises a second time, then pour the rest gently into the cups.
+</Step>
+
+<Step id="rest">
+  Let the cups stand for <Dur step="rest"/> so the grounds settle. Serve with a glass of water, and do not drink the last mouthful, where
+  the grounds have gathered.
+</Step>

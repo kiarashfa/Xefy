@@ -1,0 +1,167 @@
+---
+title: Australian Meat Pie
+subtitle: A hand-sized pie of minced beef in a thick gravy, in a shortcrust case with a puff pastry lid, eaten hot with tomato sauce. One serving is one pie.
+label: Individual
+defaultServings: 12
+difficulty: Medium
+tags:
+  cuisine: [oceanian]
+  course: [main-course, snack]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: Meat pie, region: Australia, lang: en }
+  notToBeConfusedWith:
+    - name: Shepherd's pie
+      note: Minced lamb in gravy under a lid of mashed potato rather than pastry, baked in a dish and served by the spoonful.
+      slugRef: shepherds-pie
+    - name: Pie floater
+      note: A South Australian dish of a meat pie served upside down in a bowl of pea soup, usually with tomato sauce on top; the pie is an ingredient of it.
+  searchOnly: ["aussie meat pie", "australian pie", "mince pie australian", "beef pie"]
+image:
+  src: images/recipes/aussie-meat-pie.webp
+  alt: "A baked individual meat pie with a golden puff pastry lid, on brown paper on a wooden table"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 360
+    unit: g
+    portions:
+      - { id: flour-pastry, amount: 300 }
+      - { id: flour-filling, amount: 30 }
+      - { id: flour-bench, amount: 30, note: for rolling }
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 150
+    unit: g
+    note: cold, diced
+  - id: water-pastry
+    ingredientRef: water
+    form: tap
+    amount: 70
+    unit: ml
+    note: iced
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 9
+    unit: g
+    portions:
+      - { id: salt-pastry, amount: 3 }
+      - { id: salt-filling, amount: 6 }
+  - id: puff-pastry
+    ingredientRef: puff-pastry
+    form: raw
+    amount: 250
+    unit: g
+    note: ready-rolled, for the lids
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 20
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: beef
+    ingredientRef: beef-mince
+    form: raw
+    amount: 600
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: beef
+    amount: 350
+    unit: ml
+  - id: worcestershire
+    ingredientRef: worcestershire-sauce
+    form: bottled
+    amount: 15
+    unit: ml
+  - id: ketchup
+    ingredientRef: tomato-ketchup
+    form: bottled
+    amount: 120
+    unit: g
+    portions:
+      - { id: ketchup-filling, amount: 30 }
+      - { id: ketchup-serving, amount: 90, note: to serve }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+    note: beaten, for glazing
+steps:
+  - { id: make-pastry, durationMin: 10, type: active, phase: prep }
+  - { id: chill-pastry, durationMin: 45, type: passive }
+  - { id: cook-filling, durationMin: 35, type: "parallel-with:chill-pastry", phase: cook }
+  - { id: cool-filling, durationMin: 30, type: passive }
+  - { id: assemble, durationMin: 25, type: active, phase: prep }
+  - { id: bake, durationMin: 30, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The filling keeps for two days in the refrigerator, and the baked pies reheat well.
+  freezable: true
+  freezeInstructions: Freeze the baked, cooled pies, or the unbaked glazed pies on a tray; bake unbaked ones from frozen with extra time.
+  reheatInstructions: Reheat in a moderate oven until the pastry is crisp and the centre is hot all the way through.
+notes:
+  techniqueRationale:
+    - stepId: cool-filling
+      text: A hot filling melts the pastry and steams the base into paste; cooling it first keeps the shortcrust crisp and the gravy thick enough to stay inside the pie.
+  commonPitfalls:
+    - stepId: assemble
+      text: A lid that is not sealed to the rim lets the gravy boil out and leaves the pie with a soggy, collapsed top; press the edges together firmly and brush the rim with egg first.
+---
+
+<Step id="make-pastry">
+  Rub the <Qty ref="butter"/> into the <Qty ref="flour-pastry"/> and the
+  <Qty ref="salt-pastry"/> with the fingertips until it resembles fine crumbs. Add the
+  <Qty ref="water-pastry"/> and bring together into a dough, in <Dur step="make-pastry"/>.
+  Flatten, wrap and chill.
+</Step>
+
+<Step id="chill-pastry">
+  Chill the dough for <Dur step="chill-pastry"/>, until firm.
+</Step>
+
+<Step id="cook-filling">
+  Meanwhile, heat the <Qty ref="oil"/> in a large pan and soften the <Qty ref="onion"/>.
+  Add the <Qty ref="beef"/> and brown it thoroughly, breaking up the lumps. Stir in the
+  <Qty ref="flour-filling"/>, then the <Qty ref="stock"/>, the <Qty ref="worcestershire"/>,
+  the <Qty ref="ketchup-filling"/>, the <Qty ref="salt-filling"/> and the
+  <Qty ref="pepper"/>. Simmer for <Dur step="cook-filling"/>, until very thick.
+</Step>
+
+<Step id="cool-filling">
+  Spread the filling in a shallow dish and leave it to cool completely for
+  <Dur step="cool-filling"/>.
+</Step>
+
+<Step id="assemble">
+  Roll out the shortcrust on a surface dusted with the <Qty ref="flour-bench"/> and cut
+  rounds to line individual pie tins, pressing them into the base and sides. Fill with
+  the cooled mince. Cut lids from the <Qty ref="puff-pastry"/>, brush the rims with a
+  little of the <Qty ref="egg"/>, press the lids on firmly, trim, and brush the tops with
+  more egg. Make a small slit in each lid. Assembly takes <Dur step="assemble"/>.
+</Step>
+
+<Step id="bake">
+  Bake on a hot tray at <Temp c={200}/> for <Dur step="bake"/>, until the tops are
+  puffed and golden and the sides are cooked.
+</Step>
+
+<Step id="rest">
+  Rest the pies in their tins for <Dur step="rest"/>, then lift out and serve hot, each
+  with a squeeze of the <Qty ref="ketchup-serving"/>.
+</Step>

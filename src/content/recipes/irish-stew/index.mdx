@@ -1,0 +1,104 @@
+---
+title: Irish Stew
+subtitle: Lamb neck, onions and potatoes cooked slowly in water with nothing else to thicken it, the starch of the potatoes giving the broth its body.
+label: Traditional
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [irish]
+  course: [main-course]
+  method: [stewing]
+image:
+  src: images/recipes/irish-stew.webp
+  alt: "A white bowl of thick Irish stew with potato, carrot and tender meat, beside two slices of brown soda bread and a small dish of butter"
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-neck
+    form: raw
+    amount: 800
+    unit: g
+    note: boneless, cut into large chunks
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 400
+    unit: g
+    note: sliced into thick rings
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 900
+    unit: g
+    note: peeled
+    portions:
+      - { id: potato-thick, amount: 600, note: cut into thick slices }
+      - { id: potato-thin, amount: 300, note: cut into thin slices }
+  - id: thyme
+    ingredientRef: thyme
+    form: fresh
+    amount: 5
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 800
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 9
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 10
+    unit: g
+    note: chopped
+steps:
+  - { id: prepare, durationMin: 20, type: active, phase: prep }
+  - { id: layer, durationMin: 10, type: active, phase: cook }
+  - { id: simmer, durationMin: 120, type: passive }
+  - { id: finish, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The stew is better the next day; cool, refrigerate, and skim any fat that sets on the surface before reheating.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat gently on the hob until simmering, adding a splash of water if the stew has tightened.
+notes:
+  techniqueRationale:
+    - stepId: layer
+      text: Cutting some of the potatoes thin and some thick is the only thickener the stew has; the thin slices collapse into the liquid while the thick ones keep their shape.
+  commonPitfalls:
+    - stepId: simmer
+      text: A rolling boil turns the lamb dry and breaks all the potato to mush; keep the surface barely moving.
+---
+
+<Step id="prepare">
+  Cut the <Qty ref="lamb"/> into large chunks and slice the <Qty ref="onion"/> into
+  thick rings. Cut the <Qty ref="potato-thick"/> into thick slices and the
+  <Qty ref="potato-thin"/> into thin ones, over <Dur step="prepare"/>.
+</Step>
+
+<Step id="layer">
+  In a heavy pot with a tight lid, layer the thick potato slices, then the lamb and
+  onion, seasoning each layer with the <Qty ref="salt"/>, the <Qty ref="pepper"/> and
+  a little of the <Qty ref="thyme"/>. Finish with the thin potato slices. Pour in the
+  <Qty ref="water"/> and bring slowly to a simmer, which takes <Dur step="layer"/>,
+  skimming any scum.
+</Step>
+
+<Step id="simmer">
+  Cover tightly and cook at the barest simmer for <Dur step="simmer"/>, until the lamb
+  is tender and the thin potatoes have dissolved into the liquid.
+</Step>
+
+<Step id="finish">
+  Uncover and shake the pot gently rather than stirring, so the thick potato slices stay
+  whole. Cook for <Dur step="finish"/> to reduce the liquid slightly, then scatter the
+  <Qty ref="parsley"/> over and serve in warm bowls.
+</Step>

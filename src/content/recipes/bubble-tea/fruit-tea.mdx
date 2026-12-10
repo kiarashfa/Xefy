@@ -1,0 +1,106 @@
+---
+# Fruit tea is built on a brewed tea base with fresh fruit and no milk. It shares the
+# pearls and the brown-sugar syrup of the milk tea and differs in everything else.
+label: Fruit tea
+defaultServings: 2
+difficulty: Easy
+ingredients:
+  - id: pearls
+    ingredientRef: tapioca-pearls
+    form: dry
+    amount: 50
+    unit: g
+    note: black, dried, the kind that takes the better part of half an hour to boil
+  - id: sugar
+    ingredientRef: brown-sugar
+    form: light-soft
+    amount: 40
+    unit: g
+  - id: syrup-water
+    ingredientRef: water
+    form: tap
+    amount: 40
+    unit: ml
+  - id: tea
+    ingredientRef: jasmine-tea
+    form: leaves
+    amount: 6
+    unit: g
+  - id: tea-water
+    ingredientRef: water
+    form: tap
+    amount: 350
+    unit: ml
+    note: just off the boil
+  - id: passionfruit
+    ingredientRef: passionfruit
+    form: pulp
+    amount: 90
+    unit: g
+    note: scooped, seeds included
+  - id: orange
+    ingredientRef: orange
+    form: raw
+    amount: 130
+    unit: g
+    note: sliced into thin rounds
+  - id: lime-juice
+    ingredientRef: lime-juice
+    form: fresh
+    amount: 20
+    unit: ml
+  - id: ice
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+    note: as ice cubes
+steps:
+  - { id: make-syrup, durationMin: 8, type: active, phase: cook }
+  - { id: boil-pearls, durationMin: 25, type: active, phase: cook }
+  - { id: rest-pearls, durationMin: 20, type: passive }
+  - { id: brew-tea, durationMin: 5, type: "parallel-with:rest-pearls", phase: cook }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The brewed tea and the syrup keep for a day and a week respectively in the refrigerator; add the fruit and ice only when serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: brew-tea
+      text: Green tea turns bitter if it is steeped for long or in water at a full boil, and the fruit adds acidity that sharpens any bitterness. A short steep keeps the tea as a light, floral backdrop for the fruit.
+  commonPitfalls:
+    - stepId: assemble
+      text: Pearls left sitting in the cold, acidic drink go hard in the centre. Serve the drink soon after it is assembled.
+---
+
+<Step id="make-syrup">
+  Warm the <Qty ref="sugar"/> and <Qty ref="syrup-water"/> in a small pan over a
+  medium heat for <Dur step="make-syrup"/>, stirring until the sugar has dissolved
+  and the syrup is slightly thick. Take it off the heat.
+</Step>
+
+<Step id="boil-pearls">
+  Bring a large pan of water to a rolling boil, add the <Qty ref="pearls"/> and stir
+  so they do not stick. When they float, lower the heat to a steady simmer and cook for
+  <Dur step="boil-pearls"/>, stirring now and then.
+</Step>
+
+<Step id="rest-pearls">
+  Take the pan off the heat, cover it and leave the pearls in their water for
+  <Dur step="rest-pearls"/>. Drain, rinse briefly under cold water and stir them
+  through half of the warm syrup.
+</Step>
+
+<Step id="brew-tea">
+  Pour the <Qty ref="tea-water"/> over the <Qty ref="tea"/> and steep for
+  <Dur step="brew-tea"/>, then strain and leave to cool.
+</Step>
+
+<Step id="assemble">
+  Spoon the syrup-coated pearls into tall glasses. Add the <Qty ref="passionfruit"/>,
+  the <Qty ref="orange"/> and the <Qty ref="lime-juice"/>, then fill with the <Qty ref="ice"/>
+  and pour in the cooled tea and the rest of the syrup. Stir for <Dur step="assemble"/>
+  and serve with a wide straw.
+</Step>

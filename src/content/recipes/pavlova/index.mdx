@@ -1,0 +1,116 @@
+---
+title: Pavlova
+subtitle: A large meringue with a crisp shell and a soft, marshmallow centre, topped with whipped cream, strawberries and passionfruit. One serving is one slice.
+label: Passionfruit and strawberry
+defaultServings: 8
+difficulty: Medium
+tags:
+  cuisine: [oceanian]
+  course: [dessert]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: Pav, region: Australia and New Zealand, lang: en }
+  searchOnly: ["pavlova cake", "pavlova dessert", "meringue cake"]
+image:
+  src: images/recipes/pavlova.webp
+  alt: "A pavlova with a crisp meringue shell and cream, topped with whole strawberries, kiwi slices and passion fruit pulp"
+ingredients:
+  - id: egg-whites
+    ingredientRef: egg
+    form: white
+    amount: 200
+    unit: g
+    note: at room temperature
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 300
+    unit: g
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 10
+    unit: g
+  - id: vinegar
+    ingredientRef: white-vinegar
+    form: distilled
+    amount: 5
+    unit: ml
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 5
+    unit: ml
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 300
+    unit: ml
+    note: cold
+  - id: strawberries
+    ingredientRef: strawberries
+    form: raw
+    amount: 250
+    unit: g
+    note: hulled and halved
+  - id: passionfruit
+    ingredientRef: passionfruit
+    form: pulp
+    amount: 100
+    unit: g
+steps:
+  - { id: whisk, durationMin: 15, type: active, phase: prep }
+  - { id: shape, durationMin: 5, type: active, phase: prep }
+  - { id: bake, durationMin: 75, type: passive }
+  - { id: cool, durationMin: 90, type: passive }
+  - { id: whip-cream, durationMin: 5, type: "parallel-with:cool", phase: prep }
+  - { id: top, durationMin: 8, type: active, phase: prep }
+makeAhead:
+  aheadInstructions: The baked, cooled shell keeps for a day or two in an airtight container in a dry place; top it only just before serving or it will soften.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: whisk
+      text: Cornflour and vinegar stabilise the meringue and are what produce the soft, marshmallow centre inside the crisp shell, rather than a dry, hard meringue all the way through.
+  commonPitfalls:
+    - stepId: cool
+      text: Opening the oven door while the pavlova cools makes it crack and collapse; leave it to cool inside with the door closed.
+---
+
+<Step id="whisk">
+  Line a large tray with baking paper. In a spotlessly clean bowl, whisk the
+  <Qty ref="egg-whites"/> to stiff peaks. Add the <Qty ref="sugar"/> a spoonful at a time,
+  whisking well after each addition, until the meringue is thick, glossy and no longer
+  gritty when rubbed between the fingers, over <Dur step="whisk"/>. Whisk in the
+  <Qty ref="cornflour"/>, the <Qty ref="vinegar"/> and the <Qty ref="vanilla"/>.
+</Step>
+
+<Step id="shape">
+  Pile the meringue onto the lined tray and spread it into a round about
+  <Len cm={20}/> across, with a slight hollow in the middle and sides a little higher
+  than the centre. Shaping takes <Dur step="shape"/>.
+</Step>
+
+<Step id="bake">
+  Put the tray in the oven, lower the heat to <Temp c={120}/> and bake for
+  <Dur step="bake"/>, until the shell is dry and pale cream, and firm to a light tap.
+</Step>
+
+<Step id="cool">
+  Switch the oven off and leave the pavlova inside, with the door shut, for
+  <Dur step="cool"/>, until completely cool.
+</Step>
+
+<Step id="whip-cream">
+  While the pavlova cools in the oven, whip the <Qty ref="cream"/> to soft peaks, over
+  <Dur step="whip-cream"/>, and refrigerate it.
+</Step>
+
+<Step id="top">
+  Slide the pavlova onto a plate. Pile the whipped cream into the hollow, then scatter
+  the <Qty ref="strawberries"/> over and spoon the <Qty ref="passionfruit"/> across the
+  top. Serve straight away, taking <Dur step="top"/> to assemble.
+</Step>

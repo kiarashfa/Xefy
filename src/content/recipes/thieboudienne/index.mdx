@@ -1,0 +1,222 @@
+---
+title: Thieboudienne
+subtitle: Senegal's national rice and fish, with fish stuffed with a parsley and garlic paste, a tomato and onion stew of root vegetables, and broken rice cooked in the stew liquid; one serving is a share of the dish.
+label: Saint-Louis style
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [west-african]
+  course: [main-course]
+  method: [simmering, pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Ceebu jën, region: Senegal, lang: wo }
+    - { name: Thiéboudienne, region: Senegal, lang: fr }
+    - { name: Thiebou dieun, region: Senegal, lang: wo }
+    - { name: Senegalese fish and rice, lang: en }
+  notToBeConfusedWith:
+    - name: Jollof rice
+      note: The dish that grew from it and spread across West Africa; jollof is a tomato rice made without a stuffed fish and is cooked in many different ways, while thieboudienne is the fish and vegetable dish of Senegal.
+      slugRef: jollof-rice
+  searchOnly: ["thieboudienne", "thiebou dienne", "thiebou djeun", "thieb", "ceebu jen", "cheb", "tiebou dien", "senegalese jollof", "thiebou dieune"]
+image:
+  src: images/recipes/thieboudienne.webp
+  alt: "Overhead view of Senegalese ceebu jen: broken rice with a grilled fish, cabbage, aubergine, carrot, cassava, a scotch bonnet pepper and a small round vegetable on a rimmed dish"
+ingredients:
+  - id: fish
+    ingredientRef: whole-white-fish
+    form: whole-raw
+    amount: 1500
+    unit: g
+    note: grouper, sea bass or bream, scaled, gutted and cut into thick steaks on the bone
+    consumedFraction: 0.5
+    consumedFractionNote: Whole fish is weighed with the head, bones and skin, which are not eaten; about half of the weight is edible, an editorial estimate rather than a sourced figure.
+  - id: dried-fish
+    ingredientRef: cod
+    form: salt-dried
+    amount: 50
+    unit: g
+    note: soaked in cold water and drained
+  - id: rof-parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 40
+    unit: g
+  - id: rof-garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 30
+    unit: g
+  - id: rof-onion
+    ingredientRef: onion
+    form: yellow
+    amount: 60
+    unit: g
+  - id: scotch-bonnet
+    ingredientRef: scotch-bonnet
+    form: fresh
+    amount: 10
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    portions:
+      - { id: salt-rof, amount: 4, note: for the stuffing }
+      - { id: salt-stew, amount: 6, note: for the stew }
+  - id: oil
+    ingredientRef: peanut-oil
+    form: refined
+    amount: 120
+    unit: ml
+    consumedFraction: 0.8
+    consumedFractionNote: Some of the frying oil from the fish stays in the pan, and the rest goes into the stew and the rice; an editorial estimate rather than a sourced figure.
+    portions:
+      - { id: oil-fry, amount: 60, note: for frying the fish }
+      - { id: oil-stew, amount: 60, note: for the stew }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 300
+    unit: g
+    note: sliced
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 100
+    unit: g
+  - id: tomatoes
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: chopped
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1700
+    unit: ml
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 250
+    unit: g
+    note: cut into large pieces
+  - id: cassava
+    ingredientRef: cassava
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled, cut into large pieces
+  - id: sweet-potato
+    ingredientRef: sweet-potato
+    form: raw
+    amount: 200
+    unit: g
+    note: peeled, cut into large pieces
+  - id: aubergine
+    ingredientRef: aubergine
+    form: raw
+    amount: 250
+    unit: g
+    note: cut into large chunks
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 300
+    unit: g
+    note: cut into wedges
+  - id: okra
+    ingredientRef: okra
+    form: raw
+    amount: 100
+    unit: g
+    note: whole, stalks trimmed
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.6
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The leaves flavour the pot and are removed before serving; only a trace carries through, an editorial estimate rather than a sourced figure.
+  - id: rice
+    ingredientRef: rice
+    form: broken
+    amount: 600
+    unit: g
+    note: rinsed until the water runs clear
+steps:
+  - { id: make-rof, durationMin: 10, type: active, phase: prep }
+  - { id: stuff-fish, durationMin: 10, type: active, phase: prep }
+  - { id: fry-fish, durationMin: 12, type: active, phase: cook }
+  - { id: build-stew, durationMin: 15, type: active, phase: cook }
+  - { id: simmer-vegetables, durationMin: 30, type: passive }
+  - { id: lift-out, durationMin: 8, type: active, phase: cook }
+  - { id: cook-rice, durationMin: 30, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The stuffed fish and the stew can be cooked a day ahead and refrigerated; cook the rice fresh in the reheated stew liquid.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat the rice in a covered pan with a splash of water over a low heat until piping hot throughout, and warm the fish and vegetables in a little of the stew.
+notes:
+  techniqueRationale:
+    - stepId: cook-rice
+      text: The rice is cooked in the stew liquid after the fish and vegetables have been lifted out, so it takes in all of their flavour and the colour of the tomato. Water, in place of that liquid, gives a plain rice that the stew sits on rather than a rice that belongs to it.
+  commonPitfalls:
+    - stepId: simmer-vegetables
+      text: Adding every vegetable at once cooks the soft ones to mush before the cassava is tender. Add them in order of how long they take, with the cassava, carrot and sweet potato first, and the cabbage, aubergine and okra last.
+---
+
+<Step id="make-rof">
+  Pound the <Qty ref="rof-parsley"/>, <Qty ref="rof-garlic"/>, <Qty ref="rof-onion"/>,
+  <Qty ref="scotch-bonnet"/>, <Qty ref="black-pepper"/> and <Qty ref="salt-rof"/> in a mortar to a coarse,
+  green paste. This is the stuffing, known as rof. Allow <Dur step="make-rof"/>.
+</Step>
+
+<Step id="stuff-fish">
+  Cut a deep pocket into each steak of the <Qty ref="fish"/> and push in as much of the paste as
+  it will hold. Drain the <Qty ref="dried-fish"/>, and keep it ready. Take <Dur step="stuff-fish"/> for the fish.
+</Step>
+
+<Step id="fry-fish">
+  Heat the <Qty ref="oil-fry"/> in a wide, heavy pot over a medium-high heat and fry the stuffed
+  fish in batches, turning once, for <Dur step="fry-fish"/> in all, until golden on each side.
+  Set it aside.
+</Step>
+
+<Step id="build-stew">
+  Add the <Qty ref="oil-stew"/> to the pot and fry the <Qty ref="onion"/> until soft. Stir in the
+  <Qty ref="tomato-puree"/> and fry until it darkens, then add the <Qty ref="tomatoes"/>, the dried
+  fish, the <Qty ref="bay-leaf"/>, the <Qty ref="salt-stew"/> and the <Qty ref="water"/>, and
+  bring to the boil. Allow <Dur step="build-stew"/>.
+</Step>
+
+<Step id="simmer-vegetables">
+  Add the <Qty ref="cassava"/>, <Qty ref="carrot"/> and <Qty ref="sweet-potato"/> and simmer for a
+  while, then add the <Qty ref="cabbage"/>, <Qty ref="aubergine"/> and <Qty ref="okra"/>, and finally lay
+  the fish on top. Simmer, covered, for <Dur step="simmer-vegetables"/> in all, until the vegetables are
+  tender and the fish is cooked through.
+</Step>
+
+<Step id="lift-out">
+  Lift the fish and vegetables carefully onto a warm dish and keep them covered, which takes
+  <Dur step="lift-out"/>. Strain the stew liquid into a clean pot and bring it back to the boil, adding
+  water if it does not cover the rice by a finger's width.
+</Step>
+
+<Step id="cook-rice">
+  Stir the <Qty ref="rice"/> into the boiling liquid, level it, cover tightly and cook over the lowest
+  heat for <Dur step="cook-rice"/>, until the liquid has been absorbed and the rice is tender.
+</Step>
+
+<Step id="rest">
+  Leave the rice covered off the heat for <Dur step="rest"/>, then fluff it with a fork. Spread it on a large
+  platter, and arrange the fish and vegetables on top.
+</Step>

@@ -1,0 +1,61 @@
+{
+  "id": "rolled-oats",
+  "name": "Rolled Oats",
+  "proseName": "rolled oats",
+  "category": "grain",
+  "animalOrigin": "none",
+  "containsGluten": true,
+  "containsDairy": false,
+  "allergenTags": [
+    "gluten"
+  ],
+  "forms": [
+    {
+      "id": "dry",
+      "label": "Dry, regular and quick",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173904",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173904/nutrients",
+      "sourceNote": "USDA files rolled oats under regular and quick cooking oats, not fortified, dry.",
+      "nutritionPer100g": {
+        "kcal": 379,
+        "protein": 13.15,
+        "fat": 6.52,
+        "carbs": 67.7,
+        "fiber": 10.1,
+        "sugars": 0.99,
+        "calcium": 52,
+        "iron": 4.25,
+        "magnesium": 138,
+        "phosphorus": 410,
+        "potassium": 362,
+        "sodium": 6,
+        "zinc": 3.64,
+        "copper": 0.391,
+        "manganese": 3.63,
+        "seleniumMcg": 28.9,
+        "vitaminC": 0,
+        "thiamin": 0.46,
+        "riboflavin": 0.155,
+        "niacin": 1.125,
+        "vitaminB6": 0.1,
+        "folateMcg": 32,
+        "choline": 40.4,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.42,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 2,
+        "saturatedFat": 1.11,
+        "monounsaturatedFat": 1.98,
+        "polyunsaturatedFat": 2.3,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 81,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/rolled-oats-thumb.webp"
+}

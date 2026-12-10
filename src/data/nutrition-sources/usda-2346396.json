@@ -1,0 +1,92 @@
+{
+  "sourceDataset": "USDA FDC Foundation",
+  "sourceId": "2346396",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/2346396/nutrients",
+  "description": "Oats, whole grain, rolled, old fashioned",
+  "category": "Cereal Grains and Pasta",
+  "publicationDate": "10/28/2022",
+  "retrieved": "2026-12-09",
+  "nutritionPer100g": {
+    "kcal": 378.866,
+    "protein": 13.496,
+    "fat": 5.89,
+    "carbs": 68.658,
+    "calcium": 45.53,
+    "iron": 4.339,
+    "magnesium": 126.3,
+    "phosphorus": 387.3,
+    "potassium": 350.1,
+    "sodium": 0.668,
+    "zinc": 2.744,
+    "copper": 0.428,
+    "manganese": 3.234,
+    "seleniumMcg": 25.35,
+    "thiamin": 0.406,
+    "niacin": 0.993,
+    "vitaminB6": 0.135
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 10.25,
+      "unit": "g"
+    },
+    {
+      "number": "202",
+      "name": "Nitrogen",
+      "amount": 2.315,
+      "unit": "g"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 1.706,
+      "unit": "g"
+    },
+    {
+      "number": "293",
+      "name": "Total dietary fiber (AOAC 2011.25)",
+      "amount": 10.42,
+      "unit": "g"
+    },
+    {
+      "number": "293.3",
+      "name": "High Molecular Weight Dietary Fiber (HMWDF)",
+      "amount": 9.703,
+      "unit": "g"
+    },
+    {
+      "number": "293.4",
+      "name": "Low Molecular Weight Dietary Fiber (LMWDF)",
+      "amount": 0.7014,
+      "unit": "g"
+    },
+    {
+      "number": "209",
+      "name": "Starch",
+      "amount": 53.81,
+      "unit": "g"
+    },
+    {
+      "number": "316",
+      "name": "Molybdenum, Mo",
+      "amount": 160.4,
+      "unit": "µg"
+    },
+    {
+      "number": "416",
+      "name": "Biotin",
+      "amount": 21.9,
+      "unit": "µg"
+    },
+    {
+      "number": "417",
+      "name": "Folate, total",
+      "amount": 32.03,
+      "unit": "µg"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": []
+}

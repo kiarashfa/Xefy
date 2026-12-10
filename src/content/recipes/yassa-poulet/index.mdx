@@ -1,0 +1,154 @@
+---
+title: Poulet Yassa
+subtitle: Chicken marinated overnight in lemon juice, mustard and a mountain of onions, seared, then simmered in the soft, sharp onion sauce and served over rice; one serving is a portion of chicken and sauce with rice.
+label: Senegalese
+defaultServings: 5
+difficulty: Medium
+tags:
+  cuisine: [west-african]
+  course: [main-course]
+  method: [braising, pan-frying]
+names:
+  alsoKnownAs:
+    - { name: Yassa poulet, region: Senegal, lang: fr }
+    - { name: Yassa ganaar, region: Senegal, lang: wo }
+    - { name: Chicken yassa, lang: en }
+    - { name: Senegalese lemon chicken, lang: en }
+  searchOnly: ["yassa", "yassa chicken", "poulet yassa", "yassa guinar", "chicken yassa", "senegalese chicken", "lemon onion chicken"]
+image:
+  src: images/recipes/yassa-poulet.webp
+  alt: "A browned chicken thigh among soft lemony onions and green olives, with a lemon slice and chopped parsley, in a dark dish"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: raw
+    amount: 1100
+    unit: g
+    note: bone-in thighs and drumsticks
+    consumedFraction: 0.75
+    consumedFractionNote: Bone-in pieces are weighed with the bone, which is not eaten; about a quarter of the weight is bone, an editorial estimate rather than a sourced figure.
+  - id: onions
+    ingredientRef: onion
+    form: yellow
+    amount: 800
+    unit: g
+    note: halved and sliced thinly
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 120
+    unit: ml
+  - id: mustard
+    ingredientRef: mustard
+    form: dijon
+    amount: 30
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 20
+    unit: g
+    note: crushed
+  - id: scotch-bonnet
+    ingredientRef: scotch-bonnet
+    form: fresh
+    amount: 15
+    unit: g
+    note: whole, pricked
+    consumedFraction: 0.5
+    consumedFractionNote: The chilli is left whole to perfume the sauce and is lifted out before serving, taking half its weight of pulp with it; an editorial estimate rather than a sourced figure.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 3
+    unit: g
+  - id: oil
+    ingredientRef: peanut-oil
+    form: refined
+    amount: 70
+    unit: ml
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.6
+    unit: g
+    consumedFraction: 0.05
+    consumedFractionNote: The leaves flavour the sauce and are removed before serving; only a trace carries through, an editorial estimate rather than a sourced figure.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 300
+    unit: g
+  - id: rice-water
+    ingredientRef: water
+    form: tap
+    amount: 450
+    unit: ml
+steps:
+  - { id: marinate-chicken, durationMin: 12, type: active, phase: prep }
+  - { id: marinate, durationMin: 480, type: passive }
+  - { id: sear-chicken, durationMin: 15, type: active, phase: cook }
+  - { id: cook-onions, durationMin: 20, type: active, phase: cook }
+  - { id: simmer, durationMin: 25, type: passive }
+  - { id: cook-rice, durationMin: 20, type: "parallel-with:simmer", phase: cook }
+  - { id: finish, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The marinating is the make-ahead step, and the finished dish keeps for two days in the refrigerator; the flavour improves overnight.
+  freezable: true
+  freezeInstructions: Freeze the chicken in its onion sauce without the rice. Thaw overnight in the refrigerator.
+  reheatInstructions: Reheat gently in a covered pan over a low heat until piping hot throughout.
+notes:
+  techniqueRationale:
+    - stepId: marinate
+      text: A long soak in acid and onion seasons the chicken to the bone and is the source of the sharpness that runs through the finished sauce. Done for an hour, the dish tastes of onions and lemon on top of plain chicken instead of through it.
+  commonPitfalls:
+    - stepId: cook-onions
+      text: Onions taken over a high heat colour before they soften, and the sauce turns bitter. Cook them over a medium-low heat until they have collapsed into a pale, sweet mass, then add the marinade.
+---
+
+<Step id="marinate-chicken">
+  Combine the <Qty ref="chicken"/>, <Qty ref="onions"/>, <Qty ref="lemon-juice"/>,
+  <Qty ref="mustard"/>, <Qty ref="garlic"/>, <Qty ref="salt"/> and <Qty ref="pepper"/> in a large
+  bowl, turning until everything is coated. Allow <Dur step="marinate-chicken"/>.
+</Step>
+
+<Step id="marinate">
+  Cover and refrigerate for <Dur step="marinate"/>, turning the chicken once or twice. Overnight is best.
+</Step>
+
+<Step id="sear-chicken">
+  Lift the chicken from the marinade, keeping the onions and juices, and pat the pieces dry. Heat half of the
+  <Qty ref="oil"/> in a wide heavy pot over a medium-high heat and sear the chicken for
+  <Dur step="sear-chicken"/>, until browned on each side. Set it aside.
+</Step>
+
+<Step id="cook-onions">
+  Add the rest of the oil to the pot and tip in the marinated onions with the <Qty ref="scotch-bonnet"/>
+  and the <Qty ref="bay-leaf"/>. Cook over a medium-low heat for <Dur step="cook-onions"/>, stirring often, until the onions
+  have collapsed and turned soft and golden.
+</Step>
+
+<Step id="simmer">
+  Pour in the remaining marinade and the <Qty ref="water"/>, return the chicken to the pot and bring to a simmer.
+  Cover and cook gently for <Dur step="simmer"/>, until the chicken is tender and the sauce is thick and glossy.
+</Step>
+
+<Step id="cook-rice">
+  Rinse the <Qty ref="rice"/> and boil it with the <Qty ref="rice-water"/> in a lidded pan. Turn the heat right down
+  and cook for <Dur step="cook-rice"/>, until the water has been absorbed.
+</Step>
+
+<Step id="finish">
+  Remove the whole chilli and the bay leaves, and taste the sauce, which should be sharp, sweet and soft.
+  Serve the chicken and onions over the rice, in <Dur step="finish"/>.
+</Step>

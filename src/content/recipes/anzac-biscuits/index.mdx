@@ -1,0 +1,112 @@
+---
+title: Anzac Biscuits
+subtitle: Crisp-edged, chewy oat and coconut biscuits sweetened with golden syrup and made without eggs. One serving is one biscuit.
+label: Oat and coconut
+defaultServings: 20
+difficulty: Easy
+tags:
+  cuisine: [oceanian]
+  course: [snack, dessert]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Anzac tile
+      note: The rock-hard, unsweetened army biscuit of flour and water issued to soldiers at Gallipoli, also called an Anzac wafer; it is not the sweet oat biscuit.
+  searchOnly: ["anzac cookies", "anzac biscuit", "anzac cookie"]
+image:
+  src: images/recipes/anzac-biscuits.webp
+  alt: "Close view of golden-brown oat biscuits with visible rolled oats, stacked in a pale dish"
+ingredients:
+  - id: oats
+    ingredientRef: rolled-oats
+    form: dry
+    amount: 150
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 150
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 150
+    unit: g
+  - id: coconut
+    ingredientRef: desiccated-coconut
+    form: desiccated
+    amount: 80
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 125
+    unit: g
+  - id: golden-syrup
+    ingredientRef: golden-syrup
+    form: standard
+    amount: 60
+    unit: g
+  - id: bicarbonate
+    ingredientRef: bicarbonate-of-soda
+    form: standard
+    amount: 4
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: boiling
+steps:
+  - { id: mix-dry, durationMin: 5, type: active, phase: prep }
+  - { id: melt-syrup, durationMin: 5, type: active, phase: cook }
+  - { id: combine, durationMin: 3, type: active, phase: prep }
+  - { id: shape, durationMin: 10, type: active, phase: prep }
+  - { id: bake, durationMin: 15, type: passive }
+  - { id: cool, durationMin: 20, type: passive }
+makeAhead:
+  aheadInstructions: The biscuits keep well in an airtight tin for about a week.
+  freezable: true
+  freezeInstructions: Freeze the shaped, unbaked balls on a tray and bake from frozen with a few extra minutes in the oven.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: melt-syrup
+      text: Bicarbonate of soda stirred into the hot butter and syrup foams up and gives the biscuits their lift in place of egg; it must go in only at the last moment.
+  commonPitfalls:
+    - stepId: bake
+      text: The biscuits spread as they bake and stay soft in the middle until they cool; removing them when they look done in the oven leaves them chewy, and baking until they are fully firm makes them hard.
+---
+
+<Step id="mix-dry">
+  Stir the <Qty ref="oats"/>, the <Qty ref="flour"/>, the <Qty ref="sugar"/> and the
+  <Qty ref="coconut"/> together in a large bowl over <Dur step="mix-dry"/>.
+</Step>
+
+<Step id="melt-syrup">
+  Melt the <Qty ref="butter"/> with the <Qty ref="golden-syrup"/> in a small pan over a
+  low heat, taking <Dur step="melt-syrup"/>, until smooth. Dissolve the
+  <Qty ref="bicarbonate"/> in the <Qty ref="water"/> and stir it into the butter, which
+  will froth.
+</Step>
+
+<Step id="combine">
+  Pour the frothing mixture into the dry ingredients and stir for
+  <Dur step="combine"/> until evenly moistened.
+</Step>
+
+<Step id="shape">
+  Roll the mixture into balls, setting each on a lined tray, and flatten them lightly
+  with a fork, leaving room to spread. Shaping takes <Dur step="shape"/>.
+</Step>
+
+<Step id="bake">
+  Bake at <Temp c={170}/> for <Dur step="bake"/>, until golden brown at the edges and
+  still soft in the centre.
+</Step>
+
+<Step id="cool">
+  Leave the biscuits on the tray for <Dur step="cool"/> to firm up before moving them to
+  a rack.
+</Step>

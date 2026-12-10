@@ -1,0 +1,148 @@
+---
+title: Braised Brisket
+subtitle: Beef brisket browned, then cooked for hours under a lid with onions, carrots, tomato and red wine until it can be sliced and served in its own sauce. One serving is one slice with sauce.
+label: Ashkenazi holiday
+defaultServings: 8
+difficulty: Easy
+tags:
+  cuisine: [jewish]
+  course: [main-course]
+  method: [braising]
+names:
+  notToBeConfusedWith:
+    - name: Texas-style brisket
+      note: Brisket rubbed with salt and pepper and smoked slowly over wood, with no braising liquid, tomato or vegetables.
+      slugRef: bbq-brisket
+    - name: Corned beef
+      note: Brisket cured in brine for days and then boiled, giving a pink, salty meat; the braised brisket is seasoned and cooked fresh.
+  searchOnly: ["jewish brisket", "passover brisket", "rosh hashanah brisket", "holiday brisket"]
+image:
+  src: images/recipes/brisket-jewish.webp
+  alt: "Sliced braised brisket with soft onions in a tomato-tinged sauce, in a white serving dish with a serving spoon"
+ingredients:
+  - id: brisket
+    ingredientRef: beef-brisket
+    form: raw
+    amount: 1800
+    unit: g
+    note: first cut or flat, with a thin layer of fat left on
+    consumedFraction: 0.9
+    consumedFractionNote: "Some of the rendered fat is skimmed from the braising liquid and not eaten; this is an editorial estimate."
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 600
+    unit: g
+    note: thickly sliced
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 300
+    unit: g
+    note: cut into thick coins
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 20
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 40
+    unit: g
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 8
+    unit: g
+  - id: red-wine
+    ingredientRef: red-wine
+    form: table
+    amount: 250
+    unit: ml
+  - id: stock
+    ingredientRef: stock
+    form: beef
+    amount: 400
+    unit: ml
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.6
+    unit: g
+  - id: thyme
+    ingredientRef: thyme
+    form: fresh
+    amount: 4
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 16
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 3
+    unit: g
+steps:
+  - { id: sear, durationMin: 20, type: active, phase: cook }
+  - { id: soften-vegetables, durationMin: 15, type: active, phase: cook }
+  - { id: braise, durationMin: 210, type: passive }
+  - { id: rest, durationMin: 30, type: passive }
+  - { id: reduce-sauce, durationMin: 15, type: "parallel-with:rest", phase: cook }
+  - { id: slice, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Brisket is better made a day ahead. Cool it in its liquid, refrigerate overnight, lift off the set fat, slice the cold meat across the grain and reheat it in the sauce.
+  freezable: true
+  freezeInstructions: Freeze the sliced meat covered in sauce in a sealed container. Thaw in the refrigerator before reheating.
+  reheatInstructions: Reheat the slices in the sauce, covered, in a low oven until hot through.
+notes:
+  techniqueRationale:
+    - stepId: slice
+      text: Brisket's muscle fibres run in one direction and are long; slicing across them, rather than along, is what makes each slice tender instead of stringy.
+  commonPitfalls:
+    - stepId: braise
+      text: An oven that is too hot, or a lid that does not seal, boils away the liquid and leaves the meat dry; the brisket should be half covered and the pot tightly lidded for the whole cook.
+---
+
+<Step id="sear">
+  Season the <Qty ref="brisket"/> all over with the <Qty ref="salt"/> and the
+  <Qty ref="pepper"/>. Heat the <Qty ref="oil"/> in a large, heavy casserole and brown
+  the brisket for <Dur step="sear"/>, turning it until deeply coloured on both sides.
+  Lift it out.
+</Step>
+
+<Step id="soften-vegetables">
+  In the fat left in the pot, cook the <Qty ref="onion"/> and the <Qty ref="carrot"/>
+  for <Dur step="soften-vegetables"/>, until the onion is soft and beginning to colour.
+  Stir in the <Qty ref="garlic"/>, the <Qty ref="tomato-puree"/> and the
+  <Qty ref="paprika"/> and cook for a minute more.
+</Step>
+
+<Step id="braise">
+  Pour in the <Qty ref="red-wine"/> and the <Qty ref="stock"/> and scrape the base of
+  the pot. Add the <Qty ref="bay"/> and the <Qty ref="thyme"/>, then settle the brisket
+  fat-side up on top of the vegetables. Cover tightly and braise at <Temp c={160}/> for
+  <Dur step="braise"/>, until a fork slides in with no resistance.
+</Step>
+
+<Step id="rest">
+  Lift the brisket onto a board, cover loosely and leave it to rest for
+  <Dur step="rest"/>.
+</Step>
+
+<Step id="reduce-sauce">
+  While the brisket rests, skim the fat from the braising liquid and boil it hard for
+  <Dur step="reduce-sauce"/>, until it coats the back of a spoon. Discard the bay.
+</Step>
+
+<Step id="slice">
+  Slice the brisket across the grain, taking <Dur step="slice"/> to lay the slices in
+  the pot or on a platter, and spoon the sauce and vegetables over.
+</Step>

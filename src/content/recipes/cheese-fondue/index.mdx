@@ -1,0 +1,116 @@
+---
+title: Cheese Fondue
+subtitle: Grated mountain cheeses melted into hot white wine with garlic and kirsch, and eaten from the pot with cubes of bread on long forks. One serving is one person's share of the pot.
+label: Moitié-moitié
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [swiss]
+  course: [main-course]
+names:
+  alsoKnownAs:
+    - { name: Fondue au fromage, region: Switzerland, lang: fr }
+    - { name: Käsefondue, region: Switzerland, lang: de }
+  notToBeConfusedWith:
+    - name: Fondue bourguignonne
+      note: "A different dish at the same table setting: cubes of raw beef cooked by each diner in a pot of hot oil, and eaten with sauces, with no cheese involved."
+    - name: Raclette
+      note: A cheese melted and scraped from the wheel onto boiled potatoes, pickles and cured meats, rather than melted with wine into a communal pot.
+  searchOnly: ["swiss fondue", "fondue", "moitie moitie", "fondue moitie-moitie", "gruyere fondue"]
+image:
+  src: images/recipes/cheese-fondue.webp
+  alt: "A caquelon of smooth melted cheese fondue over a burner, beside a bowl of bread cubes and a row of long fondue forks"
+ingredients:
+  - id: gruyere
+    ingredientRef: gruyere
+    form: aged
+    amount: 300
+    unit: g
+    note: coarsely grated
+  - id: vacherin
+    ingredientRef: vacherin-fribourgeois
+    form: semi-hard
+    amount: 300
+    unit: g
+    note: rind removed, coarsely grated
+  - id: wine
+    ingredientRef: white-wine
+    form: table
+    amount: 300
+    unit: ml
+    note: dry and acidic
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 5
+    unit: g
+    note: one clove, halved
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 15
+    unit: g
+  - id: kirsch
+    ingredientRef: kirsch
+    form: spirit
+    amount: 30
+    unit: ml
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: bread
+    ingredientRef: baguette
+    form: french
+    amount: 350
+    unit: g
+    note: a day old, cut into bite-sized cubes with some crust on each
+steps:
+  - { id: prepare, durationMin: 15, type: active, phase: prep }
+  - { id: heat-wine, durationMin: 5, type: active, phase: cook }
+  - { id: melt-cheese, durationMin: 12, type: active, phase: cook }
+  - { id: thicken, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The cheese can be grated and the bread cubed a few hours ahead; the fondue itself is made just before eating.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Left-over fondue can be reheated gently with a splash of wine, whisking until smooth.
+notes:
+  techniqueRationale:
+    - stepId: heat-wine
+      text: Wine's acidity holds the cheese's proteins apart as they melt; this is why a dry, acidic wine is used, and why cheese stirred into plain milk or water would turn into a stringy lump.
+  commonPitfalls:
+    - stepId: melt-cheese
+      text: Overheating splits the cheese into oil and rubber; keep the pot at a gentle heat, never boiling, and add the cheese in small handfuls.
+---
+
+<Step id="prepare">
+  Grate the <Qty ref="gruyere"/> and the <Qty ref="vacherin"/> and toss them together
+  with the <Qty ref="cornflour"/>. Cut the <Qty ref="bread"/> into cubes, over
+  <Dur step="prepare"/>, and leave them out to dry a little.
+</Step>
+
+<Step id="heat-wine">
+  Rub the inside of a heavy fondue pot or caquelon with the cut side of the
+  <Qty ref="garlic"/>, then discard it. Pour in the <Qty ref="wine"/> and heat over a
+  medium flame for <Dur step="heat-wine"/>, until steaming but not boiling.
+</Step>
+
+<Step id="melt-cheese">
+  Add the cheese a handful at a time, stirring in a figure of eight and waiting until
+  each addition has melted before the next. Keep the heat gentle for
+  <Dur step="melt-cheese"/>, until the fondue is smooth and bubbles slowly.
+</Step>
+
+<Step id="thicken">
+  Stir in the <Qty ref="kirsch"/>, the <Qty ref="nutmeg"/> and the <Qty ref="pepper"/>
+  and cook for <Dur step="thicken"/> more, until thick and glossy. Move the pot to a
+  burner at the table, and serve with the bread cubes on long forks, stirring the pot as
+  you dip.
+</Step>
