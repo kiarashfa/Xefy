@@ -1,15 +1,13 @@
+// robots.txt: crawl everything and announce the sitemap at its real address, base path included.
+// Nothing is disallowed on purpose: a blocked page is never fetched, so a noindex on it would
+// never be read. Pages that must stay out of the index say so in their own head and are left
+// out of the sitemap instead.
 import type { APIRoute } from 'astro';
 
-/**
- * The user-state pages are noindexed by meta tag rather than disallowed here.
- * A blocked page cannot be fetched, so the tag is never seen — which is the
- * standard way to end up with a thin page indexed anyway..
- */
 export const GET: APIRoute = ({ site }) => {
-  // The sitemap sits under the base path, not at the origin root.
-  const sitemap = new URL(`${import.meta.env.BASE_URL}sitemap-index.xml`, site);
-
-  return new Response(['User-agent: *', 'Allow: /', '', `Sitemap: ${sitemap}`, ''].join('\n'), {
-    headers: { 'content-type': 'text/plain' },
+  const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+  const sitemap = new URL(`${base}sitemap-index.xml`, site);
+  return new Response(`User-agent: *\nAllow: /\n\nSitemap: ${sitemap.href}\n`, {
+    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
   });
 };
