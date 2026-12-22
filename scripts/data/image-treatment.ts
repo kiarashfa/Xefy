@@ -63,7 +63,8 @@ export const TREATMENT = {
   channelOffset: [4, 2, -1] as [number, number, number],
 
   gamma: 1.03,
-  webpQuality: 78,
+  // New adopts only; files already encoded are left as they are.
+  webpQuality: 70,
 } as const;
 
 /**

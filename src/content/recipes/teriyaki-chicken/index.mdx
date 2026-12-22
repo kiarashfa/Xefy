@@ -25,26 +25,6 @@ ingredients:
     form: refined
     amount: 10
     unit: ml
-  - id: soy
-    ingredientRef: soy-sauce
-    form: light
-    amount: 60
-    unit: ml
-  - id: mirin
-    ingredientRef: mirin
-    form: standard
-    amount: 60
-    unit: ml
-  - id: sake
-    ingredientRef: sake
-    form: standard
-    amount: 60
-    unit: ml
-  - id: sugar
-    ingredientRef: caster-sugar
-    form: white
-    amount: 15
-    unit: g
   - id: spring-onion
     ingredientRef: spring-onion
     form: fresh
@@ -53,7 +33,7 @@ ingredients:
     note: finely sliced, to finish
 steps:
   - { id: prep-chicken, durationMin: 4, type: active, phase: prep }
-  - { id: make-sauce, durationMin: 6, type: active, phase: prep }
+  - componentRef: teriyaki-sauce
   - { id: cook-chicken, durationMin: 12, type: active, phase: cook }
   - { id: glaze-chicken, durationMin: 4, type: active, phase: cook }
   - { id: rest-chicken, durationMin: 5, type: passive }
@@ -74,12 +54,6 @@ notes:
 <Step id="prep-chicken">
   Pat the <Qty ref="chicken"/> dry with kitchen paper and make a few shallow cuts across the
   thickest part of each fillet so that it cooks evenly. This takes <Dur step="prep-chicken"/>.
-</Step>
-
-<Step id="make-sauce">
-  Put the <Qty ref="sake"/>, the <Qty ref="mirin"/> and the <Qty ref="sugar"/> into a small pan
-  and bring them to the boil, then let the alcohol cook off for a moment. Add the
-  <Qty ref="soy"/> and keep it at a simmer. This takes <Dur step="make-sauce"/>.
 </Step>
 
 <Step id="cook-chicken">

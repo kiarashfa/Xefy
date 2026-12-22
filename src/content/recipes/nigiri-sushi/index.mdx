@@ -14,30 +14,6 @@ image:
   src: images/recipes/nigiri-sushi.webp
   alt: "A single salmon nigiri: a slice of raw salmon draped over a small mound of sushi rice, on a dark slate"
 ingredients:
-  - id: rice
-    ingredientRef: rice
-    form: sushi
-    amount: 240
-    unit: g
-    note: short-grain, weighed raw
-  - id: vinegar
-    ingredientRef: rice-vinegar
-    form: plain
-    amount: 40
-    unit: ml
-    note: for the sushi seasoning
-  - id: sugar
-    ingredientRef: caster-sugar
-    form: white
-    amount: 16
-    unit: g
-    note: for the sushi seasoning
-  - id: salt
-    ingredientRef: fine-sea-salt
-    form: fine
-    amount: 6
-    unit: g
-    note: for the sushi seasoning
   - id: tuna
     ingredientRef: tuna
     form: raw
@@ -73,9 +49,8 @@ ingredients:
     unit: ml
     note: for dipping
 steps:
-  - { id: cook-rice, durationMin: 20, type: passive }
   - { id: prepare-fish, durationMin: 12, type: "parallel-with:cook-rice", phase: prep }
-  - { id: dress-rice, durationMin: 6, type: active, phase: prep }
+  - componentRef: sushi-rice
   - { id: shape-nigiri, durationMin: 15, type: active, phase: prep }
   - { id: serve-nigiri, durationMin: 3, type: active, phase: prep }
 makeAhead:
@@ -92,23 +67,10 @@ notes:
       text: Wet hands are kept wet with a little of the vinegared water, not with plain water, which would dilute the seasoning on the outside of each piece.
 ---
 
-<Step id="cook-rice">
-  Rinse the <Qty ref="rice"/> in several changes of cold water until the water runs almost clear,
-  drain it well, and cook it with a measured amount of water in a heavy pan with a tight lid. Leave
-  it covered off the heat for the last part of the <Dur step="cook-rice"/>.
-</Step>
-
 <Step id="prepare-fish">
   Slice the <Qty ref="tuna"/>, the <Qty ref="bream"/> and the <Qty ref="mackerel"/> thinly across the
   grain, one slice for each piece of rice. Keep them cold on a plate in the fridge. This takes
   <Dur step="prepare-fish"/>.
-</Step>
-
-<Step id="dress-rice">
-  Warm the <Qty ref="vinegar"/> with the <Qty ref="sugar"/> and the <Qty ref="salt"/> until the
-  sugar and salt have dissolved. Spread the hot rice in a wide wooden tray, pour the seasoning over
-  it, and fold it through with a rice paddle, fanning it as you go, until it is glossy and cooled
-  to the touch. This takes <Dur step="dress-rice"/>.
 </Step>
 
 <Step id="shape-nigiri">

@@ -127,6 +127,19 @@ export async function runChecks(content: Content): Promise<CheckResult> {
 
   const ingredientBySlug = new Map(content.ingredients.map((i) => [i.slug, i]));
   const componentBySlug = new Map(content.components.map((c) => [c.slug, c]));
+
+  /** Every Component these steps bring in, including those nested inside one. */
+  const componentsUsedBy = (
+    steps: StepEntry[],
+    seen: Set<string> = new Set(),
+  ): (typeof content.components)[number][] =>
+    steps.flatMap((step) => {
+      if (!isComponentStep(step) || seen.has(step.componentRef)) return [];
+      const component = componentBySlug.get(step.componentRef);
+      if (!component) return [];
+      const within = new Set([...seen, step.componentRef]);
+      return [component, ...componentsUsedBy(component.data.steps, within)];
+    });
   const recipeSlugs = new Set(content.recipeVersions.map((v) => v.recipe));
 
   /** Recipe versions and Components share an ingredients + steps + prose shape. */
@@ -230,10 +243,7 @@ export async function runChecks(content: Content): Promise<CheckResult> {
     const own = inlineStepIds(unit.steps);
     // A recipe may time a step that arrives through a Component.
     const fromComponents = new Set<string>();
-    for (const step of unit.steps) {
-      if (!isComponentStep(step)) continue;
-      const component = componentBySlug.get(step.componentRef);
-      if (!component) continue;
+    for (const component of componentsUsedBy(unit.steps)) {
       for (const id of inlineStepIds(component.data.steps)) fromComponents.add(id);
     }
     for (const { stepId, ref } of durRefs(unit.prose)) {
@@ -270,7 +280,18 @@ export async function runChecks(content: Content): Promise<CheckResult> {
     }
     // parallel-with must point at a sibling step.
     for (const step of unit.steps) {
-      if (isComponentStep(step)) continue;
+      if (isComponentStep(step)) {
+        const beside = step.alongside;
+        if (beside && !own.has(beside) && !fromComponents.has(beside)) {
+          add(
+            'step-ids',
+            'fail',
+            unit.file,
+            `componentRef "${step.componentRef}" is alongside "${beside}", which is not a step in this sequence`,
+          );
+        }
+        continue;
+      }
       const target = step.type.startsWith('parallel-with:') ? step.type.slice(14) : null;
       if (!target) continue;
       if (!own.has(target) && !fromComponents.has(target)) {
@@ -494,10 +515,7 @@ export async function runChecks(content: Content): Promise<CheckResult> {
     // once flattened it is an ordinary step of this method, and the reason a
     // roux is cooked out belongs beside the step that cooks it.
     const stepIds = inlineStepIds(version.data.steps);
-    for (const step of version.data.steps) {
-      if (!isComponentStep(step)) continue;
-      const component = componentBySlug.get(step.componentRef);
-      if (!component) continue;
+    for (const component of componentsUsedBy(version.data.steps)) {
       for (const id of inlineStepIds(component.data.steps)) stepIds.add(id);
       // And a substitution may target an ingredient the same way, for the same
       // reason: flattened, a Component's ingredients are this dish's own.

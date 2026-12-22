@@ -1,0 +1,51 @@
+---
+title: Shortcrust pastry
+summary: "A plain butter pastry bound with yolk and iced water, rubbed in by hand and rested cold before rolling."
+batchLabel: One large tart case
+standalonePage: true
+image:
+  src: images/components/shortcrust-pastry.webp
+  alt: "An unbaked pastry case lining a round dish"
+ingredients:
+  - id: pastry-flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 200
+    unit: g
+  - id: pastry-butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 100
+    unit: g
+    note: cold, cut into cubes
+  - id: pastry-yolk
+    ingredientRef: egg
+    form: yolk
+    amount: 17
+    unit: g
+  - id: pastry-water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: iced
+  - id: pastry-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 2
+    unit: g
+steps:
+  - { id: make-pastry, durationMin: 8, type: active, phase: prep }
+  - { id: chill-pastry, durationMin: 30, type: passive }
+---
+
+<Step id="make-pastry">
+  Rub the <Qty ref="pastry-butter"/> into the <Qty ref="pastry-flour"/> with your fingertips
+  until the mixture looks like fine breadcrumbs. Add the <Qty ref="pastry-salt"/>, the
+  <Qty ref="pastry-yolk"/> and the <Qty ref="pastry-water"/>, and bring it together with a knife
+  into a smooth disc. Do not knead it. This takes <Dur step="make-pastry"/>.
+</Step>
+
+<Step id="chill-pastry">
+  Wrap the pastry and chill it for <Dur step="chill-pastry"/>, until firm enough to roll.
+</Step>

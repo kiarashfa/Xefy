@@ -31,31 +31,37 @@ The Fontsource packages `@fontsource/fraunces` and `@fontsource/inter` are used 
 | [USDA FoodData Central](https://fdc.nal.usda.gov) | nutrition per 100 g for ingredients: 410 records kept in `src/data/nutrition-sources/` (349 SR Legacy and 61 Foundation) | public domain (work of the US federal government) |
 | US FDA Daily Values (21 CFR 101.9) | the reference amounts for the percent Daily Value column | public domain (work of the US federal government) |
 | Other composition references | nutrition for four ingredients that USDA does not cover: CFNI Food Composition Tables for the English-Speaking Caribbean (1998), NOAA CAMEO Chemicals, Japanese Standard Tables of Food Composition in Japan (2015), and published Philippine shrimp-paste composition studies | cited on each ingredient record |
+| [Norwegian Food Composition Table](https://www.matvaretabellen.no) (Matvaretabellen), Norwegian Food Safety Authority | nutrition for stockfish and dried wheat noodles | CC BY 4.0 |
+| [McCance and Widdowson's Composition of Foods Integrated Dataset](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (CoFID), Public Health England | the cooked salt cod figures that dried salt cod is calculated from | Open Government Licence v3.0 |
 | [Wikimedia Commons](https://commons.wikimedia.org) | photographs, credited per file | the license recorded for each file (see Media) |
 | [Open Food Facts](https://world.openfoodfacts.org) | 4 product photographs | CC BY-SA 3.0, as recorded on each image |
-| [Rawpixel](https://www.rawpixel.com) | 6 photographs | CC0 1.0, as recorded on each image |
+| [Openverse](https://openverse.org) | finding openly licensed photographs; 14 of those used were found through it | the license recorded for each file (see Media) |
+| [Rawpixel](https://www.rawpixel.com) | 12 photographs | CC0 1.0, as recorded on each image |
+| [StockSnap](https://stocksnap.io) | 1 photograph | CC0 1.0, as recorded on the image |
 | [WordPress Photo Directory](https://wordpress.org/photos/) | 1 photograph | CC0 1.0, as recorded on the image |
-| [Wikipedia](https://en.wikipedia.org) and other web sources | cited on each recipe, ingredient and technique page under its sources (207 distinct Wikipedia pages; 701 source links listed in all) | cited, not reproduced |
+| [Wikipedia](https://en.wikipedia.org) and other web sources | cited on each recipe, ingredient and technique page under its sources (232 distinct Wikipedia pages; 1,234 source links listed in all) | cited, not reproduced |
 | Google Analytics (loaded from `www.googletagmanager.com`) | page-view statistics in the published site only, and only after the visitor accepts analytics in the cookie bar; the page address is sent without query string or fragment | Google's terms apply |
 
 The site makes no other runtime call to a third party. Everything else it fetches comes from its own origin.
 
 ## Media
 
-Every photograph is credited in `src/data/image-credits.json` (author, license, source page, the change made, and the date retrieved) and listed with its license and source link on the site's `/attributions/` page ("Image credits"), which each photograph's credit popover links to. There are 654 photographs (308 recipes, 344 ingredients and 2 components), each in three sizes. None is generated.
+Every photograph is credited in `src/data/image-credits.json` (author, license, source page, the change made, and the date retrieved) and listed with its license and source link on the site's `/attributions/` page ("Image credits"), which each photograph's credit popover links to. There are 1,035 photographs (533 recipes, 491 ingredients and 11 components), each in three sizes. None is generated.
 
-Every photograph has been cropped square, white-balanced and colour-graded so the set reads as one publication. That makes each an adaptation, offered under the same license as the original. 380 of the 654 are ShareAlike, and their adapted versions are offered under those same terms.
+Every photograph has been cropped square, white-balanced and colour-graded so the set reads as one publication. That makes each an adaptation, offered under the same license as the original. 624 of the 1,035 are ShareAlike, and their adapted versions are offered under those same terms.
 
 | License | Count |
 | --- | --- |
-| CC BY-SA (4.0: 235, 3.0: 83, 2.0: 56, 2.5: 6) | 380 |
-| CC BY (2.0: 94, 4.0: 36, 3.0: 20, 2.5: 2) | 152 |
-| CC0 | 91 |
-| Public domain | 25 |
+| CC BY-SA (4.0: 389, 3.0: 139, 2.0: 87, 2.5: 9) | 624 |
+| CC BY (2.0: 132, 4.0: 55, 3.0: 30, 2.5: 4) | 221 |
+| CC0 | 148 |
+| Public domain | 34 |
 | GFDL | 5 |
+| KOGL Type 1 (Korea Open Government License) | 1 |
+| Apache License 2.0 | 1 |
 | Recorded only as "Attribution" | 1 |
 
-By source: Wikimedia Commons 643, Rawpixel 6, Open Food Facts 4, WordPress Photo Directory 1.
+By source: Wikimedia Commons 1,017, Rawpixel 12, Open Food Facts 4, WordPress Photo Directory 1, StockSnap 1.
 
 The PayPal and Buy Me a Coffee marks (`src/assets/paypal.svg` and `src/assets/buy-me-a-coffee.svg`) appear on the About page to identify the donation links. They are the trademarks of their owners and are not covered by the KFA Source-Available License.
 

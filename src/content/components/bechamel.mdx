@@ -1,0 +1,45 @@
+---
+title: Béchamel
+summary: "The white sauce of the French kitchen: milk thickened with a cooked paste of butter and flour, seasoned with nutmeg."
+batchLabel: About 500 ml
+standalonePage: true
+image:
+  src: images/components/bechamel.webp
+  alt: "Pale béchamel in a saucepan on a stove, with a wooden spoon"
+ingredients:
+  - id: bechamel-butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 50
+    unit: g
+  - id: bechamel-flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 50
+    unit: g
+  - id: bechamel-milk
+    ingredientRef: milk
+    form: whole
+    amount: 500
+    unit: ml
+  - id: bechamel-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+  - id: bechamel-nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.5
+    unit: g
+steps:
+  - { id: make-bechamel, durationMin: 15, type: active, phase: cook }
+---
+
+<Step id="make-bechamel">
+  Melt the <Qty ref="bechamel-butter"/> in a saucepan, stir in the <Qty ref="bechamel-flour"/>
+  and cook for a minute without colour. Whisk in the <Qty ref="bechamel-milk"/> a little at a
+  time and stir over a medium heat for <Dur step="make-bechamel"/>, until thick enough to coat
+  the back of a spoon. Season with the <Qty ref="bechamel-salt"/> and the
+  <Qty ref="bechamel-nutmeg"/>, and cover the surface with greaseproof paper.
+</Step>

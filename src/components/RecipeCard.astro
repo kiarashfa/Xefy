@@ -1,6 +1,7 @@
 ---
 import { labelFor, CUISINES } from '../schemas/taxonomy.ts';
 import type { CatalogRecord } from '../lib/plan/types.ts';
+import { formatDuration } from '../lib/math/units.ts';
 
 /** One dish as a card: every card grid on the site renders this, so a dish is
     introduced the same way wherever it appears. */
@@ -9,7 +10,6 @@ interface Props {
   base: string;
 }
 const { recipe: r, base } = Astro.props;
-const minutes = (m: number) => (m < 60 ? `${m}m` : `${Math.floor(m / 60)}h ${m % 60 || ''}`.trim());
 ---
 
 <li>
@@ -23,7 +23,7 @@ const minutes = (m: number) => (m < 60 ? `${m}m` : `${Math.floor(m / 60)}h ${m %
       </span>
       <span class="card-title">{r.title}</span>
       <span class="card-meta">
-        {minutes(r.totalMin)} · {r.kcalPerServing} kcal · {r.difficulty}
+        {formatDuration(r.totalMin)} · {r.kcalPerServing} kcal · {r.difficulty}
       </span>
     </span>
   </a>

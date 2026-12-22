@@ -1,0 +1,34 @@
+---
+title: Japanese curry roux
+summary: "Butter and flour cooked with curry powder into the dark paste that thickens and seasons Japanese curry."
+batchLabel: Enough for a four-serving pot
+standalonePage: true
+image:
+  src: images/components/japanese-curry-roux.webp
+  alt: "A slab of Japanese curry roux, scored into blocks, in its tray"
+ingredients:
+  - id: roux-butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 40
+    unit: g
+  - id: roux-flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 40
+    unit: g
+  - id: roux-curry-powder
+    ingredientRef: curry-powder
+    form: ground
+    amount: 20
+    unit: g
+steps:
+  - { id: make-roux, durationMin: 5, type: active, phase: cook }
+---
+
+<Step id="make-roux">
+  Melt the <Qty ref="roux-butter"/> in a small pan over a low heat. Stir in the
+  <Qty ref="roux-flour"/> and the <Qty ref="roux-curry-powder"/> and cook them together for
+  <Dur step="make-roux"/>, stirring, until the paste smells toasted and has darkened slightly.
+  Take it off the heat.
+</Step>

@@ -5,6 +5,9 @@ coverage
 playwright-report
 test-results
 
+# private notes, not part of the site
+.internal
+
 # not code: content, data, docs, legal text
 *.md
 *.mdx

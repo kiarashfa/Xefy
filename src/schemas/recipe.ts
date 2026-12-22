@@ -158,6 +158,12 @@ export const componentStep = z.object({
    * have fails the build rather than doing nothing.
    */
   swap: z.record(slug, z.object({ ingredientRef: slug, form: slug })).optional(),
+  /**
+   * A step of the recipe that this Component is made alongside: a sauce
+   * whisked while something else simmers. Its time then counts once, as with
+   * `parallel-with` on an authored step.
+   */
+  alongside: refId.optional(),
 });
 
 export const stepEntry = z.union([componentStep, inlineStep]);

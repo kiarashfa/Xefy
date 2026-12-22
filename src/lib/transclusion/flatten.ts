@@ -127,6 +127,8 @@ interface Instance {
   multiplier: number;
   /** The referencing step's swap: Component line id to the ingredient that replaces it. */
   swap?: Record<string, { ingredientRef: string; form: string }> | undefined;
+  /** The recipe step the referencing entry runs alongside, inherited when nested. */
+  alongside?: string | undefined;
 }
 
 /**
@@ -190,6 +192,7 @@ function collectInstances(
           // A component's own multiplier compounds with any it is nested inside.
           multiplier: instance.multiplier * step.multiplier,
           swap: step.swap,
+          alongside: step.alongside ?? instance.alongside,
         },
         [...ancestry, step.componentRef],
       );
@@ -239,8 +242,9 @@ export function flatten(
       sourceKey: instance.sourceKey,
       number: index + 1,
       durationMin: step.durationMin,
-      type: step.type,
-      phase: step.phase,
+      type: instance.alongside ? `parallel-with:${instance.alongside}` : step.type,
+      // Passive time is rest wherever it runs, which the new type would hide.
+      phase: instance.alongside && step.type === 'passive' ? 'rest' : step.phase,
       prose: instance.source.prose.get(step.id) ?? '',
       fromComponent: instance.component
         ? { slug: instance.component.slug, title: instance.component.title }
@@ -288,18 +292,14 @@ export function flatten(
 
     const id = claimId(largest.line.id, largest.sourceKey, takenLineIds);
 
-    // Normally the biggest contributor sets the line's terms. Where sources
-    // disagree outright, the recipe overrules the component it borrowed from,
-    // and the disagreement is surfaced rather than silently resolved.
-    const fractions = new Set(contributions.map((c) => c.line.consumedFraction));
-    let authority = largest;
-    if (fractions.size > 1) {
-      authority = contributions.find((c) => c.sourceKey === 'self') ?? largest;
-      warnings.push(
-        `"${id}" is contributed by sources declaring different consumedFraction values ` +
-          `(${[...fractions].join(', ')}); using ${authority.line.consumedFraction} from "${authority.sourceKey}"`,
-      );
-    }
+    // Each source keeps its own eaten share: salt for the pasta water is mostly
+    // poured away, salt for the sauce is all eaten. The merged line carries the
+    // share weighted by amount, which is exact because nutrition is linear.
+    const eaten = group.total
+      ? contributions.reduce((sum, c) => sum + c.amount * c.line.consumedFraction, 0) / group.total
+      : largest.line.consumedFraction;
+    const discards = contributions.filter((c) => c.line.consumedFraction < 1);
+    const notes = [...new Set(discards.flatMap((c) => c.line.consumedFractionNote ?? []))];
 
     const needsPortions = contributions.length > 1 || contributions.some((c) => c.line.portions);
     let portions: MergedPortion[] | undefined;
@@ -339,8 +339,8 @@ export function flatten(
       amount: group.total,
       note: largest.line.note,
       optional: contributions.every((c) => c.line.optional),
-      consumedFraction: authority.line.consumedFraction,
-      consumedFractionNote: authority.line.consumedFractionNote,
+      consumedFraction: eaten,
+      consumedFractionNote: notes.length ? notes.join(' ') : undefined,
       notReferencedInSteps: contributions.every((c) => c.line.notReferencedInSteps)
         ? largest.line.notReferencedInSteps
         : undefined,

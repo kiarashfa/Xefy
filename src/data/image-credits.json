@@ -1,5 +1,28 @@
 [
   {
+    "slug": "bechamel",
+    "kind": "component",
+    "alt": "Pale béchamel in a saucepan on a stove, with a wooden spoon",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2021_Sos_beszamelowy.jpg",
+    "title": "File:2021 Sos beszamelowy.jpg",
+    "author": "Jacek Halicki",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 2651,
+    "originalHeight": 1865,
+    "files": {
+      "hero": "images/components/bechamel.webp",
+      "card": "images/components/bechamel-card.webp",
+      "thumb": "images/components/bechamel-thumb.webp"
+    }
+  },
+  {
     "slug": "berbere",
     "kind": "component",
     "alt": "A mound of berbere spice blend, a fine ground brown-orange powder, on a white background",
@@ -92,6 +115,29 @@
     }
   },
   {
+    "slug": "japanese-curry-roux",
+    "kind": "component",
+    "alt": "A slab of Japanese curry roux, scored into blocks, in its tray",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACurry_Roux_blocks_03.jpg",
+    "title": "File:Curry Roux blocks 03.jpg",
+    "author": "Motokoka",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 5472,
+    "originalHeight": 3648,
+    "files": {
+      "hero": "images/components/japanese-curry-roux.webp",
+      "card": "images/components/japanese-curry-roux-card.webp",
+      "thumb": "images/components/japanese-curry-roux-thumb.webp"
+    }
+  },
+  {
     "slug": "kroeung",
     "kind": "component",
     "alt": "A spoonful of kroeung, a coarse yellow-green Khmer paste of ground lemongrass, galangal and aromatics, on a metal spoon",
@@ -135,6 +181,75 @@
       "hero": "images/components/peanut-sauce.webp",
       "card": "images/components/peanut-sauce-card.webp",
       "thumb": "images/components/peanut-sauce-thumb.webp"
+    }
+  },
+  {
+    "slug": "preserved-lemons",
+    "kind": "component",
+    "alt": "Lemons packed in coarse salt in open glass jars",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASalzzitronen_Zubereitung_131222_AW.jpg",
+    "title": "File:Salzzitronen Zubereitung 131222 AW.jpg",
+    "author": "Alice Wiegand",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 3264,
+    "originalHeight": 2321,
+    "files": {
+      "hero": "images/components/preserved-lemons.webp",
+      "card": "images/components/preserved-lemons-card.webp",
+      "thumb": "images/components/preserved-lemons-thumb.webp"
+    }
+  },
+  {
+    "slug": "shortcrust-pastry",
+    "kind": "component",
+    "alt": "An unbaked pastry case lining a round dish",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABacon_fat_pie_crust_-_33042285405.jpg",
+    "title": "File:Bacon fat pie crust - 33042285405.jpg",
+    "author": "Joy",
+    "credit": "https://www.flickr.com/photos/joyosity/33042285405/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 2366,
+    "originalHeight": 2365,
+    "files": {
+      "hero": "images/components/shortcrust-pastry.webp",
+      "card": "images/components/shortcrust-pastry-card.webp",
+      "thumb": "images/components/shortcrust-pastry-thumb.webp"
+    }
+  },
+  {
+    "slug": "sushi-rice",
+    "kind": "component",
+    "alt": "Cooked sushi rice with a wooden paddle in a wooden tub",
+    "source": "Openverse",
+    "provider": "rawpixel",
+    "sourceUrl": "https://www.rawpixel.com/image/5925614/photo-image-public-domain-food-white",
+    "title": "Free sushi rice, bamboo tub",
+    "credit": "\"Free sushi rice, bamboo tub\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 2094,
+    "originalHeight": 2950,
+    "files": {
+      "hero": "images/components/sushi-rice.webp",
+      "card": "images/components/sushi-rice-card.webp",
+      "thumb": "images/components/sushi-rice-thumb.webp"
     }
   },
   {
@@ -434,6 +549,52 @@
       "hero": "images/ingredients/anchovy.webp",
       "card": "images/ingredients/anchovy-card.webp",
       "thumb": "images/ingredients/anchovy-thumb.webp"
+    }
+  },
+  {
+    "slug": "andouille",
+    "kind": "ingredient",
+    "alt": "Two curved smoked andouille sausages on a wooden board",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAndouille_(6970895435).jpg",
+    "title": "File:Andouille (6970895435).jpg",
+    "author": "Ryan Snyder",
+    "credit": "Andouille",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 4320,
+    "originalHeight": 2432,
+    "files": {
+      "hero": "images/ingredients/andouille.webp",
+      "card": "images/ingredients/andouille-card.webp",
+      "thumb": "images/ingredients/andouille-thumb.webp"
+    }
+  },
+  {
+    "slug": "aonori",
+    "kind": "ingredient",
+    "alt": "A mound of fresh green aonori seaweed in a blue flowered bowl",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJapanese_Raw_Aonori.JPG",
+    "title": "File:Japanese Raw Aonori.JPG",
+    "author": "DryPot",
+    "credit": "Own work",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 3198,
+    "originalHeight": 2832,
+    "files": {
+      "hero": "images/ingredients/aonori.webp",
+      "card": "images/ingredients/aonori-card.webp",
+      "thumb": "images/ingredients/aonori-thumb.webp"
     }
   },
   {
@@ -2897,6 +3058,29 @@
     }
   },
   {
+    "slug": "cotija",
+    "kind": "ingredient",
+    "alt": "Wheels of cotija cheese on a market stall behind a chalk price card",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANuestroMercadoQuesos41.JPG",
+    "title": "File:NuestroMercadoQuesos41.JPG",
+    "author": "AlejandroLinaresGarcia",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 4512,
+    "originalHeight": 3000,
+    "files": {
+      "hero": "images/ingredients/cotija.webp",
+      "card": "images/ingredients/cotija-card.webp",
+      "thumb": "images/ingredients/cotija-thumb.webp"
+    }
+  },
+  {
     "slug": "courgette",
     "kind": "ingredient",
     "alt": "A small dark green courgette still on the plant, with large orange-yellow courgette flowers around it",
@@ -3561,20 +3745,20 @@
   {
     "slug": "duck",
     "kind": "ingredient",
-    "alt": "A white domestic duck with an orange bill swimming on dark water, seen from the side",
+    "alt": "Raw jointed duck: legs, wings and breast pieces on butcher's paper",
     "source": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWhite_Duck_Body_Shap.jpg",
-    "title": "File:White Duck Body Shap.jpg",
-    "author": "Ezhuttukari",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACarne_de_pato.jpg",
+    "title": "File:Carne de pato.jpg",
+    "author": "Juan Emilio Prades Bel",
     "credit": "Own work",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "shareAlike": true,
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "shareAlike": false,
     "attributionRequired": true,
     "modified": "Cropped and colour-adjusted for this site.",
-    "retrieved": "2026-12-09",
-    "originalWidth": 2288,
-    "originalHeight": 1520,
+    "retrieved": "2026-12-22",
+    "originalWidth": 5184,
+    "originalHeight": 3888,
     "files": {
       "hero": "images/ingredients/duck.webp",
       "card": "images/ingredients/duck-card.webp",
@@ -4364,6 +4548,29 @@
     }
   },
   {
+    "slug": "goose-fat",
+    "kind": "ingredient",
+    "alt": "Small paper-capped jars of white goose fat on a market stall behind a Polish label",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2018_National_Agricultural_Exhibition_in_Poznan_(16)_goose_lard.jpg",
+    "title": "File:2018 National Agricultural Exhibition in Poznan (16) goose lard.jpg",
+    "author": "MOs810",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 3968,
+    "originalHeight": 2976,
+    "files": {
+      "hero": "images/ingredients/goose-fat.webp",
+      "card": "images/ingredients/goose-fat-card.webp",
+      "thumb": "images/ingredients/goose-fat-thumb.webp"
+    }
+  },
+  {
     "slug": "graham-crackers",
     "kind": "ingredient",
     "alt": "A neat stack of rectangular graham crackers",
@@ -4412,20 +4619,20 @@
   {
     "slug": "grape-molasses",
     "kind": "ingredient",
-    "alt": "A man in a stone-walled room ladles hot golden-brown liquid from a pan into a wide shallow steaming vat",
+    "alt": "Dark grape molasses in a small glass beside a sprig of mint",
     "source": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGrape_molasses.jpg",
-    "title": "File:Grape molasses.jpg",
-    "author": "Tahirceylan",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APekmez.jpg",
+    "title": "File:Pekmez.jpg",
+    "author": "Martin Henke",
     "credit": "Own work",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "shareAlike": true,
-    "attributionRequired": true,
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
     "modified": "Cropped and colour-adjusted for this site.",
-    "retrieved": "2026-12-09",
-    "originalWidth": 4500,
-    "originalHeight": 3000,
+    "retrieved": "2026-12-22",
+    "originalWidth": 2048,
+    "originalHeight": 1536,
     "files": {
       "hero": "images/ingredients/grape-molasses.webp",
       "card": "images/ingredients/grape-molasses-card.webp",
@@ -5442,20 +5649,20 @@
   {
     "slug": "kudampuli",
     "kind": "ingredient",
-    "alt": "A whole fresh kudampuli (Garcinia gummi-gutta) fruit, yellow and deeply ribbed like a small pumpkin, flecked with brown spots",
+    "alt": "Black, ridged pieces of sun-dried and smoked kudampuli on a white plate",
     "source": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGarcinia_gummi-gutta_Kudampuli_whole_fruit.jpg",
-    "title": "File:Garcinia gummi-gutta Kudampuli whole fruit.jpg",
-    "author": "Vijayanrajapuram",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASun_Dried_and_Smoked_Gambooge_Close_Up.jpg",
+    "title": "File:Sun Dried and Smoked Gambooge Close Up.jpg",
+    "author": "Subin.a.mathew",
     "credit": "Own work",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "shareAlike": true,
     "attributionRequired": true,
     "modified": "Cropped and colour-adjusted for this site.",
-    "retrieved": "2026-12-07",
-    "originalWidth": 2304,
-    "originalHeight": 4096,
+    "retrieved": "2026-12-22",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
     "files": {
       "hero": "images/ingredients/kudampuli.webp",
       "card": "images/ingredients/kudampuli-card.webp",
@@ -6010,6 +6217,29 @@
       "hero": "images/ingredients/malagueta.webp",
       "card": "images/ingredients/malagueta-card.webp",
       "thumb": "images/ingredients/malagueta-thumb.webp"
+    }
+  },
+  {
+    "slug": "malsouka",
+    "kind": "ingredient",
+    "alt": "A packet of thin malsouka pastry sheets on a stone counter",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%D9%85%D9%84%D8%B3%D9%88%D9%82%D8%A9.JPG",
+    "title": "File:ملسوقة.JPG",
+    "author": "Ovva olfa",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 2592,
+    "originalHeight": 1944,
+    "files": {
+      "hero": "images/ingredients/malsouka.webp",
+      "card": "images/ingredients/malsouka-card.webp",
+      "thumb": "images/ingredients/malsouka-thumb.webp"
     }
   },
   {
@@ -6631,6 +6861,29 @@
       "hero": "images/ingredients/mutton.webp",
       "card": "images/ingredients/mutton-card.webp",
       "thumb": "images/ingredients/mutton-thumb.webp"
+    }
+  },
+  {
+    "slug": "naengmyeon-noodles",
+    "kind": "ingredient",
+    "alt": "A tangle of thin, glossy grey-brown naengmyeon noodles",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANaengmyeon.jpg",
+    "title": "File:Naengmyeon.jpg",
+    "author": "SoHome Jacaranda Lilau",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 3872,
+    "originalHeight": 2592,
+    "files": {
+      "hero": "images/ingredients/naengmyeon-noodles.webp",
+      "card": "images/ingredients/naengmyeon-noodles-card.webp",
+      "thumb": "images/ingredients/naengmyeon-noodles-thumb.webp"
     }
   },
   {
@@ -8451,6 +8704,29 @@
     }
   },
   {
+    "slug": "ramen-noodles",
+    "kind": "ingredient",
+    "alt": "A heap of fresh, wavy yellow ramen noodles",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFresh_ramen_noodle_001.jpg",
+    "title": "File:Fresh ramen noodle 001.jpg",
+    "author": "Kropsoq",
+    "credit": "photo taken by Kropsoq",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 1876,
+    "originalHeight": 1364,
+    "files": {
+      "hero": "images/ingredients/ramen-noodles.webp",
+      "card": "images/ingredients/ramen-noodles-card.webp",
+      "thumb": "images/ingredients/ramen-noodles-thumb.webp"
+    }
+  },
+  {
     "slug": "rau-ram",
     "kind": "ingredient",
     "alt": "A dense patch of Vietnamese coriander (rau ram) plants with narrow, pointed, pale green leaves on reddish stems",
@@ -9049,6 +9325,28 @@
     }
   },
   {
+    "slug": "salt-pork",
+    "kind": "ingredient",
+    "alt": "A wrapped, labelled packet of salt pork showing its thick white fat",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASaltpork.jpg",
+    "title": "File:Saltpork.jpg",
+    "author": "User:TodoInTX",
+    "credit": "own work by the original uploader",
+    "license": "Public domain",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 3072,
+    "originalHeight": 2304,
+    "files": {
+      "hero": "images/ingredients/salt-pork.webp",
+      "card": "images/ingredients/salt-pork-card.webp",
+      "thumb": "images/ingredients/salt-pork-thumb.webp"
+    }
+  },
+  {
     "slug": "san-marzano-tomato",
     "kind": "ingredient",
     "alt": "Ripe and ripening San Marzano tomatoes on the vine, elongated and tapering to a point",
@@ -9161,6 +9459,29 @@
       "hero": "images/ingredients/saw-tooth-coriander.webp",
       "card": "images/ingredients/saw-tooth-coriander-card.webp",
       "thumb": "images/ingredients/saw-tooth-coriander-thumb.webp"
+    }
+  },
+  {
+    "slug": "schmaltz",
+    "kind": "ingredient",
+    "alt": "A glass dispenser of golden chicken schmaltz on a table beside sliced bread",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASammy's_Chicken_fat.jpg",
+    "title": "File:Sammy's Chicken fat.jpg",
+    "author": "Dave Winer",
+    "credit": "https://www.flickr.com/photos/scriptingnews/5046909491/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 1936,
+    "originalHeight": 2592,
+    "files": {
+      "hero": "images/ingredients/schmaltz.webp",
+      "card": "images/ingredients/schmaltz-card.webp",
+      "thumb": "images/ingredients/schmaltz-thumb.webp"
     }
   },
   {
@@ -9964,6 +10285,28 @@
       "hero": "images/ingredients/sulguni.webp",
       "card": "images/ingredients/sulguni-card.webp",
       "thumb": "images/ingredients/sulguni-thumb.webp"
+    }
+  },
+  {
+    "slug": "sumac",
+    "kind": "ingredient",
+    "alt": "Deep red ground sumac spread on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASumak_powder.JPG",
+    "title": "File:Sumak powder.JPG",
+    "author": "Miansari66",
+    "credit": "Own work",
+    "license": "Public domain",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 2816,
+    "originalHeight": 2112,
+    "files": {
+      "hero": "images/ingredients/sumac.webp",
+      "card": "images/ingredients/sumac-card.webp",
+      "thumb": "images/ingredients/sumac-thumb.webp"
     }
   },
   {
@@ -12704,20 +13047,20 @@
   {
     "slug": "bulgogi",
     "kind": "recipe",
-    "alt": "Overhead view of stir-fried marinated beef with carrot, onion and spinach leaves on a brass-coloured plate, beside a bowl of white rice",
+    "alt": "Thin slices of seared, marinated beef scattered with sesame on a brass plate",
     "source": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABulgogi_(Marinated_beef._Served_with_rice)_-_Kogi_2023-09-11.jpg",
-    "title": "File:Bulgogi (Marinated beef. Served with rice) - Kogi 2023-09-11.jpg",
-    "author": "Andy Li",
-    "credit": "Own work",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "shareAlike": false,
-    "attributionRequired": false,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABulgogi_2.jpg",
+    "title": "File:Bulgogi 2.jpg",
+    "author": "국립국어원",
+    "credit": "https://krdicmedia.korean.go.kr/front/search/searchResultView.do?file_no=195957",
+    "license": "CC BY-SA 2.0 kr",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+    "shareAlike": true,
+    "attributionRequired": true,
     "modified": "Cropped and colour-adjusted for this site.",
-    "retrieved": "2026-12-09",
-    "originalWidth": 4032,
-    "originalHeight": 3024,
+    "retrieved": "2026-12-22",
+    "originalWidth": 1500,
+    "originalHeight": 1418,
     "files": {
       "hero": "images/recipes/bulgogi.webp",
       "card": "images/recipes/bulgogi-card.webp",
@@ -15669,6 +16012,29 @@
     }
   },
   {
+    "slug": "gochujang",
+    "kind": "recipe",
+    "alt": "A bowl of deep red gochujang with dried chillies, beside soybeans, soy sauce and a plate of soybean paste",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAT_%EC%95%84%EA%B7%B8%EB%9D%BC%ED%91%B8%EB%93%9C_0009_%EA%B0%84%EC%9E%A5%EA%B3%A0%EC%B6%94%EC%9E%A5%EB%90%9C%EC%9E%A5.jpg",
+    "title": "File:AT 아그라푸드 0009 간장고추장된장.jpg",
+    "author": "aT 한국농수산식품유통공사",
+    "credit": "https://www.kogl.or.kr/recommend/recommendDivView.do?atcUrl=keyword&amp;recommendIdx=10948",
+    "license": "KOGL Type 1",
+    "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 11648,
+    "originalHeight": 8736,
+    "files": {
+      "hero": "images/recipes/gochujang.webp",
+      "card": "images/recipes/gochujang-card.webp",
+      "thumb": "images/recipes/gochujang-thumb.webp"
+    }
+  },
+  {
     "slug": "goi-cuon",
     "kind": "recipe",
     "alt": "Fresh gỏi cuốn rice-paper rolls on a white plate: transparent wrappers showing prawn, lettuce and rice vermicelli, with cooked prawns in front",
@@ -16103,6 +16469,29 @@
       "hero": "images/recipes/halo-halo.webp",
       "card": "images/recipes/halo-halo-card.webp",
       "thumb": "images/recipes/halo-halo-thumb.webp"
+    }
+  },
+  {
+    "slug": "halwa-puri",
+    "kind": "recipe",
+    "alt": "A puri on a white plate with small dishes of chickpea curry, semolina halwa and yoghurt",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChole_puri_halwa.jpg",
+    "title": "File:Chole puri halwa.jpg",
+    "author": "Photobless rupinder",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 3583,
+    "originalHeight": 3456,
+    "files": {
+      "hero": "images/recipes/halwa-puri.webp",
+      "card": "images/recipes/halwa-puri-card.webp",
+      "thumb": "images/recipes/halwa-puri-thumb.webp"
     }
   },
   {
@@ -17409,29 +17798,6 @@
       "hero": "images/recipes/kulfi.webp",
       "card": "images/recipes/kulfi-card.webp",
       "thumb": "images/recipes/kulfi-thumb.webp"
-    }
-  },
-  {
-    "slug": "kunefe",
-    "kind": "recipe",
-    "alt": "A whole round of künefe in its pan, shredded kadayıf strands crisped golden-brown with a mound of crushed pistachio in the centre",
-    "source": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AK%C3%BCnefe_Pistachio.JPG",
-    "title": "File:Künefe Pistachio.JPG",
-    "author": "Benreis",
-    "credit": "Own work",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "shareAlike": false,
-    "attributionRequired": true,
-    "modified": "Cropped and colour-adjusted for this site.",
-    "retrieved": "2026-09-03",
-    "originalWidth": 4896,
-    "originalHeight": 3672,
-    "files": {
-      "hero": "images/recipes/kunefe.webp",
-      "card": "images/recipes/kunefe-card.webp",
-      "thumb": "images/recipes/kunefe-thumb.webp"
     }
   },
   {
@@ -19204,6 +19570,29 @@
     }
   },
   {
+    "slug": "omelette-francaise",
+    "kind": "recipe",
+    "alt": "A pale, unbrowned rolled omelette scattered with chives, set over mushrooms on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABlond_unbrowned_omelet_with_mushrooms_and_herbs.jpg",
+    "title": "File:Blond unbrowned omelet with mushrooms and herbs.jpg",
+    "author": "Valereee",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 3024,
+    "originalHeight": 2962,
+    "files": {
+      "hero": "images/recipes/omelette-francaise.webp",
+      "card": "images/recipes/omelette-francaise-card.webp",
+      "thumb": "images/recipes/omelette-francaise-thumb.webp"
+    }
+  },
+  {
     "slug": "omurice",
     "kind": "recipe",
     "alt": "An omurice: a smooth yellow omelette wrapped around rice, with a pool of ketchup poured over the middle and a watercress sprig, on a white plate",
@@ -20217,20 +20606,20 @@
   {
     "slug": "poha",
     "kind": "recipe",
-    "alt": "Poha in a steel bowl: yellow turmeric-tinted flattened rice with peanuts and curry leaves, with a spiral of red tomato sauce on top",
+    "alt": "A plate of yellow poha with peanuts, curry leaves, green chillies and half a lemon",
     "source": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APoha_with_tomato_sause.jpg",
-    "title": "File:Poha with tomato sause.jpg",
-    "author": "Mrsagar105",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMaharastrian_Kanda_Poha.jpg",
+    "title": "File:Maharastrian Kanda Poha.jpg",
+    "author": "Pranit pawar",
     "credit": "Own work",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "shareAlike": true,
     "attributionRequired": true,
     "modified": "Cropped and colour-adjusted for this site.",
-    "retrieved": "2026-12-07",
-    "originalWidth": 3000,
-    "originalHeight": 4000,
+    "retrieved": "2026-12-22",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
     "files": {
       "hero": "images/recipes/poha.webp",
       "card": "images/recipes/poha-card.webp",
@@ -20240,20 +20629,20 @@
   {
     "slug": "poke",
     "kind": "recipe",
-    "alt": "Diced raw tuna over a small bed of rice, dressed in an orange-tinted sauce and topped with avocado cubes, fish roe and microgreens, plated with sliced radish, cucumber and julienned carrot",
+    "alt": "Cubes of raw tuna with spring onion, sesame seeds and sliced chilli in a paper bowl",
     "source": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATuna_poke_at_Cafe_La_Haye_-_Sarah_Stierch.jpg",
-    "title": "File:Tuna poke at Cafe La Haye - Sarah Stierch.jpg",
-    "author": "Missvain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APoke_bowl_001.jpg",
+    "title": "File:Poke bowl 001.jpg",
+    "author": "Arnaud 25",
     "credit": "Own work",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "shareAlike": false,
-    "attributionRequired": true,
+    "attributionRequired": false,
     "modified": "Cropped and colour-adjusted for this site.",
-    "retrieved": "2026-09-07",
-    "originalWidth": 4032,
-    "originalHeight": 3024,
+    "retrieved": "2026-12-22",
+    "originalWidth": 2048,
+    "originalHeight": 1536,
     "files": {
       "hero": "images/recipes/poke.webp",
       "card": "images/recipes/poke-card.webp",
@@ -22465,6 +22854,29 @@
     }
   },
   {
+    "slug": "tamales",
+    "kind": "recipe",
+    "alt": "Red tamales tied in corn husks, stained with chilli sauce, held in an open takeaway box",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChicken_Tamales_from_Delta_Fast_Food.jpg",
+    "title": "File:Chicken Tamales from Delta Fast Food.jpg",
+    "author": "LRD615",
+    "credit": "https://www.flickr.com/photos/lucianvenutian/1185756314/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 3103,
+    "originalHeight": 2544,
+    "files": {
+      "hero": "images/recipes/tamales.webp",
+      "card": "images/recipes/tamales-card.webp",
+      "thumb": "images/recipes/tamales-thumb.webp"
+    }
+  },
+  {
     "slug": "tandoori-chicken",
     "kind": "recipe",
     "alt": "Charred, red-marinated tandoori chicken pieces on a dark serving plate, scattered with chopped coriander",
@@ -22835,20 +23247,20 @@
   {
     "slug": "tortilla-espanola",
     "kind": "recipe",
-    "alt": "A wedge of Spanish potato omelette on a white plate, the cut side showing thin layers of potato set in egg under a browned top",
+    "alt": "A whole golden-brown tortilla española on a white plate",
     "source": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATortilla_Espa%C3%B1ola_(Spanish_Potato_Omelet).jpg",
-    "title": "File:Tortilla Española (Spanish Potato Omelet).jpg",
-    "author": "Joy",
-    "credit": "https://www.flickr.com/photos/joyosity/27362763041/",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATortilla_Espa%C3%B1ola-2011.JPG",
+    "title": "File:Tortilla Española-2011.JPG",
+    "author": "Tamorlan",
+    "credit": "Own work",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "shareAlike": false,
     "attributionRequired": true,
     "modified": "Cropped and colour-adjusted for this site.",
-    "retrieved": "2026-12-09",
-    "originalWidth": 2448,
-    "originalHeight": 2448,
+    "retrieved": "2026-12-22",
+    "originalWidth": 3888,
+    "originalHeight": 2592,
     "files": {
       "hero": "images/recipes/tortilla-espanola.webp",
       "card": "images/recipes/tortilla-espanola-card.webp",
@@ -23106,6 +23518,29 @@
       "hero": "images/recipes/victoria-sponge.webp",
       "card": "images/recipes/victoria-sponge-card.webp",
       "thumb": "images/recipes/victoria-sponge-thumb.webp"
+    }
+  },
+  {
+    "slug": "vindaloo",
+    "kind": "recipe",
+    "alt": "Vindaloo: chunks of meat in a thick, dark red sauce on a steel plate beside rice",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABeef_Vindaloo_-_Chilli_Mama%2C_Chadstone_(3014236693).jpg",
+    "title": "File:Beef Vindaloo - Chilli Mama, Chadstone (3014236693).jpg",
+    "author": "Alpha from Melbourne, Australia",
+    "credit": "Beef Vindaloo - Chilli Mama, Chadstone",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-22",
+    "originalWidth": 2048,
+    "originalHeight": 1536,
+    "files": {
+      "hero": "images/recipes/vindaloo.webp",
+      "card": "images/recipes/vindaloo-card.webp",
+      "thumb": "images/recipes/vindaloo-thumb.webp"
     }
   },
   {

@@ -1,0 +1,80 @@
+---
+label: Sicilian
+defaultServings: 6
+difficulty: Easy
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 750
+    unit: ml
+    portions:
+      - { id: hot-milk, amount: 650, note: heated with the sugar }
+      - { id: cold-milk, amount: 100, note: cold, for mixing with the cornflour }
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 140
+    unit: g
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 40
+    unit: g
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 5
+    unit: ml
+steps:
+  - { id: warm-milk, durationMin: 8, type: active, phase: cook }
+  - { id: slake, durationMin: 3, type: "parallel-with:warm-milk", phase: prep }
+  - { id: thicken, durationMin: 5, type: active, phase: cook }
+  - { id: chill-base, durationMin: 240, type: passive }
+  - { id: churn, durationMin: 25, type: passive }
+  - { id: freeze, durationMin: 240, type: passive }
+makeAhead:
+  aheadInstructions: The base is best made the day before and chilled overnight, then churned on the day it is needed.
+  freezable: true
+  freezeInstructions: Keep the churned gelato in a covered container in the freezer. Soften it in the fridge for a few minutes before serving.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: thicken
+      text: The starch takes the place of the yolks. It holds water as the base freezes, which keeps the ice crystals small, and it leaves the flavour of the milk clear.
+  commonPitfalls:
+    - stepId: slake
+      text: Cornflour added straight to hot milk clumps at once. Stir it into cold milk first until no dry pockets remain.
+---
+
+<Step id="warm-milk">
+  Warm the <Qty ref="hot-milk"/> with the <Qty ref="sugar"/> in a heavy pan over a moderate
+  flame, stirring until the sugar has dissolved and the milk is steaming, for
+  <Dur step="warm-milk"/>.
+</Step>
+
+<Step id="slake">
+  Meanwhile whisk the <Qty ref="cornflour"/> into the <Qty ref="cold-milk"/> until smooth,
+  for <Dur step="slake"/>.
+</Step>
+
+<Step id="thicken">
+  Stir the cornflour mixture into the hot milk and cook over a low flame, whisking all the
+  time, for <Dur step="thicken"/>, until it thickens and coats the back of a spoon. Strain
+  it into a clean bowl and stir in the <Qty ref="vanilla"/>.
+</Step>
+
+<Step id="chill-base">
+  Press a sheet of paper on to the surface so that no skin forms, then chill the base for
+  <Dur step="chill-base"/>, until it is cold right through.
+</Step>
+
+<Step id="churn">
+  Whisk the base to loosen it, then churn it in an ice cream machine for
+  <Dur step="churn"/>, until it has thickened to a soft, dense gelato.
+</Step>
+
+<Step id="freeze">
+  Transfer the gelato to a container, press a sheet of paper on the surface, and freeze it
+  for <Dur step="freeze"/>, until firm enough to scoop.
+</Step>

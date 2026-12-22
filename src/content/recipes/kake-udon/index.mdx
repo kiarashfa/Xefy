@@ -20,16 +20,6 @@ ingredients:
     amount: 400
     unit: g
     note: pre-cooked, as bought, two bowls of about two hundred grams each
-  - id: soy
-    ingredientRef: soy-sauce
-    form: light
-    amount: 35
-    unit: ml
-  - id: mirin
-    ingredientRef: mirin
-    form: standard
-    amount: 35
-    unit: ml
   - id: water
     ingredientRef: water
     form: tap
@@ -51,10 +41,9 @@ ingredients:
     unit: g
     note: grated
 steps:
-  - { componentRef: dashi, multiplier: 0.25 }
+  - componentRef: mentsuyu
   - { id: slice-spring-onion, durationMin: 4, type: "parallel-with:steep-kombu", phase: prep }
   - { id: heat-udon, durationMin: 2, type: "parallel-with:steep-kombu", phase: cook }
-  - { id: simmer-tsuyu, durationMin: 3, type: active, phase: cook }
   - { id: assemble-bowls, durationMin: 3, type: active, phase: cook }
 makeAhead:
   aheadInstructions: The dashi and the tsuyu can be made a day ahead and kept cold. The broth is made hot and the noodles heated just before the bowls are assembled, because the noodles soften if they sit in the broth.
@@ -81,16 +70,9 @@ notes:
   drain them well, then divide them between two deep bowls.
 </Step>
 
-<Step id="simmer-tsuyu">
-  Pour the strained dashi into a small pan with the <Qty ref="soy"/> and the
-  <Qty ref="mirin"/>. Bring it to the boil, then simmer for <Dur step="simmer-tsuyu"/> to
-  cook off the alcohol in the mirin. This is the tsuyu. Dilute it with the
-  <Qty ref="water"/>, one part tsuyu to two parts water, and heat the broth until it is
-  steaming but not boiling.
-</Step>
-
 <Step id="assemble-bowls">
-  Pour the hot broth over the noodles in each bowl. Top each with a little of the
-  <Qty ref="spring-onion"/> and a small mound of the grated <Qty ref="ginger"/>, and serve
-  at once.
+  Dilute the tsuyu with the <Qty ref="water"/>, one part tsuyu to two parts water, and heat
+  the broth until it is steaming but not boiling. Pour it over the noodles in each bowl. Top
+  each with a little of the <Qty ref="spring-onion"/> and a small mound of the grated
+  <Qty ref="ginger"/>, and serve at once.
 </Step>

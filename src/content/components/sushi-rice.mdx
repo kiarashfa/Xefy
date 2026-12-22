@@ -1,0 +1,47 @@
+---
+title: Sushi rice
+summary: "Short-grain rice cooked firm and folded while hot with a seasoning of rice vinegar, sugar and salt."
+batchLabel: About 500 g cooked
+standalonePage: true
+image:
+  src: images/components/sushi-rice.webp
+  alt: "Cooked sushi rice with a wooden paddle in a wooden tub"
+ingredients:
+  - id: sushi-rice-grain
+    ingredientRef: rice
+    form: sushi
+    amount: 240
+    unit: g
+    note: short-grain, weighed raw
+  - id: sushi-vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 40
+    unit: ml
+  - id: sushi-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 16
+    unit: g
+  - id: sushi-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+steps:
+  - { id: cook-rice, durationMin: 20, type: passive }
+  - { id: dress-rice, durationMin: 6, type: active, phase: prep }
+---
+
+<Step id="cook-rice">
+  Rinse the <Qty ref="sushi-rice-grain"/> in several changes of cold water until the water runs
+  almost clear, drain it well, and cook it with a measured amount of water in a heavy pan with a
+  tight lid. Leave it covered off the heat for the last part of the <Dur step="cook-rice"/>.
+</Step>
+
+<Step id="dress-rice">
+  Warm the <Qty ref="sushi-vinegar"/> with the <Qty ref="sushi-sugar"/> and the
+  <Qty ref="sushi-salt"/> until the sugar and salt have dissolved. Spread the hot rice in a wide
+  wooden tray, pour the seasoning over it, and fold it through with a rice paddle, fanning it as
+  you go, until it is glossy and cooled to the touch. This takes <Dur step="dress-rice"/>.
+</Step>

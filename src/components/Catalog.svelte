@@ -19,6 +19,7 @@
    */
   import { onMount } from 'svelte';
   import FacetMenu from './FacetMenu.svelte';
+  import { formatDuration } from '../lib/math/units.ts';
 
   interface Term {
     id: string;
@@ -99,9 +100,6 @@
     const n = Number(v);
     return v.trim() === '' || !Number.isFinite(n) || n <= 0 ? null : n;
   };
-
-  const minutes = (m: number) =>
-    m < 60 ? `${m}m` : `${Math.floor(m / 60)}h ${m % 60 || ''}`.trim();
 
   /** Alphabetical, because a named vocabulary has no other order a reader can predict. */
   const byLabel = (list: readonly Term[]) =>
@@ -624,7 +622,7 @@
             </span>
             <span class="card-title">{r.title}</span>
             <span class="card-meta"
-              >{minutes(r.totalMin)} · {r.kcalPerServing} kcal · {r.difficulty}</span
+              >{formatDuration(r.totalMin)} · {r.kcalPerServing} kcal · {r.difficulty}</span
             >
           </span>
         </a>
@@ -656,7 +654,7 @@
             <td>{r.style}</td>
             <td>{r.tags.cuisine.map(cuisineLabel).join(', ')}</td>
             <td>{r.tags.course.map(courseLabel).join(', ')}</td>
-            <td>{minutes(r.totalMin)}</td>
+            <td>{formatDuration(r.totalMin)}</td>
             <td>{r.kcalPerServing}</td>
             <td>{r.difficulty}</td>
           </tr>

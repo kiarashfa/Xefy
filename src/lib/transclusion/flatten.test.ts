@@ -79,3 +79,34 @@ test('a swap naming a line the Component does not have fails loudly', () => {
     /has no ingredient line "noodles"/,
   );
 });
+
+test('merged lines weight each source’s eaten share by its amount', () => {
+  const parent = dish();
+  parent.ingredients.push({
+    id: 'sauce-water',
+    ingredientRef: 'water',
+    form: 'tap',
+    amount: 500,
+    unit: 'ml',
+    optional: false,
+    consumedFraction: 1,
+  });
+  const result = flatten(parent, components);
+  const water = result.ingredients.find((line) => line.ingredientRef === 'water');
+  assert.ok(water);
+  assert.equal(water.amount, 2500);
+  // All 500 ml of the sauce's, and a twentieth of the 2000 ml for boiling.
+  assert.equal(water.consumedFraction, 0.24);
+  assert.equal(water.consumedFractionNote, 'Drained.');
+  assert.deepEqual(result.warnings, []);
+});
+
+test('a Component made alongside a step runs in parallel with it', () => {
+  const parent = dish();
+  parent.steps = [
+    { componentRef: 'boil-pasta', multiplier: 1, alongside: 'melt' },
+    { id: 'melt', durationMin: 5, type: 'active', phase: 'cook' },
+  ];
+  const result = flatten(parent, components);
+  assert.equal(result.steps.find((s) => s.id === 'boil')?.type, 'parallel-with:melt');
+});

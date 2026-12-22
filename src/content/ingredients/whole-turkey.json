@@ -14,7 +14,7 @@
       "sourceDataset": "USDA FDC SR Legacy",
       "sourceId": "171081",
       "sourceUrl": "https://fdc.nal.usda.gov/food-details/171081/nutrients",
-      "sourceNote": "USDA publishes whole turkey as meat and skin only, with the carcass excluded; it carries no bone-in whole-bird composite the way it does for some bone-in cuts of pork. The amount in a recipe using this record is the edible meat-and-skin weight, which will run lower than the weight on a shop label for a bone-in bird of the same size.",
+      "sourceNote": "USDA publishes whole turkey as meat and skin only, with the carcass excluded; it carries no bone-in whole-bird composite the way it does for some bone-in cuts of pork. A recipe using this record states the bird as bought and counts only the edible share of that weight.",
       "nutritionPer100g": {
         "kcal": 144,
         "protein": 21.64,

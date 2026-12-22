@@ -1,0 +1,51 @@
+---
+title: Preserved lemons
+summary: "Lemons cut, packed with salt and covered in their own juice, then left for weeks until the rind turns soft and mellow."
+batchLabel: About 8 preserved lemons
+standalonePage: true
+image:
+  src: images/components/preserved-lemons.webp
+  alt: "Lemons packed in coarse salt in open glass jars"
+ingredients:
+  - id: preserving-lemons
+    ingredientRef: lemon
+    form: raw
+    amount: 800
+    unit: g
+    note: unwaxed, about 8, scrubbed
+  - id: preserving-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 100
+    unit: g
+    consumedFraction: 0.3
+    consumedFractionNote: "Much of the salt stays in the brine or is rinsed off before the rind is used. This is an editorial estimate of the share that is eaten."
+  - id: preserving-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 200
+    unit: ml
+    note: enough to cover
+steps:
+  - { id: salt-lemons, durationMin: 15, type: active, phase: prep }
+  - { id: pack-jar, durationMin: 5, type: active, phase: prep }
+  - { id: cure, durationMin: 40320, type: passive }
+---
+
+<Step id="salt-lemons">
+  Sterilise a jar large enough to hold the fruit tightly. Cut each of the
+  <Qty ref="preserving-lemons"/> almost into quarters, leaving them joined at the stem end,
+  and pack the <Qty ref="preserving-salt"/> into the cuts. This takes <Dur step="salt-lemons"/>.
+</Step>
+
+<Step id="pack-jar">
+  Press the lemons into the jar so that they give up their juice, then pour in the
+  <Qty ref="preserving-juice"/> until the fruit is covered. Close the lid. This takes
+  <Dur step="pack-jar"/>.
+</Step>
+
+<Step id="cure">
+  Leave the jar somewhere cool and dark for <Dur step="cure"/>, turning it over now and then,
+  until the rind is soft right through. Keep the fruit under the brine. Once opened, store it
+  in the fridge, and rinse each lemon before use.
+</Step>

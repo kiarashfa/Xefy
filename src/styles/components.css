@@ -387,6 +387,11 @@
     margin: 0;
   }
 
+  /* The room a recipe page's version tabs give below the hero rule. */
+  .technique-body {
+    padding-top: 28px;
+  }
+
   /* ================================================================
    * Image attribution.
    * ================================================================ */

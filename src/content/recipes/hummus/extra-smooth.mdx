@@ -1,0 +1,109 @@
+---
+label: Extra smooth
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: chickpeas
+    ingredientRef: chickpea
+    form: dried
+    amount: 250
+    unit: g
+    note: soaked overnight in plenty of cold water
+  - id: bicarb
+    ingredientRef: bicarbonate-of-soda
+    form: standard
+    amount: 5
+    unit: g
+  - id: cooking-water
+    ingredientRef: water
+    form: tap
+    amount: 1500
+    unit: ml
+    consumedFraction: 0.2
+    consumedFractionNote: "The chickpeas absorb roughly their own weight again; the rest of the cooking water is drained away."
+  - id: tahini
+    ingredientRef: tahini
+    form: light
+    amount: 180
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 75
+    unit: ml
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+  - id: ice-water
+    ingredientRef: water
+    form: tap
+    amount: 90
+    unit: ml
+    note: iced
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 40
+    unit: ml
+    note: to serve
+    notReferencedInSteps: Poured over at the table rather than blended in, so it belongs to serving rather than to a step.
+steps:
+  - { id: cook-chickpeas, durationMin: 75, type: active, phase: cook }
+  - { id: steep-garlic, durationMin: 10, type: "parallel-with:cook-chickpeas", phase: prep }
+  - { id: skin, durationMin: 8, type: active, phase: prep }
+  - { id: puree, durationMin: 5, type: active, phase: prep }
+  - { id: emulsify, durationMin: 6, type: active, phase: prep }
+  - { id: rest, durationMin: 20, type: passive }
+makeAhead:
+  aheadInstructions: It keeps three days covered in the fridge and firms as it chills. Let it come back to room temperature and beat in a spoonful of cold water before serving.
+  freezable: true
+  freezeInstructions: Freeze without the oil for up to three months. Thaw in the fridge and beat hard to bring the texture back.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: skin
+      text: The skins do not break down as finely as the rest of the chickpea and are what leaves a faint graininess behind. Floating them off takes a few minutes and is most of the difference in texture.
+    - stepId: emulsify
+      text: Iced water beaten in at the end lightens the paste, turning it paler and fluffier without thinning it.
+---
+
+<Step id="cook-chickpeas">
+  Drain the soaked <Qty ref="chickpeas"/> and put them in a pan with the
+  <Qty ref="bicarb"/> and the <Qty ref="cooking-water"/>. Bring to the boil, skim, then
+  simmer for <Dur step="cook-chickpeas"/>, well beyond tender, until they are falling
+  apart and the liquid is thick.
+</Step>
+
+<Step id="steep-garlic">
+  Meanwhile crush the <Qty ref="garlic"/> and leave it in the <Qty ref="lemon-juice"/>
+  for <Dur step="steep-garlic"/>.
+</Step>
+
+<Step id="skin">
+  Drain the chickpeas, tip them into a large bowl of warm water and rub them gently
+  between your hands for <Dur step="skin"/>. Pour off the skins as they float, topping up
+  the water until most have gone.
+</Step>
+
+<Step id="puree">
+  While the chickpeas are still warm, blend them on their own with the <Qty ref="salt"/>
+  for <Dur step="puree"/>, scraping down the sides, until no grain is left.
+</Step>
+
+<Step id="emulsify">
+  Strain the lemon juice into the blender, discarding the garlic, and add the
+  <Qty ref="tahini"/>. With the motor running, trickle in the <Qty ref="ice-water"/> and
+  blend for <Dur step="emulsify"/>, until the hummus is pale and very soft.
+</Step>
+
+<Step id="rest">
+  Leave for <Dur step="rest"/> before serving. Spread into a shallow bowl, make a hollow
+  with the back of a spoon and pour the <Qty ref="olive-oil"/> into it.
+</Step>

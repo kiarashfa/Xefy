@@ -8,7 +8,10 @@
   "containsDairy": false,
   "allergenTags": [],
   "generalSubstitutes": [
-    { "substitute": "beef dripping", "note": "The other classic British roasting fat; a little more savoury and slightly higher smoking point." }
+    {
+      "substitute": "beef dripping",
+      "note": "The other classic British roasting fat; a little more savoury and slightly higher smoking point."
+    }
   ],
   "forms": [
     {
@@ -50,5 +53,6 @@
         "densitySource": "measured"
       }
     }
-  ]
+  ],
+  "image": "images/ingredients/goose-fat-thumb.webp"
 }

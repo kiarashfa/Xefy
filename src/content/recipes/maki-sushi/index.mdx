@@ -14,30 +14,6 @@ image:
   src: images/recipes/maki-sushi.webp
   alt: "Three salmon maki rolls, each wrapped in nori with white rice and a core of raw orange salmon, on white"
 ingredients:
-  - id: rice
-    ingredientRef: rice
-    form: sushi
-    amount: 240
-    unit: g
-    note: short-grain, weighed raw
-  - id: vinegar
-    ingredientRef: rice-vinegar
-    form: plain
-    amount: 40
-    unit: ml
-    note: for the sushi seasoning
-  - id: sugar
-    ingredientRef: caster-sugar
-    form: white
-    amount: 16
-    unit: g
-    note: for the sushi seasoning
-  - id: salt
-    ingredientRef: fine-sea-salt
-    form: fine
-    amount: 6
-    unit: g
-    note: for the sushi seasoning
   - id: nori
     ingredientRef: nori
     form: dried
@@ -73,9 +49,8 @@ ingredients:
     unit: ml
     note: for dipping
 steps:
-  - { id: cook-rice, durationMin: 20, type: passive }
   - { id: prepare-fillings, durationMin: 10, type: "parallel-with:cook-rice", phase: prep }
-  - { id: dress-rice, durationMin: 6, type: active, phase: prep }
+  - componentRef: sushi-rice
   - { id: roll-hosomaki, durationMin: 12, type: active, phase: prep }
   - { id: slice-rolls, durationMin: 4, type: active, phase: prep }
 makeAhead:
@@ -92,23 +67,10 @@ notes:
       text: Rolling with too much rice on the nori makes a roll that splits when it is cut. A thin, even layer is pressed onto the sheet and the filling is set along the centre.
 ---
 
-<Step id="cook-rice">
-  Rinse the <Qty ref="rice"/> in several changes of cold water until the water runs almost clear,
-  drain it well, and cook it with a measured amount of water in a heavy pan with a tight lid. Leave
-  it covered off the heat for the last part of the <Dur step="cook-rice"/>.
-</Step>
-
 <Step id="prepare-fillings">
   Cut the <Qty ref="tuna"/> into strips, and cut the <Qty ref="cucumber"/> into matchsticks. Keep
   the tuna cold on a plate in the fridge until it is rolled. This takes
   <Dur step="prepare-fillings"/>.
-</Step>
-
-<Step id="dress-rice">
-  Warm the <Qty ref="vinegar"/> with the <Qty ref="sugar"/> and the <Qty ref="salt"/> until the
-  sugar and salt have dissolved. Spread the hot rice in a wide wooden tray, pour the seasoning over
-  it, and fold it through with a rice paddle, fanning it as you go, until it is glossy and cooled
-  to the touch. This takes <Dur step="dress-rice"/>.
 </Step>
 
 <Step id="roll-hosomaki">

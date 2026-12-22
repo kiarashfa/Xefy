@@ -1,0 +1,27 @@
+---
+title: Mentsuyu
+summary: "A concentrated Japanese noodle sauce of dashi, soy sauce and mirin, diluted for hot broth or cold dipping and used stronger for tempura."
+batchLabel: About 170 ml, concentrated
+standalonePage: true
+ingredients:
+  - id: tsuyu-soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 35
+    unit: ml
+  - id: tsuyu-mirin
+    ingredientRef: mirin
+    form: standard
+    amount: 35
+    unit: ml
+steps:
+  - componentRef: dashi
+    multiplier: 0.25
+  - { id: simmer-tsuyu, durationMin: 3, type: active, phase: cook }
+---
+
+<Step id="simmer-tsuyu">
+  Pour the strained dashi into a small pan with the <Qty ref="tsuyu-soy"/> and the
+  <Qty ref="tsuyu-mirin"/>. Bring it to the boil, then simmer for <Dur step="simmer-tsuyu"/> to
+  cook off the alcohol in the mirin.
+</Step>

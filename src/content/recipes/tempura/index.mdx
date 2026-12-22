@@ -65,16 +65,6 @@ ingredients:
     unit: ml
     consumedFraction: 0.06
     consumedFractionNote: "The batter takes up part of the oil as the pieces fry. This is an editorial estimate, not a sourced figure; most of the oil stays in the pan."
-  - id: soy
-    ingredientRef: soy-sauce
-    form: light
-    amount: 70
-    unit: ml
-  - id: mirin
-    ingredientRef: mirin
-    form: standard
-    amount: 70
-    unit: ml
   - id: daikon
     ingredientRef: daikon
     form: raw
@@ -88,10 +78,10 @@ ingredients:
     unit: g
     note: finely grated
 steps:
-  - { componentRef: dashi, multiplier: 0.5 }
+  - componentRef: mentsuyu
+    multiplier: 2
   - { id: prepare-vegetables, durationMin: 12, type: "parallel-with:steep-kombu", phase: prep }
   - { id: heat-oil, durationMin: 10, type: "parallel-with:steep-kombu", phase: rest }
-  - { id: simmer-tentsuyu, durationMin: 3, type: active, phase: cook }
   - { id: make-batter, durationMin: 2, type: active, phase: prep }
   - { id: fry-tempura, durationMin: 10, type: active, phase: cook }
   - { id: drain-tempura, durationMin: 2, type: passive }
@@ -121,13 +111,6 @@ notes:
   thermometer. It takes <Dur step="heat-oil"/> to come up to temperature.
 </Step>
 
-<Step id="simmer-tentsuyu">
-  Pour the strained dashi into a small pan with the <Qty ref="soy"/> and the <Qty ref="mirin"/>.
-  Bring it to the boil, then simmer for <Dur step="simmer-tentsuyu"/> to cook off the alcohol in the
-  mirin. This is the tentsuyu. Divide it between two small bowls, and add a spoonful of the
-  <Qty ref="daikon"/> and of the <Qty ref="ginger"/> to each.
-</Step>
-
 <Step id="make-batter">
   Put the <Qty ref="ice-water"/> into a bowl with the <Qty ref="egg"/> and beat them together
   lightly. Tip in the <Qty ref="flour"/> all at once and mix with chopsticks for only a few
@@ -141,6 +124,8 @@ notes:
 </Step>
 
 <Step id="drain-tempura">
-  Lift the pieces out onto a wire rack and leave them to drain for <Dur step="drain-tempura"/>
-  before they are served, so the coating stays crisp. Serve at once with the tentsuyu.
+  Lift the pieces out onto a wire rack and leave them to drain for <Dur step="drain-tempura"/>,
+  so the coating stays crisp. Meanwhile divide the undiluted sauce, now tentsuyu, between two
+  small bowls, and add a spoonful of the <Qty ref="daikon"/> and of the <Qty ref="ginger"/> to
+  each. Serve the tempura at once with the sauce.
 </Step>

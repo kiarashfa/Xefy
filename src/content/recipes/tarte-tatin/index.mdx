@@ -12,35 +12,12 @@ image:
   src: images/recipes/tarte-tatin.webp
   alt: "A whole tarte tatin turned out onto a decorated plate, its apples glazed deep amber with caramel"
 ingredients:
-  - id: flour
-    ingredientRef: wheat-flour
-    form: plain
-    amount: 200
-    unit: g
   - id: butter
     ingredientRef: butter
     form: unsalted
-    amount: 180
+    amount: 80
     unit: g
-    portions:
-      - { id: butter-pastry, amount: 100, note: cold, cut into cubes }
-      - { id: butter-caramel, amount: 80, note: for the caramel }
-  - id: yolk
-    ingredientRef: egg
-    form: yolk
-    amount: 17
-    unit: g
-  - id: water
-    ingredientRef: water
-    form: tap
-    amount: 30
-    unit: ml
-    note: iced
-  - id: salt
-    ingredientRef: fine-sea-salt
-    form: fine
-    amount: 2
-    unit: g
+    note: for the caramel
   - id: sugar
     ingredientRef: caster-sugar
     form: white
@@ -55,8 +32,7 @@ ingredients:
     consumedFraction: 0.85
     consumedFractionNote: "Peel and core are discarded. Roughly a seventh of the weight of whole apples goes; this is an editorial estimate, not a measured yield."
 steps:
-  - { id: make-pastry, durationMin: 8, type: active, phase: prep }
-  - { id: chill-pastry, durationMin: 60, type: passive }
+  - componentRef: shortcrust-pastry
   - { id: caramel, durationMin: 8, type: active, phase: cook }
   - { id: pack-apples, durationMin: 10, type: active, phase: prep }
   - { id: cook-apples, durationMin: 20, type: active, phase: cook }
@@ -77,21 +53,10 @@ notes:
       text: Turning the tart out too soon lets the caramel run and the apples slide apart. Leave it for a few minutes until the caramel has thickened, then turn it over on a plate in one firm movement.
 ---
 
-<Step id="make-pastry">
-  Rub the <Qty ref="butter-pastry"/> into the <Qty ref="flour"/> with your fingertips until
-  the mixture looks like fine breadcrumbs. Add the <Qty ref="salt"/>, the <Qty ref="yolk"/>
-  and the <Qty ref="water"/>, and bring it together with a knife into a smooth disc. Do not
-  knead it. This takes <Dur step="make-pastry"/>.
-</Step>
-
-<Step id="chill-pastry">
-  Wrap the pastry and chill it for <Dur step="chill-pastry"/>, until firm enough to roll.
-</Step>
-
 <Step id="caramel">
   Put the <Qty ref="sugar"/> into a heavy, dry ovenproof pan of about <Len cm={22}/> across over a
   medium heat. Let it melt without stirring, then swirl until it is a deep amber. Take it off
-  the heat and stir in the <Qty ref="butter-caramel"/>. This takes <Dur step="caramel"/>.
+  the heat and stir in the <Qty ref="butter"/>. This takes <Dur step="caramel"/>.
 </Step>
 
 <Step id="pack-apples">

@@ -56,24 +56,6 @@ ingredients:
     form: refined
     amount: 20
     unit: ml
-  - id: butter
-    ingredientRef: butter
-    form: unsalted
-    amount: 40
-    unit: g
-    note: for the roux
-  - id: roux-flour
-    ingredientRef: wheat-flour
-    form: plain
-    amount: 40
-    unit: g
-    note: for the roux
-  - id: curry-powder
-    ingredientRef: curry-powder
-    form: ground
-    amount: 20
-    unit: g
-    note: for the roux
   - id: water
     ingredientRef: water
     form: tap
@@ -106,7 +88,8 @@ steps:
   - { id: brown-pork, durationMin: 8, type: active, phase: cook }
   - { id: soften-onion, durationMin: 10, type: active, phase: cook }
   - { id: simmer-curry, durationMin: 25, type: passive }
-  - { id: make-roux, durationMin: 5, type: "parallel-with:simmer-curry", phase: cook }
+  - componentRef: japanese-curry-roux
+    alongside: simmer-curry
   - { id: thicken-curry, durationMin: 8, type: active, phase: cook }
 makeAhead:
   aheadInstructions: The curry is better for a day in the fridge, once it has cooled and the roux has had time to settle into the sauce. Reheat it gently and stir it, because the starch settles to the base of the pan.
@@ -151,13 +134,6 @@ notes:
   <Qty ref="potato"/>, pour in the <Qty ref="water"/> and bring it to the boil. Skim off the
   scum, cover, and simmer gently for <Dur step="simmer-curry"/>, until the pork and the
   potatoes are tender.
-</Step>
-
-<Step id="make-roux">
-  While the stew simmers, melt the <Qty ref="butter"/> in a small pan over a low heat. Stir
-  in the <Qty ref="roux-flour"/> and the <Qty ref="curry-powder"/> and cook them together
-  for <Dur step="make-roux"/>, stirring, until the paste smells toasted and has darkened
-  slightly. Take it off the heat.
 </Step>
 
 <Step id="thicken-curry">

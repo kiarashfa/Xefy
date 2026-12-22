@@ -18,6 +18,14 @@ export const componentSchema = z.object({
    */
   batchLabel: z.string().min(1).optional(),
 
+  /** Written by `images.ts adopt`; shown on the standalone page. */
+  image: z
+    .object({
+      src: z.string().min(1),
+      alt: z.string().min(1),
+    })
+    .optional(),
+
   ingredients: z.array(ingredientLine).min(1),
   steps: z.array(stepEntry).min(1),
 

@@ -22,6 +22,8 @@ export const ML_PER_QUART = 946.352946;
 
 export const CM_PER_IN = 2.54;
 
+const MIN_PER_DAY = 24 * 60;
+
 /* ------------------------------------------------------------------ *
  * Fractions
  * ------------------------------------------------------------------ */
@@ -146,15 +148,25 @@ export function formatLength(cm: number, system: UnitSystem): string {
  * ------------------------------------------------------------------ */
 
 /**
- * Under an hour reads as minutes; at an hour and above as hours and minutes,
+ * Under an hour reads as minutes; up to two days as hours and minutes,
  * dropping the minutes when they are zero.
  *
  * Computed totals are often unround, and that is correct. A total rounded to
- * look tidy is a hand-typed number wearing a computed number's clothes.
+ * look tidy is a hand-typed number wearing a computed number's clothes. The
+ * exception is the length of a cure or a ferment, where a small unit measures
+ * nothing anyone can act on: from two days it reads as days and whole hours,
+ * and from a week as whole days.
  */
 export function formatDuration(minutes: number): string {
   const total = Math.round(minutes);
   if (total < 60) return `${total}m`;
+  if (total >= 7 * MIN_PER_DAY) return `${Math.round(total / MIN_PER_DAY)}d`;
+  if (total >= 2 * MIN_PER_DAY) {
+    const allHours = Math.round(total / 60);
+    const spare = allHours % 24;
+    const days = (allHours - spare) / 24;
+    return spare === 0 ? `${days}d` : `${days}d ${spare}h`;
+  }
   const hours = Math.floor(total / 60);
   const rest = total % 60;
   return rest === 0 ? `${hours}h` : `${hours}h ${rest}m`;

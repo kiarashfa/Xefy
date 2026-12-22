@@ -20,16 +20,6 @@ ingredients:
     amount: 200
     unit: g
     note: weighed dry, about one hundred grams a serving
-  - id: soy
-    ingredientRef: soy-sauce
-    form: light
-    amount: 35
-    unit: ml
-  - id: mirin
-    ingredientRef: mirin
-    form: standard
-    amount: 35
-    unit: ml
   - id: water
     ingredientRef: water
     form: tap
@@ -56,10 +46,9 @@ ingredients:
     unit: g
     note: shredded with scissors
 steps:
-  - { componentRef: dashi, multiplier: 0.25 }
+  - componentRef: mentsuyu
   - { id: slice-spring-onion, durationMin: 4, type: "parallel-with:steep-kombu", phase: prep }
   - { id: boil-soba, durationMin: 6, type: "parallel-with:steep-kombu", phase: cook }
-  - { id: simmer-tsuyu, durationMin: 3, type: active, phase: cook }
   - { id: chill-tsuyu, durationMin: 20, type: passive }
   - { id: rinse-soba, durationMin: 3, type: active, phase: prep }
   - { id: serve-zaru, durationMin: 2, type: active, phase: prep }
@@ -88,16 +77,9 @@ notes:
   are tender through but still firm to the bite.
 </Step>
 
-<Step id="simmer-tsuyu">
-  Pour the strained dashi into a small pan with the <Qty ref="soy"/> and the
-  <Qty ref="mirin"/>. Bring it to the boil, then simmer for <Dur step="simmer-tsuyu"/> to
-  cook off the alcohol in the mirin, and let it cool. This is the tsuyu. Dilute it with the
-  <Qty ref="water"/>, one part tsuyu to two parts water, and chill it.
-</Step>
-
 <Step id="chill-tsuyu">
-  Leave the diluted tsuyu in the fridge until it is cold, which takes
-  <Dur step="chill-tsuyu"/>.
+  Let the tsuyu cool, dilute it with the <Qty ref="water"/>, one part tsuyu to two parts
+  water, and leave it in the fridge until it is cold, which takes <Dur step="chill-tsuyu"/>.
 </Step>
 
 <Step id="rinse-soba">

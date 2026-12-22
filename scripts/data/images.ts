@@ -19,6 +19,7 @@
  *   node scripts/data/images.ts search "buttermilk" --source openverse
  *   node scripts/data/images.ts review "…" --slug <s> --source openverse --sheet
  *   node scripts/data/images.ts adopt <uuid> --source openverse --slug <s> …
+ *   node scripts/data/images.ts review "Kimchi" --slug <s> --source wiki --sheet
  *   node scripts/data/images.ts off "san marzano tomatoes"
  *   node scripts/data/images.ts list
  *
@@ -147,16 +148,29 @@ const stripHtml = (value: unknown): string =>
     .replace(/\s+/g, ' ')
     .trim();
 
-async function commonsApi(params: Record<string, string>): Promise<any> {
-  const url = new URL('https://commons.wikimedia.org/w/api.php');
+/**
+ * One MediaWiki request. A throttled or overloaded server answers 429, or 200
+ * with an `error` body and no results; both are waited out and then thrown,
+ * because an empty result must only ever mean that there are no photographs.
+ */
+async function apiJson(origin: string, params: Record<string, string>): Promise<any> {
+  const url = new URL(`${origin}/w/api.php`);
   url.searchParams.set('format', 'json');
   url.searchParams.set('formatversion', '2');
   for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
-
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`Commons responded ${res.status} ${res.statusText}`);
-  return res.json();
+  for (let attempt = 0; ; attempt += 1) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    const data: any = res.ok ? await res.json() : undefined;
+    if (data && !data.error) return data;
+    const reason: string = data?.error?.code ?? `${res.status} ${res.statusText}`;
+    if (!/^429|^503|busy|ratelimit|maxlag/i.test(reason) || attempt === 3)
+      throw new Error(`${url.hostname} refused the request (${reason}). Try again later.`);
+    await new Promise((resolve) => setTimeout(resolve, 10000 * (attempt + 1)));
+  }
 }
+
+const commonsApi = (params: Record<string, string>): Promise<any> =>
+  apiJson('https://commons.wikimedia.org', params);
 
 function toCandidate(page: any): Candidate | null {
   const info = page.imageinfo?.[0];
@@ -223,6 +237,131 @@ async function byTitle(title: string): Promise<Candidate> {
 }
 
 /* ------------------------------------------------------------------ *
+ * What the encyclopedias already chose
+ *
+ * A Commons text search only finds files whose name or description uses the
+ * words asked for, which misses a photograph captioned in Korean or Turkish.
+ * This source asks a different question: which files do the Wikipedias in any
+ * language show on the subject's article, which sit in its Commons category,
+ * and which are tagged as depicting it. They are Commons files, so they are
+ * adopted by title like any other.
+ * ------------------------------------------------------------------ */
+
+const PHOTO_FILE = /\.(jpe?g|png|webp|tiff?)$/i;
+
+/** Languages asked beyond English: the ones whose kitchens this site covers most. */
+const WIKI_LANGUAGES = [
+  'fr',
+  'it',
+  'es',
+  'ja',
+  'ko',
+  'zh',
+  'tr',
+  'ar',
+  'de',
+  'pt',
+  'th',
+  'vi',
+  'fa',
+  'ru',
+];
+
+async function wikiCandidates(subject: string, limit: number): Promise<Candidate[]> {
+  const enwiki = 'https://en.wikipedia.org';
+  const found = await apiJson(enwiki, {
+    action: 'query',
+    generator: 'search',
+    gsrsearch: subject,
+    gsrlimit: '1',
+    prop: 'pageprops|images',
+    imlimit: '40',
+  });
+  const page = found?.query?.pages?.[0];
+  if (!page) return [];
+  console.log(`  article: ${page.title}`);
+
+  // Insertion order is the ranking: an article's own picture, then the other
+  // languages', then everything merely filed under the subject.
+  const titles = new Set<string>();
+  const add = (name: string | undefined) => {
+    if (name && PHOTO_FILE.test(name))
+      titles.add(`File:${name.replace(/^[^:]+:/, '').replace(/_/g, ' ')}`);
+  };
+
+  const id: string | undefined = page.pageprops?.wikibase_item;
+  const entity = id
+    ? (
+        await apiJson('https://www.wikidata.org', {
+          action: 'wbgetentities',
+          ids: id,
+          props: 'claims|sitelinks',
+        })
+      )?.entities?.[id]
+    : undefined;
+
+  add(entity?.claims?.P18?.[0]?.mainsnak?.datavalue?.value);
+  for (const image of page.images ?? []) add(image.title);
+  for (const language of WIKI_LANGUAGES) {
+    const link = entity?.sitelinks?.[`${language}wiki`]?.title;
+    if (!link) continue;
+    const other = await apiJson(`https://${language}.wikipedia.org`, {
+      action: 'query',
+      titles: link,
+      prop: 'images',
+      imlimit: '20',
+    });
+    for (const image of other?.query?.pages?.[0]?.images ?? []) add(image.title);
+  }
+
+  const category = entity?.claims?.P373?.[0]?.mainsnak?.datavalue?.value;
+  const commons = 'https://commons.wikimedia.org';
+  if (category) {
+    const members = await apiJson(commons, {
+      action: 'query',
+      list: 'categorymembers',
+      cmtitle: `Category:${category}`,
+      cmtype: 'file',
+      cmlimit: '50',
+    });
+    for (const member of members?.query?.categorymembers ?? []) add(member.title);
+  }
+  if (id) {
+    const depicting = await apiJson(commons, {
+      action: 'query',
+      list: 'search',
+      srnamespace: '6',
+      srsearch: `haswbstatement:P180=${id}`,
+      srlimit: '30',
+    });
+    for (const hit of depicting?.query?.search ?? []) add(hit.title);
+  }
+
+  const ranked = [...titles];
+  const candidates = new Map<string, Candidate>();
+  for (let start = 0; start < ranked.length && start < 200; start += 50) {
+    const data = await apiJson(commons, {
+      action: 'query',
+      titles: ranked.slice(start, start + 50).join('|'),
+      prop: 'imageinfo',
+      iiprop: 'url|extmetadata|size|mime',
+    });
+    for (const result of data?.query?.pages ?? []) {
+      const candidate = toCandidate(result);
+      if (candidate) candidates.set(candidate.title, candidate);
+    }
+  }
+
+  return ranked
+    .map((title) => candidates.get(title))
+    .filter((c): c is Candidate => c !== undefined)
+    .filter((c) => DECODABLE_MIME.has(c.mime.toLowerCase()))
+    .filter((c) => c.assessment.verdict !== 'rejected')
+    .filter((c) => Math.min(c.width, c.height) >= OUTPUT_SIZES.hero)
+    .slice(0, limit);
+}
+
+/* ------------------------------------------------------------------ *
  * Openverse — the second search source
  *
  * Same shape of result as Commons, so `review` and `adopt` do not care which
@@ -241,6 +380,40 @@ const OPENVERSE = 'https://api.openverse.org/v1/images/';
 /** Free-culture licences only. Anything NC or ND is filtered by `assessLicense`. */
 const OPENVERSE_LICENCES = 'by,by-sa,cc0,pdm';
 const OPENVERSE_PUBLIC_DOMAIN = 'cc0,pdm';
+
+/**
+ * Anonymous searches are capped at a handful a day, which reads as "nothing
+ * found" long before the subjects run out. A free application key lifts the
+ * cap: OPENVERSE_CLIENT_ID and OPENVERSE_CLIENT_SECRET in .env.
+ */
+let openverseAuth: Promise<Record<string, string>> | undefined;
+
+function openverseHeaders(): Promise<Record<string, string>> {
+  openverseAuth ??= (async () => {
+    const headers: Record<string, string> = { 'User-Agent': UA };
+    try {
+      process.loadEnvFile();
+    } catch {
+      // No .env is fine if the variables are already in the environment.
+    }
+    const id = process.env.OPENVERSE_CLIENT_ID;
+    const secret = process.env.OPENVERSE_CLIENT_SECRET;
+    if (!id || !secret) return headers;
+    const res = await fetch(new URL('../auth_tokens/token/', OPENVERSE), {
+      method: 'POST',
+      headers,
+      body: new URLSearchParams({
+        grant_type: 'client_credentials',
+        client_id: id,
+        client_secret: secret,
+      }),
+    });
+    if (!res.ok) throw new Error(`Openverse rejected the application key (${res.status}).`);
+    const { access_token } = (await res.json()) as { access_token: string };
+    return { ...headers, Authorization: `Bearer ${access_token}` };
+  })();
+  return openverseAuth;
+}
 
 /**
  * Providers excluded by default, and why each is here rather than left to the
@@ -341,7 +514,7 @@ async function openverseSearch(
   url.searchParams.set('excluded_source', OPENVERSE_EXCLUDED.join(','));
   url.searchParams.set('page_size', String(Math.min(Math.max(limit, 1), 20)));
 
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
+  const res = await fetch(url, { headers: await openverseHeaders() });
   if (!res.ok) throw new Error(`Openverse responded ${res.status} ${res.statusText}`);
   const data: any = await res.json();
 
@@ -358,7 +531,7 @@ async function openverseSearch(
 
 async function openverseById(id: string): Promise<Candidate> {
   const res = await fetch(`${OPENVERSE}${encodeURIComponent(id)}/`, {
-    headers: { 'User-Agent': UA },
+    headers: await openverseHeaders(),
   });
   if (!res.ok) throw new Error(`No Openverse image with id "${id}" (${res.status}).`);
   const candidate = toOpenverseCandidate(await res.json());
@@ -366,10 +539,12 @@ async function openverseById(id: string): Promise<Candidate> {
   return candidate;
 }
 
-export type SourceName = 'commons' | 'openverse';
+export type SourceName = 'commons' | 'openverse' | 'wiki';
 
-const sourceOf = (value: string | undefined): SourceName =>
-  String(value ?? 'commons').toLowerCase() === 'openverse' ? 'openverse' : 'commons';
+const sourceOf = (value: string | undefined): SourceName => {
+  const name = String(value ?? 'commons').toLowerCase();
+  return name === 'openverse' || name === 'wiki' ? name : 'commons';
+};
 
 async function candidatesFrom(
   source: SourceName,
@@ -377,6 +552,7 @@ async function candidatesFrom(
   limit: number,
   publicDomainOnly: boolean,
 ): Promise<Candidate[]> {
+  if (source === 'wiki') return wikiCandidates(query, limit);
   return source === 'openverse'
     ? openverseSearch(query, limit, publicDomainOnly)
     : findCandidates(query, limit);
@@ -415,9 +591,11 @@ async function search(
   const candidates = await candidatesFrom(source, query, limit, publicDomainOnly);
   if (candidates.length === 0) {
     console.log(
-      source === 'commons'
-        ? `No Commons photographs for "${query}". Try: images.ts search "${query}" --source openverse`
-        : `No Openverse photographs for "${query}". For a packaged product, try: images.ts off "${query}"`,
+      source === 'wiki'
+        ? `Nothing large enough on the Wikipedia pages for "${query}".`
+        : source === 'commons'
+          ? `No Commons photographs for "${query}". Try: images.ts search "${query}" --source openverse`
+          : `No Openverse photographs for "${query}". For a packaged product, try: images.ts off "${query}"`,
     );
     return;
   }
