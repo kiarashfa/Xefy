@@ -1,0 +1,229 @@
+---
+title: Kolkata Biryani
+subtitle: Mutton in a pale, lightly spiced gravy with fried potatoes, layered under saffron and kewra-scented rice, the Bengal biryani in which the potato is the signature.
+label: Bengal
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [braising, steaming]
+image:
+  src: images/recipes/kolkata-biryani.webp
+  alt: "A plate of pale yellow biryani rice with a whole potato, a boiled egg and pieces of meat"
+ingredients:
+  - id: mutton
+    ingredientRef: mutton
+    form: shoulder
+    amount: 600
+    unit: g
+    note: boneless, cut into large cubes
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 400
+    unit: g
+    note: peeled and cut into halves or quarters
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 150
+    unit: ml
+    consumedFraction: 0.15
+    consumedFractionNote: Most of the oil the potatoes are fried in stays in the pan and is discarded; a small share is absorbed into the potato surface.
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 300
+    unit: g
+    note: thinly sliced
+    portions:
+      - { id: onion-gravy, amount: 150, note: fried, for the gravy }
+      - { id: onion-garnish, amount: 150, note: fried, for layering }
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 70
+    unit: g
+    portions:
+      - { id: ghee-onion, amount: 20, note: to fry the onion }
+      - { id: ghee-rice, amount: 50, note: to layer and finish the rice }
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 150
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 8
+    unit: g
+    note: slit lengthways
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 3
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 15
+    unit: ml
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the gravy and rice.
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.3
+    unit: g
+  - id: saffron-milk
+    ingredientRef: milk
+    form: whole
+    amount: 60
+    unit: ml
+    note: warmed, to bloom the saffron
+  - id: kewra-water
+    ingredientRef: kewra-water
+    form: distilled
+    amount: 5
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 20
+    unit: g
+    portions:
+      - { id: salt-meat, amount: 8 }
+      - { id: salt-rice, amount: 12 }
+    consumedFraction: 0.5
+    consumedFractionNote: Blended across two uses. The seasoning in the gravy is eaten, but the rice-parboiling portion is only partly absorbed by the grains; most of it drains away with the water.
+  - id: gravy-water
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+    note: for the gravy
+  - id: boil-water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+    note: for parboiling the rice
+    consumedFraction: 0.03
+    consumedFractionNote: Almost all of the parboiling water is drained off and discarded; only what clings to the rinsed grains is eaten.
+steps:
+  - { componentRef: garam-masala, multiplier: 0.4 }
+  - { id: fry-potatoes, durationMin: 15, type: active, phase: prep }
+  - { id: fry-onions, durationMin: 15, type: active, phase: prep }
+  - { id: marinate-mutton, durationMin: 60, type: passive }
+  - { id: cook-mutton, durationMin: 40, type: active, phase: cook }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:cook-mutton", phase: rest }
+  - { id: bloom-saffron, durationMin: 5, type: "parallel-with:soak-rice", phase: prep }
+  - { id: parboil-rice, durationMin: 8, type: active, phase: cook }
+  - { id: layer-rice, durationMin: 10, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 30, type: passive }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The mutton gravy can be cooked a day ahead and reheated gently. The potatoes are best fried on the day, so they keep their crust.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: fry-potatoes
+      text: The potatoes are fried until golden before they meet the gravy, so that they keep their shape and a crisp edge through the long steam. Added raw to the pot they would break down into the sauce.
+  commonPitfalls:
+    - stepId: parboil-rice
+      text: The rice is parboiled only until it is still firm at the core, because it finishes in the steam over the mutton. Cooked through at this stage it turns sticky under the lid.
+---
+
+<Step id="fry-potatoes">
+  Heat the <Qty ref="frying-oil"/> in a wide pan and fry the <Qty ref="potato"/> over a
+  medium heat, turning them, until golden on all sides and just tender at the centre.
+  Lift out and drain on kitchen paper. This takes <Dur step="fry-potatoes"/>.
+</Step>
+
+<Step id="fry-onions">
+  Melt the <Qty ref="ghee-onion"/> in a heavy pan and fry the <Qty ref="onion-gravy"/>
+  and <Qty ref="onion-garnish"/> together over a medium heat, stirring often, for
+  <Dur step="fry-onions"/>, until deep golden brown. Lift out and drain, keeping the two
+  portions apart.
+</Step>
+
+<Step id="marinate-mutton">
+  Combine the <Qty ref="mutton"/> with the <Qty ref="yoghurt"/>, <Qty ref="ginger"/>,
+  <Qty ref="garlic"/>, <Qty ref="turmeric"/>, <Qty ref="kashmiri-chilli"/>, the
+  <Qty ref="lemon-juice"/>, the <Qty ref="salt-meat"/> and the fried
+  <Qty ref="onion-gravy"/>. Work the spices into the meat by hand, cover, and leave in the
+  refrigerator for <Dur step="marinate-mutton"/>.
+</Step>
+
+<Step id="cook-mutton">
+  Put the marinated mutton into a heavy pot with the <Qty ref="green-chilli"/>, the
+  <Qty ref="bay-leaf"/> and the <Qty ref="gravy-water"/>. Cover and simmer over a low
+  heat for <Dur step="cook-mutton"/>, stirring now and then, until the meat is tender and
+  the gravy has thickened around it.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> until the water runs clear. Cover it with cold water and
+  leave it to soak for <Dur step="soak-rice"/>, then drain.
+</Step>
+
+<Step id="bloom-saffron">
+  Warm the <Qty ref="saffron-milk"/> gently, add the <Qty ref="saffron"/> and set aside to
+  steep for <Dur step="bloom-saffron"/>. Stir in the <Qty ref="kewra-water"/> just before
+  use.
+</Step>
+
+<Step id="parboil-rice">
+  Bring the <Qty ref="boil-water"/> to the boil with the <Qty ref="salt-rice"/>. Add the
+  drained rice and boil for <Dur step="parboil-rice"/>, until the grains are still firm at
+  the core. Drain.
+</Step>
+
+<Step id="layer-rice">
+  Spread the mutton and its gravy across the base of a heavy, wide pot. Lay the fried
+  potatoes over the meat, then the drained rice on top. Scatter over the
+  <Qty ref="onion-garnish"/>, and drizzle the saffron milk and the
+  <Qty ref="ghee-rice"/> over the rice. Seal the lid tightly. This takes
+  <Dur step="layer-rice"/>.
+</Step>
+
+<Step id="steam-rice">
+  Set the sealed pot over the lowest heat and leave it undisturbed for
+  <Dur step="steam-rice"/>, so that the rice finishes in the steam of the mutton.
+</Step>
+
+<Step id="assemble">
+  Break the seal away from the heat and let the biryani rest briefly. Turn it out from the
+  bottom up, so that each portion holds mutton, potato and rice together. This takes
+  <Dur step="assemble"/>.
+</Step>

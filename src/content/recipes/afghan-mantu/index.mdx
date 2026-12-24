@@ -1,0 +1,186 @@
+---
+title: Mantu
+subtitle: Steamed dumplings of beef and onion, finished with a split pea and tomato sauce, garlic yoghurt and dried mint. One serving is a portion of dumplings with its sauces.
+label: Beef and split pea
+defaultServings: 4
+difficulty: Hard
+tags:
+  cuisine: [afghan]
+  course: [main-course]
+  method: [steaming]
+names:
+  notToBeConfusedWith:
+    - name: Uzbek manti
+      note: The large steamed dumpling of Uzbekistan, usually filled with lamb or beef and onion and served with yoghurt and herbs. Afghan mantu is also steamed and also served with yoghurt, but it is finished with a split pea and tomato sauce as well, which the Uzbek dish does not have.
+      slugRef: uzbek-manti
+    - name: Mantı
+      note: The small boiled Turkish dumpling of Kayseri, folded tiny and served under yoghurt and butter. Afghan mantu is much larger, steamed rather than boiled, and sauced with a split pea and tomato sauce.
+      slugRef: manti
+image:
+  src: images/recipes/afghan-mantu.webp
+  alt: "Steamed dumplings on a white plate under tomato sauce and spoonfuls of white yoghurt, sprinkled with dried herbs and red pepper"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 300
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 280 }
+      - { id: flour-bench, amount: 20, note: for rolling }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 120
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+    portions:
+      - { id: dough-salt, amount: 2 }
+      - { id: filling-salt, amount: 3 }
+      - { id: sauce-salt, amount: 2 }
+      - { id: yoghurt-salt, amount: 1 }
+  - id: beef
+    ingredientRef: beef-mince
+    form: raw
+    amount: 300
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 200
+    unit: g
+    portions:
+      - { id: filling-onion, amount: 120, note: finely chopped }
+      - { id: sauce-onion, amount: 80, note: finely chopped }
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    portions:
+      - { id: filling-coriander, amount: 10, note: finely chopped }
+      - { id: garnish-coriander, amount: 10, note: for scattering }
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+    portions:
+      - { id: yoghurt-garlic, amount: 4 }
+      - { id: sauce-garlic, amount: 6 }
+  - id: yellow-split-peas
+    ingredientRef: peas
+    form: yellow-split-dried
+    amount: 100
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 40
+    unit: g
+  - id: vegetable-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 300
+    unit: g
+  - id: dried-mint
+    ingredientRef: mint
+    form: dried
+    amount: 2
+    unit: g
+    note: for sprinkling
+steps:
+  - { id: make-dough, durationMin: 8, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: make-filling, durationMin: 10, type: "parallel-with:rest-dough", phase: prep }
+  - { id: cook-peas, durationMin: 40, type: "parallel-with:rest-dough", phase: cook }
+  - { id: make-yoghurt, durationMin: 3, type: "parallel-with:rest-dough", phase: prep }
+  - { id: fry-sauce, durationMin: 10, type: active, phase: cook }
+  - { id: shape, durationMin: 40, type: active, phase: prep }
+  - { id: steam, durationMin: 20, type: active, phase: cook }
+  - { id: assemble, durationMin: 4, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The split peas and the sauce can be made a day ahead and reheated gently with a little water. The yoghurt keeps covered in the fridge. Shape the dumplings close to steaming, since the filled wrappers soften as they wait.
+  freezable: true
+  freezeInstructions: Freeze the shaped, uncooked dumplings on a floured tray until firm, then bag them. Steam directly from frozen, allowing a few minutes more under the lid.
+  reheatInstructions: Reheat the sauce gently and steam the leftover dumplings again until hot through. Do not microwave the yoghurt, which separates.
+notes:
+  techniqueRationale:
+    - stepId: fry-sauce
+      text: The tomato paste is cooked in the oil until the oil separates from it before the peas go in. That removes the raw, sharp edge of the tomato, and it is what gives the split pea sauce its colour.
+  commonPitfalls:
+    - stepId: steam
+      text: The filled dumplings must not touch, or they fuse into a single mass in the steamer. Lay them apart on the steamer tray and oil the tray lightly first.
+---
+
+<Step id="make-dough">
+  Combine the <Qty ref="flour-dough"/>, <Qty ref="water"/> and <Qty ref="dough-salt"/> in a
+  bowl and bring together into a firm dough. Knead for <Dur step="make-dough"/> until smooth.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough and rest it for <Dur step="rest-dough"/> at room temperature, until it has
+  relaxed and springs back slowly when pressed.
+</Step>
+
+<Step id="make-filling">
+  Combine the <Qty ref="beef"/>, <Qty ref="filling-onion"/>, <Qty ref="filling-coriander"/>,
+  <Qty ref="black-pepper"/>, <Qty ref="turmeric"/> and <Qty ref="filling-salt"/> in a bowl
+  and mix for <Dur step="make-filling"/>, until the mince is evenly seasoned and holds
+  together.
+</Step>
+
+<Step id="cook-peas">
+  Rinse the <Qty ref="yellow-split-peas"/>, put them in a pan with plenty of water and simmer
+  for <Dur step="cook-peas"/>, until they are soft and begin to break apart. Drain them well.
+</Step>
+
+<Step id="make-yoghurt">
+  Stir the <Qty ref="yoghurt"/> with the <Qty ref="yoghurt-garlic"/> and
+  <Qty ref="yoghurt-salt"/> for <Dur step="make-yoghurt"/>, until smooth.
+</Step>
+
+<Step id="fry-sauce">
+  Heat the <Qty ref="vegetable-oil"/> in a pan. Fry the <Qty ref="sauce-onion"/> and
+  <Qty ref="sauce-garlic"/> for a few minutes, then stir in the <Qty ref="tomato-puree"/> and
+  cook until the oil separates from it. Add the drained peas and the <Qty ref="sauce-salt"/>,
+  mash roughly, and cook for <Dur step="fry-sauce"/>, until thick enough to spoon.
+</Step>
+
+<Step id="shape">
+  Roll the dough out on a surface dusted with the <Qty ref="flour-bench"/> until thin, and cut
+  it into rounds. Place a spoonful of filling in the middle of each round, bring the edges up
+  together over the filling and pinch them closed into a small pouch. Set the shaped mantu on
+  a floured tray, apart from one another, for <Dur step="shape"/>.
+</Step>
+
+<Step id="steam">
+  Oil the steamer tray lightly and lay the mantu on it, spaced apart. Steam over boiling water,
+  covered, for <Dur step="steam"/>, until the dough is cooked through and the filling is hot.
+</Step>
+
+<Step id="assemble">
+  Spread the yoghurt over warmed plates, then set the mantu on top. Spoon the split pea sauce
+  over the dumplings, sprinkle with the <Qty ref="dried-mint"/> and scatter the
+  <Qty ref="garnish-coriander"/> over the top.
+</Step>

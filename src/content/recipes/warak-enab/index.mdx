@@ -1,0 +1,154 @@
+---
+title: Warak Enab
+subtitle: Fine vine leaves rolled thin around lamb, rice, herbs and allspice and cooked in a pot with lemon and garlic; a serving is a share of the pot, not a single roll.
+label: Lamb and lemon, Levantine
+defaultServings: 3
+difficulty: Hard
+tags:
+  cuisine: [levantine]
+  course: [main-course]
+  method: [simmering]
+names:
+  notToBeConfusedWith:
+    - name: Dolmades
+      note: The Greek vine-leaf roll. Dolmades are usually olive-oil based and rolled larger; warak enab is rolled much thinner and cooked with lemon and often lamb.
+      slugRef: dolmades
+    - name: Iraqi dolma
+      note: The Iraqi vine-leaf roll of lamb and rice, cooked in a deep pot of tomato sauce with tamarind and pomegranate molasses. Warak enab is finished with lemon rather than a tomato sauce.
+      slugRef: iraqi-dolma
+    - name: Tolma
+      note: The Armenian stuffed dish, usually a meat and rice roll cooked in a butter and tomato broth. Warak enab is the Levantine roll, finished with lemon.
+      slugRef: tolma
+    - name: Mahshi kromb
+      note: The Egyptian rice and herb roll made with cabbage leaves rather than vine leaves, cooked in a tomato and lemon sauce. The filling is close; the wrapping and the sauce differ.
+      slugRef: egyptian-mahshi
+  searchOnly: ["warak einab", "warak inab", "warak enab", "stuffed grape leaves", "lebanese stuffed grape leaves", "syrian stuffed vine leaves"]
+image:
+  src: images/recipes/warak-enab.webp
+  alt: "Thin rolled vine leaves piled on a plate with a pink rose border"
+ingredients:
+  - id: vine-leaves
+    ingredientRef: vine-leaves
+    form: brined
+    amount: 250
+    unit: g
+    note: drained, rinsed, and the smallest, thinnest leaves chosen
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 200
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 150
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 80
+    unit: g
+    note: grated
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 30
+    unit: g
+    note: finely chopped
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 15
+    unit: g
+    note: finely chopped
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 150
+    unit: ml
+    portions:
+      - { id: lemon-filling, amount: 30 }
+      - { id: lemon-pot, amount: 120 }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: peeled and left whole
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    note: for the pot
+steps:
+  - { id: rinse-leaves, durationMin: 15, type: active, phase: prep }
+  - { id: make-filling, durationMin: 12, type: "parallel-with:rinse-leaves", phase: prep }
+  - { id: roll-warak, durationMin: 70, type: active, phase: prep }
+  - { id: simmer-warak, durationMin: 60, type: passive }
+  - { id: rest-warak, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: Warak enab keeps well for a day. Keep the rolls in their lemon broth in the refrigerator, and reheat them gently before serving.
+  freezable: true
+  freezeInstructions: Freeze the cooked rolls in their broth for up to three months. Thaw in the refrigerator before reheating gently on the stove.
+  reheatInstructions: Reheat covered over a low heat with a splash of water, until the lamb is hot through.
+notes:
+  techniqueRationale:
+    - stepId: simmer-warak
+      text: The rolls are packed tight in the pot with the garlic between them and cook in a lemon broth. The lemon softens the leaf and sharpens the filling; a rolling boil would tear the thin leaves.
+  commonPitfalls:
+    - stepId: roll-warak
+      text: A thin leaf tears at the stem end if it is overfilled. Use a smaller spoonful than for thicker leaves and roll slowly, so the rolls stay fine and even.
+---
+
+<Step id="rinse-leaves">
+  Rinse the <Qty ref="vine-leaves"/> under running water to take off the brine, then soak
+  them in warm water for a few minutes until they loosen. Drain and pat dry, and cut away the
+  stem end of each leaf.
+</Step>
+
+<Step id="make-filling">
+  Put the <Qty ref="lamb"/>, the <Qty ref="rice"/>, the <Qty ref="onion"/>, the
+  <Qty ref="parsley"/>, the <Qty ref="mint"/>, the <Qty ref="allspice"/>, the
+  <Qty ref="cinnamon"/>, the <Qty ref="salt"/>, the <Qty ref="pepper"/> and the
+  <Qty ref="lemon-filling"/> in a bowl, and knead until the mixture is even and sticky.
+</Step>
+
+<Step id="roll-warak">
+  Lay a leaf flat, veined side up, and place a very small spoonful of filling at the stem end.
+  Fold in the sides, then roll tightly into a slim cigar, pressing as you go. Pack the rolls
+  seam side down, close together, so they stay thin and even.
+</Step>
+
+<Step id="simmer-warak">
+  Line a wide, heavy pot with the spare leaves and scatter the <Qty ref="garlic"/> between the
+  layers. Pack in the rolls in tight rows. Pour over the <Qty ref="lemon-pot"/> and the
+  <Qty ref="water"/>, lay a plate on top to hold them down, cover and simmer gently for
+  <Dur step="simmer-warak"/>, until the lamb and the rice are cooked through.
+</Step>
+
+<Step id="rest-warak">
+  Take the pot off the heat and leave the rolls, covered, for <Dur step="rest-warak"/> so the
+  broth settles. Serve warm, with the broth spooned over.
+</Step>

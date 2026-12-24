@@ -1,0 +1,126 @@
+---
+label: Stuffed vegetable
+defaultServings: 4
+difficulty: Hard
+ingredients:
+  - id: pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 400
+    unit: g
+    note: halved lengthways and seeded
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: tops cut off and the flesh scooped out
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 400
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 150
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: grated
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 30
+    unit: g
+    note: finely chopped
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped
+  - id: mint
+    ingredientRef: mint
+    form: dried
+    amount: 3
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 40
+    unit: g
+    note: melted, for the broth
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 30
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper-ground
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 500
+    unit: ml
+    note: for the broth
+steps:
+  - { id: prepare-vegetables, durationMin: 15, type: active, phase: prep }
+  - { id: make-filling, durationMin: 12, type: "parallel-with:prepare-vegetables", phase: prep }
+  - { id: stuff-vegetables, durationMin: 20, type: active, phase: prep }
+  - { id: simmer-tolma, durationMin: 60, type: passive }
+  - { id: rest-tolma, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: The filling can be mixed a day ahead and kept covered in the refrigerator. The stuffed vegetables are best cooked the same day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: simmer-tolma
+      text: The stuffed vegetables stand in a shallow broth so the filling steams from the bottom while the outside softens. A rolling boil would break down the tomato skin before the lamb is cooked.
+  commonPitfalls:
+    - stepId: stuff-vegetables
+      text: A pepper or tomato filled to the brim splits as the rice swells. Fill to the rim and no higher, and pack the vegetables close so they stand upright in the pot.
+---
+
+<Step id="prepare-vegetables">
+  Halve the <Qty ref="pepper"/> lengthways and seed them. Cut the tops off the
+  <Qty ref="tomato"/> and scoop out the flesh, keeping the flesh for the broth.
+</Step>
+
+<Step id="make-filling">
+  Put the <Qty ref="lamb"/>, the <Qty ref="rice"/>, the <Qty ref="onion"/>, the
+  <Qty ref="parsley"/>, the <Qty ref="dill"/>, the <Qty ref="mint"/>, the <Qty ref="salt"/> and
+  the <Qty ref="pepper-ground"/> in a bowl, and knead thoroughly until the mixture is sticky
+  and even.
+</Step>
+
+<Step id="stuff-vegetables">
+  Fill each pepper half and each tomato to the rim with the filling, and pack them close
+  together, upright, in a heavy pot. Replace the tomato tops.
+</Step>
+
+<Step id="simmer-tolma">
+  Stir the <Qty ref="butter"/>, the <Qty ref="tomato-puree"/> and the reserved tomato flesh
+  into the <Qty ref="water"/> and pour it around the vegetables. Lay a plate on top to hold them
+  down, cover and simmer gently for <Dur step="simmer-tolma"/>, until the vegetables are soft
+  and the rice is cooked through.
+</Step>
+
+<Step id="rest-tolma">
+  Take the pot off the heat and leave the vegetables, covered, for <Dur step="rest-tolma"/>.
+  Serve warm, with the broth spooned over.
+</Step>

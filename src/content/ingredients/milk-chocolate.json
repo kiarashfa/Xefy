@@ -1,0 +1,63 @@
+{
+  "id": "milk-chocolate",
+  "name": "Milk Chocolate",
+  "proseName": "milk chocolate",
+  "category": "confectionery",
+  "animalOrigin": "dairy",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": [
+    "dairy"
+  ],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "167587",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/167587/nutrients",
+      "nutritionPer100g": {
+        "kcal": 535,
+        "protein": 7.65,
+        "fat": 29.66,
+        "carbs": 59.4,
+        "fiber": 3.4,
+        "sugars": 51.5,
+        "calcium": 189,
+        "iron": 2.35,
+        "magnesium": 63,
+        "phosphorus": 208,
+        "potassium": 372,
+        "sodium": 79,
+        "zinc": 2.3,
+        "copper": 0.491,
+        "manganese": 0.471,
+        "seleniumMcg": 4.5,
+        "vitaminC": 0,
+        "thiamin": 0.112,
+        "riboflavin": 0.298,
+        "niacin": 0.386,
+        "vitaminB6": 0.036,
+        "folateMcg": 11,
+        "choline": 46.1,
+        "vitaminB12Mcg": 0.75,
+        "vitaminAMcg": 59,
+        "vitaminE": 0.51,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 5.7,
+        "saturatedFat": 18.509,
+        "monounsaturatedFat": 7.186,
+        "polyunsaturatedFat": 1.376,
+        "cholesterol": 23
+      },
+      "density": {
+        "gPerCup": 100,
+        "densitySource": "estimated",
+        "densityClass": "nut-chopped"
+      },
+      "sourceNote": "USDA publishes milk chocolate candy as a whole record, with its household measure taken from chocolate chips. Recipes use it chopped or in pieces, so the volume figure comes from the chopped-solids class rather than the chips measure. Figures are for the candy bar product, not a cooking chocolate."
+    }
+  ],
+  "image": "images/ingredients/milk-chocolate-thumb.webp"
+}

@@ -1,0 +1,132 @@
+---
+title: Uzbek Manti
+subtitle: Large lamb and onion dumplings, folded from squares of thin dough and steamed in tiers, served with yoghurt and herbs. One serving is a portion of dumplings with yoghurt.
+label: Lamb and onion
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [central-asian]
+  course: [main-course]
+  method: [steaming]
+names:
+  notToBeConfusedWith:
+    - name: Mantı
+      note: The small Turkish dumpling of Kayseri, folded tiny and boiled, then served under yoghurt and melted butter. It is not the Uzbek dish. Uzbek manti is large, steamed in a multi-level pot, and finished with yoghurt and herbs rather than butter.
+      slugRef: manti
+    - name: Afghan mantu
+      note: A steamed dumpling of Afghanistan that is often given the same name. Afghan mantu is filled with beef or lamb and onion, like this dish, but it is finished with a yellow split pea and tomato sauce as well as the yoghurt. This dish is served with yoghurt and herbs alone.
+      slugRef: afghan-mantu
+image:
+  src: images/recipes/uzbek-manti.webp
+  alt: "Four large folded steamed dumplings on a blue and white Uzbek plate"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 400
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 380 }
+      - { id: flour-bench, amount: 20, note: for rolling }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+    portions:
+      - { id: dough-salt, amount: 4 }
+      - { id: filling-salt, amount: 4 }
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 400
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 300
+    unit: g
+    note: finely chopped
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 10
+    unit: ml
+    note: for greasing the steamer
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 250
+    unit: g
+    note: to serve
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped, to serve
+steps:
+  - { id: make-dough, durationMin: 10, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: make-filling, durationMin: 8, type: "parallel-with:rest-dough", phase: prep }
+  - { id: shape, durationMin: 45, type: active, phase: prep }
+  - { id: steam, durationMin: 45, type: active, phase: cook }
+  - { id: serve, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The filling can be mixed a day ahead and kept covered in the fridge. Shape the manti on the day, since the filled squares soften and stick together as they wait.
+  freezable: true
+  freezeInstructions: Freeze the shaped, uncooked manti on a floured tray until firm, then bag them. Steam directly from frozen, allowing a few minutes more under the lid before the first tier is lifted.
+  reheatInstructions: Steam the leftover manti again until they are hot through. A microwave makes the dough rubbery.
+notes:
+  techniqueRationale:
+    - stepId: steam
+      text: Manti are steamed rather than boiled, which keeps the juices of the onion and the lamb inside the dough. Boiling would let them leach into the water, and steaming also keeps the dumplings intact on the tiers.
+  commonPitfalls:
+    - stepId: shape
+      text: Dough rolled thicker than paper-thin turns heavy and stays raw in the centre. Roll it thin enough to see the work surface through it, and keep the squares covered until each one is filled.
+---
+
+<Step id="make-dough">
+  Combine the <Qty ref="flour-dough"/>, <Qty ref="water"/> and <Qty ref="dough-salt"/> in a
+  bowl and bring together into a firm dough. Knead for <Dur step="make-dough"/> until smooth.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough and rest it for <Dur step="rest-dough"/> at room temperature, until it has
+  relaxed enough to roll without springing back.
+</Step>
+
+<Step id="make-filling">
+  Combine the <Qty ref="lamb"/>, <Qty ref="onion"/>, <Qty ref="black-pepper"/> and
+  <Qty ref="filling-salt"/> in a bowl and mix for <Dur step="make-filling"/>, until evenly
+  seasoned. Do not pack the mixture down: the onion is what keeps the filling juicy.
+</Step>
+
+<Step id="shape">
+  Roll the rested dough out on a surface dusted with the <Qty ref="flour-bench"/> until thin,
+  and cut it into squares about <Len cm={8}/> by <Len cm={10}/>. Place a spoonful of filling in
+  the centre of each square, then fold the sides up around the filling and pinch the edges
+  together over it. Set the manti on a floured tray, apart from one another, as you go. Allow
+  <Dur step="shape"/> for the whole batch.
+</Step>
+
+<Step id="steam">
+  Brush the tiers of a multi-level steamer, or the tray of an ordinary steamer, lightly with the
+  <Qty ref="oil"/>, then lay the manti on them, spaced apart. Set the steamer over boiling water, cover, and cook for
+  <Dur step="steam"/>, until the dough is cooked through and the filling is hot.
+</Step>
+
+<Step id="serve">
+  Serve the manti hot, with the <Qty ref="yoghurt"/> spooned alongside or over the top, and
+  scatter the <Qty ref="coriander"/> over them.
+</Step>

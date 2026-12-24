@@ -1,0 +1,182 @@
+---
+title: Murtabak
+subtitle: A thin, ghee-fried dough folded round spiced minced beef, onion and beaten egg, then fried until the edges crisp. One serving is one square of murtabak.
+label: Beef
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [malaysian]
+  course: [main-course]
+  method: [pan-frying]
+names:
+  notToBeConfusedWith:
+    - name: Martabak
+      note: The Indonesian and Brunei spelling for a related family of stuffed pancakes, with its own fillings and dough. Murtabak here is the Malaysian form, folded thin round a spiced beef and egg filling and fried on a griddle.
+image:
+  src: images/recipes/murtabak.webp
+  alt: "Square pieces of fried filled flatbread showing an egg and green herb filling, with lemon wedges and green chillies"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 300
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 280 }
+      - { id: flour-bench, amount: 20, note: for rolling }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    portions:
+      - { id: dough-egg, amount: 50 }
+      - { id: filling-egg, amount: 50, note: beaten }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+    portions:
+      - { id: dough-salt, amount: 2 }
+      - { id: filling-salt, amount: 2 }
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 60
+    unit: g
+    portions:
+      - { id: dough-ghee, amount: 20 }
+      - { id: pan-ghee, amount: 40, note: for frying }
+  - id: beef
+    ingredientRef: beef-mince
+    form: raw
+    amount: 400
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+    note: crushed
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 8
+    unit: g
+    note: grated
+  - id: curry-powder
+    ingredientRef: curry-powder
+    form: ground
+    amount: 10
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    portions:
+      - { id: filling-coriander, amount: 10, note: finely chopped }
+      - { id: garnish-coriander, amount: 10, note: for scattering }
+  - id: cucumber
+    ingredientRef: cucumber
+    form: peeled
+    amount: 150
+    unit: g
+    note: sliced, to serve
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: "Editorial estimate. Most of the oil stays in the pan, and a small share is absorbed into the outside of the bread."
+steps:
+  - { id: make-dough, durationMin: 10, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: cook-filling, durationMin: 12, type: "parallel-with:rest-dough", phase: cook }
+  - { id: cool-filling, durationMin: 10, type: passive }
+  - { id: fold-murtabak, durationMin: 30, type: active, phase: prep }
+  - { id: fry-murtabak, durationMin: 12, type: active, phase: cook }
+  - { id: serve, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The filling can be cooked a day ahead and kept covered in the fridge. The dough also keeps covered overnight, but the folded murtabak should be fried on the day, since the filled dough softens as it waits.
+  freezable: true
+  freezeInstructions: Freeze the folded, unfried murtabak in layers separated by baking paper, until firm. Fry from frozen over a gentler heat, allowing a few minutes more so the filling heats through.
+  reheatInstructions: Reheat leftover murtabak in a dry pan over a medium heat, turning once, until hot through and crisp again. A microwave makes the dough soft and chewy.
+notes:
+  techniqueRationale:
+    - stepId: rest-dough
+      text: The dough rests until it is elastic but not tight, which is what lets it be stretched thin enough to fold round the filling without tearing.
+  commonPitfalls:
+    - stepId: fry-murtabak
+      text: The egg in the filling sets in the pan rather than running out, so the murtabak must be fried over a steady heat, turned once, and not left to scorch on one side before the other has set.
+---
+
+<Step id="make-dough">
+  Combine the <Qty ref="flour-dough"/>, <Qty ref="water"/>, <Qty ref="dough-egg"/>,
+  <Qty ref="dough-salt"/> and <Qty ref="dough-ghee"/> in a bowl and bring together into a
+  soft, sticky dough. Knead for <Dur step="make-dough"/>, until smooth and elastic.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough and rest it for <Dur step="rest-dough"/> at room temperature, until it has
+  relaxed and stretches without tearing.
+</Step>
+
+<Step id="cook-filling">
+  Heat a spoonful of the <Qty ref="frying-oil"/> in a pan. Fry the <Qty ref="beef"/> and
+  <Qty ref="onion"/> over a medium heat for <Dur step="cook-filling"/>, breaking up the mince,
+  until the beef is cooked and the onion is soft. Stir in the <Qty ref="garlic"/>,
+  <Qty ref="ginger"/>, <Qty ref="curry-powder"/> and <Qty ref="black-pepper"/> for a minute
+  more, then take off the heat and stir in the <Qty ref="spring-onion"/>,
+  <Qty ref="filling-coriander"/> and <Qty ref="filling-salt"/>.
+</Step>
+
+<Step id="cool-filling">
+  Spread the cooked filling on a plate and leave it to cool for <Dur step="cool-filling"/>,
+  until it is no longer hot enough to set the egg on contact.
+</Step>
+
+<Step id="fold-murtabak">
+  Divide the dough into pieces, one for each murtabak, and roll each piece on a surface dusted
+  with the <Qty ref="flour-bench"/> until very thin, then stretch it wider. Spread a portion
+  of the filling over the centre and pour a spoonful of the <Qty ref="filling-egg"/> over it.
+  Fold the sides of the dough in over the filling to make a flat parcel, then fold it again into
+  a square. Keep the folded pieces covered until frying. Allow <Dur step="fold-murtabak"/> for
+  the batch.
+</Step>
+
+<Step id="fry-murtabak">
+  Melt the <Qty ref="pan-ghee"/> with the <Qty ref="frying-oil"/> in a large, flat pan over a
+  medium heat. Lay the folded murtabak in the pan, seam side down, and fry for
+  <Dur step="fry-murtabak"/>, turning once, until both sides are golden and the egg is set
+  through.
+</Step>
+
+<Step id="serve">
+  Cut each murtabak into squares and serve hot, with the <Qty ref="cucumber"/> and the
+  <Qty ref="garnish-coriander"/> scattered over. Allow <Dur step="serve"/> for the plating.
+</Step>

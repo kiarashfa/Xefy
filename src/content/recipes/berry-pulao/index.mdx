@@ -1,0 +1,232 @@
+---
+title: Berry Pulao
+subtitle: Basmati layered over spiced chicken and finished with glossy dried barberries and toasted almonds, the Mumbai version of zereshk polo.
+label: Parsi
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [steaming, braising]
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 600
+    unit: g
+    note: boneless, skinless, cut into large pieces
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: thinly sliced
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 100
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: crushed to a paste
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed to a paste
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 60
+    unit: g
+    portions:
+      - { id: ghee-onion, amount: 25, note: to fry the onion }
+      - { id: ghee-glaze, amount: 15, note: to glaze the barberries and almonds }
+      - { id: ghee-rice, amount: 20, note: to finish the rice }
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the cooking liquid and rice.
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the cooking liquid and rice.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the cooking liquid and rice.
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the cooking liquid and rice.
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 300
+    unit: ml
+  - id: barberries
+    ingredientRef: barberries
+    form: dried
+    amount: 40
+    unit: g
+    note: picked over and rinsed
+  - id: almonds
+    ingredientRef: almonds
+    form: blanched
+    amount: 30
+    unit: g
+    note: slivered
+  - id: caster-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 15
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: boil-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 20
+    unit: g
+    portions:
+      - { id: salt-chicken, amount: 6 }
+      - { id: salt-rice, amount: 14 }
+    consumedFraction: 0.5
+    consumedFractionNote: Blended across two uses. The seasoning on the chicken is eaten, but the rice-parboiling portion is only partly absorbed by the grains; most of it drains away with the water.
+  - id: boil-water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+    note: for parboiling the rice
+    consumedFraction: 0.03
+    consumedFractionNote: Almost all of the parboiling water is drained off and discarded; only what clings to the rinsed grains is eaten.
+  - id: saffron-water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: to bloom the saffron
+    consumedFraction: 1
+    consumedFractionNote: A small volume fully absorbed into the rice.
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.3
+    unit: g
+steps:
+  - { id: fry-onions, durationMin: 15, type: active, phase: prep }
+  - { id: marinate-chicken, durationMin: 60, type: passive }
+  - { id: soak-barberries, durationMin: 15, type: "parallel-with:marinate-chicken", phase: prep }
+  - { id: cook-chicken, durationMin: 30, type: active, phase: cook }
+  - { id: glaze-barberries, durationMin: 6, type: "parallel-with:cook-chicken", phase: cook }
+  - { id: parboil-rice, durationMin: 8, type: "parallel-with:cook-chicken", phase: cook }
+  - { id: layer-rice, durationMin: 8, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 25, type: passive }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken can be cooked a day ahead and kept in its sauce. Reheat it gently while the rice parboils, and glaze the barberries on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: glaze-barberries
+      text: The barberries are glazed in ghee and sugar for a moment rather than simmered, because they are dried and scorch quickly. A short glaze keeps them whole, glossy and sharp, which is what balances the sweetness of the rice.
+  commonPitfalls:
+    - stepId: parboil-rice
+      text: Rice cooked fully at this stage turns soft under the steam that follows. It only needs to be cooked to about two-thirds, firm at the core, so it finishes correctly over the chicken.
+---
+
+<Step id="fry-onions">
+  Heat the <Qty ref="ghee-onion"/> in a wide, heavy pan and fry the <Qty ref="onion"/>
+  over a medium heat, stirring often, for <Dur step="fry-onions"/>, until deep golden
+  brown. Lift out about half and reserve it for the layer, leaving the rest in the pan
+  for the chicken.
+</Step>
+
+<Step id="marinate-chicken">
+  Combine the <Qty ref="chicken"/> with the <Qty ref="yoghurt"/>, <Qty ref="ginger"/>,
+  <Qty ref="garlic"/>, <Qty ref="turmeric"/>, <Qty ref="kashmiri-chilli"/>, the
+  <Qty ref="black-pepper"/> and the <Qty ref="salt-chicken"/>. Cover and leave in the
+  refrigerator for <Dur step="marinate-chicken"/>, so the spices and yoghurt take hold.
+</Step>
+
+<Step id="soak-barberries">
+  Rinse the <Qty ref="barberries"/> in cold water and leave them to soften in a little
+  warm water for <Dur step="soak-barberries"/>. Drain well.
+</Step>
+
+<Step id="cook-chicken">
+  Add the marinated chicken to the onions in the pan, with the <Qty ref="cinnamon"/>,
+  <Qty ref="cardamom"/>, <Qty ref="cloves"/>, <Qty ref="bay-leaf"/> and the
+  <Qty ref="stock"/>. Simmer, uncovered, over a medium heat for
+  <Dur step="cook-chicken"/>, until the chicken is cooked through and the sauce has
+  thickened to a loose gravy.
+</Step>
+
+<Step id="glaze-barberries">
+  Melt the <Qty ref="ghee-glaze"/> in a small pan, add the <Qty ref="almonds"/> and fry
+  until pale gold, then add the drained <Qty ref="barberries"/> and the
+  <Qty ref="caster-sugar"/>. Stir over a moderate heat for <Dur step="glaze-barberries"/>,
+  until glossy and just softened. Take off the heat at once.
+</Step>
+
+<Step id="parboil-rice">
+  Rinse the <Qty ref="rice"/> until the water runs clear. Bring the
+  <Qty ref="boil-water"/> to the boil with the <Qty ref="salt-rice"/>, add the rice and
+  boil for <Dur step="parboil-rice"/>, until the grains are still firm at the core. Drain
+  in a fine sieve.
+</Step>
+
+<Step id="layer-rice">
+  Spread the chicken and its gravy across the base of a heavy, wide pot. Mound the
+  drained rice over the top and scatter over the reserved onion. Bloom the
+  <Qty ref="saffron"/> in the hot <Qty ref="saffron-water"/> and drizzle it over the rice
+  with the <Qty ref="ghee-rice"/>. Seal tightly. This takes <Dur step="layer-rice"/>.
+</Step>
+
+<Step id="steam-rice">
+  Set the sealed pot over the lowest heat and leave it undisturbed for
+  <Dur step="steam-rice"/>, so that the rice finishes in the steam of the chicken.
+</Step>
+
+<Step id="assemble">
+  Break the seal away from the heat. Turn the rice out from the bottom up, so that the
+  chicken and rice come together in each portion, and spoon the glazed barberries and
+  almonds over the top. This takes <Dur step="assemble"/>.
+</Step>

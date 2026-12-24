@@ -1,0 +1,70 @@
+---
+label: Connecticut
+defaultServings: 4
+difficulty: Easy
+ingredients:
+  - id: lobster
+    ingredientRef: lobster
+    form: cooked
+    amount: 450
+    unit: g
+    note: picked meat, from the tail and claws
+  - id: butter-dressing
+    ingredientRef: butter
+    form: unsalted
+    amount: 100
+    unit: g
+    note: melted
+  - id: lemon
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 1
+    unit: g
+  - id: buns
+    ingredientRef: hot-dog-buns
+    form: plain
+    amount: 170
+    unit: g
+    note: split-top buns
+  - id: butter-for-buns
+    ingredientRef: butter
+    form: unsalted
+    amount: 20
+    unit: g
+    note: for toasting the buns
+steps:
+  - { id: prep-lobster, durationMin: 5, type: active, phase: prep }
+  - { id: warm-lobster, durationMin: 4, type: active, phase: cook }
+  - { id: butter-buns, durationMin: 5, type: active, phase: cook }
+  - { id: fill-rolls, durationMin: 2, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The lobster can be cooked and picked a day ahead and kept cold. Warm it in the butter just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+---
+
+<Step id="prep-lobster">
+  Cut the <Qty ref="lobster"/> into bite-sized chunks. This takes <Dur step="prep-lobster"/>.
+</Step>
+
+<Step id="warm-lobster">
+  Melt the <Qty ref="butter-dressing"/> in a saucepan over a low heat. Add the lobster and turn it in the
+  butter for <Dur step="warm-lobster"/>, until just warmed through. Do not let it boil. Take the pan off the
+  heat and stir in the <Qty ref="lemon"/> and the <Qty ref="salt"/>.
+</Step>
+
+<Step id="butter-buns">
+  Split the <Qty ref="buns"/> along the top without cutting through the sides. Melt the
+  <Qty ref="butter-for-buns"/> in a frying pan and toast the buns cut side down in it for
+  <Dur step="butter-buns"/>, until golden.
+</Step>
+
+<Step id="fill-rolls">
+  Spoon the warm lobster and its butter into the buns, and serve at once, while the bread is still hot.
+</Step>

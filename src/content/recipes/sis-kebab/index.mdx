@@ -1,0 +1,95 @@
+---
+title: Şiş Kebap
+subtitle: Lamb cubes marinated in onion juice, olive oil and oregano, threaded onto metal skewers and grilled over a hot charcoal fire.
+description: "Şiş kebap made the Turkish way: lean lamb leg cut into cubes and marinated for an hour or two in the juice of grated onion, olive oil, dried oregano, black pepper and salt, then threaded onto flat metal skewers and grilled hot. Two skewers is one serving."
+label: Onion-juice marinade
+defaultServings: 3
+difficulty: Easy
+tags:
+  cuisine: [turkish]
+  course: [main-course]
+  method: [grilling]
+names:
+  searchOnly: ["sis kebap", "sis kebab", "siş kebap"]
+  notToBeConfusedWith:
+    - name: Adana kebab
+      note: Also a Turkish grilled lamb dish, but the meat is minced by hand and pressed onto a flat skewer. Şiş kebap is whole lamb cut into cubes and threaded piece by piece.
+      slugRef: adana-kebab
+image:
+  src: images/recipes/sis-kebab.webp
+  alt: "Five thin skewers of grilled lamb cubes on a white plate"
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-leg
+    form: raw
+    amount: 500
+    unit: g
+    note: lean, cut into cubes
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: grated, with only the juice kept
+    consumedFraction: 0.7
+    consumedFractionNote: "The squeezed pulp is discarded and only the juice goes into the marinade. The share of the onion lost is an editorial estimate."
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 40
+    unit: ml
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 2
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+steps:
+  - { id: marinate-mix, durationMin: 10, type: active, phase: prep }
+  - { id: marinate, durationMin: 120, type: passive }
+  - { id: skewer, durationMin: 8, type: active, phase: prep }
+  - { id: grill, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The marinated lamb keeps, covered and refrigerated, for up to a day. Skewer and grill it just before serving.
+  freezable: true
+  freezeInstructions: Freeze the marinated lamb in a sealed bag. Thaw it fully in the refrigerator before skewering and grilling.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: marinate-mix
+      text: Only the juice of the onion goes into the marinade. It flavours and softens the surface of the lamb without leaving bits of onion that would scorch on the grill.
+  commonPitfalls:
+    - stepId: grill
+      text: Lamb cubes cooked over a fire that is too gentle take on a grey crust before they brown. Keep the grate hot, and turn the skewers often so each side colours evenly.
+---
+
+<Step id="marinate-mix">
+  Grate the <Qty ref="onion"/> and squeeze it hard, keeping only the juice. Mix the juice
+  with the <Qty ref="oil"/>, <Qty ref="oregano"/>, <Qty ref="pepper"/> and <Qty ref="salt"/>
+  in a wide bowl, then add the <Qty ref="lamb"/> and turn it in the marinade for
+  <Dur step="marinate-mix"/>, until every cube is coated.
+</Step>
+
+<Step id="marinate">
+  Cover the bowl and leave the lamb in the refrigerator for <Dur step="marinate"/>.
+</Step>
+
+<Step id="skewer">
+  Thread the cubes onto flat metal skewers, leaving a small gap between pieces so the heat
+  reaches each side. Work for <Dur step="skewer"/> in total.
+</Step>
+
+<Step id="grill">
+  Grill the skewers over a hot charcoal fire, with the grate at about
+  <Temp c={250}/>–<Temp c={280}/>, turning them often for <Dur step="grill"/>. Cook until
+  the edges are well browned and the centre of the lamb reaches <Temp c={63}/>.
+</Step>

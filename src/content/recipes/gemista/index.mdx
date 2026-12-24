@@ -1,0 +1,135 @@
+---
+title: Gemista
+subtitle: Ripe tomatoes and green peppers hollowed and stuffed with rice, herbs and olive oil, then baked until the rice is tender; a serving is a share of the tray, not a single vegetable.
+label: Rice and herb
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [greek]
+  course: [main-course]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Dolmades
+      note: The Greek vine-leaf roll with a similar rice and herb filling. Dolmades wrap the filling in a leaf; gemista hollow out the vegetable and fill it.
+      slugRef: dolmades
+  searchOnly: ["yemista", "gemista", "stuffed tomatoes and peppers", "greek stuffed vegetables"]
+image:
+  src: images/recipes/gemista.webp
+  alt: "A stuffed tomato and green pepper, filled with rice, on a white plate with roast potato wedges"
+ingredients:
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 1000
+    unit: g
+    note: firm, ripe, about eight of a size
+  - id: pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 400
+    unit: g
+    note: four peppers, tops cut off and seeded
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 100
+    unit: ml
+    portions:
+      - { id: oil-filling, amount: 40 }
+      - { id: oil-tray, amount: 60 }
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 40
+    unit: g
+    note: finely chopped
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper-ground
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+    note: poured into the tray
+steps:
+  - { id: prepare-vegetables, durationMin: 15, type: active, phase: prep }
+  - { id: make-filling, durationMin: 12, type: "parallel-with:prepare-vegetables", phase: prep }
+  - { id: stuff-vegetables, durationMin: 20, type: active, phase: prep }
+  - { id: bake-gemista, durationMin: 60, type: passive }
+  - { id: rest-gemista, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: The filling can be made a few hours ahead and kept covered. The stuffed vegetables are best baked the same day, but they reheat well the next day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat in a moderate oven with a splash of water in the tray, covered for part of the time, until the rice is hot through.
+notes:
+  techniqueRationale:
+    - stepId: bake-gemista
+      text: The vegetables sit upright in a tray with water and oil in the base, so the rice steams inside its shell while the outside softens. Stood on their side, they roll over and the filling spills out.
+  commonPitfalls:
+    - stepId: stuff-vegetables
+      text: Filling too full leaves no room for the rice to swell, and the tops split off in the oven. Fill to the rim, no higher, and keep the caps to replace on top.
+---
+
+<Step id="prepare-vegetables">
+  Cut the tops off the <Qty ref="tomato"/> and the <Qty ref="pepper"/> and keep them. Scoop the
+  flesh out of the tomatoes into a bowl, and pull out the seeds and membranes from the
+  peppers.
+</Step>
+
+<Step id="make-filling">
+  Warm the <Qty ref="oil-filling"/> in a wide pan, add the <Qty ref="onion"/> and cook
+  until soft. Stir in the <Qty ref="rice"/> until it is glossy, then take the pan off the
+  heat and fold in the <Qty ref="parsley"/>, the <Qty ref="dill"/>, the <Qty ref="mint"/>,
+  the <Qty ref="salt"/> and the <Qty ref="pepper-ground"/>. Stir in a spoonful of the
+  tomato flesh from the bowl.
+</Step>
+
+<Step id="stuff-vegetables">
+  Stand the tomatoes and peppers upright in a deep, oiled baking dish, packed close
+  together. Fill each one to the rim with the filling, replace the tops, and pour the
+  <Qty ref="water"/> and the <Qty ref="oil-tray"/> into the base of the dish.
+</Step>
+
+<Step id="bake-gemista">
+  Bake at <Temp c={180}/> for <Dur step="bake-gemista"/>, until the vegetables have
+  softened and the rice is tender when a grain is pressed.
+</Step>
+
+<Step id="rest-gemista">
+  Take the dish out of the oven and leave the vegetables to rest, uncovered, for
+  <Dur step="rest-gemista"/>, then serve with the juices from the tray spooned over them.
+</Step>

@@ -1,0 +1,169 @@
+---
+title: Danbauk
+subtitle: Bone-in chicken and basmati cooked together in one pot with turmeric, cumin and whole spices, the Burmese one-pot rice that the Yangon kitchens call their version of biryani.
+label: Yangon
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [burmese]
+  course: [main-course]
+  method: [braising, steaming]
+image:
+  src: images/recipes/danbauk.webp
+  alt: "A plate of golden rice with shredded chicken being served with spoons, with side dishes behind"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: thigh
+    amount: 800
+    unit: g
+    note: bone-in, skin removed
+    consumedFraction: 0.85
+    consumedFractionNote: Bone-in thighs lose roughly a seventh of their raw weight to bone once the meat is eaten.
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: thinly sliced
+    portions:
+      - { id: onion-marinade, amount: 100, note: fried, for the marinade }
+      - { id: onion-garnish, amount: 100, note: fried, for scattering over the rice }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 60
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 6
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 600
+    unit: ml
+    note: hot, for cooking the rice
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    portions:
+      - { id: salt-marinade, amount: 4 }
+      - { id: salt-rice, amount: 6 }
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+steps:
+  - { id: fry-onions, durationMin: 15, type: active, phase: prep }
+  - { id: marinate-chicken, durationMin: 60, type: passive }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:marinate-chicken", phase: rest }
+  - { id: brown-chicken, durationMin: 12, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 25, type: passive }
+  - { id: rest-and-serve, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken can be marinated up to a day ahead and kept covered in the refrigerator. The rice is cooked on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: steam-rice
+      text: The rice is cooked in the same pot as the chicken, in its stock and spiced fat, rather than parboiled apart. Danbauk is a single-pot dish, so the grains take up the chicken's juices and turmeric as they cook.
+  commonPitfalls:
+    - stepId: steam-rice
+      text: Lifting the lid while the rice steams lets the steam escape and leaves the top grains hard. Keep the lid closed until the stock is absorbed.
+---
+
+<Step id="fry-onions">
+  Fry the <Qty ref="onion-marinade"/> and <Qty ref="onion-garnish"/> in the <Qty ref="oil"/> over a medium heat, stirring often,
+  for <Dur step="fry-onions"/>, until deep golden brown. Lift out the <Qty ref="onion-marinade"/>
+  and <Qty ref="onion-garnish"/> separately, keeping the oil in the pan for the chicken.
+</Step>
+
+<Step id="marinate-chicken">
+  Combine the <Qty ref="chicken"/> with the <Qty ref="garlic"/>, <Qty ref="ginger"/>,
+  <Qty ref="turmeric"/>, <Qty ref="cumin"/>, <Qty ref="kashmiri-chilli"/>, the
+  <Qty ref="onion-marinade"/> and the <Qty ref="salt-marinade"/>. Work the paste into
+  the meat, cover and leave in the refrigerator for <Dur step="marinate-chicken"/>.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear,
+  then soak it in clean cold water for <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="brown-chicken">
+  Heat the oil remaining in the pan and add the <Qty ref="cinnamon"/>,
+  <Qty ref="cardamom"/> and <Qty ref="cloves"/>. Let them sizzle for a moment, then add
+  the marinated chicken and brown it on all sides over a medium-high heat. This takes
+  <Dur step="brown-chicken"/>.
+</Step>
+
+<Step id="steam-rice">
+  Add the drained <Qty ref="rice"/> to the pan, stirring it gently through the chicken,
+  then pour in the hot <Qty ref="stock"/> and the <Qty ref="salt-rice"/>. Bring to
+  the boil, cover tightly and cook over the lowest heat for <Dur step="steam-rice"/>,
+  until the stock is absorbed and the rice is tender.
+</Step>
+
+<Step id="rest-and-serve">
+  Take the pan off the heat and let it rest, covered, for a few minutes. Turn the rice and
+  chicken out together, and scatter the <Qty ref="onion-garnish"/> over the top. This takes
+  <Dur step="rest-and-serve"/>.
+</Step>

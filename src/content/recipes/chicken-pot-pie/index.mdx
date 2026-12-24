@@ -1,0 +1,164 @@
+---
+title: Chicken Pot Pie
+subtitle: Chicken, carrot, celery, potato and peas in a thick cream sauce, sealed under shortcrust pastry and baked until golden.
+label: Double crust
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [baking, poaching, simmering]
+names:
+  notToBeConfusedWith:
+    - name: Pennsylvania Dutch chicken pot pie
+      note: Despite the name, this has no pastry at all. It is a stew of chicken and vegetables with squares of rolled noodle dough cooked in the broth, served in a bowl.
+image:
+  src: images/recipes/chicken-pot-pie.webp
+  alt: "A pie dish of chicken, carrot and peas in a creamy sauce under a golden pastry lid, partly served"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 500
+    unit: g
+    note: cut into bite-sized pieces
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 800
+    unit: ml
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+    note: two leaves
+  - id: thyme
+    ingredientRef: thyme
+    form: fresh
+    amount: 3
+    unit: g
+    note: picked from the stalks
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 120
+    unit: g
+    note: finely diced
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 120
+    unit: g
+    note: diced
+  - id: celery
+    ingredientRef: celery
+    form: raw
+    amount: 80
+    unit: g
+    note: diced
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 200
+    unit: g
+    note: peeled and diced small
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 50
+    unit: g
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 120
+    unit: ml
+  - id: peas
+    ingredientRef: peas
+    form: garden
+    amount: 120
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: glaze-yolk
+    ingredientRef: egg
+    form: yolk
+    amount: 15
+    unit: g
+    note: beaten, for the glaze
+steps:
+  - componentRef: shortcrust-pastry
+    multiplier: 1.5
+  - { id: prep-filling, durationMin: 15, type: "parallel-with:chill-pastry", phase: prep }
+  - { id: poach-chicken, durationMin: 20, type: passive }
+  - { id: soften-vegetables, durationMin: 10, type: "parallel-with:poach-chicken", phase: cook }
+  - { id: thicken-filling, durationMin: 8, type: active, phase: cook }
+  - { id: assemble-pie, durationMin: 10, type: active, phase: cook }
+  - { id: bake-pie, durationMin: 40, type: passive }
+  - { id: rest-pie, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: The filling can be made a day ahead and kept cold. Assemble and bake the pie on the day, since the base crust softens if it stands assembled for long.
+  freezable: true
+  freezeInstructions: Freeze the filling without the pastry. Thaw it in the refrigerator, then assemble and bake as the method describes.
+  reheatInstructions: Reheat the baked pie in a moderate oven, with the crust uncovered, until the centre is hot all the way through.
+notes:
+  techniqueRationale:
+    - stepId: soften-vegetables
+      text: Cooking the flour into the butter and vegetables before the stock goes in is what stops the filling tasting of raw flour and gives it a body that holds its shape when the pie is cut.
+  commonPitfalls:
+    - stepId: thicken-filling
+      text: A filling that goes into the pie hot, or still thin, makes the base crust soggy and lets the sauce run. Cool it until just warm and thick enough to hold a spoon.
+---
+
+<Step id="prep-filling">
+  Cut the <Qty ref="chicken"/> into bite-sized pieces. Dice the <Qty ref="onion"/>, the <Qty ref="carrot"/>,
+  the <Qty ref="celery"/> and the <Qty ref="potato"/> small, so they cook through in the same time.
+  This takes <Dur step="prep-filling"/>.
+</Step>
+
+<Step id="poach-chicken">
+  Bring the <Qty ref="stock"/> to a gentle simmer with the <Qty ref="bay"/> and the <Qty ref="thyme"/>.
+  Add the chicken and poach it, barely bubbling, for <Dur step="poach-chicken"/>, until cooked through.
+  Lift the chicken out, shred it once it is cool enough to handle, and keep the stock hot.
+</Step>
+
+<Step id="soften-vegetables">
+  Melt the <Qty ref="butter"/> in a large, heavy pot over a medium heat. Soften the onion, carrot, celery
+  and potato in it for <Dur step="soften-vegetables"/>, stirring often, without colouring them. Stir in
+  the <Qty ref="flour"/> and cook for a minute.
+</Step>
+
+<Step id="thicken-filling">
+  Whisk in the hot poaching stock a ladle at a time until smooth, then add the <Qty ref="cream"/>. Simmer
+  gently for <Dur step="thicken-filling"/>, stirring, until the sauce is thick enough to coat a spoon. Stir
+  in the <Qty ref="peas"/>, the shredded chicken, the <Qty ref="salt"/> and the <Qty ref="pepper"/>, then
+  take the pot off the heat.
+</Step>
+
+<Step id="assemble-pie">
+  Roll out the larger share of the pastry and line a deep pie dish with it. Spoon in the filling and level
+  it. Roll the rest of the pastry into a lid, lay it over the filling, press the edges together and crimp
+  them. Cut a few slits in the top, then brush the lid with the <Qty ref="glaze-yolk"/>.
+</Step>
+
+<Step id="bake-pie">
+  Bake in an oven heated to <Temp c={200}/> for <Dur step="bake-pie"/>, until the lid is deep golden and
+  the filling bubbles through the slits.
+</Step>
+
+<Step id="rest-pie">
+  Leave the pie out of the oven for <Dur step="rest-pie"/>, so the filling settles enough to cut.
+</Step>

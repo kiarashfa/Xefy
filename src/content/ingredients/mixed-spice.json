@@ -1,0 +1,60 @@
+{
+  "id": "mixed-spice",
+  "name": "Mixed Spice",
+  "proseName": "mixed spice",
+  "category": "spice",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": true,
+  "forms": [
+    {
+      "id": "ground",
+      "label": "Ground",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "171332",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171332/nutrients",
+      "nutritionPer100g": {
+        "kcal": 342,
+        "protein": 5.76,
+        "fat": 12.6,
+        "carbs": 69.28,
+        "fiber": 14.8,
+        "sugars": 7.76,
+        "calcium": 682,
+        "iron": 19.71,
+        "magnesium": 136,
+        "phosphorus": 118,
+        "potassium": 663,
+        "sodium": 52,
+        "zinc": 2.37,
+        "copper": 0.484,
+        "manganese": 15.844,
+        "seleniumMcg": 9.3,
+        "vitaminC": 23.4,
+        "thiamin": 0.131,
+        "riboflavin": 0.137,
+        "niacin": 2.243,
+        "vitaminB6": 0.4,
+        "folateMcg": 24,
+        "choline": 20.8,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 13,
+        "vitaminE": 1.93,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 28.4,
+        "saturatedFat": 6.53,
+        "monounsaturatedFat": 1.102,
+        "polyunsaturatedFat": 0.78,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerTbsp": 5.6,
+        "densitySource": "measured"
+      },
+      "proseQualifier": "ground",
+      "sourceNote": "A British blend of ground warm spices, usually cinnamon, nutmeg, ginger, cloves, allspice and coriander. USDA has no record for mixed spice; this is its record for pumpkin pie spice, the nearest blend it publishes, which omits coriander and varies a little in proportion. Density is the record's own measure."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+---
+title: Bread and Butter Pudding
+subtitle: Buttered white bread layered with sultanas and currants, soaked in a milk and cream custard and baked until just set; a serving is one sixth of the dish.
+label: Sultana and currant
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [british]
+  course: [dessert]
+  method: [baking]
+ingredients:
+  - id: bread
+    ingredientRef: sandwich-bread
+    form: white
+    amount: 250
+    unit: g
+    note: about eight slices, crusts removed
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+    note: softened, for spreading
+  - id: sultanas
+    ingredientRef: sultanas
+    form: dried
+    amount: 80
+    unit: g
+  - id: currants
+    ingredientRef: currants
+    form: dried
+    amount: 40
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 400
+    unit: ml
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 200
+    unit: ml
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 120
+    unit: g
+    note: beaten
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 60
+    unit: g
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 5
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 1
+    unit: g
+    note: for grating over the top
+  - id: demerara
+    ingredientRef: demerara-sugar
+    form: raw
+    amount: 15
+    unit: g
+    note: for sprinkling
+steps:
+  - { id: butter-bread, durationMin: 10, type: active, phase: prep }
+  - { id: layer-dish, durationMin: 5, type: active, phase: prep }
+  - { id: make-custard, durationMin: 6, type: active, phase: prep }
+  - { id: soak, durationMin: 30, type: passive }
+  - { id: bake, durationMin: 45, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The dish can be layered and covered with the custard up to a day ahead and kept in the refrigerator; allow a little longer to bake if it goes in cold.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat portions gently in a low oven, covered with foil, until warmed through.
+notes:
+  techniqueRationale:
+    - stepId: soak
+      text: Letting the bread stand in the custard before it goes in the oven lets the liquid reach the centre of every slice, so the pudding sets evenly rather than as a layer of custard over dry bread.
+  commonPitfalls:
+    - stepId: bake
+      text: A custard baked until it is firm all the way through turns grainy and weeps. It is ready when the top is golden and the centre just wobbles when the dish is moved.
+---
+
+<Step id="butter-bread">
+  Spread one side of each slice of <Qty ref="bread"/> with the <Qty ref="butter"/>, then cut each slice
+  into triangles. This takes <Dur step="butter-bread"/>.
+</Step>
+
+<Step id="layer-dish">
+  Arrange a third of the bread, buttered side up, in a shallow ovenproof dish. Scatter over a third of the
+  <Qty ref="sultanas"/> and <Qty ref="currants"/>. Repeat in two more layers, finishing with the fruit, and
+  pressing each layer down lightly. This takes <Dur step="layer-dish"/>.
+</Step>
+
+<Step id="make-custard">
+  Whisk the <Qty ref="milk"/>, the <Qty ref="cream"/>, the <Qty ref="egg"/>, the <Qty ref="sugar"/> and the
+  <Qty ref="vanilla"/> together until smooth. This takes <Dur step="make-custard"/>.
+</Step>
+
+<Step id="soak">
+  Pour the custard evenly over the bread, pressing the top slices under the liquid. Leave to stand for
+  <Dur step="soak"/>, until the bread has soaked up most of the custard.
+</Step>
+
+<Step id="bake">
+  Sprinkle the top with the <Qty ref="demerara"/> and grate the <Qty ref="nutmeg"/> over it. Bake at
+  <Temp c={170}/> for <Dur step="bake"/>, until golden on top and just set in the centre.
+</Step>
+
+<Step id="rest">
+  Leave the pudding to rest for <Dur step="rest"/>, which lets the custard finish setting, before serving
+  warm.
+</Step>

@@ -1,0 +1,66 @@
+---
+title: Bife de Chorizo
+subtitle: A thick strip loin steak with its fat cap left on, salted just before it goes over a hot parrilla, then rested and sliced across the grain.
+description: "Bife de chorizo made the Argentine way: two thick strip loin steaks with the fat cap left on, salted with flaky salt, stood at room temperature, grilled over a hot charcoal fire fat side down first, rested and sliced across the grain. One steak is one serving."
+label: Parrilla, fat cap on
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [argentine]
+  course: [main-course]
+  method: [grilling]
+image:
+  src: images/recipes/bife-de-chorizo.webp
+  alt: "A thick seared strip steak, cut to show a pink middle, on a wooden board with green leaves and tomato"
+ingredients:
+  - id: steak
+    ingredientRef: beef-strip-loin
+    form: raw
+    amount: 500
+    unit: g
+    note: two steaks, about 2.5 cm thick, with the fat cap on
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: flaky
+    amount: 5
+    unit: g
+steps:
+  - { id: salt-steak, durationMin: 3, type: active, phase: prep }
+  - { id: stand, durationMin: 30, type: passive }
+  - { id: grill-steak, durationMin: 14, type: active, phase: cook }
+  - { id: rest-steak, durationMin: 6, type: passive }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: grill-steak
+      text: The fat cap goes down first so it renders into the heat and crisps, and the lean meat is then cooked by the warmth of the fire rather than by a fierce direct flame. Turning once keeps the juices in.
+  commonPitfalls:
+    - stepId: rest-steak
+      text: Cutting the steak straight off the grate lets its juices run onto the board. Rest it whole, then slice it across the grain so each slice is tender.
+---
+
+<Step id="salt-steak">
+  Pat the <Qty ref="steak"/> dry and season both sides generously with the <Qty ref="salt"/>,
+  just before grilling. Work for <Dur step="salt-steak"/> in total.
+</Step>
+
+<Step id="stand">
+  Stand the steaks on a board at room temperature, so they cook evenly from edge to centre,
+  for <Dur step="stand"/>.
+</Step>
+
+<Step id="grill-steak">
+  Grill the steaks over a hot charcoal fire, with the grate at about
+  <Temp c={250}/>–<Temp c={280}/>. Start fat side down, and turn each steak once, for
+  <Dur step="grill-steak"/> in total. Cook until the centre reaches <Temp c={55}/> for a
+  medium-rare steak.
+</Step>
+
+<Step id="rest-steak">
+  Move the steaks to a warm board and rest them for <Dur step="rest-steak"/>, then slice
+  across the grain and serve.
+</Step>

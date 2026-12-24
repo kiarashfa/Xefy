@@ -1,0 +1,60 @@
+{
+  "id": "dried-plum",
+  "name": "Dried Plums",
+  "proseName": "dried plums",
+  "category": "dried fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Dried, pitted (prunes)",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168162",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168162/nutrients",
+      "sourceNote": "USDA's record for plums, dried (prunes), uncooked. These are the same dried plums sold as prunes and as aloo bukhara in South Asian and Persian cookery, and the record describes the pitted fruit as sold.",
+      "nutritionPer100g": {
+        "kcal": 240,
+        "protein": 2.18,
+        "fat": 0.38,
+        "carbs": 63.88,
+        "fiber": 7.1,
+        "sugars": 38.13,
+        "calcium": 43,
+        "iron": 0.93,
+        "magnesium": 41,
+        "phosphorus": 69,
+        "potassium": 732,
+        "sodium": 2,
+        "zinc": 0.44,
+        "copper": 0.281,
+        "manganese": 0.299,
+        "seleniumMcg": 0.3,
+        "vitaminC": 0.6,
+        "thiamin": 0.051,
+        "riboflavin": 0.186,
+        "niacin": 1.882,
+        "vitaminB6": 0.205,
+        "folateMcg": 4,
+        "choline": 10.1,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 39,
+        "vitaminE": 0.43,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 59.5,
+        "saturatedFat": 0.088,
+        "monounsaturatedFat": 0.053,
+        "polyunsaturatedFat": 0.062,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 174,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/dried-plum-thumb.webp"
+}

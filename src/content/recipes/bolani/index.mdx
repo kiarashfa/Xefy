@@ -1,0 +1,165 @@
+---
+title: Bolani
+subtitle: A thin, oil-fried flatbread folded round a filling of potato and leek, served torn and dipped in garlic yoghurt. One serving is one bolani with its sauce.
+label: Potato and leek
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [afghan]
+  course: [snack]
+  method: [pan-frying]
+image:
+  src: images/recipes/bolani.webp
+  alt: "Wedges of griddled filled flatbread showing a green and yellow filling, with bowls of cooked greens, white yoghurt and a green sauce"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 300
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 280 }
+      - { id: flour-bench, amount: 20, note: for rolling }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 170
+    unit: ml
+  - id: dough-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: dough-salt, amount: 2 }
+      - { id: filling-salt, amount: 3 }
+      - { id: yoghurt-salt, amount: 1 }
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 400
+    unit: g
+    note: peeled and boiled, then mashed
+  - id: leek
+    ingredientRef: leek
+    form: raw
+    amount: 150
+    unit: g
+    note: finely sliced
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    portions:
+      - { id: filling-coriander, amount: 15, note: finely chopped }
+      - { id: garnish-coriander, amount: 5, note: for scattering }
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: flakes
+    amount: 2
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 200
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 4
+    unit: g
+    note: crushed
+  - id: mint
+    ingredientRef: mint
+    form: dried
+    amount: 1
+    unit: g
+    note: for sprinkling
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: "Editorial estimate. Most of the oil stays in the pan, and a small share is absorbed into the surface of the bread."
+steps:
+  - { id: make-dough, durationMin: 8, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: boil-potato, durationMin: 15, type: "parallel-with:rest-dough", phase: cook }
+  - { id: make-filling, durationMin: 8, type: active, phase: prep }
+  - { id: make-yoghurt, durationMin: 3, type: "parallel-with:rest-dough", phase: prep }
+  - { id: shape, durationMin: 30, type: active, phase: prep }
+  - { id: fry-bolani, durationMin: 12, type: active, phase: cook }
+  - { id: serve, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The potato filling and the garlic yoghurt keep covered in the fridge for a day. Shape the bolani on the day, since the filled dough softens and tears if it waits.
+  freezable: true
+  freezeInstructions: Freeze the shaped, unfried bolani in layers separated by baking paper until firm. Fry from frozen over a medium heat, allowing a few minutes more so the filling heats through.
+  reheatInstructions: Reheat leftover bolani in a dry pan over a medium heat, turning once, until hot through and crisp again. Serve the yoghurt cold.
+notes:
+  techniqueRationale:
+    - stepId: make-filling
+      text: The potato is mashed while still hot and mixed with the raw leek rather than cooked with it. The leek keeps its bite and its sharpness inside the bread, and the potato holds the filling together as it is folded.
+  commonPitfalls:
+    - stepId: shape
+      text: A filling that is too wet soaks through the dough and makes it split in the pan. Drain the potato well and keep the mash stiff before it goes in.
+---
+
+<Step id="make-dough">
+  Combine the <Qty ref="flour-dough"/>, <Qty ref="water"/>, <Qty ref="dough-oil"/> and
+  <Qty ref="dough-salt"/> in a bowl and bring together into a soft dough. Knead for
+  <Dur step="make-dough"/> until smooth.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough and rest it for <Dur step="rest-dough"/> at room temperature, until it has
+  relaxed enough to roll out thin.
+</Step>
+
+<Step id="boil-potato">
+  Boil the <Qty ref="potato"/> in salted water until a knife slides through them easily, then
+  drain well and leave to steam dry for a few minutes. Allow <Dur step="boil-potato"/> for the
+  cooking.
+</Step>
+
+<Step id="make-filling">
+  Mash the hot potato with the <Qty ref="leek"/>, <Qty ref="filling-coriander"/>,
+  <Qty ref="chilli"/>, <Qty ref="black-pepper"/> and <Qty ref="filling-salt"/>, mixing in the
+  leek without crushing it. Give the mixture <Dur step="make-filling"/> to come together into a
+  stiff, even filling.
+</Step>
+
+<Step id="make-yoghurt">
+  Stir the <Qty ref="yoghurt"/> with the <Qty ref="garlic"/> and <Qty ref="yoghurt-salt"/> for
+  <Dur step="make-yoghurt"/>, until smooth and mild.
+</Step>
+
+<Step id="shape">
+  Roll the rested dough out on a surface dusted with the <Qty ref="flour-bench"/> into a thin
+  sheet, and cut it into rectangles. Spread a line of filling down one half of each rectangle,
+  fold the other half over it and press the edges to seal, then flatten the bolani gently with the
+  palm of the hand. Set them on a floured tray, apart, for <Dur step="shape"/> in total.
+</Step>
+
+<Step id="fry-bolani">
+  Heat the <Qty ref="frying-oil"/> in a wide pan over a medium heat. Fry the bolani one at a time,
+  turning once, for <Dur step="fry-bolani"/>, until golden and crisp on both sides, adding a little
+  more oil between batches as needed.
+</Step>
+
+<Step id="serve">
+  Tear each bolani into pieces and sprinkle with the <Qty ref="mint"/> and the
+  <Qty ref="garnish-coriander"/>. Serve with the garlic yoghurt for dipping. Allow
+  <Dur step="serve"/> for plating.
+</Step>

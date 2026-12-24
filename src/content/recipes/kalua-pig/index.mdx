@@ -1,0 +1,86 @@
+---
+title: Kalua Pig
+subtitle: Pork shoulder salted, brushed with liquid smoke and roasted low in a sealed pot until it pulls apart, then served with its own juices over cabbage.
+label: Home oven
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [american, oceanian]
+  course: [main-course]
+  method: [roasting, braising]
+names:
+  searchOnly: ["kalua pork", "kalua pig"]
+image:
+  src: images/recipes/kalua-pig.webp
+  alt: "Shredded roast pork in a foil lined tray with two forks"
+ingredients:
+  - id: pork
+    ingredientRef: pork-shoulder
+    form: raw
+    amount: 1400
+    unit: g
+    note: boneless, in one piece, with the fat cap left on and scored in a diamond pattern
+    consumedFraction: 0.85
+    consumedFractionNote: "The fat cap is cut off before serving, and some of the rendered fat drains into the pot and is poured away. Editorial estimate."
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: flaky
+    amount: 30
+    unit: g
+    note: coarse salt, standing in for Hawaiian red sea salt
+  - id: liquid-smoke
+    ingredientRef: liquid-smoke
+    form: bottled
+    amount: 10
+    unit: ml
+  - id: cabbage
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 500
+    unit: g
+    note: cored and cut into wedges
+steps:
+  - { id: rub-pork, durationMin: 10, type: active, phase: prep }
+  - { id: rest-pork, durationMin: 240, type: passive }
+  - { id: layer-pot, durationMin: 10, type: "parallel-with:rest-pork", phase: prep }
+  - { id: roast-pork, durationMin: 240, type: passive }
+  - { id: shred-pork, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The pork can be salted and brushed with liquid smoke a day ahead and kept covered in the refrigerator. Roast it on the day.
+  freezable: true
+  freezeInstructions: Freeze the shredded pork with its juices in a sealed container. Thaw in the refrigerator.
+  reheatInstructions: Reheat the shredded pork gently in a covered pan with a spoonful of water, stirring until hot through.
+notes:
+  techniqueRationale:
+    - stepId: layer-pot
+      text: Traditionally the pig is cooked in an imu, an underground oven lined with leaves and sealed with earth. The cabbage bed and tight lid of a covered pot do the same two jobs at home, holding the steam around the meat so it cooks in its own juices.
+  commonPitfalls:
+    - stepId: roast-pork
+      text: A lid that does not fit tightly lets the steam out, and the pork dries before it is tender. Check the seal before the pot goes in the oven.
+---
+
+<Step id="rub-pork">
+  Rub the <Qty ref="salt"/> into all sides of the <Qty ref="pork"/>, working it into the scored fat, then
+  brush the whole surface with the <Qty ref="liquid-smoke"/>. This takes <Dur step="rub-pork"/>.
+</Step>
+
+<Step id="rest-pork">
+  Cover the pork and leave it in the refrigerator for <Dur step="rest-pork"/>, so the salt can work into
+  the meat.
+</Step>
+
+<Step id="layer-pot">
+  Spread the <Qty ref="cabbage"/> over the base of a heavy, lidded casserole large enough to take the
+  pork. This bed does the work of the banana and ti leaves that line an imu, and the tight lid does the
+  work of the earth and wet burlap that seal one.
+</Step>
+
+<Step id="roast-pork">
+  Set the pork on the cabbage, cover tightly, and roast in an oven heated to <Temp c={150}/> for
+  <Dur step="roast-pork"/>, until the meat gives easily to a fork.
+</Step>
+
+<Step id="shred-pork">
+  Lift the pork onto a board and pull it into shreds, discarding the fat cap. Spoon the juices from the pot
+  over the meat, toss the cabbage through them, and serve.
+</Step>

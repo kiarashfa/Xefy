@@ -1,0 +1,168 @@
+---
+title: Sabzi Polo ba Mahi
+subtitle: Basmati folded with a large quantity of fresh herbs, steamed under a saffron crust and served with pan-fried white fish, the herbed rice of Nowruz.
+label: Persian
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [persian]
+  course: [main-course]
+  method: [steaming, pan-frying]
+ingredients:
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 60
+    unit: g
+    note: leaves only, chopped
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 100
+    unit: g
+    note: leaves only, chopped
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 80
+    unit: g
+    note: chopped, fine stems included
+  - id: chives
+    ingredientRef: chives
+    form: fresh
+    amount: 40
+    unit: g
+    note: finely chopped
+  - id: fish
+    ingredientRef: sea-bream
+    form: raw
+    amount: 600
+    unit: g
+    note: skin-on fillets, pin-boned
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 100
+    unit: g
+    portions:
+      - { id: butter-fish, amount: 30, note: to fry the fish }
+      - { id: butter-tahdig, amount: 30, note: for the crust }
+      - { id: butter-rice, amount: 40, note: to finish the rice }
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: ml
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: boil-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 20
+    unit: g
+    portions:
+      - { id: salt-fish, amount: 6 }
+      - { id: salt-rice, amount: 14 }
+    consumedFraction: 0.5
+    consumedFractionNote: Blended across two uses. The seasoning on the fish is eaten, but the rice-soaking portion is only partly absorbed by the grains; most of it drains away with the water.
+  - id: boil-water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+    note: for soaking and parboiling the rice
+    consumedFraction: 0.03
+    consumedFractionNote: Almost all of the parboiling water is drained off and discarded; only what clings to the rinsed grains is eaten.
+  - id: saffron-water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: to bloom the saffron
+    consumedFraction: 1
+    consumedFractionNote: A small volume fully absorbed into the rice.
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.4
+    unit: g
+steps:
+  - { id: soak-rice, durationMin: 90, type: passive }
+  - { id: chop-herbs, durationMin: 20, type: "parallel-with:soak-rice", phase: prep }
+  - { id: bloom-saffron, durationMin: 5, type: "parallel-with:soak-rice", phase: prep }
+  - { id: parboil-rice, durationMin: 8, type: active, phase: cook }
+  - { id: layer-rice, durationMin: 10, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 45, type: passive }
+  - { id: fry-fish, durationMin: 10, type: "parallel-with:steam-rice", phase: cook }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The herbs can be chopped a day ahead and kept wrapped in the refrigerator. The rice and the fish are best cooked on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: layer-rice
+      text: The herbs are folded into the drained rice rather than laid on top, so that every grain takes on colour and flavour and the rice steams green rather than pale.
+  commonPitfalls:
+    - stepId: chop-herbs
+      text: Wet herbs turn the rice heavy and sodden. Dry the washed leaves thoroughly before chopping, and chop them fine.
+---
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in several changes of cold water until it runs clear.
+  Cover it with the <Qty ref="boil-water"/> and the <Qty ref="salt-rice"/> and leave it
+  to soak for <Dur step="soak-rice"/>.
+</Step>
+
+<Step id="chop-herbs">
+  Dry the <Qty ref="coriander"/>, <Qty ref="parsley"/>, <Qty ref="dill"/> and
+  <Qty ref="chives"/> thoroughly, then chop them finely together. This takes
+  <Dur step="chop-herbs"/>.
+</Step>
+
+<Step id="bloom-saffron">
+  Grind the <Qty ref="saffron"/> and stir it into the hot <Qty ref="saffron-water"/>,
+  setting it aside to steep for <Dur step="bloom-saffron"/>.
+</Step>
+
+<Step id="parboil-rice">
+  Bring the rice in its soaking water to the boil and cook for
+  <Dur step="parboil-rice"/>, until the grains have softened at the edge but are still
+  firm at the core. Drain in a fine sieve.
+</Step>
+
+<Step id="layer-rice">
+  Melt the <Qty ref="butter-tahdig"/> in the base of a heavy, non-stick pot. Fold the
+  chopped herbs through the drained rice, then mound it over the butter. Drizzle the
+  bloomed <Qty ref="saffron-water"/> over the top and dot with the
+  <Qty ref="butter-rice"/>. This takes <Dur step="layer-rice"/>.
+</Step>
+
+<Step id="steam-rice">
+  Wrap the pot lid in a clean cloth, cover tightly and steam over a low heat for
+  <Dur step="steam-rice"/>, undisturbed, until the rice is tender and the base has
+  turned golden and crisp.
+</Step>
+
+<Step id="fry-fish">
+  Season the <Qty ref="fish"/> with the <Qty ref="salt-fish"/> and the
+  <Qty ref="black-pepper"/>, and brush the flesh with the <Qty ref="lemon-juice"/>. Melt
+  the <Qty ref="butter-fish"/> in a wide pan and fry the fillets skin side down over a
+  medium heat until the skin is crisp, then turn and cook briefly through. This takes
+  <Dur step="fry-fish"/>.
+</Step>
+
+<Step id="assemble">
+  Lift the crust out of the pot in large pieces and set them aside. Spoon the herbed rice
+  onto a platter, arrange the fish alongside, and serve the crust on top or to one side.
+  This takes <Dur step="assemble"/>.
+</Step>

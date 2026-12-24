@@ -1,0 +1,141 @@
+---
+title: Sarma
+subtitle: Soured cabbage leaves from a whole head wrapped around pork, rice and onion, then braised slowly with smoked bacon and paprika; a serving is a share of the pot, not a single roll.
+label: Whole soured head, pork and rice
+defaultServings: 4
+difficulty: Hard
+tags:
+  cuisine: [balkan]
+  course: [main-course]
+  method: [braising]
+names:
+  notToBeConfusedWith:
+    - name: Sarmale
+      note: The Romanian roll, made with soured cabbage leaves separated from the head and braised with smoked bacon, with its own page. Both are wrapped in soured cabbage; the Serbian sarma here is built on a whole soured head rather than loose leaves.
+      slugRef: sarmale
+    - name: Yaprak sarma
+      note: The Turkish roll of the same name, wrapped in vine leaves rather than soured cabbage, and served with olive oil rather than braised with pork.
+      slugRef: yaprak-sarma
+  searchOnly: ["serbian sarma", "balkan sarma", "sarma stuffed cabbage", "sarma srpska"]
+image:
+  src: images/recipes/sarma-balkan.webp
+  alt: "A heap of cabbage rolls glazed with a red orange sauce, on lettuce leaves"
+ingredients:
+  - id: cabbage
+    ingredientRef: sauerkraut
+    form: whole-leaf
+    amount: 1000
+    unit: g
+    note: one whole soured head, leaves separated and softened, the largest kept for lining the pot
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 500
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 120
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: bacon
+    ingredientRef: streaky-bacon
+    form: raw
+    amount: 150
+    unit: g
+    note: smoked, cut into small pieces
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 10
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 40
+    unit: g
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 500
+    unit: ml
+  - id: soured-cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 150
+    unit: g
+    note: for serving
+steps:
+  - { id: rinse-cabbage, durationMin: 10, type: active, phase: prep }
+  - { id: make-filling, durationMin: 12, type: "parallel-with:rinse-cabbage", phase: prep }
+  - { id: roll-sarma, durationMin: 40, type: active, phase: prep }
+  - { id: layer-pot, durationMin: 8, type: active, phase: prep }
+  - { id: braise-sarma, durationMin: 120, type: passive }
+  - { id: rest-sarma, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: Sarma is traditionally made a few days ahead and reheated, since the sour cabbage and the smoke deepen with time. The rolls can also be assembled a day ahead and kept covered in the refrigerator.
+  freezable: true
+  freezeInstructions: Freeze the cooked rolls in their braising liquid for up to three months. Thaw fully in the refrigerator before reheating gently on the stove.
+  reheatInstructions: Reheat covered on the stove over a low heat, with a splash of stock or water so the rolls do not dry out.
+notes:
+  techniqueRationale:
+    - stepId: braise-sarma
+      text: A long, slow braise with the smoked bacon under the rolls softens the soured leaf and lets the pork cook through in its own juices. A rolling boil would toughen the leaf and split the rolls.
+  commonPitfalls:
+    - stepId: rinse-cabbage
+      text: Soured cabbage that is not rinsed is too salty and the whole dish tastes of brine. Rinse each leaf under cold water and taste a small piece of the filling before rolling.
+---
+
+<Step id="rinse-cabbage">
+  Rinse the <Qty ref="cabbage"/> leaf by leaf under cold water to take off the excess brine,
+  and cut away the thick central rib from each leaf. Keep the largest leaves for lining.
+</Step>
+
+<Step id="make-filling">
+  Combine the <Qty ref="pork"/>, the <Qty ref="rice"/>, the <Qty ref="onion"/>, the
+  <Qty ref="paprika"/>, the <Qty ref="salt"/>, the <Qty ref="pepper"/> and half the
+  <Qty ref="tomato-puree"/> in a bowl, and knead until the mixture holds together.
+</Step>
+
+<Step id="roll-sarma">
+  Place a small spoonful of filling at the stem end of each leaf, fold in the sides, and roll
+  into a tight, compact parcel. Pack the rolls seam side down so they keep their shape.
+</Step>
+
+<Step id="layer-pot">
+  Line a heavy pot with the largest leaves and scatter half the <Qty ref="bacon"/> over them.
+  Pack in the rolls in tight layers, tucking the <Qty ref="bay-leaf"/> between them, and scatter
+  over the rest of the bacon.
+</Step>
+
+<Step id="braise-sarma">
+  Mix the <Qty ref="stock"/> with the rest of the <Qty ref="tomato-puree"/> and pour it over
+  the rolls. Cover and braise at <Temp c={160}/> for <Dur step="braise-sarma"/>, until the
+  leaves are completely tender and the pork is cooked through.
+</Step>
+
+<Step id="rest-sarma">
+  Take the pot out of the oven and leave the sarma, covered, for <Dur step="rest-sarma"/>.
+  Serve with the <Qty ref="soured-cream"/> on the side.
+</Step>

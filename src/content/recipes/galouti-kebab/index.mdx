@@ -1,0 +1,147 @@
+---
+title: Galouti Kebab
+subtitle: Mutton minced until it is almost a paste, tenderised in raw papaya and bound with fried onion and khoya, then shallow-fried in ghee into small, soft rounds.
+description: "Galouti kebab made the Lucknow way: mutton minced twice and pounded to a paste, tenderised with raw papaya, bound with fried onion and khoya, spiced with cardamom, clove, cinnamon and nutmeg, then shaped into small rounds and shallow-fried in ghee. Three kebabs is one serving."
+label: Lucknow, shallow-fried
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [indian]
+  course: [starter]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: "Galawat ke kabab", region: Lucknow, lang: ur }
+  searchOnly: ["galawati kebab", "galauti kebab"]
+image:
+  src: images/recipes/galouti-kebab.webp
+  alt: "Many small round meat kebabs browning on a flat iron pan"
+ingredients:
+  - id: mutton
+    ingredientRef: mutton
+    form: shoulder
+    amount: 500
+    unit: g
+    note: minced very finely, then pounded to a paste
+  - id: papaya
+    ingredientRef: green-papaya
+    form: raw
+    amount: 15
+    unit: g
+    note: grated
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 60
+    unit: g
+    note: finely sliced
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 60
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: "Most of the ghee is taken up by the onion and the kebabs, which are eaten; the rest stays in the pan and is discarded."
+    portions:
+      - { id: ghee-onion, amount: 20, note: for frying the onion }
+      - { id: ghee-frying, amount: 40, note: for shallow-frying the kebabs }
+  - id: khoya
+    ingredientRef: khoya
+    form: reduced
+    amount: 40
+    unit: g
+    note: crumbled
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 15
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 10
+    unit: g
+  - id: chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 3
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 3
+    unit: g
+    note: pods split, seeds ground
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    note: ground
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+steps:
+  - { id: fry-onion, durationMin: 20, type: active, phase: prep }
+  - { id: mince-mutton, durationMin: 15, type: "parallel-with:fry-onion", phase: prep }
+  - { id: marinate, durationMin: 480, type: passive }
+  - { id: shape, durationMin: 10, type: active, phase: prep }
+  - { id: fry, durationMin: 15, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The mixture keeps, covered and refrigerated, for up to a day. Shape and fry the kebabs just before serving.
+  freezable: true
+  freezeInstructions: Freeze the shaped, uncooked rounds on a tray until firm, then wrap them individually. Fry from frozen over a lower heat, allowing extra time.
+  reheatInstructions: Reheat fried kebabs in a dry pan over a low heat, turning once, until hot through.
+notes:
+  techniqueRationale:
+    - stepId: mince-mutton
+      text: Mincing the meat twice and then pounding it gives the fine, smooth texture the dish is known for. The papaya can only tenderise the surface it reaches, so the paste has to be fine.
+  commonPitfalls:
+    - stepId: fry
+      text: Rounds shaped thick stay soft in the middle while their edges burn. Press them flat, and turn them only once, because the fragile edges break if they are moved often.
+---
+
+<Step id="fry-onion">
+  Melt the <Qty ref="ghee-onion"/> in a heavy pan over a medium-low heat. Fry the
+  <Qty ref="onion"/> slowly for <Dur step="fry-onion"/>, stirring often, until it is deep
+  brown and soft. Drain it, leave it to cool, then grind it to a smooth paste.
+</Step>
+
+<Step id="mince-mutton">
+  Mince the <Qty ref="mutton"/> very finely, twice through the finest plate of a mincer.
+  Pound it in a mortar for the rest of the time, until it is almost a paste. Work for
+  <Dur step="mince-mutton"/> in total.
+</Step>
+
+<Step id="marinate">
+  Mix the <Qty ref="papaya"/>, the ground onion, the <Qty ref="khoya"/>, the
+  <Qty ref="ginger"/>, <Qty ref="garlic"/>, <Qty ref="chilli"/>, <Qty ref="cardamom"/>,
+  <Qty ref="cloves"/>, <Qty ref="cinnamon"/>, <Qty ref="nutmeg"/> and <Qty ref="salt"/>
+  into the mutton paste. Cover it and leave it in the refrigerator for
+  <Dur step="marinate"/>.
+</Step>
+
+<Step id="shape">
+  Divide the paste into even portions, one for each kebab. With wet hands, flatten each
+  one into a round about <Len cm={7}/> across and about a finger thick. Work for
+  <Dur step="shape"/> in total.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="ghee-frying"/> in a heavy flat pan over a low to medium heat, at
+  about <Temp c={160}/>. Lay the rounds in and fry, turning each once with a flat
+  spatula, for <Dur step="fry"/>, until deep brown and crisp at the edges and cooked
+  through to <Temp c={71}/> at the centre.
+</Step>

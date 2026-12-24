@@ -1,0 +1,193 @@
+---
+title: Machboos
+subtitle: Chicken simmered with dried limes and a tomato and onion base, with the stock then drunk up by basmati cooked in the same pot, the Kuwaiti rice defined by its loomi.
+label: Kuwaiti
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [gulf]
+  course: [main-course]
+  method: [simmering, steaming]
+names:
+  notToBeConfusedWith:
+    - name: Kabsa
+      note: Kabsa is the Saudi and Yemeni dish of spiced chicken and basmati, cooked in a whole-spice stock with tomato. Kuwaiti machboos is defined by dried limes, which give its stock the sour note that kabsa does not depend on.
+      slugRef: kabsa
+  searchOnly: ["machbous", "makboos", "machbus"]
+image:
+  src: images/recipes/machboos.webp
+  alt: "Spiced brown rice topped with pieces of chicken, dried limes, nuts and a green chilli on a white plate"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: thigh
+    amount: 800
+    unit: g
+    note: bone-in, skin removed
+    consumedFraction: 0.85
+    consumedFractionNote: Bone-in thighs lose roughly a seventh of their raw weight to bone once the meat is eaten.
+  - id: dried-lime
+    ingredientRef: dried-lime
+    form: whole
+    amount: 24
+    unit: g
+    note: pierced and cracked
+    consumedFraction: 0.1
+    consumedFractionNote: The limes are pierced to release their sourness into the stock and are picked out before serving. Their skin is not eaten, so only a small share is consumed.
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 250
+    unit: g
+    note: thinly sliced
+    portions:
+      - { id: onion-base, amount: 150, note: fried, for the stock }
+      - { id: onion-garnish, amount: 100, note: fried until crisp, for the top }
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 250
+    unit: g
+    note: chopped
+  - id: tomato-paste
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 20
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the stock.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the stock.
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 3
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.5
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 800
+    unit: ml
+    note: hot, for the stock and the rice
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 15
+    unit: g
+    portions:
+      - { id: salt-stock, amount: 10 }
+      - { id: salt-rice, amount: 5 }
+  - id: almonds
+    ingredientRef: almonds
+    form: blanched
+    amount: 20
+    unit: g
+    note: fried in a little oil until pale gold
+steps:
+  - { id: fry-onions, durationMin: 15, type: active, phase: prep }
+  - { id: brown-chicken, durationMin: 10, type: active, phase: cook }
+  - { id: build-stock, durationMin: 12, type: active, phase: cook }
+  - { id: simmer-chicken, durationMin: 35, type: passive }
+  - { id: soak-rice, durationMin: 20, type: "parallel-with:simmer-chicken", phase: rest }
+  - { id: fry-almonds, durationMin: 4, type: "parallel-with:simmer-chicken", phase: prep }
+  - { id: steam-rice, durationMin: 25, type: passive }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken and its stock can be cooked a day ahead and kept in the refrigerator. Cook the rice on the day, in the reheated stock.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: build-stock
+      text: The dried limes are pierced and cracked before they go into the pot, because the sourness has to reach the stock through the skin. Left whole, they give a faint note and the machboos tastes flat.
+  commonPitfalls:
+    - stepId: steam-rice
+      text: The rice is steamed in a closed pot and not stirred once the stock is added. Stirring breaks the grains and leaves the rice gummy.
+---
+
+<Step id="fry-onions">
+  Fry the <Qty ref="onion-base"/> in the <Qty ref="oil"/> over a medium heat, stirring
+  often, until deep brown. Lift out the <Qty ref="onion-base"/> and leave the oil in the
+  pot. Fry the <Qty ref="onion-garnish"/> in the same oil until crisp, lift out and drain.
+  This takes <Dur step="fry-onions"/>.
+</Step>
+
+<Step id="brown-chicken">
+  Brown the <Qty ref="chicken"/> in the oil on all sides over a medium-high heat, working in
+  batches so that it colours rather than steams. This takes <Dur step="brown-chicken"/>.
+</Step>
+
+<Step id="build-stock">
+  Add the <Qty ref="garlic"/>, the <Qty ref="tomato"/> and the <Qty ref="tomato-paste"/>,
+  and cook for a minute. Return the fried <Qty ref="onion-base"/> to the pot with the
+  <Qty ref="cardamom"/>, <Qty ref="cloves"/>, <Qty ref="cinnamon"/>,
+  <Qty ref="black-pepper"/>, <Qty ref="nutmeg"/>, the <Qty ref="dried-lime"/> and the
+  <Qty ref="salt-stock"/>. Pour in the <Qty ref="stock"/> and bring to a simmer. This takes
+  <Dur step="build-stock"/>.
+</Step>
+
+<Step id="simmer-chicken">
+  Cover and simmer over a low heat for <Dur step="simmer-chicken"/>, until the chicken is
+  tender and the stock is well flavoured. Lift out the chicken and set it aside, and
+  strain the stock into a clean bowl, keeping the dried limes and whole spices out of it.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> until the water runs clear, then soak it in cold water for
+  <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="fry-almonds">
+  Fry the <Qty ref="almonds"/> in a little of the oil until pale gold, then drain.
+  This takes <Dur step="fry-almonds"/>.
+</Step>
+
+<Step id="steam-rice">
+  Return the chicken to the pot, add the drained <Qty ref="rice"/> and the strained stock,
+  with the <Qty ref="salt-rice"/>. Bring to the boil, then cover tightly and cook over the
+  lowest heat for <Dur step="steam-rice"/>, undisturbed, until the stock is absorbed and
+  the rice is tender.
+</Step>
+
+<Step id="assemble">
+  Turn the rice and chicken out together onto a platter, top with the crisp
+  <Qty ref="onion-garnish"/> and the fried <Qty ref="almonds"/>, and serve. This takes
+  <Dur step="assemble"/>.
+</Step>

@@ -1,0 +1,86 @@
+---
+title: Cumin Lamb Skewers
+subtitle: Cubes of mutton threaded onto metal skewers, brushed with oil and grilled over charcoal, then sprinkled with toasted cumin, chilli flakes and salt as they cook.
+description: "Yangrou chuan made the Xinjiang way: mutton cut into cubes, threaded onto flat metal skewers, grilled over charcoal and seasoned during cooking with toasted ground cumin, chilli flakes and salt. Four skewers is one serving."
+label: Xinjiang, charcoal-grilled
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [chinese]
+  course: [main-course]
+  method: [grilling]
+names:
+  alsoKnownAs:
+    - { name: "Yangrou chuan", region: China, lang: zh }
+    - { name: "Kawap", region: Xinjiang, lang: ug }
+  searchOnly: ["yang rou chuan", "yangrou chuan skewers"]
+image:
+  src: images/recipes/yangrou-chuan.webp
+  alt: "Skewers of spiced lamb cooking over glowing charcoal, with cooked skewers resting on a rack above"
+ingredients:
+  - id: mutton
+    ingredientRef: mutton
+    form: shoulder
+    amount: 500
+    unit: g
+    note: cut into cubes
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 15
+    unit: ml
+    note: for brushing the skewers
+    consumedFraction: 0.8
+    consumedFractionNote: "Most of the brushing oil drips onto the coals or stays on the skewers; the share eaten is an editorial estimate."
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 8
+    unit: g
+    note: toasted and ground
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: flakes
+    amount: 6
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+steps:
+  - { id: cut, durationMin: 10, type: active, phase: prep }
+  - { id: skewer, durationMin: 10, type: active, phase: prep }
+  - { id: grill, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The mutton can be cut and threaded up to a day ahead and kept covered in the refrigerator. Grill it just before serving.
+  freezable: true
+  freezeInstructions: Freeze the threaded, uncooked skewers on a tray until firm, then wrap them individually. Grill from frozen over a lower heat, allowing extra time.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: grill
+      text: The spice mix goes on while the meat cooks, not before. Cumin and chilli scorch quickly on a bare fire, so they are added in the last minutes, and the oil keeps the surface from drying before that.
+  commonPitfalls:
+    - stepId: grill
+      text: Spices sprinkled on at the start burn to a bitter crust. Season the skewers only once the meat has begun to colour, and turn them often so each side takes the seasoning evenly.
+---
+
+<Step id="cut">
+  Cut the <Qty ref="mutton"/> into even cubes, trimming away any large pieces of gristle.
+  Work for <Dur step="cut"/> in total.
+</Step>
+
+<Step id="skewer">
+  Thread the cubes onto flat metal skewers, leaving a small gap between pieces. Brush the
+  meat with the <Qty ref="oil"/> so it does not dry out on the grill. Work for
+  <Dur step="skewer"/> in total.
+</Step>
+
+<Step id="grill">
+  Grill the skewers over hot charcoal, with the grate at about
+  <Temp c={250}/>–<Temp c={280}/>, turning them every minute or so. Once the meat has begun to
+  colour, sprinkle the <Qty ref="cumin"/>, <Qty ref="chilli"/> and <Qty ref="salt"/> over the
+  skewers, turning them to coat each side, for <Dur step="grill"/> in total. Cook until the
+  centre of the mutton reaches <Temp c={63}/>.
+</Step>

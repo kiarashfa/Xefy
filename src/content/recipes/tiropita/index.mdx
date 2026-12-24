@@ -1,0 +1,101 @@
+---
+title: Tiropita
+subtitle: Layers of butter-brushed filo wrapped round a soft filling of feta, cottage cheese and egg, baked until golden. One serving is one slice of the pie.
+label: Feta and cottage cheese
+defaultServings: 8
+difficulty: Medium
+tags:
+  cuisine: [greek]
+  course: [snack]
+  method: [baking]
+image:
+  src: images/recipes/tiropita.webp
+  alt: "A cut filo pie with a soft white cheese filling on a green glass dish with basil"
+ingredients:
+  - id: filo
+    ingredientRef: filo
+    form: sheet
+    amount: 300
+    unit: g
+    note: thawed if frozen
+  - id: feta
+    ingredientRef: feta
+    form: brined
+    amount: 250
+    unit: g
+    note: crumbled
+  - id: curd
+    ingredientRef: twarog
+    form: dry-curd
+    amount: 150
+    unit: g
+    note: cottage-style curd
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 10
+    unit: g
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 120
+    unit: g
+    note: melted, for brushing the filo
+steps:
+  - { id: make-filling, durationMin: 8, type: active, phase: prep }
+  - { id: layer, durationMin: 25, type: active, phase: prep }
+  - { id: bake, durationMin: 40, type: active, phase: cook }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The cheese filling can be mixed a day ahead and kept covered in the fridge. The layered pie is best baked on the day, since the buttered filo softens and loses its crisp if it stands.
+  freezable: true
+  freezeInstructions: Freeze the layered, unbaked pie in its tin, wrapped well. Bake from frozen, allowing a little longer in the oven until the top is golden and the filling has set.
+  reheatInstructions: Reheat slices in a hot oven for a few minutes to recrisp the filo. A microwave leaves the pastry soft.
+notes:
+  techniqueRationale:
+    - stepId: make-filling
+      text: The cornflour is stirred into the eggs and curd before baking, so the filling sets as a soft custard rather than weeping or curdling as it heats.
+  commonPitfalls:
+    - stepId: layer
+      text: Filo left uncovered dries out and cracks as it is layered. Keep the stack under a damp cloth and brush each sheet with butter before the next goes on.
+---
+
+<Step id="make-filling">
+  Combine the <Qty ref="feta"/>, <Qty ref="curd"/>, <Qty ref="egg"/>, <Qty ref="cornflour"/>,
+  <Qty ref="dill"/> and <Qty ref="pepper"/> in a bowl. Mix for <Dur step="make-filling"/>, until
+  the feta is broken into the curd and the filling is smooth and evenly coloured.
+</Step>
+
+<Step id="layer">
+  Heat the oven to <Temp c={180}/>. Brush a shallow round tin with some of the
+  <Qty ref="butter"/>. Lay a sheet of <Qty ref="filo"/> in the tin, brush it with butter, and
+  repeat until about half the sheets are down. Spread the filling evenly over the layers, then
+  cover it with the remaining sheets, brushing each one with butter, and finish with the top
+  sheets brushed all over. Allow <Dur step="layer"/> for the layering.
+</Step>
+
+<Step id="bake">
+  Bake for <Dur step="bake"/>, until the top is deep golden and the filling has set when the
+  tin is gently shaken.
+</Step>
+
+<Step id="rest">
+  Leave the tiropita in the tin for <Dur step="rest"/>, then cut it into slices and serve warm.
+</Step>

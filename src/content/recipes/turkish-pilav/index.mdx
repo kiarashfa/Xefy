@@ -1,0 +1,102 @@
+---
+title: Şehriyeli Pilav
+subtitle: Long-grain rice cooked in chicken stock after the thin şehriye vermicelli has been fried golden in butter, the everyday pilav served beside Turkish main courses.
+label: Turkish
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [turkish]
+  course: [side]
+  method: [steaming, pan-frying]
+names:
+  searchOnly: ["sehriyeli pilav", "sehriye pilavi", "sehriyeli pilaf"]
+image:
+  src: images/recipes/turkish-pilav.webp
+  alt: "A moulded round of white rice flecked with toasted vermicelli on a white plate"
+ingredients:
+  - id: vermicelli
+    ingredientRef: vermicelli
+    form: dried
+    amount: 60
+    unit: g
+    note: thin şehriye, broken into short lengths
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 50
+    unit: g
+    portions:
+      - { id: butter-toast, amount: 25, note: to fry the şehriye }
+      - { id: butter-rice, amount: 25, note: to finish the rice }
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 300
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 550
+    unit: ml
+    note: hot
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 800
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+steps:
+  - { id: toast-vermicelli, durationMin: 6, type: active, phase: prep }
+  - { id: soak-rice, durationMin: 20, type: passive }
+  - { id: steam-rice, durationMin: 18, type: passive }
+  - { id: rest-rice, durationMin: 10, type: passive }
+  - { id: fluff-and-serve, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: toast-vermicelli
+      text: The şehriye is fried in butter until it is deep gold before the rice goes in. The toasted pasta gives the pilav its nutty flavour and colour, and it keeps the strands from going soft in the stock.
+  commonPitfalls:
+    - stepId: steam-rice
+      text: Once the stock is in, stirring the rice breaks the grains and makes the pilav gluey. Bring it to the boil, cover tightly and leave it alone.
+---
+
+<Step id="toast-vermicelli">
+  Melt the <Qty ref="butter-toast"/> in a heavy, lidded pot over a medium heat. Add the
+  <Qty ref="vermicelli"/> and fry, stirring constantly, for <Dur step="toast-vermicelli"/>,
+  until the strands are deep golden brown and smell toasted. Take care, since they catch
+  quickly once they colour.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear, then
+  leave it to soak in cold water for <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="steam-rice">
+  Add the drained <Qty ref="rice"/> to the toasted vermicelli and stir once to coat the grains
+  in the butter. Pour in the hot <Qty ref="stock"/> with the <Qty ref="salt"/>, bring to the
+  boil, then cover tightly and cook over the lowest heat for <Dur step="steam-rice"/>, until
+  the stock is absorbed and the grains are tender.
+</Step>
+
+<Step id="rest-rice">
+  Take the pot off the heat and leave it covered, undisturbed, for <Dur step="rest-rice"/>, so
+  that the steam finishes the rice.
+</Step>
+
+<Step id="fluff-and-serve">
+  Dot the top with the <Qty ref="butter-rice"/>, then fluff the grains gently with a fork and
+  serve. This takes <Dur step="fluff-and-serve"/>.
+</Step>

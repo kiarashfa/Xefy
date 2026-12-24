@@ -1,0 +1,229 @@
+---
+title: Morog Polao
+subtitle: Bone-in chicken braised in a fried-onion gravy, then rice cooked in its own spiced stock with sultanas, cashews and saffron, a chicken polao of Dhaka.
+label: Dhaka
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [bangladeshi]
+  course: [main-course]
+  method: [braising, steaming]
+image:
+  src: images/recipes/morog-polao.webp
+  alt: "Pale polao rice with pieces of chicken, a fried egg, two brown cutlets and fried onion on a patterned plate"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken
+    form: thigh
+    amount: 800
+    unit: g
+    note: bone-in, skin removed
+    consumedFraction: 0.85
+    consumedFractionNote: Bone-in thighs lose roughly a seventh of their raw weight to bone once the meat is eaten.
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 250
+    unit: g
+    note: thinly sliced
+    portions:
+      - { id: onion-gravy, amount: 150, note: fried, for the gravy }
+      - { id: onion-garnish, amount: 100, note: fried, for the top }
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 70
+    unit: g
+    portions:
+      - { id: ghee-onion, amount: 20, note: to fry the onion }
+      - { id: ghee-fruit, amount: 20, note: to fry the sultanas and cashews }
+      - { id: ghee-rice, amount: 30, note: to finish the rice }
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 150
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 5
+    unit: g
+    note: slit lengthways
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 700
+    unit: ml
+    note: hot, for cooking the rice
+  - id: sultanas
+    ingredientRef: sultanas
+    form: dried
+    amount: 30
+    unit: g
+  - id: cashews
+    ingredientRef: cashew
+    form: raw
+    amount: 30
+    unit: g
+    note: halved
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.3
+    unit: g
+  - id: saffron-milk
+    ingredientRef: milk
+    form: whole
+    amount: 50
+    unit: ml
+    note: warmed, to bloom the saffron
+  - id: kewra-water
+    ingredientRef: kewra-water
+    form: distilled
+    amount: 5
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 15
+    unit: g
+    portions:
+      - { id: salt-marinade, amount: 5 }
+      - { id: salt-rice, amount: 10 }
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+steps:
+  - { id: fry-onions, durationMin: 15, type: active, phase: prep }
+  - { id: marinate-chicken, durationMin: 60, type: passive }
+  - { id: fry-fruit, durationMin: 5, type: "parallel-with:marinate-chicken", phase: prep }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:marinate-chicken", phase: rest }
+  - { id: bloom-saffron, durationMin: 5, type: "parallel-with:soak-rice", phase: prep }
+  - { id: cook-chicken, durationMin: 25, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 25, type: passive }
+  - { id: rest-and-serve, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken can be marinated and braised a day ahead, then reheated gently before the rice is added. Fry the sultanas and cashews on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cook-chicken
+      text: The chicken is browned and braised in its gravy before the rice goes in, so the meat is nearly done when the rice cooks. The rice then takes up the gravy's colour and spice as it steams, rather than being cooked separately and mixed later.
+  commonPitfalls:
+    - stepId: steam-rice
+      text: Adding too much stock turns the rice soft and sticky. Measure the stock once and let the pot draw it up, and do not lift the lid while it steams.
+---
+
+<Step id="fry-onions">
+  Heat the <Qty ref="ghee-onion"/> in a heavy pan and fry the <Qty ref="onion-gravy"/> and
+  <Qty ref="onion-garnish"/> together over a medium heat, stirring often, for
+  <Dur step="fry-onions"/>, until deep golden brown. Lift out and drain, keeping the two
+  portions apart.
+</Step>
+
+<Step id="marinate-chicken">
+  Combine the <Qty ref="chicken"/> with the <Qty ref="yoghurt"/>, <Qty ref="ginger"/>,
+  <Qty ref="garlic"/>, <Qty ref="turmeric"/>, <Qty ref="kashmiri-chilli"/>, the
+  <Qty ref="onion-gravy"/> and the <Qty ref="salt-marinade"/>. Cover and leave in the
+  refrigerator for <Dur step="marinate-chicken"/>.
+</Step>
+
+<Step id="fry-fruit">
+  Melt the <Qty ref="ghee-fruit"/> in a small pan and fry the <Qty ref="sultanas"/> and
+  <Qty ref="cashews"/> until the cashews are pale gold and the sultanas plump. Lift out
+  and drain. This takes <Dur step="fry-fruit"/>.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear,
+  then soak it in clean cold water for <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="bloom-saffron">
+  Warm the <Qty ref="saffron-milk"/>, stir in the <Qty ref="saffron"/> and the
+  <Qty ref="kewra-water"/>, and set aside to steep for <Dur step="bloom-saffron"/>.
+</Step>
+
+<Step id="cook-chicken">
+  Heat the remaining oil from the pan and add the <Qty ref="cinnamon"/>,
+  <Qty ref="cardamom"/>, <Qty ref="cloves"/> and <Qty ref="bay-leaf"/>. Add the <Qty ref="green-chilli"/> and the marinated
+  chicken, and brown it over a medium-high heat, then cover and simmer over a low heat for
+  <Dur step="cook-chicken"/>, until the meat is nearly cooked through and the gravy has
+  thickened.
+</Step>
+
+<Step id="steam-rice">
+  Add the drained <Qty ref="rice"/> to the pot, stirring it gently through the chicken,
+  then pour in the hot <Qty ref="stock"/> with the <Qty ref="salt-rice"/>. Bring to the
+  boil, lay the bloomed saffron milk over the top, cover tightly and cook over the lowest
+  heat for <Dur step="steam-rice"/>, until the stock is absorbed and the rice is tender.
+</Step>
+
+<Step id="rest-and-serve">
+  Take the pot off the heat and rest it, covered, for a few minutes. Turn the rice and
+  chicken out together and scatter over the fried <Qty ref="sultanas"/>,
+  <Qty ref="cashews"/> and <Qty ref="onion-garnish"/>, with the <Qty ref="ghee-rice"/>
+  drizzled over the top. This takes <Dur step="rest-and-serve"/>.
+</Step>

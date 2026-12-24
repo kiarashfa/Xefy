@@ -1,0 +1,151 @@
+---
+title: Yaprak Sarma
+subtitle: Vine leaves rolled around rice, dill, parsley and currants and simmered in olive oil and lemon, then served cold; a serving is one portion of the batch, not a single roll.
+label: Olive oil
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [turkish]
+  course: [starter]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Yalancı dolma, region: Turkey, lang: tr }
+  notToBeConfusedWith:
+    - name: Dolmades
+      note: The Greek vine-leaf roll, close to yaprak sarma and from the same Ottoman root. Yaprak sarma is the Turkish dish, with dill and parsley and often currants in the filling; the two differ mainly in the sauce and the finish.
+      slugRef: dolmades
+    - name: Sarma (Balkan)
+      note: The Serbian and Balkan roll of the same name, wrapped in soured cabbage and braised with pork. Yaprak sarma is wrapped in vine leaves and is cooked in olive oil.
+      slugRef: sarma-balkan
+  searchOnly: ["yaprak sarmasi", "yaprak sarması", "yaprak sarma", "turkish vine leaves", "zeytinyağlı yaprak sarma"]
+image:
+  src: images/recipes/yaprak-sarma.webp
+  alt: "Thin vine leaf rolls arranged like spokes around a lemon wedge on a white plate"
+ingredients:
+  - id: vine-leaves
+    ingredientRef: vine-leaves
+    form: brined
+    amount: 250
+    unit: g
+    note: drained, rinsed and any hard stem ends removed
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 180
+    unit: ml
+    portions:
+      - { id: oil-filling, amount: 40 }
+      - { id: oil-cooking, amount: 140 }
+  - id: pine-nuts
+    ingredientRef: pine-nuts
+    form: shelled
+    amount: 25
+    unit: g
+  - id: currants
+    ingredientRef: currants
+    form: dried
+    amount: 30
+    unit: g
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 20
+    unit: g
+    note: chopped
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 60
+    unit: ml
+    note: for the pot
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 300
+    unit: ml
+    note: for the pot
+steps:
+  - { id: rinse-leaves, durationMin: 15, type: active, phase: prep }
+  - { id: make-filling, durationMin: 12, type: "parallel-with:rinse-leaves", phase: prep }
+  - { id: roll-yaprak, durationMin: 50, type: active, phase: prep }
+  - { id: simmer-yaprak, durationMin: 50, type: passive }
+  - { id: cool-yaprak, durationMin: 90, type: passive }
+makeAhead:
+  aheadInstructions: Yaprak sarma is better made a day ahead. Keep the rolls covered in their oil in the refrigerator, and take them out an hour before serving so the oil loosens.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: simmer-yaprak
+      text: The rolls simmer in a small amount of oil and lemon rather than in a large pot of liquid. The rice cooks in the steam and the oil, and the leaf stays whole rather than breaking up in a boil.
+  commonPitfalls:
+    - stepId: roll-yaprak
+      text: A vine leaf that is not drained well slips when it is folded and the roll opens. Pat each leaf dry before filling, and fill it lightly so the rice has room to swell.
+---
+
+<Step id="rinse-leaves">
+  Rinse the <Qty ref="vine-leaves"/> under running water to take off the brine, then soak
+  them in warm water for a few minutes until they loosen. Drain and pat dry.
+</Step>
+
+<Step id="make-filling">
+  Warm the <Qty ref="oil-filling"/> in a wide pan, add the <Qty ref="onion"/> and cook until
+  soft. Stir in the <Qty ref="rice"/>, the <Qty ref="pine-nuts"/> and the <Qty ref="currants"/>
+  for a minute, then take the pan off the heat and fold in the <Qty ref="dill"/>, the
+  <Qty ref="parsley"/>, the <Qty ref="cinnamon"/>, the <Qty ref="salt"/> and the
+  <Qty ref="pepper"/>.
+</Step>
+
+<Step id="roll-yaprak">
+  Lay a leaf flat, veined side up, and place a small spoonful of filling at the stem end.
+  Fold in the sides, then roll tightly into a neat cigar, pressing as you go. Pack the rolls
+  seam side down.
+</Step>
+
+<Step id="simmer-yaprak">
+  Line a wide, heavy pot with the spare leaves and pack in the rolls in tight layers. Pour
+  over the <Qty ref="oil-cooking"/>, the <Qty ref="lemon-juice"/> and the <Qty ref="water"/>,
+  lay a plate on top to hold them down, cover and simmer gently for
+  <Dur step="simmer-yaprak"/>, until the rice is tender.
+</Step>
+
+<Step id="cool-yaprak">
+  Take the pot off the heat and leave the rolls to cool in their liquid for
+  <Dur step="cool-yaprak"/>. Serve cold or at room temperature, with the cooking liquid spooned
+  over.
+</Step>

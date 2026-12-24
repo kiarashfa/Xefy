@@ -1,0 +1,118 @@
+---
+title: Banoffee Pie
+subtitle: A biscuit and butter base under soft toffee made by boiling condensed milk in its tin, with banana and whipped cream; a serving is one slice of an eight-slice pie.
+label: Boiled condensed-milk toffee
+defaultServings: 8
+difficulty: Easy
+tags:
+  cuisine: [british]
+  course: [dessert]
+  method: [boiling, no-cook]
+names:
+  alsoKnownAs:
+    - { name: Banoffi pie, region: England, lang: en, note: The spelling used by its inventors and the Hungry Monk; the same pie. }
+image:
+  src: images/recipes/banoffee-pie.webp
+  alt: "A banoffee pie topped with whipped cream, banana slices and chopped chocolate, with toffee and a biscuit crust showing at the edge"
+ingredients:
+  - id: base-biscuits
+    ingredientRef: digestive-biscuits
+    form: standard
+    amount: 200
+    unit: g
+    note: crushed to crumbs
+  - id: base-butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 100
+    unit: g
+    note: melted
+  - id: condensed-milk
+    ingredientRef: condensed-milk
+    form: sweetened
+    amount: 400
+    unit: g
+    note: one unopened tin, kept covered with water while it boils
+  - id: banana
+    ingredientRef: banana
+    form: raw
+    amount: 400
+    unit: g
+    note: peeled and sliced
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 300
+    unit: ml
+    note: whipped to soft peaks
+  - id: chocolate
+    ingredientRef: dark-chocolate
+    form: dark
+    amount: 20
+    unit: g
+    note: grated, to finish
+steps:
+  - { id: crush-biscuits, durationMin: 6, type: active, phase: prep }
+  - { id: make-base, durationMin: 4, type: active, phase: prep }
+  - { id: chill-base, durationMin: 30, type: passive }
+  - { id: boil-toffee, durationMin: 180, type: passive }
+  - { id: slice-banana, durationMin: 5, type: "parallel-with:boil-toffee", phase: prep }
+  - { id: cool-toffee, durationMin: 60, type: passive }
+  - { id: whip-cream, durationMin: 4, type: "parallel-with:cool-toffee", phase: prep }
+  - { id: assemble, durationMin: 10, type: active, phase: cook }
+  - { id: chill-pie, durationMin: 60, type: passive }
+makeAhead:
+  aheadInstructions: The base can be pressed into the tin a day ahead and kept covered in the refrigerator. The toffee keeps, sealed and chilled, for up to three days. Slice the banana and whip the cream on the day, and assemble no more than a few hours before serving so the banana does not brown.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: boil-toffee
+      text: The condensed milk is cooked whole in its unopened tin, so the sugar and milk proteins brown slowly into a toffee without any stirring or added sugar. The long, gentle boil is what does the work; a shorter one leaves a sauce rather than a set toffee.
+  commonPitfalls:
+    - stepId: boil-toffee
+      text: The tin must stay fully submerged for the whole boil, and the pan topped up with boiling water as it reduces. A tin left to boil dry builds pressure and can burst. Open the tin only once it is fully cool.
+---
+
+<Step id="crush-biscuits">
+  Crush the <Qty ref="base-biscuits"/> to fine, even crumbs in a food processor or in a bag with a rolling pin.
+  This takes <Dur step="crush-biscuits"/>.
+</Step>
+
+<Step id="make-base">
+  Stir the <Qty ref="base-butter"/> into the crumbs until evenly moistened, then press the mixture firmly over
+  the base and up the sides of a <Len cm={23}/> loose-based tin. This takes <Dur step="make-base"/>.
+</Step>
+
+<Step id="chill-base">
+  Chill the base for <Dur step="chill-base"/>, until firm.
+</Step>
+
+<Step id="boil-toffee">
+  Put the unopened <Qty ref="condensed-milk"/> in a deep pan and cover it with water. Bring to a gentle boil, then
+  simmer for <Dur step="boil-toffee"/>, topping up with boiling water so the tin stays covered throughout. Lift it out
+  and leave it to cool completely.
+</Step>
+
+<Step id="slice-banana">
+  Peel the <Qty ref="banana"/> and slice it into rounds. This takes <Dur step="slice-banana"/>.
+</Step>
+
+<Step id="cool-toffee">
+  Once the tin is cool, open it and spoon the toffee over the base, spreading it evenly. Leave it to settle for
+  <Dur step="cool-toffee"/>.
+</Step>
+
+<Step id="whip-cream">
+  Whip the <Qty ref="cream"/> to soft peaks. This takes <Dur step="whip-cream"/>.
+</Step>
+
+<Step id="assemble">
+  Arrange the banana slices over the toffee, spoon the cream over them, and finish with the grated
+  <Qty ref="chocolate"/>. This takes <Dur step="assemble"/>.
+</Step>
+
+<Step id="chill-pie">
+  Chill the pie for <Dur step="chill-pie"/>, until the cream is set before cutting.
+</Step>

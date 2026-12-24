@@ -1,0 +1,143 @@
+---
+title: İskender Kebap
+subtitle: Shaved lamb and beef fried until crisp, laid over toasted bread with tomato sauce, then finished with sizzling butter and cool yoghurt.
+description: "İskender kebap made the Bursa way: thinly shaved lamb and beef seasoned with garlic, paprika and oregano and marinated in yoghurt, fried hard in a very hot pan, then served over toasted bread with a tomato sauce, melted butter and more yoghurt. One plate is one serving."
+label: Bursa, pan-fried
+defaultServings: 3
+difficulty: Medium
+tags:
+  cuisine: [turkish]
+  course: [main-course]
+  method: [pan-frying]
+names:
+  alsoKnownAs:
+    - { name: "Bursa kebap", region: Bursa, lang: tr }
+  searchOnly: ["iskender kebap", "iskender kebab", "iskender kebabi"]
+  notToBeConfusedWith:
+    - name: Döner kebap
+      note: The same spit-roasted lamb and beef, but served in a bread wrap with salad. An İskender is built on toasted bread with tomato sauce, melted butter and yoghurt.
+      slugRef: doner-kebab
+image:
+  src: images/recipes/iskender-kebab.webp
+  alt: "Shaved doner meat in sauce with a mound of thick yoghurt, tomato slices and a green pepper"
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-leg
+    form: raw
+    amount: 225
+    unit: g
+    note: shaved as thin as possible
+  - id: beef
+    ingredientRef: beef
+    form: raw
+    amount: 225
+    unit: g
+    note: shaved as thin as possible
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 100
+    unit: g
+    portions:
+      - { id: yoghurt-marinade, amount: 60, note: for the marinade }
+      - { id: yoghurt-serve, amount: 40, note: to serve }
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 5
+    unit: g
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 3
+    unit: g
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 2
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: tomato
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 200
+    unit: g
+    note: crushed
+  - id: puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 10
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+    consumedFraction: 0.8
+    consumedFractionNote: "Some of the butter stays in the pan and on the serving plate; the share eaten is an editorial estimate."
+    portions:
+      - { id: butter-sauce, amount: 20, note: for the sauce }
+      - { id: butter-top, amount: 40, note: melted over the meat }
+  - id: bread
+    ingredientRef: pita-bread
+    form: white
+    amount: 150
+    unit: g
+    note: toasted and torn into pieces
+steps:
+  - { id: season, durationMin: 12, type: active, phase: prep }
+  - { id: marinate, durationMin: 120, type: passive }
+  - { id: make-sauce, durationMin: 15, type: "parallel-with:marinate", phase: prep }
+  - { id: fry-meat, durationMin: 12, type: active, phase: cook }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The tomato sauce keeps, covered and refrigerated, for up to two days. Reheat it gently before serving. The meat is best fried fresh.
+  freezable: true
+  freezeInstructions: Freeze the tomato sauce in a sealed container. The shaved meat does not freeze well once marinated, so freeze it only before marinating.
+  reheatInstructions: Reheat the tomato sauce in a pan over a low heat, adding a little water if it has thickened.
+notes:
+  techniqueRationale:
+    - stepId: fry-meat
+      text: Shaved meat fried in a very hot pan browns in seconds and stays tender, which is how the thin slices of a spit are finished at home. Fried in batches, the pieces brown instead of steaming in their own juices.
+  commonPitfalls:
+    - stepId: fry-meat
+      text: Too many slices in the pan at once drop its heat and the meat turns grey and tough. Cook in small batches and let the pan come back to heat between them.
+---
+
+<Step id="season">
+  Shave the <Qty ref="lamb"/> and the <Qty ref="beef"/> as thin as you can across the grain.
+  Mix the <Qty ref="yoghurt-marinade"/>, <Qty ref="garlic"/>, <Qty ref="paprika"/>,
+  <Qty ref="oregano"/>, <Qty ref="pepper"/> and <Qty ref="salt"/>, then work the seasoning
+  through the meat by hand for <Dur step="season"/>.
+</Step>
+
+<Step id="marinate">
+  Cover the meat and leave it in the refrigerator for <Dur step="marinate"/>.
+</Step>
+
+<Step id="make-sauce">
+  Melt the <Qty ref="butter-sauce"/> in a small pan over a medium heat. Add the
+  <Qty ref="tomato"/> and the <Qty ref="puree"/>, and simmer for <Dur step="make-sauce"/>,
+  stirring, until the sauce is thick and glossy.
+</Step>
+
+<Step id="fry-meat">
+  Heat a heavy pan until very hot and fry the meat in small batches, spreading each batch
+  flat, for <Dur step="fry-meat"/> in total. Turn the pieces once, and cook until they are
+  browned at the edges and reach <Temp c={71}/> at their thickest point.
+</Step>
+
+<Step id="assemble">
+  Lay the <Qty ref="bread"/> on warm plates and spoon the tomato sauce over it. Pile the
+  fried meat on top, pour over the <Qty ref="butter-top"/> melted until it sizzles, and
+  serve with the <Qty ref="yoghurt-serve"/>. Allow <Dur step="assemble"/> to plate each one.
+</Step>

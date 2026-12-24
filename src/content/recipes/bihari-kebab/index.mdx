@@ -1,0 +1,132 @@
+---
+title: Bihari Kebab
+subtitle: Thin-pounded beef tenderised overnight in raw papaya, fried onion and warm spice, then threaded flat onto skewers and grilled over fierce coals.
+description: "Bihari kebab made the Karachi way: beef sliced thin, pounded and marinated overnight in raw papaya paste, fried onion, ginger, garlic and poppy seed, then threaded on flat metal skewers and grilled hard. Two skewers is one serving."
+label: Karachi, grilled
+defaultServings: 2
+difficulty: Medium
+tags:
+  cuisine: [pakistani]
+  course: [main-course]
+  method: [grilling]
+names:
+  searchOnly: ["bihari kabab"]
+  notToBeConfusedWith:
+    - name: Seekh kebab
+      note: Also grilled on a metal skewer, but made from minced lamb pressed onto the blade. A Bihari kebab is whole-cut beef, pounded thin and threaded piece by piece, so it is never minced.
+      slugRef: seekh-kebab
+image:
+  src: images/recipes/bihari-kebab.webp
+  alt: "Four skewers of dark grilled meat strips on a white plate with tomato slices, onion rings and lemon"
+ingredients:
+  - id: beef
+    ingredientRef: beef-topside
+    form: raw
+    amount: 500
+    unit: g
+    note: sliced thin across the grain
+  - id: papaya
+    ingredientRef: green-papaya
+    form: raw
+    amount: 10
+    unit: g
+    note: grated to a paste
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 80
+    unit: g
+    note: finely sliced
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+    consumedFraction: 0.75
+    consumedFractionNote: "Most of the oil is taken up by the onion, which is eaten; the rest stays in the pan and is discarded."
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 15
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 10
+    unit: g
+  - id: chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 5
+    unit: g
+  - id: poppy
+    ingredientRef: poppy-seed
+    form: whole
+    amount: 10
+    unit: g
+    note: soaked and ground to a paste
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 2
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+steps:
+  - { id: pound, durationMin: 15, type: active, phase: prep }
+  - { id: fry-onion, durationMin: 15, type: "parallel-with:pound", phase: prep }
+  - { id: marinate, durationMin: 480, type: passive }
+  - { id: skewer, durationMin: 8, type: active, phase: prep }
+  - { id: grill, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The marinated beef keeps, covered and refrigerated, for up to a day. Skewer and grill it just before serving, since papaya keeps working on the meat while it waits.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: marinate
+      text: Raw papaya contains an enzyme that breaks down the muscle proteins, so the meat turns tender in the marinade rather than through long cooking. Grated fine, it reaches the whole surface of each thin slice.
+  commonPitfalls:
+    - stepId: pound
+      text: A slice left thick stays chewy however long it marinates. Pound each piece until it is even and thin, because the papaya can only soften the surface it touches.
+---
+
+<Step id="pound">
+  Slice the <Qty ref="beef"/> thin across the grain. Lay the slices between sheets of
+  clingfilm and pound each one flat and even until it is thin enough to tear easily.
+  Work for <Dur step="pound"/> in total.
+</Step>
+
+<Step id="fry-onion">
+  Heat the <Qty ref="oil"/> in a wide pan over a medium heat. Add the <Qty ref="onion"/>
+  and fry, stirring often, for <Dur step="fry-onion"/>, until it is deep golden and
+  soft. Drain it, leave it to cool, then mash it to a smooth paste.
+</Step>
+
+<Step id="marinate">
+  Mix the <Qty ref="papaya"/>, <Qty ref="ginger"/>, <Qty ref="garlic"/>,
+  <Qty ref="chilli"/>, <Qty ref="poppy"/>, <Qty ref="nutmeg"/>, <Qty ref="pepper"/> and
+  <Qty ref="salt"/> into the fried onion. Coat the pounded beef in the paste, cover it,
+  and leave it in the refrigerator for <Dur step="marinate"/>.
+</Step>
+
+<Step id="skewer">
+  Fold each slice once or twice so it has a thick, even edge, and thread the folded
+  pieces close together onto a flat metal skewer. Press them flat so they will not turn
+  on the grill. Work for <Dur step="skewer"/> in total.
+</Step>
+
+<Step id="grill">
+  Grill the skewers over a hot charcoal fire, with the grate at about
+  <Temp c={260}/>–<Temp c={300}/>, turning them often for <Dur step="grill"/>. Cook until
+  the edges char and the meat is cooked through with no pink at the centre.
+</Step>

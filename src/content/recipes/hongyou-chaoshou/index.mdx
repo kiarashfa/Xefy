@@ -1,0 +1,157 @@
+---
+title: Wontons in Chilli Oil
+subtitle: Pork wontons folded into a triangle, boiled plain and set in a sauce of chilli oil, black vinegar and sesame paste, from Sichuan. One serving is one bowl.
+label: Sichuan
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [chinese]
+  course: [starter]
+  method: [boiling]
+names:
+  alsoKnownAs:
+    - { name: Hongyou chaoshou, region: China, lang: en }
+  notToBeConfusedWith:
+    - name: Wonton noodle soup
+      note: The Cantonese wonton served in a clear broth with noodles. This dish has no broth and no noodles; the wontons are boiled and then dressed in a sauce of chilli oil and black vinegar.
+      slugRef: wonton-noodle-soup
+image:
+  src: images/recipes/hongyou-chaoshou.webp
+  alt: "Boiled wontons on a white plate in dark red chilli dressing, topped with spring onion"
+ingredients:
+  - id: wonton
+    ingredientRef: wonton-wrappers
+    form: sheets
+    amount: 200
+    unit: g
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 200
+    unit: g
+    note: minced, with its fat
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 5
+    unit: g
+    note: grated
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 30
+    unit: g
+    portions:
+      - { id: filling-spring-onion, amount: 15, note: finely chopped }
+      - { id: garnish-spring-onion, amount: 15, note: thinly sliced }
+  - id: soy-sauce
+    ingredientRef: soy-sauce
+    form: light
+    amount: 40
+    unit: ml
+    portions:
+      - { id: filling-soy, amount: 10 }
+      - { id: sauce-soy, amount: 30 }
+  - id: shaoxing
+    ingredientRef: shaoxing-wine
+    form: standard
+    amount: 10
+    unit: ml
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 5
+    unit: ml
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: to loosen the filling
+  - id: chilli-oil
+    ingredientRef: chilli-oil
+    form: red
+    amount: 80
+    unit: ml
+    note: with its sediment
+  - id: black-vinegar
+    ingredientRef: black-vinegar
+    form: standard
+    amount: 20
+    unit: ml
+  - id: sesame-paste
+    ingredientRef: sesame-paste
+    form: toasted
+    amount: 15
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 8
+    unit: g
+  - id: sichuan-pepper
+    ingredientRef: sichuan-pepper
+    form: whole
+    amount: 2
+    unit: g
+    note: toasted and ground
+steps:
+  - { id: make-filling, durationMin: 10, type: active, phase: prep }
+  - { id: fold-wontons, durationMin: 25, type: active, phase: prep }
+  - { id: make-sauce, durationMin: 6, type: "parallel-with:fold-wontons", phase: prep }
+  - { id: boil-wontons, durationMin: 4, type: active, phase: cook }
+  - { id: assemble, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The filling can be mixed a day ahead and kept covered in the fridge. The wontons are best folded and boiled on the day, since the wrappers dry and split if they wait out.
+  freezable: true
+  freezeInstructions: Freeze the folded, uncooked wontons on a floured tray until firm, then bag them. Boil directly from frozen, allowing a little longer in the pot until the filling is hot through.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: fold-wontons
+      text: The wrapper is folded to a triangle and then its two outer points are crossed over the top. The crossed points leave the filling in a pocket that holds, so the wonton stays closed in the boil and the sauce is held in the bowl.
+  commonPitfalls:
+    - stepId: boil-wontons
+      text: A boil that is too vigorous tears the thin wrappers apart. Keep the water at a steady simmer and lift the wontons out as soon as they float and the filling is cooked through.
+---
+
+<Step id="make-filling">
+  Combine the <Qty ref="pork"/>, <Qty ref="ginger"/>, <Qty ref="filling-spring-onion"/>,
+  <Qty ref="filling-soy"/>, <Qty ref="shaoxing"/>, <Qty ref="sesame-oil"/> and
+  <Qty ref="water"/> in a bowl. Stir in one direction for <Dur step="make-filling"/>, until
+  the mixture turns sticky and holds together on a spoon.
+</Step>
+
+<Step id="fold-wontons">
+  Set the <Qty ref="wonton"/> out on the bench under a damp cloth. Lay one wrapper in the palm of your hand and set a small spoonful of filling in the centre.
+  Dampen the edges with water, fold the wrapper corner to corner into a triangle, and press
+  out the air. Bring the two outer points round so they cross over the top, pressing to
+  seal. Set the wontons on a floured tray as you go, covered with a cloth, for
+  <Dur step="fold-wontons"/>.
+</Step>
+
+<Step id="make-sauce">
+  Toast the <Qty ref="sichuan-pepper"/> in a dry pan until fragrant, then grind it to a
+  powder in a mortar. Whisk the <Qty ref="chilli-oil"/>, <Qty ref="sauce-soy"/>,
+  <Qty ref="black-vinegar"/>, <Qty ref="sesame-paste"/>, <Qty ref="sugar"/> and
+  <Qty ref="garlic"/> together in a bowl for <Dur step="make-sauce"/>, until the sugar has
+  dissolved and the sauce is smooth. Divide the sauce between the serving bowls and sprinkle
+  the ground pepper over the top.
+</Step>
+
+<Step id="boil-wontons">
+  Bring a large pot of water to a steady simmer. Lower in the wontons and cook for
+  <Dur step="boil-wontons"/>, until the wrappers turn translucent and the filling is cooked
+  through. Drain them well.
+</Step>
+
+<Step id="assemble">
+  Spoon the wontons into the sauce in each bowl, spooning a little of the sauce over the top
+  of each one, and scatter with the <Qty ref="garnish-spring-onion"/>. Serve at once, while
+  the wrappers are still soft.
+</Step>

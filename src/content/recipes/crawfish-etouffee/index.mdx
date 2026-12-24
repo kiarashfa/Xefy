@@ -1,0 +1,170 @@
+---
+title: Crawfish Étouffée
+subtitle: Crawfish tails smothered in a roux of oil and flour with the trinity of onion, pepper and celery, and spooned over rice.
+label: Cajun
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [sauteing, simmering]
+names:
+  searchOnly: ["crawfish etouffee", "crawfish etouffe", "etouffee"]
+image:
+  src: images/recipes/crawfish-etouffee.webp
+  alt: "A mound of white rice surrounded by a golden brown sauce of crawfish tails and vegetables on a yellow plate"
+ingredients:
+  - id: crawfish
+    ingredientRef: crawfish
+    form: tails
+    amount: 450
+    unit: g
+    note: peeled tails
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 90
+    unit: ml
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 60
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 200
+    unit: g
+    note: finely diced
+  - id: green-pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 120
+    unit: g
+    note: finely diced
+  - id: celery
+    ingredientRef: celery
+    form: raw
+    amount: 100
+    unit: g
+    note: finely diced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: minced
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 500
+    unit: ml
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+    note: two leaves
+  - id: thyme
+    ingredientRef: thyme
+    form: fresh
+    amount: 2
+    unit: g
+    note: picked from the stalks
+  - id: cayenne
+    ingredientRef: cayenne-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 60
+    unit: g
+    note: sliced, greens kept apart for the garnish
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 10
+    unit: g
+    note: chopped
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 300
+    unit: g
+  - id: rice-water
+    ingredientRef: water
+    form: tap
+    amount: 450
+    unit: ml
+steps:
+  - { id: prep-trinity, durationMin: 15, type: active, phase: prep }
+  - { id: make-roux, durationMin: 15, type: active, phase: cook }
+  - { id: cook-trinity, durationMin: 10, type: active, phase: cook }
+  - { id: simmer-etouffee, durationMin: 25, type: passive }
+  - { id: cook-rice, durationMin: 20, type: "parallel-with:simmer-etouffee", phase: cook }
+  - { id: finish-etouffee, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce base, everything before the crawfish goes in, can be made a day ahead and kept cold. Add the crawfish and herbs on the day, when the sauce is reheated.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat the sauce gently over a low heat, loosening with a little stock if it has thickened, then add the crawfish and warm them through.
+notes:
+  techniqueRationale:
+    - stepId: make-roux
+      text: The roux is cooked only to the colour of pale peanut butter. Taken further, it would be a gumbo roux with a deeper flavour and less thickening power, and étouffée needs the body that a lighter roux gives.
+  commonPitfalls:
+    - stepId: finish-etouffee
+      text: Crawfish tails are already cooked, so they only need warming through. Boiling them in the sauce makes them tough and shrinks them.
+---
+
+<Step id="prep-trinity">
+  Dice the <Qty ref="onion"/>, the <Qty ref="green-pepper"/> and the <Qty ref="celery"/>, mince the
+  <Qty ref="garlic"/>, slice the <Qty ref="spring-onion"/> and chop the <Qty ref="parsley"/>. This takes
+  <Dur step="prep-trinity"/>.
+</Step>
+
+<Step id="make-roux">
+  Heat the <Qty ref="oil"/> in a heavy, wide pot over a medium heat. Whisk in the <Qty ref="flour"/> and cook,
+  stirring constantly, for <Dur step="make-roux"/>, until the roux is the colour of pale peanut butter.
+</Step>
+
+<Step id="cook-trinity">
+  Stir in the onion, green pepper and celery, and cook for <Dur step="cook-trinity"/>, until soft and the
+  roux has darkened a shade. Add the <Qty ref="garlic"/> for the last minute.
+</Step>
+
+<Step id="simmer-etouffee">
+  Whisk in the <Qty ref="stock"/> a little at a time until smooth, then add the <Qty ref="bay"/>, the
+  <Qty ref="thyme"/>, the <Qty ref="cayenne"/>, the <Qty ref="paprika"/>, the <Qty ref="black-pepper"/> and
+  the <Qty ref="salt"/>. Simmer, partly covered, for <Dur step="simmer-etouffee"/>, stirring now and then,
+  until thick and glossy.
+</Step>
+
+<Step id="cook-rice">
+  While the sauce simmers, combine the <Qty ref="rice"/> and the <Qty ref="rice-water"/> in a covered
+  saucepan. Bring to the boil, reduce to the lowest heat and cook for <Dur step="cook-rice"/>, until the
+  water is absorbed. Leave covered off the heat until serving.
+</Step>
+
+<Step id="finish-etouffee">
+  Lift out the bay leaves. Stir in the <Qty ref="crawfish"/> and warm them through over a low heat for
+  <Dur step="finish-etouffee"/>. Take the pot off the heat, fold in the <Qty ref="parsley"/> and the green
+  tops of the <Qty ref="spring-onion"/>, and spoon over the rice.
+</Step>

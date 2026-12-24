@@ -1,0 +1,212 @@
+---
+title: Veg Pulao
+subtitle: Basmati cooked in its own seasoned broth with potato, carrot, peas, green beans and cauliflower, the vegetarian pulao of the Indian household table.
+label: Home-style
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [indian]
+  course: [main-course]
+  method: [steaming, stir-frying]
+image:
+  src: images/recipes/veg-pulao.webp
+  alt: "Close view of white basmati pulao with carrot, green beans, potato, onion, green chilli and a bay leaf"
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 40
+    unit: g
+    portions:
+      - { id: ghee-fry, amount: 20, note: to fry the onion and the spices }
+      - { id: ghee-rice, amount: 20, note: to finish the rice }
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: thinly sliced
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 150
+    unit: g
+    note: peeled and cut into small cubes
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 150
+    unit: g
+    note: peeled and cut into short batons
+  - id: peas
+    ingredientRef: peas
+    form: garden
+    amount: 120
+    unit: g
+    note: fresh or frozen
+  - id: green-beans
+    ingredientRef: green-beans
+    form: raw
+    amount: 100
+    unit: g
+    note: topped and cut into short lengths
+  - id: cauliflower
+    ingredientRef: cauliflower
+    form: raw
+    amount: 100
+    unit: g
+    note: cut into small florets
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: crushed to a paste
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed to a paste
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 8
+    unit: g
+    note: slit lengthways
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 3
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pan.
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 3
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pan.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pan.
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pan.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 800
+    unit: ml
+    note: seasoned, for cooking the rice
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 10
+    unit: g
+    note: leaves, to finish
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 10
+    unit: g
+    note: leaves, chopped, to finish
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 12
+    unit: g
+    portions:
+      - { id: salt-vegetables, amount: 4 }
+      - { id: salt-rice, amount: 8 }
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+steps:
+  - { componentRef: garam-masala, multiplier: 0.25 }
+  - { id: fry-onion, durationMin: 15, type: active, phase: prep }
+  - { id: fry-vegetables, durationMin: 10, type: active, phase: cook }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:fry-vegetables", phase: rest }
+  - { id: cook-rice, durationMin: 12, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 15, type: passive }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The vegetables can be cut a day ahead and kept covered in the refrigerator. The pulao is best cooked on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cook-rice
+      text: The rice is cooked in its own seasoned water, with the vegetables folded through, rather than being parboiled and drained. Every grain absorbs the spice and the vegetables' juices as it cooks.
+  commonPitfalls:
+    - stepId: fry-vegetables
+      text: The vegetables are fried briefly so that they keep their shape and colour. Cooked down at this stage, they go soft and sink into the rice.
+---
+
+<Step id="fry-onion">
+  Heat the <Qty ref="ghee-fry"/> in a heavy pot and fry the <Qty ref="onion"/> over a medium
+  heat, stirring often, for <Dur step="fry-onion"/>, until deep golden. Lift out about half
+  and keep it for the top.
+</Step>
+
+<Step id="fry-vegetables">
+  Add the <Qty ref="ginger"/>, <Qty ref="garlic"/>, <Qty ref="green-chilli"/>, the
+  <Qty ref="cumin"/>, <Qty ref="cinnamon"/>, <Qty ref="cardamom"/>, <Qty ref="cloves"/>,
+  <Qty ref="bay-leaf"/>, the <Qty ref="turmeric"/> and the garam masala to the onion in the
+  pot, and stir for a moment. Add the <Qty ref="potato"/>, <Qty ref="carrot"/>,
+  <Qty ref="green-beans"/>, <Qty ref="cauliflower"/> and <Qty ref="peas"/>, with the
+  <Qty ref="salt-vegetables"/>, and fry for <Dur step="fry-vegetables"/>, stirring gently,
+  until the vegetables are glossy and just beginning to soften.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear, then
+  soak it in cold water for <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="cook-rice">
+  Pour the <Qty ref="water"/> into the pot with the <Qty ref="salt-rice"/>, bring to the boil,
+  and add the drained <Qty ref="rice"/>. Stir gently once, return to the boil and cook for
+  <Dur step="cook-rice"/>, until the water has dropped level with the rice.
+</Step>
+
+<Step id="steam-rice">
+  Cover the pot tightly and cook over the lowest heat for <Dur step="steam-rice"/>, undisturbed,
+  until the rice is tender and every drop of water is absorbed.
+</Step>
+
+<Step id="assemble">
+  Drizzle the <Qty ref="ghee-rice"/> over the rice and fork it through gently. Scatter over the
+  fried onion, the <Qty ref="mint"/> and the <Qty ref="coriander"/>. This takes
+  <Dur step="assemble"/>.
+</Step>

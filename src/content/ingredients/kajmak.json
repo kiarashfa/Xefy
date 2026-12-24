@@ -1,0 +1,44 @@
+{
+  "id": "kajmak",
+  "name": "Kajmak",
+  "proseName": "kajmak",
+  "category": "dairy",
+  "animalOrigin": "dairy",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": ["dairy"],
+  "forms": [
+    {
+      "id": "salted",
+      "label": "Salted, cooked cream",
+      "sourceDataset": "USDA FDC Foundation",
+      "sourceId": "2346386",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/2346386/nutrients",
+      "sourceNote": "USDA has no record for kajmak, the salted cream of the Balkans that is skimmed from boiled milk. This is USDA's record for heavy cream, the closest dairy fat profile it publishes.",
+      "nutritionCaveat": "Cited against heavy cream at about 36 per cent fat. Kajmak is a thicker, richer and salted cream, so its fat, energy and sodium figures are understated.",
+      "nutritionPer100g": {
+        "kcal": 335.893,
+        "protein": 2.018,
+        "fat": 35.56,
+        "carbs": 3.8,
+        "calcium": 61.21,
+        "iron": 0,
+        "magnesium": 5.974,
+        "phosphorus": 57.03,
+        "potassium": 96.94,
+        "sodium": 20.61,
+        "zinc": 0.223,
+        "copper": 0,
+        "manganese": 0,
+        "thiamin": 0.032,
+        "niacin": 0.061,
+        "vitaminB6": 0.031,
+        "vitaminB12Mcg": 0,
+        "vitaminKMcg": 2.4,
+        "saturatedFat": 20.45,
+        "monounsaturatedFat": 7.339,
+        "cholesterol": 103.1
+      }
+    }
+  ]
+}

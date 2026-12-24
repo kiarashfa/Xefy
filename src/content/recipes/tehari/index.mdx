@@ -1,0 +1,197 @@
+---
+title: Beef Tehari
+subtitle: Beef cooked down in mustard oil with turmeric and ground spices, then rice steamed in the same pot until it drinks up the gravy, the Old Dhaka one-pot rice.
+label: Dhaka
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [bangladeshi]
+  course: [main-course]
+  method: [braising, steaming]
+names:
+  searchOnly: ["tehri", "beef tehari"]
+image:
+  src: images/recipes/tehari.webp
+  alt: "A mound of pale rice with pieces of meat, served with cucumber slices and dates"
+ingredients:
+  - id: beef
+    ingredientRef: beef-chuck
+    form: raw
+    amount: 600
+    unit: g
+    note: boneless, cut into large cubes
+  - id: mustard-oil
+    ingredientRef: mustard-oil
+    form: oil
+    amount: 60
+    unit: ml
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: thinly sliced
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 30
+    unit: g
+    note: to finish the rice
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 200
+    unit: g
+    note: chopped
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 4
+    unit: g
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 4
+    unit: g
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 4
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: beef
+    amount: 600
+    unit: ml
+    note: hot, for cooking the rice
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: leaves, chopped, to finish
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 15
+    unit: g
+    portions:
+      - { id: salt-beef, amount: 8 }
+      - { id: salt-rice, amount: 7 }
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+steps:
+  - { id: fry-onions, durationMin: 15, type: active, phase: prep }
+  - { id: marinate-beef, durationMin: 60, type: passive }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:marinate-beef", phase: rest }
+  - { id: cook-beef, durationMin: 60, type: passive }
+  - { id: steam-rice, durationMin: 20, type: passive }
+  - { id: rest-and-serve, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The beef can be cooked a day ahead and kept in its gravy. Reheat it gently, add the rice and stock, and finish the tehari on the day.
+  freezable: true
+  freezeInstructions: Freeze the cooked beef in its gravy for up to two months. The rice does not freeze well and is best cooked fresh.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cook-beef
+      text: The beef is cooked down in the spiced mustard oil until it is tender before the rice goes in, so the rice finishes in a gravy that has already built its colour and flavour. Adding the rice to raw beef would leave the meat tough.
+  commonPitfalls:
+    - stepId: cook-beef
+      text: Mustard oil is pungent when raw and mellows as it cooks. Heat it until the first sharp smell goes off before adding the onion, or the dish tastes harsh.
+---
+
+<Step id="fry-onions">
+  Heat the <Qty ref="mustard-oil"/> in a heavy pot until it smokes faintly, then let it cool
+  a little. Fry the <Qty ref="onion"/> over a medium heat, stirring often, for
+  <Dur step="fry-onions"/>, until deep golden brown.
+</Step>
+
+<Step id="marinate-beef">
+  Combine the <Qty ref="beef"/> with the <Qty ref="ginger"/>, <Qty ref="garlic"/>,
+  <Qty ref="turmeric"/>, <Qty ref="kashmiri-chilli"/>, <Qty ref="cumin"/>,
+  <Qty ref="coriander-seed"/> and the <Qty ref="salt-beef"/>. Work the spices into the meat,
+  cover and leave in the refrigerator for <Dur step="marinate-beef"/>.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear,
+  then soak it in clean cold water for <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="cook-beef">
+  Add the marinated beef and the <Qty ref="tomato"/> to the onion in the pot, and add the <Qty ref="cinnamon"/>, <Qty ref="cardamom"/>, <Qty ref="cloves"/> and
+  <Qty ref="bay-leaf"/>. Cook over a medium heat until the tomato breaks down and the
+  mixture turns dark and glossy. Add a splash of water if it sticks, then cover and simmer
+  over a low heat for <Dur step="cook-beef"/>, until the beef is tender and the gravy is
+  thick around it.
+</Step>
+
+<Step id="steam-rice">
+  Add the drained <Qty ref="rice"/> to the pot, stirring it gently through the beef, then
+  pour in the hot <Qty ref="stock"/> with the <Qty ref="salt-rice"/>. Bring to the boil,
+  cover tightly and cook over the lowest heat for <Dur step="steam-rice"/>, until the stock
+  is absorbed and the rice is tender.
+</Step>
+
+<Step id="rest-and-serve">
+  Take the pot off the heat and rest it, covered, for a few minutes. Turn the rice and beef
+  out together, drizzle over the <Qty ref="ghee"/> and scatter over some of the fried onion and the
+  <Qty ref="coriander"/>. This takes <Dur step="rest-and-serve"/>.
+</Step>

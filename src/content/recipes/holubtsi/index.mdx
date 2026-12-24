@@ -1,0 +1,147 @@
+---
+title: Holubtsi
+subtitle: Cabbage leaves wrapped around rice and minced pork, then baked in a tomato sauce and served with sour cream; a serving is a share of the dish, not a single roll.
+label: Rice and pork, tomato sauce
+defaultServings: 4
+difficulty: Hard
+tags:
+  cuisine: [ukrainian]
+  course: [main-course]
+  method: [braising]
+names:
+  alsoKnownAs:
+    - { name: Golubtsy, region: Russia, lang: ru }
+  notToBeConfusedWith:
+    - name: Sarmale
+      note: The Romanian cabbage roll, wrapped in soured cabbage leaves and braised with smoked bacon. Holubtsi more often use fresh leaves and a tomato sauce, though sauerkraut leaves are used too.
+      slugRef: sarmale
+  searchOnly: ["holubtsi", "holubky", "golubtsi", "ukrainian cabbage rolls", "golubtsy ukrainian"]
+ingredients:
+  - id: cabbage-leaves
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 800
+    unit: g
+    note: whole leaves, cored, blanched and cooled
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 500
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 150
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: carrot
+    ingredientRef: carrot
+    form: raw
+    amount: 100
+    unit: g
+    note: grated
+  - id: vegetable-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 20
+    unit: ml
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped
+  - id: tinned-tomato
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 400
+    unit: g
+    note: crushed
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 40
+    unit: g
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    note: for the sauce
+  - id: soured-cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 150
+    unit: g
+    note: for serving
+steps:
+  - { id: blanch-leaves, durationMin: 15, type: active, phase: prep }
+  - { id: make-filling, durationMin: 15, type: "parallel-with:blanch-leaves", phase: cook }
+  - { id: roll-holubtsi, durationMin: 45, type: active, phase: prep }
+  - { id: bake-holubtsi, durationMin: 75, type: passive }
+  - { id: rest-holubtsi, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: Holubtsi are better the next day. Roll them and keep them covered in the refrigerator, or bake them a day ahead and reheat gently in the sauce.
+  freezable: true
+  freezeInstructions: Freeze the baked holubtsi in their sauce in a sealed container for up to three months. Thaw fully in the refrigerator before reheating.
+  reheatInstructions: Reheat covered in a moderate oven or on the stove, with a splash of water in the sauce if it has thickened.
+notes:
+  techniqueRationale:
+    - stepId: bake-holubtsi
+      text: The rolls bake covered in the tomato sauce, so the leaves soften in the liquid and the rice finishes in the steam. Uncovered, the sauce reduces and the outside of the leaves dries before the centre is cooked.
+  commonPitfalls:
+    - stepId: roll-holubtsi
+      text: Cabbage leaves that are not blanched enough crack along the vein when folded. Blanch until the leaf bends without splitting, and trim the thickest part of the rib.
+---
+
+<Step id="blanch-leaves">
+  Lower the whole <Qty ref="cabbage-leaves"/> into boiling salted water, a few at a time,
+  and lift each leaf out as it turns limp. Cool the leaves in cold water, then cut the thick
+  central rib away.
+</Step>
+
+<Step id="make-filling">
+  Warm the <Qty ref="vegetable-oil"/> in a wide pan, add the <Qty ref="onion"/> and the
+  <Qty ref="carrot"/> and cook until soft. Leave the pan to cool a little, then mix in the
+  <Qty ref="pork"/>, the <Qty ref="rice"/>, the <Qty ref="dill"/>, the <Qty ref="salt"/> and
+  the <Qty ref="pepper"/> with your hands.
+</Step>
+
+<Step id="roll-holubtsi">
+  Lay a leaf flat, rib side up, and place a spoonful of filling at the stem end. Fold in
+  the sides, then roll tightly into a compact parcel, pressing as you go. Pack the rolls
+  seam side down.
+</Step>
+
+<Step id="bake-holubtsi">
+  Spread the <Qty ref="tinned-tomato"/>, the <Qty ref="tomato-puree"/>, the <Qty ref="bay-leaf"/>
+  and the <Qty ref="water"/> over the base of a deep dish, and pack in the rolls in tight
+  layers. Cover tightly and bake at <Temp c={170}/> for <Dur step="bake-holubtsi"/>, until the
+  rice is tender and the pork is cooked through.
+</Step>
+
+<Step id="rest-holubtsi">
+  Take the dish out of the oven and leave it, covered, for <Dur step="rest-holubtsi"/>. Serve
+  with the <Qty ref="soured-cream"/> spooned over.
+</Step>

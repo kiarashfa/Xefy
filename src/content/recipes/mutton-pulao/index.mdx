@@ -1,0 +1,216 @@
+---
+title: Yakhni Pulao
+subtitle: Mutton simmered into a clear yakhni broth, then basmati cooked in that broth, fried onion and the spiced meat layered through it under a sealed lid.
+label: Pakistani
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [pakistani]
+  course: [main-course]
+  method: [simmering, steaming]
+image:
+  src: images/recipes/mutton-pulao.webp
+  alt: "Long grain pulao rice with pieces of mutton on the bone on a floral plate"
+ingredients:
+  - id: mutton
+    ingredientRef: mutton
+    form: shoulder
+    amount: 800
+    unit: g
+    note: bone-in, cut into large pieces
+    consumedFraction: 0.7
+    consumedFractionNote: Bone-in shoulder loses roughly three-tenths of its raw weight to bone and fat once the meat is eaten.
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for the yakhni
+    consumedFraction: 0.95
+    consumedFractionNote: The broth is cooked into the rice. A small amount is lost with the spent bones and whole spices when the yakhni is strained.
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 250
+    unit: g
+    note: thinly sliced
+    portions:
+      - { id: onion-fry, amount: 190, note: fried golden, for the meat and the top }
+      - { id: onion-garnish, amount: 60, note: fried crisp, for the top }
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 60
+    unit: g
+    portions:
+      - { id: ghee-fry, amount: 30, note: to fry the onion and the meat }
+      - { id: ghee-rice, amount: 30, note: to finish the rice }
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 100
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed to a paste
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the broth.
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the broth.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the broth.
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the broth.
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.3
+    unit: g
+  - id: saffron-water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: warm, to bloom the saffron
+    consumedFraction: 1
+    consumedFractionNote: A small volume fully absorbed into the rice.
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 15
+    unit: g
+    portions:
+      - { id: salt-broth, amount: 8 }
+      - { id: salt-rice, amount: 7 }
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: leaves, chopped, to finish
+steps:
+  - { id: simmer-yakhni, durationMin: 60, type: passive }
+  - { id: fry-onions, durationMin: 15, type: "parallel-with:simmer-yakhni", phase: prep }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:simmer-yakhni", phase: rest }
+  - { id: fry-meat, durationMin: 10, type: active, phase: cook }
+  - { id: bloom-saffron, durationMin: 5, type: active, phase: prep }
+  - { id: parboil-rice, durationMin: 10, type: active, phase: cook }
+  - { id: layer-rice, durationMin: 10, type: active, phase: cook }
+  - { id: dum-finish, durationMin: 25, type: passive }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The yakhni and the fried meat can be prepared a day ahead and kept in the refrigerator. Cook the rice on the day, in the reheated broth.
+  freezable: true
+  freezeInstructions: Freeze the strained yakhni and the meat separately for up to two months. The rice is best cooked fresh.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: simmer-yakhni
+      text: The rice is cooked in the strained broth rather than in water, so that the meat's flavour goes into every grain. Straining the broth through muslin before the rice goes in keeps the pulao clear and free of sediment.
+  commonPitfalls:
+    - stepId: parboil-rice
+      text: The rice is cooked only until it is firm at the core, because it finishes in the sealed pot. Cooked through at this stage, it breaks apart when it is layered and steamed.
+---
+
+<Step id="simmer-yakhni">
+  Put the <Qty ref="mutton"/> into a heavy pot with the <Qty ref="water"/>, the
+  <Qty ref="ginger"/>, <Qty ref="garlic"/>, <Qty ref="black-pepper"/>, <Qty ref="cinnamon"/>,
+  <Qty ref="cardamom"/>, <Qty ref="cloves"/>, <Qty ref="bay-leaf"/> and the
+  <Qty ref="salt-broth"/>. Bring to the boil, skim, then simmer gently, covered, for
+  <Dur step="simmer-yakhni"/>, until the meat is tender. Lift the meat out and strain the
+  broth through muslin, keeping the broth hot.
+</Step>
+
+<Step id="fry-onions">
+  Heat the <Qty ref="ghee-fry"/> in a wide, heavy pan and fry the <Qty ref="onion-fry"/> over a
+  medium heat, stirring often, for <Dur step="fry-onions"/>, until golden. Lift out about
+  half of it and keep it for the top. Fry the <Qty ref="onion-garnish"/> in the same ghee until
+  crisp, and lift that out too.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear, then
+  soak it in cold water for <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="fry-meat">
+  Pull the meat from the bones and brown it in the ghee left in the pan, with the
+  <Qty ref="yoghurt"/> stirred through as it sears. This takes <Dur step="fry-meat"/>.
+</Step>
+
+<Step id="bloom-saffron">
+  Stir the <Qty ref="saffron"/> into the warm <Qty ref="saffron-water"/> and set aside to
+  steep for <Dur step="bloom-saffron"/>.
+</Step>
+
+<Step id="parboil-rice">
+  Bring the strained broth to the boil with the <Qty ref="salt-rice"/>, and add the <Qty ref="rice"/>. Cook for
+  <Dur step="parboil-rice"/>, until the grains are still firm at the core. Drain, keeping a
+  little of the broth.
+</Step>
+
+<Step id="layer-rice">
+  Spread the fried meat across the base of a heavy, wide pot and moisten it with a spoonful
+  of the broth. Mound the drained rice over the top, scatter over the fried
+  <Qty ref="onion-fry"/> and the <Qty ref="coriander"/>. Pour the bloomed saffron and the
+  <Qty ref="ghee-rice"/> over the rice, then seal the lid tightly. This takes
+  <Dur step="layer-rice"/>.
+</Step>
+
+<Step id="dum-finish">
+  Set the sealed pot over the lowest heat and leave it undisturbed for
+  <Dur step="dum-finish"/>, so that the rice finishes in the steam of the broth.
+</Step>
+
+<Step id="assemble">
+  Break the seal away from the heat and turn the pulao out from the bottom up, so that the
+  meat, onion and rice come together in each portion. Finish with the crisp
+  <Qty ref="onion-garnish"/>. This takes <Dur step="assemble"/>.
+</Step>

@@ -1,0 +1,132 @@
+---
+title: Trifle
+subtitle: Sponge fingers soaked in sherry, layered with raspberry jam, strawberries and a cooled custard, topped with whipped cream and toasted almonds; a serving is one eighth of the bowl.
+label: Sherry, custard and cream
+defaultServings: 8
+difficulty: Medium
+tags:
+  cuisine: [british]
+  course: [dessert]
+  method: [boiling, no-cook]
+image:
+  src: images/recipes/trifle.webp
+  alt: "A small glass of trifle with strawberries, blueberries, cream and an almond biscuit on top"
+ingredients:
+  - id: sponge-fingers
+    ingredientRef: savoiardi
+    form: dry
+    amount: 150
+    unit: g
+  - id: sherry
+    ingredientRef: sherry
+    form: sweet
+    amount: 100
+    unit: ml
+  - id: jam
+    ingredientRef: jam
+    form: raspberry
+    amount: 100
+    unit: g
+  - id: strawberries
+    ingredientRef: strawberries
+    form: raw
+    amount: 200
+    unit: g
+    note: hulled and halved
+  - id: custard-milk
+    ingredientRef: milk
+    form: whole
+    amount: 400
+    unit: ml
+  - id: custard-yolk
+    ingredientRef: egg
+    form: yolk
+    amount: 80
+    unit: g
+  - id: custard-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 50
+    unit: g
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 15
+    unit: g
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 5
+    unit: g
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 300
+    unit: ml
+  - id: topping-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 20
+    unit: g
+  - id: almonds
+    ingredientRef: almonds
+    form: raw
+    amount: 20
+    unit: g
+    note: flaked and toasted
+steps:
+  - { id: soak-base, durationMin: 10, type: active, phase: prep }
+  - { id: make-custard, durationMin: 12, type: active, phase: cook }
+  - { id: cool-custard, durationMin: 30, type: passive }
+  - { id: toast-almonds, durationMin: 5, type: "parallel-with:cool-custard", phase: prep }
+  - { id: whip-cream, durationMin: 5, type: "parallel-with:cool-custard", phase: prep }
+  - { id: assemble, durationMin: 10, type: active, phase: cook }
+  - { id: chill-trifle, durationMin: 120, type: passive }
+makeAhead:
+  aheadInstructions: The custard and the soaked base can be made a day ahead and kept covered in the refrigerator. Whip the cream and add the almonds on the day, and assemble no more than a few hours before serving so the topping stays light.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: make-custard
+      text: The custard is thickened with cornflour as well as egg yolk, so it stays soft and spoonable when cold, rather than setting firm in the bowl. It has to cool completely before it goes over the sponge.
+  commonPitfalls:
+    - stepId: assemble
+      text: Custard poured over the sponge while still warm melts the soaked biscuits into a slump. Let it cool fully, and pour it gently over the base so the layers stay distinct.
+---
+
+<Step id="soak-base">
+  Lay the <Qty ref="sponge-fingers"/> in the base of a glass bowl, pour over the <Qty ref="sherry"/> and leave to soak
+  until the biscuits have softened. Spread the <Qty ref="jam"/> over them, then scatter the <Qty ref="strawberries"/>.
+  This takes <Dur step="soak-base"/>.
+</Step>
+
+<Step id="make-custard">
+  Heat the <Qty ref="custard-milk"/> until just steaming. Whisk the <Qty ref="custard-yolk"/>, the
+  <Qty ref="custard-sugar"/>, the <Qty ref="cornflour"/> and the <Qty ref="vanilla"/> together, pour on the hot milk,
+  and return everything to the pan. Stir over a gentle heat until thick. This takes <Dur step="make-custard"/>.
+</Step>
+
+<Step id="cool-custard">
+  Scrape the custard into a bowl, cover the surface with a sheet of clingfilm, and leave it to cool completely for
+  <Dur step="cool-custard"/>.
+</Step>
+
+<Step id="toast-almonds">
+  Toast the <Qty ref="almonds"/> in a dry pan over a medium heat, shaking often, until pale gold. This takes
+  <Dur step="toast-almonds"/>.
+</Step>
+
+<Step id="whip-cream">
+  Whip the <Qty ref="cream"/> with the <Qty ref="topping-sugar"/> to soft peaks. This takes <Dur step="whip-cream"/>.
+</Step>
+
+<Step id="assemble">
+  Pour the cooled custard gently over the fruit, spread the whipped cream over the top, and scatter the toasted
+  almonds. This takes <Dur step="assemble"/>.
+</Step>
+
+<Step id="chill-trifle">
+  Chill the trifle for <Dur step="chill-trifle"/>, until the custard is firm and the base has fully soaked through.
+</Step>

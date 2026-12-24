@@ -1,0 +1,123 @@
+---
+title: Millionaire's Shortbread
+subtitle: A pressed shortbread base under a thick layer of caramel made from condensed milk, topped with milk chocolate and cut into fingers; a serving is one finger from the tin.
+label: Caramel and milk chocolate
+defaultServings: 16
+difficulty: Medium
+tags:
+  cuisine: [british]
+  course: [dessert]
+  method: [baking, boiling]
+image:
+  src: images/recipes/millionaires-shortbread.webp
+  alt: "A bar with a shortbread base, a thick layer of caramel and dark chocolate on top, on a white plate"
+ingredients:
+  - id: base-flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 200
+    unit: g
+  - id: base-butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 150
+    unit: g
+    note: softened
+  - id: base-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 75
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 1
+    unit: g
+  - id: caramel-butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 100
+    unit: g
+  - id: caramel-sugar
+    ingredientRef: brown-sugar
+    form: light-soft
+    amount: 75
+    unit: g
+  - id: golden-syrup
+    ingredientRef: golden-syrup
+    form: standard
+    amount: 30
+    unit: g
+  - id: condensed-milk
+    ingredientRef: condensed-milk
+    form: sweetened
+    amount: 400
+    unit: g
+  - id: chocolate
+    ingredientRef: milk-chocolate
+    form: standard
+    amount: 150
+    unit: g
+    note: broken into pieces
+steps:
+  - { id: make-base, durationMin: 8, type: active, phase: prep }
+  - { id: bake-base, durationMin: 25, type: passive }
+  - { id: make-caramel, durationMin: 10, type: "parallel-with:bake-base", phase: cook }
+  - { id: pour-caramel, durationMin: 3, type: active, phase: cook }
+  - { id: set-caramel, durationMin: 60, type: passive }
+  - { id: melt-chocolate, durationMin: 5, type: "parallel-with:set-caramel", phase: cook }
+  - { id: top-chocolate, durationMin: 4, type: active, phase: cook }
+  - { id: chill-tin, durationMin: 60, type: passive }
+makeAhead:
+  aheadInstructions: The shortbread base can be baked and kept in an airtight tin for up to three days. Assemble the caramel and chocolate layers on the day, or the day before and kept chilled. Cut into fingers when fully set.
+  freezable: true
+  freezeInstructions: Freeze the set, cut fingers in a single layer in an airtight container for up to two months; thaw in the refrigerator.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: make-caramel
+      text: The condensed milk is cooked with the butter and sugars rather than boiled whole in its tin, so the caramel sets firm enough to cut once cold. Stirring keeps it from catching on the base of the pan.
+  commonPitfalls:
+    - stepId: pour-caramel
+      text: Caramel poured while it is still runny soaks into the shortbread and never sets in its own layer. Let it thicken on the heat until it coats the back of a spoon before it leaves the pan.
+---
+
+<Step id="make-base">
+  Rub the <Qty ref="base-butter"/> into the <Qty ref="base-flour"/>, then stir in the <Qty ref="base-sugar"/> and
+  the <Qty ref="salt"/>. Press the mixture firmly and evenly into a lined square tin, and prick it all over with a
+  fork. This takes <Dur step="make-base"/>.
+</Step>
+
+<Step id="bake-base">
+  Bake at <Temp c={160}/> for <Dur step="bake-base"/>, until pale gold at the edges. Leave the base in the tin
+  on a rack while you make the caramel.
+</Step>
+
+<Step id="make-caramel">
+  Melt the <Qty ref="caramel-butter"/> with the <Qty ref="caramel-sugar"/> and the <Qty ref="golden-syrup"/> in a
+  heavy pan over a medium heat. Add the <Qty ref="condensed-milk"/> and stir constantly for <Dur step="make-caramel"/>,
+  until the mixture is smooth and beginning to turn a deeper gold.
+</Step>
+
+<Step id="pour-caramel">
+  Keep stirring over the heat for a few minutes more, until the caramel thickens enough to coat the back of a
+  spoon. Pour it evenly over the warm base and spread it to the edges. This takes <Dur step="pour-caramel"/>.
+</Step>
+
+<Step id="set-caramel">
+  Leave the caramel to set at room temperature for <Dur step="set-caramel"/>, until it is firm to the touch.
+</Step>
+
+<Step id="melt-chocolate">
+  Melt the <Qty ref="chocolate"/> in a heatproof bowl over a pan of barely simmering water, stirring until smooth.
+  This takes <Dur step="melt-chocolate"/>.
+</Step>
+
+<Step id="top-chocolate">
+  Spread the melted chocolate evenly over the set caramel. This takes <Dur step="top-chocolate"/>.
+</Step>
+
+<Step id="chill-tin">
+  Chill the tin for <Dur step="chill-tin"/>, until the chocolate has set, then lift the whole slab out and cut it
+  into fingers.
+</Step>

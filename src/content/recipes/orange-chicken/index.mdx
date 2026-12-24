@@ -1,0 +1,157 @@
+---
+title: Orange Chicken
+subtitle: Boneless chicken thigh in a cornflour crust, fried crisp and tossed in a glossy sauce of orange, rice vinegar, soy and dried chilli.
+label: Citrus glaze
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [american, chinese]
+  course: [main-course]
+  method: [deep-frying, simmering]
+names:
+  notToBeConfusedWith:
+    - name: General Tso's chicken
+      note: General Tso's chicken is built on a dark, sweet-hot sauce of chilli and vinegar with no orange in it. Orange chicken takes its sauce from fresh orange juice and zest.
+      slugRef: general-tsos-chicken
+image:
+  src: images/recipes/orange-chicken.webp
+  alt: "Glazed fried chicken pieces in a white bowl with dried chillies, spring onion and orange slices"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 600
+    unit: g
+    note: boneless and skinless, cut into bite-sized pieces
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+    note: beaten
+  - id: cornflour
+    ingredientRef: cornflour
+    form: standard
+    amount: 50
+    unit: g
+    portions:
+      - { id: cornflour-coat, amount: 40 }
+      - { id: cornflour-sauce, amount: 10 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 600
+    unit: ml
+    consumedFraction: 0.12
+    consumedFractionNote: "Most of the frying oil stays in the pan. Only the small amount the crust absorbs is eaten. Editorial estimate."
+  - id: orange
+    ingredientRef: orange
+    form: raw
+    amount: 200
+    unit: g
+    note: juiced, with the zest grated in
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 90
+    unit: g
+  - id: rice-vinegar
+    ingredientRef: rice-vinegar
+    form: plain
+    amount: 30
+    unit: ml
+  - id: soy
+    ingredientRef: soy-sauce
+    form: light
+    amount: 30
+    unit: ml
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 10
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+    note: minced
+  - id: chilli
+    ingredientRef: dried-chilli
+    form: whole
+    amount: 4
+    unit: g
+    note: dried red chillies, left whole
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: for the cornflour slurry
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 20
+    unit: g
+    note: sliced, for the garnish
+steps:
+  - { id: coat-chicken, durationMin: 10, type: active, phase: prep }
+  - { id: rest-coating, durationMin: 10, type: passive }
+  - { id: heat-oil, durationMin: 10, type: "parallel-with:rest-coating", phase: rest }
+  - { id: fry-chicken, durationMin: 10, type: active, phase: cook }
+  - { id: make-sauce, durationMin: 8, type: "parallel-with:fry-chicken", phase: cook }
+  - { id: toss-chicken, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce can be made a day ahead and kept covered in the refrigerator. Fry the chicken and toss it in the sauce just before serving, since the crust softens once sauced.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rest-coating
+      text: Letting the coated chicken rest before it goes in the oil lets the cornflour and egg set into a coat that stays crisp, rather than sliding off into the fat.
+  commonPitfalls:
+    - stepId: toss-chicken
+      text: Tossing the chicken in the sauce too early leaves the crust soft. Sauce each batch as it comes out of the fryer, straight before it goes to the plate.
+---
+
+<Step id="coat-chicken">
+  Beat the <Qty ref="egg"/> in a shallow bowl. Dip the <Qty ref="chicken"/> pieces into it, then toss them
+  in the <Qty ref="cornflour-coat"/>, the <Qty ref="salt"/> and the <Qty ref="pepper"/> until evenly coated.
+  This takes <Dur step="coat-chicken"/>.
+</Step>
+
+<Step id="rest-coating">
+  Set the coated chicken on a rack for <Dur step="rest-coating"/>, until the coating looks dry and set.
+</Step>
+
+<Step id="heat-oil">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pan to <Temp c={180}/>, over a medium-high heat.
+</Step>
+
+<Step id="fry-chicken">
+  Fry the chicken in batches for <Dur step="fry-chicken"/>, turning once, until golden and cooked through.
+  Drain each batch on a rack while the next one cooks, and keep the oil at temperature between batches.
+</Step>
+
+<Step id="make-sauce">
+  Put the <Qty ref="orange"/>, the <Qty ref="sugar"/>, the <Qty ref="rice-vinegar"/>, the <Qty ref="soy"/>,
+  the <Qty ref="ginger"/>, the <Qty ref="garlic"/> and the <Qty ref="chilli"/> in a small pan. Simmer for
+  <Dur step="make-sauce"/>, then stir in the <Qty ref="cornflour-sauce"/> mixed with the <Qty ref="water"/>
+  and simmer until the sauce is thick and glossy.
+</Step>
+
+<Step id="toss-chicken">
+  Pour the sauce over the fried chicken in a large bowl and toss until every piece is coated. Scatter the
+  <Qty ref="spring-onion"/> over the top and serve. This takes <Dur step="toss-chicken"/>.
+</Step>

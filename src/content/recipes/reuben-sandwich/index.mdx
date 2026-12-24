@@ -1,0 +1,101 @@
+---
+title: Reuben Sandwich
+subtitle: Corned beef, sauerkraut and melted Swiss cheese on grilled rye, with a Thousand Island dressing and buttered outside.
+label: Thousand Island
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [pan-frying]
+names:
+  notToBeConfusedWith:
+    - name: Rachel sandwich
+      note: A Rachel is made with turkey or pastrami and coleslaw in place of the corned beef and sauerkraut. Its cheese and bread are the same, which is why it is often confused with the Reuben.
+image:
+  src: images/recipes/reuben-sandwich.webp
+  alt: "Two halves of a grilled sandwich filled with sliced corned beef, sauerkraut and melted cheese"
+ingredients:
+  - id: corned-beef
+    ingredientRef: corned-beef
+    form: cooked
+    amount: 300
+    unit: g
+    note: thinly sliced
+  - id: sauerkraut
+    ingredientRef: sauerkraut
+    form: canned
+    amount: 200
+    unit: g
+    note: drained and squeezed dry
+  - id: swiss
+    ingredientRef: swiss-cheese
+    form: sliced
+    amount: 120
+    unit: g
+  - id: rye
+    ingredientRef: rye-bread
+    form: sliced
+    amount: 240
+    unit: g
+  - id: mayonnaise
+    ingredientRef: mayonnaise
+    form: regular
+    amount: 80
+    unit: g
+  - id: ketchup
+    ingredientRef: tomato-ketchup
+    form: bottled
+    amount: 30
+    unit: g
+  - id: relish
+    ingredientRef: relish
+    form: sweet
+    amount: 20
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 40
+    unit: g
+    note: softened, for the outside of the bread
+steps:
+  - { id: make-dressing, durationMin: 5, type: active, phase: prep }
+  - { id: drain-sauerkraut, durationMin: 5, type: "parallel-with:make-dressing", phase: prep }
+  - { id: build-sandwiches, durationMin: 8, type: active, phase: prep }
+  - { id: grill-sandwiches, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The dressing can be made several days ahead and kept covered in the refrigerator. Build and grill the sandwiches on the day.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: drain-sauerkraut
+      text: Sauerkraut carries a great deal of brine. Squeezing it dry before it goes in the sandwich stops the rye from going soggy as it grills.
+  commonPitfalls:
+    - stepId: grill-sandwiches
+      text: A pan that is too hot scorches the bread before the cheese has melted. Keep the heat at medium and press the sandwiches lightly so the cheese reaches the middle.
+---
+
+<Step id="make-dressing">
+  Stir the <Qty ref="mayonnaise"/>, the <Qty ref="ketchup"/> and the <Qty ref="relish"/> together in a small
+  bowl. This takes <Dur step="make-dressing"/>.
+</Step>
+
+<Step id="drain-sauerkraut">
+  Squeeze the <Qty ref="sauerkraut"/> dry with your hands, then pull it apart with a fork so the strands
+  separate. This takes <Dur step="drain-sauerkraut"/>.
+</Step>
+
+<Step id="build-sandwiches">
+  Spread the dressing over one side of each slice of the <Qty ref="rye"/>. On the other slices, layer the
+  <Qty ref="corned-beef"/>, the sauerkraut and the <Qty ref="swiss"/>, then close the sandwiches with the
+  dressed slices on top. This takes <Dur step="build-sandwiches"/>.
+</Step>
+
+<Step id="grill-sandwiches">
+  Spread the <Qty ref="butter"/> on the outside of each sandwich. Cook them in a heavy pan over a medium
+  heat for <Dur step="grill-sandwiches"/>, turning once and pressing lightly, until the bread is golden and
+  the cheese has melted.
+</Step>

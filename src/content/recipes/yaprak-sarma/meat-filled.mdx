@@ -1,0 +1,131 @@
+---
+label: Meat-filled
+defaultServings: 4
+difficulty: Hard
+ingredients:
+  - id: vine-leaves
+    ingredientRef: vine-leaves
+    form: brined
+    amount: 250
+    unit: g
+    note: drained, rinsed and any hard stem ends removed
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 250
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 150
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 120
+    unit: g
+    note: finely chopped
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 50
+    unit: ml
+    portions:
+      - { id: oil-filling, amount: 15 }
+      - { id: oil-pot, amount: 35 }
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 20
+    unit: g
+    note: chopped
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 15
+    unit: g
+    note: chopped
+  - id: mint
+    ingredientRef: mint
+    form: dried
+    amount: 3
+    unit: g
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 20
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: ml
+    note: for the pot
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    note: for the pot
+steps:
+  - { id: rinse-leaves, durationMin: 15, type: active, phase: prep }
+  - { id: make-filling, durationMin: 15, type: "parallel-with:rinse-leaves", phase: cook }
+  - { id: roll-yaprak, durationMin: 50, type: active, phase: prep }
+  - { id: simmer-yaprak, durationMin: 60, type: passive }
+  - { id: rest-yaprak, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: The rolls can be packed into the pot a day ahead and kept covered in the refrigerator. Cook them on the day, or cook them a day ahead and reheat gently.
+  freezable: true
+  freezeInstructions: Freeze the cooked rolls in their liquid for up to three months. Thaw in the refrigerator before reheating gently on the stove.
+  reheatInstructions: Reheat covered over a low heat, with a splash of water if the liquid has reduced.
+notes:
+  techniqueRationale:
+    - stepId: simmer-yaprak
+      text: The meat rolls cook longer than the rice-only rolls, so the lamb is cooked through before the leaves tear. The pot is kept at a gentle simmer for that reason.
+  commonPitfalls:
+    - stepId: roll-yaprak
+      text: Mince is heavier than rice and splits a thin leaf. Keep each spoonful small, roll firmly and set the seam down.
+---
+
+<Step id="rinse-leaves">
+  Rinse the <Qty ref="vine-leaves"/> under running water to take off the brine, then soak
+  them in warm water for a few minutes until they loosen. Drain and pat dry.
+</Step>
+
+<Step id="make-filling">
+  Warm the <Qty ref="oil-filling"/> in a wide pan, add the <Qty ref="onion"/> and cook until
+  soft. Add the <Qty ref="lamb"/> and brown it, breaking it up, then stir in the
+  <Qty ref="rice"/> for a minute. Take the pan off the heat and fold in the
+  <Qty ref="parsley"/>, the <Qty ref="dill"/>, the <Qty ref="mint"/>, the <Qty ref="salt"/> and
+  the <Qty ref="pepper"/>.
+</Step>
+
+<Step id="roll-yaprak">
+  Lay a leaf flat, veined side up, and place a small spoonful of filling at the stem end.
+  Fold in the sides, then roll tightly into a neat cigar, pressing as you go. Pack the rolls
+  seam side down.
+</Step>
+
+<Step id="simmer-yaprak">
+  Line a wide, heavy pot with the spare leaves and pack in the rolls in tight layers. Stir
+  the <Qty ref="tomato-puree"/> into the <Qty ref="water"/> and pour it over with the
+  <Qty ref="oil-pot"/> and the <Qty ref="lemon-juice"/>. Lay a plate on top to hold the rolls
+  down, cover and simmer gently for <Dur step="simmer-yaprak"/>, until the lamb and the rice
+  are cooked through.
+</Step>
+
+<Step id="rest-yaprak">
+  Take the pot off the heat and leave the rolls, covered, for <Dur step="rest-yaprak"/>.
+  Serve warm, with the cooking liquid spooned over.
+</Step>

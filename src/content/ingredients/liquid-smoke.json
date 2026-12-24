@@ -1,0 +1,61 @@
+{
+  "id": "liquid-smoke",
+  "name": "Liquid smoke",
+  "proseName": "liquid smoke",
+  "category": "condiment",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "bottled",
+      "label": "Bottled",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "175103",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/175103/nutrients",
+      "sourceNote": "USDA has no record for liquid smoke. Liquid smoke is a water-based condensate of wood smoke, diluted and bottled, with no meaningful energy or macronutrient content. This is the record for tap water, the closest published match to a product that is almost entirely water, so the figures are a stand-in and the energy is effectively nil. Its effect is flavour.",
+      "nutritionPer100g": {
+        "kcal": 0,
+        "protein": 0,
+        "fat": 0,
+        "carbs": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 3,
+        "iron": 0,
+        "magnesium": 1,
+        "phosphorus": 0,
+        "potassium": 1,
+        "sodium": 3,
+        "zinc": 0,
+        "copper": 0.009,
+        "manganese": 0,
+        "seleniumMcg": 0,
+        "vitaminC": 0,
+        "thiamin": 0,
+        "riboflavin": 0,
+        "niacin": 0,
+        "vitaminB6": 0,
+        "folateMcg": 0,
+        "choline": 0,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 0,
+        "monounsaturatedFat": 0,
+        "polyunsaturatedFat": 0,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 237,
+        "densitySource": "estimated",
+        "densityClass": "liquid-water-like"
+      }
+    }
+  ],
+  "image": "images/ingredients/liquid-smoke-thumb.webp"
+}

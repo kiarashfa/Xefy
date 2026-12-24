@@ -1,0 +1,134 @@
+---
+title: Bakewell Tart
+subtitle: A shortcrust case spread with raspberry jam, topped with almond frangipane and flaked almonds, baked until set and finished with a thin icing; a serving is one slice.
+label: Jam and frangipane
+defaultServings: 10
+difficulty: Medium
+tags:
+  cuisine: [british]
+  course: [dessert]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Bakewell pudding
+      note: The older Derbyshire dish from which the name comes, with an egg and almond filling over jam, usually in puff pastry. The tart is built in shortcrust with a baked almond sponge.
+image:
+  src: images/recipes/bakewell-tart.webp
+  alt: "A slice of Bakewell tart with flaked almonds and icing sugar, showing a layer of jam under the almond filling, on a blue and white plate"
+ingredients:
+  - id: jam
+    ingredientRef: jam
+    form: raspberry
+    amount: 150
+    unit: g
+    note: warmed until spreadable
+  - id: frangipane-butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 125
+    unit: g
+    note: softened
+  - id: frangipane-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 125
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: ground-almonds
+    ingredientRef: almonds
+    form: ground
+    amount: 125
+    unit: g
+  - id: flaked-almonds
+    ingredientRef: almonds
+    form: raw
+    amount: 30
+    unit: g
+    note: flaked
+  - id: icing-sugar
+    ingredientRef: icing-sugar
+    form: white
+    amount: 100
+    unit: g
+  - id: icing-water
+    ingredientRef: water
+    form: tap
+    amount: 15
+    unit: ml
+steps:
+  - componentRef: shortcrust-pastry
+  - { id: line-tin, durationMin: 6, type: active, phase: prep }
+  - { id: blind-bake, durationMin: 20, type: passive }
+  - { id: make-frangipane, durationMin: 8, type: "parallel-with:blind-bake", phase: prep }
+  - { id: spread-jam, durationMin: 2, type: active, phase: prep }
+  - { id: fill-tart, durationMin: 4, type: active, phase: prep }
+  - { id: bake-tart, durationMin: 35, type: passive }
+  - { id: make-icing, durationMin: 3, type: "parallel-with:bake-tart", phase: prep }
+  - { id: cool, durationMin: 30, type: passive }
+  - { id: glaze, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The pastry case can be lined and chilled a day ahead. Once baked, the tart keeps for up to two days in an airtight tin at room temperature; glaze it on the day it is served.
+  freezable: true
+  freezeInstructions: Freeze the baked, unglazed tart whole, wrapped tightly, for up to two months, and thaw it at room temperature before glazing.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: spread-jam
+      text: The jam goes on the base beneath the frangipane rather than into it. The almond layer bakes set over the jam, which keeps the filling firm and the base from turning wet.
+  commonPitfalls:
+    - stepId: bake-tart
+      text: Frangipane that is baked until it is firm all the way through dries out and turns crumbly. It is ready when the surface is golden and springs back lightly, with the centre just set.
+---
+
+<Step id="line-tin">
+  Roll the pastry to a round a little larger than a <Len cm={23}/> flan tin, about as thick as a coin.
+  Lift it into the tin, press it into the corners and trim the edges. Prick the base and chill it again
+  if it has softened. This takes <Dur step="line-tin"/>.
+</Step>
+
+<Step id="blind-bake">
+  Line the pastry with baking paper, fill it with baking beans, and bake at <Temp c={190}/> for
+  <Dur step="blind-bake"/>. Lift out the paper and beans and bake for a few minutes more, until the base is
+  dry and pale gold. Leave the case in the tin.
+</Step>
+
+<Step id="make-frangipane">
+  While the case bakes, beat the <Qty ref="frangipane-butter"/> and the <Qty ref="frangipane-sugar"/>
+  together until pale and light. Beat in the <Qty ref="egg"/> a little at a time, then fold in the
+  <Qty ref="ground-almonds"/> until evenly combined. This takes <Dur step="make-frangipane"/>.
+</Step>
+
+<Step id="spread-jam">
+  Spread the <Qty ref="jam"/> in an even layer over the base of the case while the case is still warm.
+  This takes <Dur step="spread-jam"/>.
+</Step>
+
+<Step id="fill-tart">
+  Spoon the frangipane over the jam and smooth it level. Scatter the <Qty ref="flaked-almonds"/> over
+  the top. This takes <Dur step="fill-tart"/>.
+</Step>
+
+<Step id="bake-tart">
+  Bake at <Temp c={180}/> for <Dur step="bake-tart"/>, until the frangipane is set and golden and
+  springs back when pressed lightly in the centre.
+</Step>
+
+<Step id="make-icing">
+  Sift the <Qty ref="icing-sugar"/> into a bowl and stir in the <Qty ref="icing-water"/> a little at a time,
+  until the icing is thick but still pourable. This takes <Dur step="make-icing"/>.
+</Step>
+
+<Step id="cool">
+  Leave the tart in its tin on a wire rack to cool for <Dur step="cool"/>, until the frangipane has
+  firmed.
+</Step>
+
+<Step id="glaze">
+  Spoon the icing over the cooled tart, spreading it thinly to the edges, and leave it to set. This takes
+  <Dur step="glaze"/>. Cut into slices once the icing has set.
+</Step>

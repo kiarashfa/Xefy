@@ -1,0 +1,153 @@
+---
+title: Karnıyarık
+subtitle: Aubergines split lengthways, fried, filled with spiced minced lamb and tomato, then baked until the flesh is soft; a serving is a share of the tray, not a single half.
+label: Lamb and tomato, baked
+defaultServings: 3
+difficulty: Medium
+tags:
+  cuisine: [turkish]
+  course: [main-course]
+  method: [pan-frying, baking]
+names:
+  notToBeConfusedWith:
+    - name: İmam bayıldı
+      note: The meatless twin of this dish. The same split aubergine, filled with onion, garlic and tomato and braised in olive oil with no minced meat, and served cold.
+      slugRef: imam-bayildi
+  searchOnly: ["karniyarik", "karniyarık stuffed eggplant", "split belly eggplant", "turkish stuffed aubergine"]
+image:
+  src: images/recipes/karniyarik.webp
+  alt: "A split aubergine filled with a tomato rich stuffing, topped with tomato, green pepper and parsley, with rice and yoghurt behind"
+ingredients:
+  - id: aubergine
+    ingredientRef: aubergine
+    form: raw
+    amount: 800
+    unit: g
+    note: split lengthways, stalks left on
+  - id: salt-aubergine
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 10
+    unit: g
+    note: for the salting water
+    consumedFraction: 0.1
+    consumedFractionNote: "The salted water is poured away and the aubergines are rinsed, so little of the salt is eaten. Editorial estimate."
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 350
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: green-pepper
+    ingredientRef: green-pepper
+    form: raw
+    amount: 100
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 200
+    unit: g
+    note: finely chopped
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 30
+    unit: g
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 15
+    unit: g
+    note: chopped, for the top
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 200
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: Most of the oil stays in the pan; aubergine absorbs some of it while frying, and that part is eaten. This is an editorial estimate.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+    note: for the sauce
+steps:
+  - { id: salt-aubergines, durationMin: 30, type: passive }
+  - { id: fry-aubergines, durationMin: 15, type: active, phase: cook }
+  - { id: make-filling, durationMin: 15, type: "parallel-with:fry-aubergines", phase: cook }
+  - { id: stuff-aubergines, durationMin: 12, type: active, phase: prep }
+  - { id: bake-karniyarik, durationMin: 35, type: passive }
+  - { id: rest-karniyarik, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The filling can be made a day ahead and kept covered in the refrigerator. The stuffed aubergines are best baked the same day, though they reheat well.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat covered in a moderate oven until the centre is hot and the sauce loosens again.
+notes:
+  techniqueRationale:
+    - stepId: salt-aubergines
+      text: Salting draws out the bitter juice and collapses the spongy flesh, so it takes up less oil in the pan. The salt is rinsed off before frying.
+  commonPitfalls:
+    - stepId: fry-aubergines
+      text: Aubergine fried in cold oil soaks up the oil and stays raw inside. Let the oil come to a steady heat before the first halves go in, and turn them until the skin is evenly brown.
+---
+
+<Step id="salt-aubergines">
+  Soak the split <Qty ref="aubergine"/> in a bowl of water with the <Qty ref="salt-aubergine"/>
+  dissolved in it for <Dur step="salt-aubergines"/>. Drain, rinse and pat dry.
+</Step>
+
+<Step id="fry-aubergines">
+  Heat the <Qty ref="frying-oil"/> in a wide pan to a steady heat. Fry the aubergine halves,
+  flesh side down first, turning until the skin is brown on all sides and the flesh is
+  soft. This takes <Dur step="fry-aubergines"/> in batches. Lift them onto paper towels and
+  leave them to drain.
+</Step>
+
+<Step id="make-filling">
+  While the aubergines fry, pour off all but a spoonful of the oil and cook the
+  <Qty ref="onion"/>, the <Qty ref="green-pepper"/> and the <Qty ref="garlic"/> until soft.
+  Add the <Qty ref="lamb"/> and brown it, breaking it up, then stir in the
+  <Qty ref="tomato"/>, the <Qty ref="tomato-puree"/>, the <Qty ref="salt"/>, the
+  <Qty ref="pepper"/> and the <Qty ref="water"/>, and simmer for a few minutes until thick.
+</Step>
+
+<Step id="stuff-aubergines">
+  Open each aubergine half a little more with your fingers and fill the hollow with the
+  filling, pressing it in and mounding it. Lay them in a deep baking dish, flesh side up,
+  and scatter over the <Qty ref="parsley"/> and any sauce left in the pan.
+</Step>
+
+<Step id="bake-karniyarik">
+  Bake at <Temp c={180}/> for <Dur step="bake-karniyarik"/>, until the aubergine is very
+  soft and the filling is bubbling at the edges.
+</Step>
+
+<Step id="rest-karniyarik">
+  Leave the dish to rest for <Dur step="rest-karniyarik"/> before serving, so the filling
+  settles and the juices thicken.
+</Step>

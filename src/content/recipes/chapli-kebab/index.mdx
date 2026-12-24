@@ -1,0 +1,140 @@
+---
+title: Chapli Kebab
+subtitle: Minced beef bound with wheat flour, onion, tomato and dried pomegranate seed, pressed into flat patties and shallow-fried until crisp at the edges.
+description: "Chapli kebab made the Peshawar way: minced beef worked with atta, grated onion, tomato, green chilli, ginger, garlic, dried pomegranate seed and toasted cumin and coriander, shaped into flat patties and fried in a little oil. Two patties is one serving."
+label: Peshawar, pan-fried
+defaultServings: 3
+difficulty: Easy
+tags:
+  cuisine: [afghan, pakistani]
+  course: [main-course]
+  method: [pan-frying]
+names:
+  searchOnly: ["chapli kabab"]
+image:
+  src: images/recipes/chapli-kebab.webp
+  alt: "Four flat fried meat patties on a floral plate around a heap of chopped spring onion"
+ingredients:
+  - id: beef
+    ingredientRef: beef-mince
+    form: raw
+    amount: 500
+    unit: g
+  - id: atta
+    ingredientRef: wheat-flour
+    form: atta
+    amount: 30
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 80
+    unit: g
+    note: grated and squeezed dry
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 60
+    unit: g
+    note: finely chopped
+  - id: chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 10
+    unit: g
+    note: finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: leaves, finely chopped
+  - id: ginger
+    ingredientRef: ginger
+    form: grated
+    amount: 15
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 10
+    unit: g
+  - id: pomegranate
+    ingredientRef: dried-pomegranate-seed
+    form: whole
+    amount: 10
+    unit: g
+    note: crushed to a powder
+  - id: cumin
+    ingredientRef: cumin
+    form: whole
+    amount: 5
+    unit: g
+    note: toasted and crushed
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: whole
+    amount: 5
+    unit: g
+    note: toasted and crushed
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+    consumedFraction: 0.7
+    consumedFractionNote: "Most of the frying oil stays in the pan, and some is absorbed by the patties; the rest is discarded with the pan."
+steps:
+  - { id: mix, durationMin: 10, type: active, phase: prep }
+  - { id: rest, durationMin: 30, type: passive }
+  - { id: shape, durationMin: 8, type: active, phase: prep }
+  - { id: fry, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The mixture keeps, covered and refrigerated, for up to a day before shaping and frying.
+  freezable: true
+  freezeInstructions: Freeze the shaped, uncooked patties on a tray until firm, then wrap them individually. Fry from frozen over a lower heat, allowing extra time.
+  reheatInstructions: Reheat cooked patties in a dry pan over a medium heat, turning once, until hot through.
+notes:
+  techniqueRationale:
+    - stepId: rest
+      text: The wheat flour takes up the juice from the onion and tomato during the rest, so the mixture holds its shape in the pan without egg or breadcrumb.
+  commonPitfalls:
+    - stepId: shape
+      text: A patty pressed thick stays raw at the centre while its edges burn. Press each one flat, no thicker than a finger, so the heat reaches the middle before the outside darkens.
+---
+
+<Step id="mix">
+  Put the <Qty ref="beef"/>, <Qty ref="atta"/>, <Qty ref="onion"/>, <Qty ref="tomato"/>,
+  <Qty ref="chilli"/>, <Qty ref="coriander"/>, <Qty ref="ginger"/>, <Qty ref="garlic"/>,
+  <Qty ref="pomegranate"/>, <Qty ref="cumin"/>, <Qty ref="coriander-seed"/>,
+  <Qty ref="pepper"/> and <Qty ref="salt"/> in a wide bowl. Knead by hand for
+  <Dur step="mix"/>, until the mixture is smooth, sticky and holds together in one mass.
+</Step>
+
+<Step id="rest">
+  Cover the bowl and leave the mixture in the refrigerator for <Dur step="rest"/>, so the
+  flour softens and the mixture firms up enough to shape.
+</Step>
+
+<Step id="shape">
+  Divide the mixture into even portions, one for each patty. With wet hands, press each one into a flat
+  round about <Len cm={12}/> across, smoothing the edges so there are no cracks. Work for
+  <Dur step="shape"/> in total.
+</Step>
+
+<Step id="fry">
+  Heat the <Qty ref="oil"/> in a wide, heavy pan over a medium-high heat until it shimmers
+  at about <Temp c={190}/>. Lay in the patties and fry for <Dur step="fry"/>, turning once,
+  until deep brown and crisp at the edges. Cook until the centre reaches
+  <Temp c={71}/> with no pink remaining.
+</Step>

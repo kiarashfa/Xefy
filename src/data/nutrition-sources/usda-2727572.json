@@ -1,0 +1,47 @@
+{
+  "sourceDataset": "USDA FDC Foundation",
+  "sourceId": "2727572",
+  "sourceUrl": "https://fdc.nal.usda.gov/food-details/2727572/nutrients",
+  "description": "Beef, short loin (NY strip steak), raw",
+  "category": "Beef Products",
+  "publicationDate": "4/24/2025",
+  "retrieved": "2026-12-23",
+  "nutritionPer100g": {
+    "kcal": 196.005,
+    "protein": 21.325,
+    "fat": 11.54,
+    "carbs": 0.221,
+    "calcium": 5.043,
+    "iron": 1.608,
+    "magnesium": 19.5,
+    "phosphorus": 171.4,
+    "potassium": 323,
+    "sodium": 43.09,
+    "zinc": 3.284,
+    "copper": 0.043,
+    "manganese": 0.002,
+    "cholesterol": 57.6
+  },
+  "unmapped": [
+    {
+      "number": "255",
+      "name": "Water",
+      "amount": 65.95,
+      "unit": "g"
+    },
+    {
+      "number": "202",
+      "name": "Nitrogen",
+      "amount": 3.412,
+      "unit": "g"
+    },
+    {
+      "number": "207",
+      "name": "Ash",
+      "amount": 0.9638,
+      "unit": "g"
+    }
+  ],
+  "skipped": [],
+  "densityCandidates": []
+}

@@ -1,0 +1,104 @@
+---
+title: Sigara Böreği
+subtitle: Yufka wedges rolled round white cheese and parsley into thin cigars, sealed with water and deep-fried until crisp. One serving is one cigar.
+label: Cheese and parsley
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [turkish]
+  course: [snack]
+  method: [deep-frying]
+names:
+  alsoKnownAs:
+    - { name: Cigarette börek, region: Turkey, lang: en }
+  notToBeConfusedWith:
+    - name: Su böreği
+      note: The layered Turkish pie of yufka sheets softened in water and baked in a tin. Sigara böreği is rolled into individual cigars and deep-fried, so it is crisp rather than soft.
+      slugRef: borek
+image:
+  src: images/recipes/sigara-boregi.webp
+  alt: "A stack of crisp fried rolled pastry cigars on a white plate"
+ingredients:
+  - id: yufka
+    ingredientRef: yufka
+    form: sheet
+    amount: 350
+    unit: g
+    note: cut into wedges
+  - id: cheese
+    ingredientRef: feta
+    form: brined
+    amount: 300
+    unit: g
+    note: crumbled; Turkish white cheese, beyaz peynir, or feta
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 20
+    unit: g
+    note: finely chopped
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 30
+    unit: g
+    note: beaten, to seal the rolls
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 800
+    unit: ml
+    consumedFraction: 0.12
+    consumedFractionNote: "Most frying oil stays in the pan, and a little is absorbed into the pastry. The fraction is an editorial estimate for shallow deep-frying of thin pastry."
+steps:
+  - { id: make-filling, durationMin: 5, type: active, phase: prep }
+  - { id: cut-sheets, durationMin: 8, type: active, phase: prep }
+  - { id: roll, durationMin: 25, type: active, phase: prep }
+  - { id: heat-oil, durationMin: 8, type: "parallel-with:roll", phase: cook }
+  - { id: fry, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The filling can be made a day ahead and kept covered in the fridge. Roll the cigars close to frying, since the yufka dries and cracks at the cut edges if it waits uncovered.
+  freezable: true
+  freezeInstructions: Freeze the rolled, unfried cigars on a tray until firm, then bag them. Fry from frozen, allowing a few minutes more until the pastry is golden and the cheese is hot.
+  reheatInstructions: Reheat fried cigars in a hot oven for a few minutes to recrisp the pastry. A microwave leaves them soft.
+notes:
+  techniqueRationale:
+    - stepId: roll
+      text: The filling sits on the wide edge of each wedge and the corners are folded over it before rolling, so the cheese is sealed inside the cigar and does not leak into the oil.
+  commonPitfalls:
+    - stepId: fry
+      text: Rolls dropped into oil that is not hot enough soak up fat and open at the seam. Keep the oil at a steady frying heat and fry only as many as will float freely.
+---
+
+<Step id="make-filling">
+  Mix the <Qty ref="cheese"/>, <Qty ref="parsley"/> and <Qty ref="pepper"/> in a bowl for
+  <Dur step="make-filling"/>, until the parsley is evenly through the cheese and the mixture
+  holds together.
+</Step>
+
+<Step id="cut-sheets">
+  Cut the <Qty ref="yufka"/> sheets into wedges, each with one wide edge and a point, and lay
+  them out in a stack under a damp cloth. Allow <Dur step="cut-sheets"/> for the cutting.
+</Step>
+
+<Step id="roll">
+  Lay a wedge with its wide edge towards you and set a spoonful of the filling along that
+  edge. Fold the two corners in over the filling, then roll it up tightly into a cigar. Dip
+  the tip in the beaten <Qty ref="egg"/> to seal it, and set the roll on a tray, seam side down.
+  Allow <Dur step="roll"/> for the whole batch.
+</Step>
+
+<Step id="heat-oil">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pan until it is hot enough to sizzle at
+  the edge of a dropped crumb of pastry. Keep it at a steady heat while the rolls are fried.
+</Step>
+
+<Step id="fry">
+  Lower the rolls into the hot oil in batches, and fry for <Dur step="fry"/>, turning them
+  until they are golden and crisp all over. Drain them on paper towel and serve warm.
+</Step>

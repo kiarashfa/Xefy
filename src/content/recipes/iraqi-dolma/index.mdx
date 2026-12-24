@@ -1,0 +1,170 @@
+---
+title: Iraqi Dolma
+subtitle: Vine leaves rolled around lamb, rice and tart tomato and set in a pot of tomato sauce, then cooked low for three hours; a serving is a share of the pot, not a single roll.
+label: Lamb and rice, tomato pot
+defaultServings: 4
+difficulty: Hard
+tags:
+  cuisine: [iraqi]
+  course: [main-course]
+  method: [simmering]
+names:
+  notToBeConfusedWith:
+    - name: Warak enab
+      note: The Levantine vine-leaf roll, rolled finer and finished with lemon. The Iraqi dolma is cooked in a deep pot of tomato sauce with tamarind and pomegranate molasses, and the rolls are packed in layers over a bed of leaves.
+      slugRef: warak-enab
+  searchOnly: ["dolma", "iraqi dolma", "dolma iraq", "baghdadi dolma"]
+image:
+  src: images/recipes/iraqi-dolma.webp
+  alt: "A plate of dolma, stuffed vine leaves beside stuffed onions, peppers and small courgettes, scattered with sliced garlic"
+ingredients:
+  - id: vine-leaves
+    ingredientRef: vine-leaves
+    form: brined
+    amount: 250
+    unit: g
+    note: drained and rinsed, and the best leaves kept for the base of the pot
+  - id: lamb
+    ingredientRef: lamb-mince
+    form: raw
+    amount: 500
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 80
+    unit: g
+    note: grated
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 300
+    unit: g
+    note: finely chopped
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 40
+    unit: g
+    note: finely chopped
+  - id: dried-mint
+    ingredientRef: mint
+    form: dried
+    amount: 5
+    unit: g
+  - id: tamarind
+    ingredientRef: tamarind
+    form: pulp
+    amount: 15
+    unit: g
+    portions:
+      - { id: tamarind-filling, amount: 5 }
+      - { id: tamarind-sauce, amount: 10 }
+  - id: pomegranate-molasses
+    ingredientRef: pomegranate-molasses
+    form: syrup
+    amount: 30
+    unit: ml
+    note: for the sauce
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 40
+    unit: ml
+  - id: allspice
+    ingredientRef: allspice
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: tinned-tomato
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 400
+    unit: g
+    note: crushed, for the sauce
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 30
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 500
+    unit: ml
+    note: for the pot
+steps:
+  - { id: prepare-leaves, durationMin: 10, type: active, phase: prep }
+  - { id: make-filling, durationMin: 15, type: active, phase: prep }
+  - { id: soak-filling, durationMin: 60, type: passive }
+  - { id: roll-dolma, durationMin: 60, type: active, phase: prep }
+  - { id: simmer-dolma, durationMin: 180, type: passive }
+  - { id: rest-dolma, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: The filling can be mixed the day before and left covered in the refrigerator, where it soaks up the juices. The rolls can be packed into the pot a day ahead and kept cold until the sauce goes in.
+  freezable: true
+  freezeInstructions: Freeze the cooked dolma in its sauce in a sealed container for up to three months. Thaw in the refrigerator before reheating gently on the stove.
+  reheatInstructions: Reheat covered on the stove over a low heat, with a splash of water if the sauce has thickened, until the rice is hot through.
+notes:
+  techniqueRationale:
+    - stepId: soak-filling
+      text: Leaving the filling to soak lets the rice take up the tamarind, lemon and tomato juice before it is rolled. The rice cooks in the pot with less water to absorb, so the rolls keep their shape and their flavour.
+  commonPitfalls:
+    - stepId: simmer-dolma
+      text: A pot cooked hard at the start splits the leaves and leaves the rice underdone in the middle. Bring the sauce up gently, then keep it at the lowest simmer for the full time.
+---
+
+<Step id="prepare-leaves">
+  Lay the <Qty ref="vine-leaves"/> out on a board, trim away the hard stem ends, and keep
+  the best whole leaves aside for lining the pot. Cut any very large leaves in half along
+  the vein.
+</Step>
+
+<Step id="make-filling">
+  Put the <Qty ref="lamb"/>, the <Qty ref="rice"/>, the <Qty ref="onion"/>, the
+  <Qty ref="tomato"/>, the <Qty ref="parsley"/>, the <Qty ref="dried-mint"/>, the
+  <Qty ref="tamarind-filling"/>, the <Qty ref="lemon-juice"/>, the <Qty ref="allspice"/>, the
+  <Qty ref="salt"/> and the <Qty ref="pepper"/> in a large bowl, and mix thoroughly with
+  your hands.
+</Step>
+
+<Step id="soak-filling">
+  Cover the bowl and leave the filling for <Dur step="soak-filling"/>, so the rice takes up
+  the juices. It can wait overnight in the refrigerator if that is more convenient.
+</Step>
+
+<Step id="roll-dolma">
+  Lay a leaf flat, veined side up, and place a spoonful of filling at the stem end. Fold in
+  the sides, then roll tightly into a compact parcel, pressing as you go. Pack the rolls
+  seam side down, and keep them in neat rows so they can be lifted out whole.
+</Step>
+
+<Step id="simmer-dolma">
+  Line a deep, heavy pot with the reserved leaves. Mix the <Qty ref="tinned-tomato"/>, the
+  <Qty ref="tomato-puree"/>, the <Qty ref="tamarind-sauce"/>, the
+  <Qty ref="pomegranate-molasses"/> and the <Qty ref="water"/>, and pour half over the base.
+  Pack in the rolls in tight layers, pour the rest of the sauce over, lay a plate on top to
+  hold them down, cover and simmer at the lowest heat for <Dur step="simmer-dolma"/>, until
+  the rice is tender and the lamb is cooked through.
+</Step>
+
+<Step id="rest-dolma">
+  Turn the pot off and leave the dolma, covered, for <Dur step="rest-dolma"/>. Invert the
+  pot onto a platter so the layers stay in place, and serve with the sauce spooned over.
+</Step>

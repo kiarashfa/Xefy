@@ -1,0 +1,68 @@
+{
+  "id": "sherry",
+  "name": "Sherry",
+  "proseName": "sherry",
+  "category": "alcohol",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "sulphites"
+  ],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "sweet",
+      "label": "Sweet",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173176",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173176/nutrients",
+      "nutritionPer100g": {
+        "kcal": 160,
+        "protein": 0.2,
+        "fat": 0,
+        "carbs": 13.69,
+        "fiber": 0,
+        "sugars": 7.78,
+        "calcium": 8,
+        "iron": 0.24,
+        "magnesium": 9,
+        "phosphorus": 9,
+        "potassium": 92,
+        "sodium": 9,
+        "zinc": 0.07,
+        "copper": 0.045,
+        "manganese": 0.119,
+        "seleniumMcg": 0.5,
+        "vitaminC": 0,
+        "thiamin": 0.018,
+        "riboflavin": 0.018,
+        "niacin": 0.213,
+        "vitaminB6": 0,
+        "folateMcg": 0,
+        "choline": 5,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 0,
+        "monounsaturatedFat": 0,
+        "polyunsaturatedFat": 0,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "proseQualifier": "sweet",
+      "density": {
+        "gPerMl": 0.99,
+        "densitySource": "estimated",
+        "densityClass": "liquid-water-like"
+      },
+      "sourceNote": "Sherry is a fortified wine, and USDA publishes no sherry record. This is its record for sweet dessert wine, the nearest fortified wine profile it carries; cream and medium sherries sit close to it, while dry sherries are less sweet. Density is the wine class, since the record gives no household measure.",
+      "allergenTags": [
+        "sulphites"
+      ]
+    }
+  ],
+  "image": "images/ingredients/sherry-thumb.webp"
+}

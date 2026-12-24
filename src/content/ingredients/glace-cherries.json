@@ -1,0 +1,62 @@
+{
+  "id": "glace-cherries",
+  "name": "Glacé Cherries",
+  "proseName": "glacé cherries",
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "167781",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/167781/nutrients",
+      "nutritionPer100g": {
+        "kcal": 322,
+        "protein": 0.34,
+        "fat": 0.07,
+        "carbs": 82.74,
+        "fiber": 1.6,
+        "sugars": 80.68,
+        "calcium": 18,
+        "iron": 0.17,
+        "magnesium": 4,
+        "phosphorus": 5,
+        "potassium": 56,
+        "sodium": 98,
+        "zinc": 0.05,
+        "copper": 0.029,
+        "manganese": 0.111,
+        "seleniumMcg": 0.6,
+        "vitaminC": 0,
+        "thiamin": 0,
+        "riboflavin": 0,
+        "niacin": 0,
+        "vitaminB6": 0,
+        "folateMcg": 0,
+        "choline": 2.2,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 1,
+        "vitaminE": 0.04,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0.3,
+        "saturatedFat": 0.01,
+        "monounsaturatedFat": 0.008,
+        "polyunsaturatedFat": 0.02,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "sourceNote": "Cherries candied in sugar syrup, sold as glacé cherries for cakes. USDA has no record for glacé cherries; this is its record for candied fruit, the closest sugar-infused fruit it carries. Density is not published, so the volume conversion comes from the whole-pieces class.",
+      "density": {
+        "gPerCup": 143,
+        "densitySource": "estimated",
+        "densityClass": "nut-whole"
+      }
+    }
+  ],
+  "image": "images/ingredients/glace-cherries-thumb.webp"
+}

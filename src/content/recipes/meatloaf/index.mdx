@@ -1,0 +1,154 @@
+---
+title: Meatloaf
+subtitle: A beef and pork loaf bound with breadcrumbs and egg, baked on a tray and finished with a sweet tomato glaze.
+label: Brown sugar glaze
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [baking]
+image:
+  src: images/recipes/meatloaf.webp
+  alt: "A meatloaf with a red tomato topping on an oval platter, partly sliced, with a sprig of parsley"
+ingredients:
+  - id: beef
+    ingredientRef: beef-mince
+    form: raw
+    amount: 500
+    unit: g
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 250
+    unit: g
+  - id: breadcrumbs
+    ingredientRef: breadcrumbs
+    form: dried-plain
+    amount: 60
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 80
+    unit: ml
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 120
+    unit: g
+    note: finely diced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 6
+    unit: g
+    note: minced
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 10
+    unit: ml
+  - id: worcestershire
+    ingredientRef: worcestershire-sauce
+    form: bottled
+    amount: 15
+    unit: ml
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 10
+    unit: g
+    note: chopped
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: ketchup
+    ingredientRef: tomato-ketchup
+    form: bottled
+    amount: 80
+    unit: g
+    portions:
+      - { id: ketchup-loaf, amount: 30 }
+      - { id: ketchup-glaze, amount: 50 }
+  - id: sugar
+    ingredientRef: brown-sugar
+    form: light-soft
+    amount: 15
+    unit: g
+  - id: mustard
+    ingredientRef: mustard
+    form: yellow
+    amount: 5
+    unit: g
+steps:
+  - { id: soften-onion, durationMin: 6, type: active, phase: prep }
+  - { id: soak-crumbs, durationMin: 10, type: "parallel-with:soften-onion", phase: rest }
+  - { id: mix-loaf, durationMin: 6, type: active, phase: prep }
+  - { id: shape-loaf, durationMin: 5, type: active, phase: prep }
+  - { id: bake-loaf, durationMin: 60, type: passive }
+  - { id: make-glaze, durationMin: 4, type: "parallel-with:bake-loaf", phase: prep }
+  - { id: rest-loaf, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The loaf can be shaped a day ahead, covered and kept in the refrigerator, then baked from cold with a little longer in the oven.
+  freezable: true
+  freezeInstructions: Freeze the baked and cooled loaf in slices, wrapped tightly. Thaw in the refrigerator before reheating.
+  reheatInstructions: Reheat slices covered in a moderate oven until hot through, brushing them with a little of the glaze.
+notes:
+  techniqueRationale:
+    - stepId: soak-crumbs
+      text: Soaking the breadcrumbs in milk before they go in the mixture keeps the loaf moist. Dry crumbs would draw moisture out of the meat as it bakes.
+  commonPitfalls:
+    - stepId: mix-loaf
+      text: Overworking the meat turns the loaf dense and springy, like a sausage. Mix only until the ingredients are evenly combined.
+---
+
+<Step id="soften-onion">
+  Heat the <Qty ref="oil"/> in a small pan over a medium heat and soften the <Qty ref="onion"/> with the
+  <Qty ref="garlic"/>, for <Dur step="soften-onion"/>. Leave them to cool.
+</Step>
+
+<Step id="soak-crumbs">
+  Soak the <Qty ref="breadcrumbs"/> in the <Qty ref="milk"/> for <Dur step="soak-crumbs"/>, until the crumbs
+  have taken up all the milk.
+</Step>
+
+<Step id="mix-loaf">
+  Put the <Qty ref="beef"/>, the <Qty ref="pork"/>, the soaked crumbs, the <Qty ref="egg"/>, the cooled onion
+  and garlic, the <Qty ref="worcestershire"/>, the <Qty ref="parsley"/>, the <Qty ref="salt"/>, the
+  <Qty ref="pepper"/> and the <Qty ref="ketchup-loaf"/> in a large bowl. Mix with your hands for
+  <Dur step="mix-loaf"/>, only until evenly combined.
+</Step>
+
+<Step id="shape-loaf">
+  Shape the mixture into a smooth loaf on a lined baking tray, pressing it firm so it holds its shape. This
+  takes <Dur step="shape-loaf"/>.
+</Step>
+
+<Step id="bake-loaf">
+  Bake in an oven heated to <Temp c={180}/> for <Dur step="bake-loaf"/>. Spread the glaze over the top for
+  the last few minutes of the bake, once the loaf is set.
+</Step>
+
+<Step id="make-glaze">
+  Stir the <Qty ref="ketchup-glaze"/>, the <Qty ref="sugar"/> and the <Qty ref="mustard"/> together in a small
+  bowl until the sugar has dissolved into the ketchup. This takes <Dur step="make-glaze"/>.
+</Step>
+
+<Step id="rest-loaf">
+  Take the loaf out of the oven and leave it to rest on the tray for <Dur step="rest-loaf"/> before slicing,
+  so the juices settle back into the meat.
+</Step>

@@ -1,0 +1,120 @@
+---
+title: Pljeskavica
+subtitle: A flat patty of beef and pork mince worked with grated onion, garlic and paprika, grilled over charcoal and served in flatbread with kajmak and raw onion.
+description: "Pljeskavica made the Serbian way: beef and pork mince kneaded with grated onion, garlic, paprika, salt and pepper, pressed into thick round patties, grilled hard over charcoal and served in flatbread with kajmak and sliced raw onion. One patty is one serving."
+label: Serbian, charcoal-grilled
+defaultServings: 3
+difficulty: Easy
+tags:
+  cuisine: [balkan]
+  course: [main-course]
+  method: [grilling]
+names:
+  searchOnly: ["pleskavica", "pljeskavica burger"]
+  notToBeConfusedWith:
+    - name: Ćevapi
+      note: Also a grilled minced-meat dish from the Balkans, but shaped into small finger-length sausages rather than one flat round patty.
+      slugRef: cevapi
+image:
+  src: images/recipes/pljeskavica.webp
+  alt: "A wide grilled meat patty on a metal plate beside flatbread in a basket"
+ingredients:
+  - id: beef
+    ingredientRef: beef-mince
+    form: raw
+    amount: 300
+    unit: g
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 200
+    unit: g
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 140
+    unit: g
+    portions:
+      - { id: onion-mix, amount: 60, note: grated and squeezed dry, for the mixture }
+      - { id: onion-serve, amount: 80, note: thinly sliced, to serve }
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 8
+    unit: g
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 3
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+  - id: kajmak
+    ingredientRef: kajmak
+    form: salted
+    amount: 40
+    unit: g
+    note: to serve
+  - id: bread
+    ingredientRef: pita-bread
+    form: white
+    amount: 120
+    unit: g
+    note: a round flatbread, warmed, stands in for lepinja
+steps:
+  - { id: mix, durationMin: 8, type: active, phase: prep }
+  - { id: rest, durationMin: 30, type: passive }
+  - { id: shape, durationMin: 8, type: active, phase: prep }
+  - { id: grill, durationMin: 12, type: active, phase: cook }
+  - { id: serve, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The mixture keeps, covered and refrigerated, for up to a day before shaping and grilling.
+  freezable: true
+  freezeInstructions: Freeze the shaped, uncooked patties on a tray until firm, then wrap them individually. Grill from frozen over a lower heat, allowing extra time.
+  reheatInstructions: Reheat cooked patties in a dry pan over a medium heat, turning once, until hot through.
+notes:
+  techniqueRationale:
+    - stepId: mix
+      text: Kneading the mince by hand until it turns sticky binds the meat without egg or breadcrumb, so the patty holds its shape on the grill and stays juicy rather than crumbling.
+  commonPitfalls:
+    - stepId: shape
+      text: A patty pressed too thin dries out and falls apart on the grate. Shape it thick enough to stay juicy, and press the centre flat so it cooks through before the outside darkens.
+---
+
+<Step id="mix">
+  Put the <Qty ref="beef"/> and <Qty ref="pork"/> in a wide bowl with the <Qty ref="onion-mix"/>,
+  <Qty ref="garlic"/>, <Qty ref="paprika"/>, <Qty ref="pepper"/> and <Qty ref="salt"/>.
+  Knead by hand for <Dur step="mix"/>, until the mixture is sticky and holds together in
+  one mass.
+</Step>
+
+<Step id="rest">
+  Cover the bowl and chill the mixture in the refrigerator for <Dur step="rest"/>, so it firms
+  up and is easier to shape.
+</Step>
+
+<Step id="shape">
+  Divide the mixture into even portions, one for each patty. With wet hands, press each
+  one into a thick round about <Len cm={12}/> across and <Len cm={2}/> deep, smoothing the
+  edges so there are no cracks. Work for <Dur step="shape"/> in total.
+</Step>
+
+<Step id="grill">
+  Grill the patties over a hot charcoal fire, with the grate at about
+  <Temp c={250}/>–<Temp c={280}/>. Turn them once, and cook for <Dur step="grill"/> in total,
+  until browned outside and cooked through to <Temp c={71}/> at the centre.
+</Step>
+
+<Step id="serve">
+  Split the warm <Qty ref="bread"/> open and spread the <Qty ref="kajmak"/> inside. Lay the
+  patty in the bread and add the <Qty ref="onion-serve"/> sliced raw. Allow
+  <Dur step="serve"/> to assemble each one.
+</Step>

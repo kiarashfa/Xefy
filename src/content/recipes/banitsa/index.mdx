@@ -1,0 +1,97 @@
+---
+title: Banitsa
+subtitle: Layers of thin sheet pastry brushed with butter and wrapped round a filling of white brined cheese, egg and yoghurt, baked until golden. One serving is one slice of the pie.
+label: Sirene
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [balkan]
+  course: [breakfast]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Burek
+      note: The Bosnian and Balkan coiled or layered filo pie, usually filled with minced beef, and in Bosnia the name burek is kept for the meat version. Banitsa is a Bulgarian pie of sheet pastry layered with a cheese, egg and yoghurt custard, and is not rolled or coiled.
+      slugRef: burek
+image:
+  src: images/recipes/banitsa.webp
+  alt: "Cut pieces of cheese filled pastry pie on a plate beside a tall glass of a white yoghurt drink"
+ingredients:
+  - id: yufka
+    ingredientRef: yufka
+    form: sheet
+    amount: 400
+    unit: g
+    note: trimmed to fit the tin
+  - id: sirene
+    ingredientRef: sirene
+    form: brined
+    amount: 300
+    unit: g
+    note: crumbled
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+    note: beaten
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 250
+    unit: g
+  - id: soda
+    ingredientRef: bicarbonate-of-soda
+    form: standard
+    amount: 1
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 100
+    unit: g
+    portions:
+      - { id: tin-butter, amount: 20, note: for greasing the tin }
+      - { id: layer-butter, amount: 80, note: melted, for brushing the sheets }
+steps:
+  - { id: make-filling, durationMin: 8, type: active, phase: prep }
+  - { id: layer-banitsa, durationMin: 25, type: active, phase: prep }
+  - { id: bake, durationMin: 40, type: active, phase: cook }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The filling can be mixed a few hours ahead and kept covered in the fridge. The layered banitsa is best baked on the day, since the sheets soften in the fridge and lose their crackle.
+  freezable: true
+  freezeInstructions: Freeze the baked banitsa once cooled, wrapped well in portions. Reheat from frozen in a hot oven until the pastry is crisp again and the centre is hot through.
+  reheatInstructions: Reheat slices in a hot oven for a few minutes to recrisp the pastry. A microwave softens the sheets.
+notes:
+  techniqueRationale:
+    - stepId: layer-banitsa
+      text: Each sheet is brushed with butter and the filling is spread over the middle layers only, so the top and bottom sheets stay crisp while the custard is set between the layers.
+  commonPitfalls:
+    - stepId: bake
+      text: A tin that is too deep for the sheets holds the custard in a wet layer that never sets. Use a shallow, wide tin and bake until the centre no longer wobbles.
+---
+
+<Step id="make-filling">
+  Beat the <Qty ref="egg"/> into the <Qty ref="yoghurt"/> until smooth, then stir in the
+  <Qty ref="soda"/> and the <Qty ref="sirene"/> for <Dur step="make-filling"/>, until the
+  cheese is broken into the mixture and the filling is loose and even.
+</Step>
+
+<Step id="layer-banitsa">
+  Brush a wide, shallow oven tin with the <Qty ref="tin-butter"/>. Lay a sheet of
+  <Qty ref="yufka"/> in the tin, brush it with the <Qty ref="layer-butter"/>, and repeat with
+  the next sheet, building up a stack of buttered layers. Spread a little of the filling over
+  the stack, then add more sheets and butter, and finish with a layer of sheets brushed all
+  over with butter. Allow <Dur step="layer-banitsa"/> for the layering.
+</Step>
+
+<Step id="bake">
+  Bake in an oven heated to <Temp c={200}/>–<Temp c={230}/> for <Dur step="bake"/>, until the
+  top is deeply golden and the centre no longer wobbles when the tin is moved.
+</Step>
+
+<Step id="rest">
+  Leave the banitsa in the tin for <Dur step="rest"/> so the filling sets, then cut it into
+  portions and serve while still warm.
+</Step>

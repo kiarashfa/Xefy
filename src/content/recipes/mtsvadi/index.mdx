@@ -1,0 +1,102 @@
+---
+title: Mtsvadi
+subtitle: Cubes of pork salted and grilled on skewers over the embers of dried grapevine, sprinkled with wine and served with onion, parsley and pomegranate seed.
+description: "Mtsvadi made the Kakhetian way: pork neck cut into cubes and salted, with no other spice, threaded onto skewers and grilled over grapevine embers, sprinkled with white wine as it cooks, then served with sliced onion, parsley and pomegranate seed. Two skewers is one serving."
+label: Kakheti, over vine embers
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [georgian]
+  course: [main-course]
+  method: [grilling]
+names:
+  searchOnly: ["mtsvadi kebab"]
+image:
+  src: images/recipes/mtsvadi.webp
+  alt: "Close view of pork cubes browning on skewers over a grill"
+ingredients:
+  - id: pork
+    ingredientRef: pork-neck
+    form: raw
+    amount: 500
+    unit: g
+    note: cut into even cubes
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+  - id: wine
+    ingredientRef: white-wine
+    form: table
+    amount: 30
+    unit: ml
+    consumedFraction: 0.5
+    consumedFractionNote: "Some of the wine falls onto the embers and is lost; the rest soaks into the meat. The share lost is an editorial estimate."
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 100
+    unit: g
+    note: sliced thin, to serve
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 10
+    unit: g
+    note: leaves, chopped, to serve
+  - id: pomegranate
+    ingredientRef: pomegranate
+    form: arils
+    amount: 40
+    unit: g
+    note: to serve
+steps:
+  - { id: salt-pork, durationMin: 8, type: active, phase: prep }
+  - { id: rest, durationMin: 30, type: passive }
+  - { id: skewer, durationMin: 8, type: active, phase: prep }
+  - { id: grill, durationMin: 15, type: active, phase: cook }
+  - { id: serve, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The salted pork keeps, covered and refrigerated, for up to a day. Skewer and grill it just before serving.
+  freezable: true
+  freezeInstructions: Freeze the salted pork in a sealed bag. Thaw it fully in the refrigerator before skewering and grilling.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: salt-pork
+      text: Only salt goes on the meat, so the flavour comes from the pork and the smoke of the vine wood. Salt worked in by hand seasons the surface, and the wine is added at the fire rather than before it.
+  commonPitfalls:
+    - stepId: grill
+      text: Grapevine wood flares and dies quickly, so the fire needs to be built up again between batches. Let the flames drop to embers before the skewers go on, or the outside will char before the centre cooks.
+---
+
+<Step id="salt-pork">
+  Cut the <Qty ref="pork"/> into cubes and toss them with the <Qty ref="salt"/> by hand, until
+  every piece is evenly salted. Work for <Dur step="salt-pork"/> in total.
+</Step>
+
+<Step id="rest">
+  Cover the pork and leave it in the refrigerator for <Dur step="rest"/>, so the salt can
+  draw into the meat.
+</Step>
+
+<Step id="skewer">
+  Thread the cubes onto metal skewers, or wooden skewers soaked in water for half an hour
+  beforehand. Leave a small gap between pieces so they cook evenly. Work for
+  <Dur step="skewer"/> in total.
+</Step>
+
+<Step id="grill">
+  Build a fire of dried grapevine clippings and let it burn down to embers, at about
+  <Temp c={250}/>–<Temp c={300}/> at the surface. Lay the skewers across the embers and
+  turn them often for <Dur step="grill"/>. Sprinkle the <Qty ref="wine"/> over the meat as
+  it cooks. Stop when the edges are browned and the pork reaches <Temp c={70}/> at the
+  centre.
+</Step>
+
+<Step id="serve">
+  Slide the meat off the skewers onto a board and serve it with the <Qty ref="onion"/>, the
+  <Qty ref="parsley"/> and the <Qty ref="pomegranate"/>. Allow <Dur step="serve"/> for
+  plating.
+</Step>

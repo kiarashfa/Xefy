@@ -1,0 +1,115 @@
+---
+label: Cherry
+defaultServings: 4
+difficulty: Medium
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 300
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 280 }
+      - { id: flour-bench, amount: 20, note: for rolling }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 120
+    unit: ml
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+    note: beaten
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 10
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    portions:
+      - { id: dough-salt, amount: 2 }
+      - { id: water-salt, amount: 4 }
+  - id: cherries
+    ingredientRef: sour-cherries
+    form: jarred
+    amount: 400
+    unit: g
+    note: drained
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 30
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 20
+    unit: g
+    note: melted, to finish
+  - id: soured-cream
+    ingredientRef: soured-cream
+    form: cultured
+    amount: 150
+    unit: g
+    note: to serve
+steps:
+  - { id: make-dough, durationMin: 10, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 30, type: passive }
+  - { id: make-filling, durationMin: 5, type: "parallel-with:rest-dough", phase: prep }
+  - { id: shape, durationMin: 45, type: active, phase: prep }
+  - { id: boil, durationMin: 6, type: active, phase: cook }
+  - { id: finish, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The cherries can be drained and sugared a day ahead and kept covered in the fridge. Shape the varenyky on the day, since the filled dough dries at the edges while it waits.
+  freezable: true
+  freezeInstructions: Freeze the shaped, uncooked varenyky on a floured tray until firm, then bag them. Boil directly from frozen, allowing a few minutes more until the dough is cooked through.
+  reheatInstructions: Fry leftover cooked varenyky briefly in a little butter until hot and lightly browned.
+notes:
+  techniqueRationale:
+    - stepId: make-filling
+      text: The cherries are drained before they are sugared, so the filling does not thin the dough and make the seam split in the pot.
+  commonPitfalls:
+    - stepId: shape
+      text: Juice running onto the edge of the dough stops it from sealing. Keep the filling to a spoonful and wipe the rim of each round before folding.
+---
+
+<Step id="make-dough">
+  Combine the <Qty ref="flour-dough"/>, <Qty ref="water"/>, <Qty ref="egg"/>, <Qty ref="oil"/>
+  and <Qty ref="dough-salt"/> in a bowl and bring together into a soft dough. Knead for
+  <Dur step="make-dough"/> until smooth and elastic.
+</Step>
+
+<Step id="rest-dough">
+  Cover the dough and rest it for <Dur step="rest-dough"/> at room temperature, until it has
+  relaxed enough to roll thin.
+</Step>
+
+<Step id="make-filling">
+  Drain the <Qty ref="cherries"/> well and toss them with the <Qty ref="sugar"/> for
+  <Dur step="make-filling"/>, until the sugar has begun to dissolve and the fruit is evenly
+  coated.
+</Step>
+
+<Step id="shape">
+  Roll the rested dough out on a surface dusted with the <Qty ref="flour-bench"/> until thin,
+  and cut it into rounds. Place a spoonful of cherries on each round, fold it into a half-moon
+  and press the edges firmly together. Set the varenyky on a floured tray, apart, as you go.
+  Allow <Dur step="shape"/> for the whole batch.
+</Step>
+
+<Step id="boil">
+  Bring a large pot of water with the <Qty ref="water-salt"/> to a steady boil. Lower in the
+  varenyky and cook for <Dur step="boil"/>, until they float and the dough is cooked through.
+  Lift them out with a slotted spoon and drain.
+</Step>
+
+<Step id="finish">
+  Toss the varenyky with the <Qty ref="butter"/> and serve at once, with the
+  <Qty ref="soured-cream"/> alongside.
+</Step>

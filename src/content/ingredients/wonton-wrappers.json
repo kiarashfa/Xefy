@@ -1,0 +1,52 @@
+{
+  "id": "wonton-wrappers",
+  "name": "Wonton Wrappers",
+  "proseName": "wonton wrappers",
+  "category": "pastry",
+  "animalOrigin": "egg",
+  "containsGluten": true,
+  "containsDairy": false,
+  "allergenTags": [
+    "gluten",
+    "egg"
+  ],
+  "forms": [
+    {
+      "id": "sheets",
+      "label": "Sheets",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172802",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172802/nutrients",
+      "nutritionPer100g": {
+        "kcal": 291,
+        "protein": 9.8,
+        "fat": 1.5,
+        "carbs": 57.9,
+        "fiber": 1.8,
+        "calcium": 47,
+        "iron": 3.36,
+        "magnesium": 20,
+        "phosphorus": 81,
+        "potassium": 82,
+        "sodium": 572,
+        "zinc": 0.71,
+        "copper": 0.147,
+        "manganese": 0.638,
+        "seleniumMcg": 28.2,
+        "vitaminC": 0,
+        "thiamin": 0.519,
+        "riboflavin": 0.378,
+        "niacin": 5.424,
+        "vitaminB6": 0.03,
+        "folateMcg": 134,
+        "vitaminB12Mcg": 0.02,
+        "vitaminAMcg": 4,
+        "saturatedFat": 0.263,
+        "monounsaturatedFat": 0.195,
+        "polyunsaturatedFat": 0.61,
+        "cholesterol": 9
+      }
+    }
+  ],
+  "image": "images/ingredients/wonton-wrappers-thumb.webp"
+}

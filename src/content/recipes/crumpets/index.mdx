@@ -1,0 +1,114 @@
+---
+title: Crumpets
+subtitle: A thin, yeasted batter cooked in greased rings on a griddle until its surface is full of holes, then toasted and buttered; a serving is one crumpet from a batch of eight.
+label: Yeasted, griddle-cooked
+defaultServings: 8
+difficulty: Medium
+tags:
+  cuisine: [british]
+  course: [bread]
+  method: [pan-frying]
+image:
+  src: images/recipes/crumpets.webp
+  alt: "A crumpet with melting butter on a blue plate with a butter knife"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: bread
+    amount: 250
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 150
+    unit: ml
+    note: warmed until hand-hot
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 200
+    unit: ml
+    note: warmed until hand-hot
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 7
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 5
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+  - id: bicarb
+    ingredientRef: bicarbonate-of-soda
+    form: standard
+    amount: 3
+    unit: g
+  - id: bicarb-water
+    ingredientRef: water
+    form: tap
+    amount: 15
+    unit: ml
+    note: for dissolving the bicarbonate
+  - id: greasing-butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 10
+    unit: g
+    note: for greasing the rings and griddle
+steps:
+  - { id: warm-liquids, durationMin: 3, type: active, phase: prep }
+  - { id: make-batter, durationMin: 8, type: active, phase: prep }
+  - { id: first-rise, durationMin: 60, type: passive }
+  - { id: add-bicarb, durationMin: 3, type: active, phase: prep }
+  - { id: second-rise, durationMin: 20, type: passive }
+  - { id: cook-crumpets, durationMin: 16, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The batter can be made and left to rise in the refrigerator overnight, then brought back to room temperature and stirred before the bicarbonate goes in. Cooked crumpets keep for a day in an airtight tin.
+  freezable: true
+  freezeInstructions: Freeze the cooled crumpets in a bag, separated by sheets of baking paper, for up to two months. Toast them from frozen.
+  reheatInstructions: Toast crumpets until hot and crisp at the edges, then butter them.
+notes:
+  techniqueRationale:
+    - stepId: first-rise
+      text: The yeast makes the batter bubble up and then sink, leaving the bubbles that will become the holes. The second rise, after the bicarbonate goes in, lets the batter build a second set of bubbles before it hits the griddle.
+  commonPitfalls:
+    - stepId: cook-crumpets
+      text: A batter that is too thick leaves the crumpets dense and without holes. Cook on a low heat so the surface sets slowly, and turn them only when the top looks dry and the holes are open, not before.
+---
+
+<Step id="warm-liquids">
+  Warm the <Qty ref="milk"/> and the <Qty ref="water"/> until they are hand-hot. Whisk in the <Qty ref="yeast"/> and
+  the <Qty ref="sugar"/>, and leave for a few minutes until frothy. This takes <Dur step="warm-liquids"/>.
+</Step>
+
+<Step id="make-batter">
+  Put the <Qty ref="flour"/> and the <Qty ref="salt"/> in a bowl and pour in the frothy liquid. Beat to a smooth,
+  thin batter, the consistency of single cream. This takes <Dur step="make-batter"/>.
+</Step>
+
+<Step id="first-rise">
+  Cover the bowl and leave the batter to rise in a warm place for <Dur step="first-rise"/>, until it is bubbly and
+  has sunk back slightly.
+</Step>
+
+<Step id="add-bicarb">
+  Dissolve the <Qty ref="bicarb"/> in the <Qty ref="bicarb-water"/>, then stir it into the batter. This takes
+  <Dur step="add-bicarb"/>.
+</Step>
+
+<Step id="second-rise">
+  Leave the batter to stand for <Dur step="second-rise"/>, until a fresh set of bubbles has formed on the surface.
+</Step>
+
+<Step id="cook-crumpets">
+  Grease a heavy griddle or frying pan with a little of the <Qty ref="greasing-butter"/>, and set greased metal
+  rings of about <Len cm={9}/> across it. Pour batter into each ring to a depth of about a centimetre, and cook over
+  a low heat until the surface is set and full of holes. Lift off the rings, turn the crumpets over, and cook them
+  briefly on the other side. This takes <Dur step="cook-crumpets"/>.
+</Step>

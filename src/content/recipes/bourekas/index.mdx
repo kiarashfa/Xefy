@@ -1,0 +1,115 @@
+---
+title: Bourekas
+subtitle: Small triangles of filo filled with mashed potato and feta, brushed with beaten egg and baked until crisp. One serving is a portion of bourekas.
+label: Potato and feta
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [jewish]
+  course: [snack]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: Boureka, region: Israel, lang: en }
+  notToBeConfusedWith:
+    - name: Burek
+      note: The Bosnian and Balkan pie of coiled filo, usually filled with minced beef and baked as one large spiral. Bourekas are small individual pockets of pastry, and the Israeli form is folded rather than coiled.
+      slugRef: burek
+image:
+  src: images/recipes/bourekas.webp
+  alt: "Two triangular sesame topped pastries on a white plate with quartered boiled eggs and a fruit and leaf salad"
+ingredients:
+  - id: filo
+    ingredientRef: filo
+    form: sheet
+    amount: 400
+    unit: g
+    note: cut into long strips
+  - id: potato
+    ingredientRef: potato
+    form: boiled
+    amount: 400
+    unit: g
+    note: peeled, boiled and mashed
+  - id: feta
+    ingredientRef: feta
+    form: brined
+    amount: 200
+    unit: g
+    note: crumbled
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 80
+    unit: g
+    portions:
+      - { id: filling-egg, amount: 40, note: beaten into the filling }
+      - { id: glaze-egg, amount: 40, note: beaten, for brushing }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 3
+    unit: g
+    portions:
+      - { id: filling-salt, amount: 2 }
+      - { id: water-salt, amount: 1 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+    note: for brushing the filo
+  - id: sesame
+    ingredientRef: sesame-seed
+    form: whole
+    amount: 10
+    unit: g
+    note: for sprinkling
+steps:
+  - { id: boil-potato, durationMin: 15, type: active, phase: cook }
+  - { id: make-filling, durationMin: 8, type: "parallel-with:boil-potato", phase: prep }
+  - { id: shape, durationMin: 35, type: active, phase: prep }
+  - { id: bake, durationMin: 25, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The potato and feta filling can be made a day ahead and kept covered in the fridge. Shape the bourekas close to baking, since filo dries out and cracks at the edges if it waits.
+  freezable: true
+  freezeInstructions: Freeze the shaped, unbaked bourekas on a tray until firm, then bag them. Bake from frozen, allowing a few minutes more until the pastry is golden.
+  reheatInstructions: Reheat leftover bourekas in a hot oven for a few minutes to recrisp the filo. A microwave leaves them soft.
+notes:
+  techniqueRationale:
+    - stepId: shape
+      text: The filo is brushed with oil and folded in a triangle with the filling at one end. Each layer of brushed sheet crisps separately in the oven, which is what makes the outside of a boureka shatter rather than sag.
+  commonPitfalls:
+    - stepId: shape
+      text: Filo left uncovered while the strips are filled dries and cracks at the fold. Keep the stack under a damp cloth and work one strip at a time.
+---
+
+<Step id="boil-potato">
+  Boil the <Qty ref="potato"/> in salted water, using the <Qty ref="water-salt"/>, until a knife
+  slides through them easily. Drain them well and leave them to steam dry for a moment.
+  Allow <Dur step="boil-potato"/> for the cooking.
+</Step>
+
+<Step id="make-filling">
+  Mash the hot potato with the <Qty ref="feta"/>, <Qty ref="filling-egg"/>, <Qty ref="pepper"/>
+  and <Qty ref="filling-salt"/> for <Dur step="make-filling"/>, until the mixture is smooth and
+  the feta is broken into it.
+</Step>
+
+<Step id="shape">
+  Heat the oven to <Temp c={190}/>. Take a strip of the <Qty ref="filo"/> and brush it lightly
+  with the <Qty ref="oil"/>. Set a spoonful of filling at one end, fold the corner over it to
+  make a triangle, and keep folding the strip over itself in triangles to the end. Brush the
+  finished triangles with the <Qty ref="glaze-egg"/> and sprinkle with the <Qty ref="sesame"/>.
+  Allow <Dur step="shape"/> for the shaping.
+</Step>
+
+<Step id="bake">
+  Bake the bourekas for <Dur step="bake"/>, until deeply golden and crisp all over.
+  Serve warm.
+</Step>

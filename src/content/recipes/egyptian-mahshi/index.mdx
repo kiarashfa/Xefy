@@ -1,0 +1,153 @@
+---
+title: Mahshi Kromb
+subtitle: Cabbage leaves rolled around rice, herbs and garlic and simmered in a tomato and lemon sauce; a serving is one portion of the batch, not a single roll.
+label: Egyptian, rice and herbs
+defaultServings: 3
+difficulty: Hard
+tags:
+  cuisine: [egyptian]
+  course: [main-course]
+  method: [blanching, simmering]
+names:
+  notToBeConfusedWith:
+    - name: Warak enab
+      note: The same rice and herb filling rolled in vine leaves rather than cabbage. The leaf is the difference. A vine leaf is finer and more delicate, and the Levantine rolls are cooked with lemon or lamb rather than a tomato sauce.
+      slugRef: warak-enab
+  searchOnly: ["mahshi koronb", "mahshi kromb", "mahshi krumb", "mahshy kromb", "mahshi malfouf", "egyptian cabbage rolls"]
+image:
+  src: images/recipes/egyptian-mahshi.webp
+  alt: "Several slim cabbage rolls filled with herbed rice on a white plate"
+ingredients:
+  - id: cabbage-leaves
+    ingredientRef: white-cabbage
+    form: raw
+    amount: 800
+    unit: g
+    note: whole leaves, cored, blanched and cooled
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: rinsed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: finely chopped
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 40
+    unit: g
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 40
+    unit: g
+    note: finely chopped
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: finely chopped
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped
+  - id: tinned-tomato
+    ingredientRef: tinned-tomato
+    form: whole-plum
+    amount: 400
+    unit: g
+    note: crushed in the pan
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 20
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 80
+    unit: ml
+    portions:
+      - { id: lemon-filling, amount: 20 }
+      - { id: lemon-cooking, amount: 60 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 500
+    unit: ml
+    note: for the pot
+steps:
+  - { id: blanch-leaves, durationMin: 10, type: active, phase: prep }
+  - { id: make-filling, durationMin: 12, type: "parallel-with:blanch-leaves", phase: prep }
+  - { id: roll-kromb, durationMin: 45, type: active, phase: prep }
+  - { id: simmer-kromb, durationMin: 45, type: passive }
+  - { id: rest-kromb, durationMin: 15, type: passive }
+makeAhead:
+  aheadInstructions: Mahshi kromb improves overnight. Cook the rolls a day ahead, keep them in their sauce in the refrigerator and reheat gently before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat covered on the stove over a low heat with a splash of water, so the rice softens again without the leaves breaking.
+notes:
+  techniqueRationale:
+    - stepId: simmer-kromb
+      text: The rolls go into the sauce packed tightly and cook slowly. The rice finishes in the steam and the sauce, and the leaves take on the lemon and tomato rather than staying flat and bitter.
+  commonPitfalls:
+    - stepId: blanch-leaves
+      text: Cabbage leaves that are not blanched long enough stay stiff and crack when rolled. Lift each leaf as it softens and cool it before cutting out the thick rib.
+---
+
+<Step id="blanch-leaves">
+  Lower the whole <Qty ref="cabbage-leaves"/> into boiling salted water, a few at a time,
+  and lift each leaf out as it turns limp. Cool the leaves in cold water, then cut out the
+  thick central rib from each.
+</Step>
+
+<Step id="make-filling">
+  Warm the <Qty ref="ghee"/> in a wide pan, add the <Qty ref="onion"/> and the
+  <Qty ref="garlic"/> and cook until soft. Stir in the <Qty ref="rice"/> until it is glossy,
+  then take the pan off the heat and fold in the <Qty ref="parsley"/>, the
+  <Qty ref="coriander"/>, the <Qty ref="dill"/>, the <Qty ref="lemon-filling"/>, the
+  <Qty ref="salt"/> and the <Qty ref="pepper"/>.
+</Step>
+
+<Step id="roll-kromb">
+  Lay a leaf flat, rib side up, and place a small spoonful of filling at the stem end.
+  Fold in the sides, then roll tightly into a neat cigar, pressing as you go. Pack the
+  rolls seam side down.
+</Step>
+
+<Step id="simmer-kromb">
+  Spread the <Qty ref="tinned-tomato"/> and the <Qty ref="tomato-puree"/> over the base of
+  a wide, heavy pot with the <Qty ref="water"/> and the <Qty ref="lemon-cooking"/>. Pack in
+  the rolls in tight layers, lay a plate on top to hold them down, cover and simmer gently
+  for <Dur step="simmer-kromb"/>, until the rice is tender.
+</Step>
+
+<Step id="rest-kromb">
+  Take the pot off the heat and leave the rolls to rest, covered, for
+  <Dur step="rest-kromb"/>, so they firm up in the sauce before serving.
+</Step>

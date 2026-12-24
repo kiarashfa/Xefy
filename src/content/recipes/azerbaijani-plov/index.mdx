@@ -1,0 +1,203 @@
+---
+title: Azerbaijani Plov
+subtitle: Saffron rice layered over butter-soaked lavash and crowned with lamb braised with dried fruit and nuts, the elaborate shah plov of Azerbaijan, baked into a golden crust.
+label: Shah
+defaultServings: 8
+difficulty: Hard
+tags:
+  cuisine: [azerbaijani]
+  course: [main-course]
+  method: [steaming, braising]
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-leg
+    form: raw
+    amount: 600
+    unit: g
+    note: cut into large cubes
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: thinly sliced
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 180
+    unit: g
+    portions:
+      - { id: butter-lamb, amount: 30, note: to brown the lamb and onion }
+      - { id: butter-fruit, amount: 30, note: to glaze the fruit and nuts }
+      - { id: butter-crust, amount: 50, note: to brush the lavash }
+      - { id: butter-rice, amount: 70, note: to finish the rice }
+  - id: lavash
+    ingredientRef: lavash
+    form: thin
+    amount: 120
+    unit: g
+    note: thin sheets, brushed with butter
+  - id: dried-plums
+    ingredientRef: dried-plum
+    form: dried
+    amount: 80
+    unit: g
+    note: stoned
+  - id: sultanas
+    ingredientRef: sultanas
+    form: dried
+    amount: 60
+    unit: g
+  - id: dried-apricot
+    ingredientRef: dried-apricot
+    form: sulfured
+    amount: 60
+    unit: g
+    note: halved
+  - id: almonds
+    ingredientRef: almonds
+    form: blanched
+    amount: 40
+    unit: g
+  - id: pistachio
+    ingredientRef: pistachio
+    form: raw
+    amount: 30
+    unit: g
+    note: shelled, halved
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 500
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.4
+    unit: g
+  - id: saffron-water
+    ingredientRef: water
+    form: tap
+    amount: 40
+    unit: ml
+    note: cold, to steep the saffron
+    consumedFraction: 1
+    consumedFractionNote: A small volume fully absorbed into the rice.
+  - id: braise-water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    note: for braising the lamb
+    consumedFraction: 1
+    consumedFractionNote: The braising liquid reduces into the juices that are spooned over the meat, so all of it is eaten.
+  - id: boil-water
+    ingredientRef: water
+    form: tap
+    amount: 2500
+    unit: ml
+    note: for parboiling the rice
+    consumedFraction: 0.03
+    consumedFractionNote: Almost all of the parboiling water is drained off and discarded; only what clings to the rinsed grains is eaten.
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 20
+    unit: g
+    portions:
+      - { id: salt-lamb, amount: 6 }
+      - { id: salt-rice, amount: 14 }
+    consumedFraction: 0.5
+    consumedFractionNote: Blended across two uses. The seasoning on the lamb is eaten, but the rice-parboiling portion is only partly absorbed by the grains; most of it drains away with the water.
+steps:
+  - { id: fry-onion, durationMin: 12, type: active, phase: prep }
+  - { id: brown-lamb, durationMin: 10, type: active, phase: cook }
+  - { id: braise-lamb, durationMin: 50, type: passive }
+  - { id: soak-rice, durationMin: 40, type: "parallel-with:braise-lamb", phase: rest }
+  - { id: glaze-fruit, durationMin: 8, type: "parallel-with:braise-lamb", phase: prep }
+  - { id: bloom-saffron, durationMin: 5, type: "parallel-with:soak-rice", phase: prep }
+  - { id: parboil-rice, durationMin: 8, type: active, phase: cook }
+  - { id: layer-rice, durationMin: 12, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 35, type: passive }
+  - { id: assemble, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The lamb and its fruit can be braised a day ahead and reheated gently. The rice is parboiled and steamed on the day, since it needs the heat of the pot to set its crust.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: layer-rice
+      text: The lavash is laid in the base of the pot and brushed with butter before the rice goes in, so that it bakes into a crisp golden shell that holds the whole plov together when it is turned out.
+  commonPitfalls:
+    - stepId: bloom-saffron
+      text: Saffron is steeped in cold water, not hot, since hot water is believed to kill its flavour. Let it steep for the full time rather than hurrying the step.
+---
+
+<Step id="fry-onion">
+  Melt the <Qty ref="butter-lamb"/> in a heavy pot and fry the <Qty ref="onion"/> over a
+  medium heat, stirring often, for <Dur step="fry-onion"/>, until soft and golden. Lift out
+  and set aside.
+</Step>
+
+<Step id="brown-lamb">
+  Brown the <Qty ref="lamb"/> in the pot over a high heat, in batches, until it is coloured
+  on all sides. This takes <Dur step="brown-lamb"/>.
+</Step>
+
+<Step id="braise-lamb">
+  Return the onion to the pot with the <Qty ref="salt-lamb"/> and the
+  <Qty ref="braise-water"/>. Cover and simmer over a low heat for <Dur step="braise-lamb"/>,
+  until the lamb is tender and the juices have reduced to a glaze.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear,
+  then soak it in the <Qty ref="boil-water"/> with the <Qty ref="salt-rice"/> for
+  <Dur step="soak-rice"/>.
+</Step>
+
+<Step id="glaze-fruit">
+  Melt the <Qty ref="butter-fruit"/> in a small pan. Add the <Qty ref="dried-plums"/>,
+  <Qty ref="dried-apricot"/> and <Qty ref="sultanas"/>, and stir over a low heat for
+  <Dur step="glaze-fruit"/>, until plump and glossy. Add the <Qty ref="almonds"/> and
+  <Qty ref="pistachio"/> for the last of it, then set aside.
+</Step>
+
+<Step id="bloom-saffron">
+  Steep the <Qty ref="saffron"/> in the cold <Qty ref="saffron-water"/> for
+  <Dur step="bloom-saffron"/>, crushing the threads gently as it stands.
+</Step>
+
+<Step id="parboil-rice">
+  Bring the rice in its soaking water to the boil and cook for
+  <Dur step="parboil-rice"/>, until the grains are softened at the edge but still firm at the
+  core. Drain.
+</Step>
+
+<Step id="layer-rice">
+  Brush the <Qty ref="lavash"/> with the <Qty ref="butter-crust"/> and line the base of a
+  heavy pot with it, letting the edges rise up the sides. Spread half of the drained rice
+  over the lavash, spoon the braised lamb and its juices into the middle, then cover with the
+  rest of the rice. Pour the bloomed saffron over the top and dot with the
+  <Qty ref="butter-rice"/>. This takes <Dur step="layer-rice"/>.
+</Step>
+
+<Step id="steam-rice">
+  Cover the pot with a clean cloth under the lid and steam over the lowest heat for
+  <Dur step="steam-rice"/>, undisturbed, until the rice is tender and the lavash has
+  crisped into a golden shell.
+</Step>
+
+<Step id="assemble">
+  Turn the plov out onto a platter so that the crust is uppermost, then arrange the glazed
+  fruit and nuts over the top and serve. This takes <Dur step="assemble"/>.
+</Step>

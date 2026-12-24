@@ -1,0 +1,61 @@
+{
+  "id": "sultanas",
+  "name": "Sultanas",
+  "proseName": "sultanas",
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Dried",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "168164",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168164/nutrients",
+      "nutritionPer100g": {
+        "kcal": 301,
+        "protein": 3.28,
+        "fat": 0.2,
+        "carbs": 80.02,
+        "fiber": 3.3,
+        "sugars": 65.7,
+        "calcium": 64,
+        "iron": 0.98,
+        "magnesium": 35,
+        "phosphorus": 101,
+        "potassium": 746,
+        "sodium": 24,
+        "zinc": 0.37,
+        "copper": 0.228,
+        "manganese": 0.226,
+        "seleniumMcg": 0.7,
+        "vitaminC": 3.2,
+        "thiamin": 0.008,
+        "riboflavin": 0.191,
+        "niacin": 1.142,
+        "vitaminB6": 0.323,
+        "folateMcg": 3,
+        "choline": 11.1,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.12,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 3.5,
+        "saturatedFat": 0.065,
+        "monounsaturatedFat": 0.014,
+        "polyunsaturatedFat": 0.057,
+        "transFat": 0,
+        "cholesterol": 0
+      },
+      "density": {
+        "gPerCup": 145,
+        "densitySource": "measured"
+      },
+      "sourceNote": "USDA lists these as golden seedless raisins, the same dried white grape sold as sultanas."
+    }
+  ],
+  "image": "images/ingredients/sultanas-thumb.webp"
+}

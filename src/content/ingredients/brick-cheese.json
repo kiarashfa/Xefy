@@ -1,0 +1,61 @@
+{
+  "id": "brick-cheese",
+  "name": "Brick cheese",
+  "proseName": "brick cheese",
+  "category": "dairy",
+  "animalOrigin": "dairy",
+  "animalOriginNote": "Rennet type varies by producer. Most American brick is set with microbial rennet, but this is not guaranteed; check the label if it matters to you.",
+  "containsGluten": false,
+  "containsDairy": true,
+  "allergenTags": [
+    "dairy"
+  ],
+  "forms": [
+    {
+      "id": "brick",
+      "label": "Brick",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "172176",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172176/nutrients",
+      "sourceNote": "USDA has no separate record for brick. This is its record for brick cheese, the American washed-curd cheese that brick is.",
+      "nutritionPer100g": {
+        "kcal": 371,
+        "protein": 23.24,
+        "fat": 29.68,
+        "carbs": 2.79,
+        "fiber": 0,
+        "sugars": 0.51,
+        "calcium": 674,
+        "iron": 0.43,
+        "magnesium": 24,
+        "phosphorus": 451,
+        "potassium": 136,
+        "sodium": 560,
+        "zinc": 2.6,
+        "copper": 0.024,
+        "manganese": 0.012,
+        "seleniumMcg": 14.5,
+        "vitaminC": 0,
+        "thiamin": 0.014,
+        "riboflavin": 0.351,
+        "niacin": 0.118,
+        "vitaminB6": 0.065,
+        "folateMcg": 20,
+        "choline": 15.4,
+        "vitaminB12Mcg": 1.26,
+        "vitaminAMcg": 292,
+        "vitaminE": 0.26,
+        "vitaminDMcg": 0.5,
+        "vitaminKMcg": 2.5,
+        "saturatedFat": 18.764,
+        "monounsaturatedFat": 8.598,
+        "polyunsaturatedFat": 0.784,
+        "cholesterol": 94
+      },
+      "density": {
+        "gPerCup": 113,
+        "densitySource": "measured"
+      }
+    }
+  ]
+}

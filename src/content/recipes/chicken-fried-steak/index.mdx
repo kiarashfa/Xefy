@@ -1,0 +1,139 @@
+---
+title: Chicken Fried Steak
+subtitle: A tenderised beef cube steak dredged in seasoned flour, fried until crisp and served under a pepper gravy made from the same pan.
+label: Texas
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [pan-frying, simmering]
+names:
+  notToBeConfusedWith:
+    - name: Wiener schnitzel
+      note: Schnitzel is a thin cutlet, traditionally veal, fried in clarified butter with nothing poured over it. Chicken fried steak is beef, given a crust of seasoned flour and served under a milk gravy made from the frying fat.
+      slugRef: wiener-schnitzel
+image:
+  src: images/recipes/chicken-fried-steak.webp
+  alt: "A breaded fried steak covered in pale cream gravy and parsley, with carrot and courgette slices and a small dish of macaroni"
+ingredients:
+  - id: steak
+    ingredientRef: cube-steak
+    form: raw
+    amount: 600
+    unit: g
+    note: cut into portions the size of a hand
+  - id: flour-dredge
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 250
+    unit: g
+    consumedFraction: 0.6
+    consumedFractionNote: A shallow dredge sheds a good part of the seasoned flour back into the dish; what clings on becomes the crust.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 8
+    unit: g
+    portions:
+      - { id: salt-dredge, amount: 6 }
+      - { id: salt-gravy, amount: 2 }
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 4
+    unit: g
+    portions:
+      - { id: pepper-dredge, amount: 3 }
+      - { id: pepper-gravy, amount: 1 }
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 3
+    unit: g
+    note: in the dredge
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 100
+    unit: g
+    note: beaten
+  - id: milk-wash
+    ingredientRef: milk
+    form: whole
+    amount: 150
+    unit: ml
+    note: for the egg wash
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 500
+    unit: ml
+    consumedFraction: 0.15
+    consumedFractionNote: "Most of the oil stays in the pan. Blended across the two uses, the fraction eaten is an editorial estimate: the crust absorbs a little of the frying oil, and the forty millilitres kept for the gravy is eaten in full."
+    portions:
+      - { id: frying-oil-pan, amount: 460 }
+      - { id: gravy-fat, amount: 40, note: left in the pan for the gravy }
+  - id: flour-gravy
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 40
+    unit: g
+  - id: milk-gravy
+    ingredientRef: milk
+    form: whole
+    amount: 500
+    unit: ml
+steps:
+  - { id: make-wash, durationMin: 3, type: active, phase: prep }
+  - { id: dredge-steak, durationMin: 10, type: active, phase: prep }
+  - { id: rest-coating, durationMin: 15, type: passive }
+  - { id: heat-oil, durationMin: 10, type: "parallel-with:rest-coating", phase: rest }
+  - { id: fry-steak, durationMin: 12, type: active, phase: cook }
+  - { id: make-gravy, durationMin: 10, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: null
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: rest-coating
+      text: Letting the dredged steak rest lets the flour take up the egg wash and form a coat that holds in the oil. A piece fried straight after it is coated tends to shed its crust in the pan.
+  commonPitfalls:
+    - stepId: fry-steak
+      text: Crowding the pan drops the oil temperature, and the crust soaks up fat instead of crisping. Fry in batches and keep the pieces apart.
+---
+
+<Step id="make-wash">
+  Beat the <Qty ref="egg"/> into the <Qty ref="milk-wash"/> in a shallow dish until smooth.
+</Step>
+
+<Step id="dredge-steak">
+  Mix the <Qty ref="flour-dredge"/> with the <Qty ref="salt-dredge"/>, the <Qty ref="pepper-dredge"/> and
+  the <Qty ref="paprika"/> on a wide plate. Dip each piece of the <Qty ref="steak"/> into the egg wash,
+  let the excess drip off, then press it into the seasoned flour on both sides until well coated. This
+  takes <Dur step="dredge-steak"/>.
+</Step>
+
+<Step id="rest-coating">
+  Set the coated steak on a rack for <Dur step="rest-coating"/>, until the coating looks dry and
+  matte.
+</Step>
+
+<Step id="heat-oil">
+  Heat the <Qty ref="frying-oil-pan"/> in a wide, heavy frying pan to <Temp c={180}/> over a medium-high
+  heat, until a cube of bread sizzles at once when dropped in.
+</Step>
+
+<Step id="fry-steak">
+  Fry the steak in batches for <Dur step="fry-steak"/>, turning once, until deep golden on both sides
+  and cooked through. Lift each piece onto a rack to drain while the next batch cooks.
+</Step>
+
+<Step id="make-gravy">
+  Pour off all but the <Qty ref="gravy-fat"/> from the pan and set it over a medium heat. Stir in the
+  <Qty ref="flour-gravy"/> and cook for a minute without colour. Whisk in the <Qty ref="milk-gravy"/>
+  a little at a time, then season with the <Qty ref="salt-gravy"/> and the <Qty ref="pepper-gravy"/>.
+  Simmer for <Dur step="make-gravy"/>, stirring, until thick enough to coat the back of a spoon.
+</Step>

@@ -1,0 +1,85 @@
+---
+title: Khorovats
+subtitle: Cubes of pork neck marinated in onion, salt and black pepper, threaded onto long metal skewers and propped over embers, with no grate between the meat and the fire.
+description: "Khorovats made the Armenian way: pork neck cut into large cubes, marinated in grated onion, salt, black pepper and thyme, threaded onto long flat metal skewers with a little fat between the pieces, and grilled over an open bed of embers. Two skewers is one serving."
+label: Open embers, no grate
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [armenian]
+  course: [main-course]
+  method: [grilling]
+names:
+  searchOnly: ["khorovatz"]
+image:
+  src: images/recipes/khorovats.webp
+  alt: "Rows of pork cuts on long metal skewers held directly over grey charcoal embers"
+ingredients:
+  - id: pork
+    ingredientRef: pork-neck
+    form: raw
+    amount: 500
+    unit: g
+    note: cut into large cubes, with the fat left on
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 100
+    unit: g
+    note: grated
+  - id: thyme
+    ingredientRef: thyme
+    form: fresh
+    amount: 3
+    unit: g
+    note: leaves only
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 3
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 7
+    unit: g
+steps:
+  - { id: season, durationMin: 10, type: active, phase: prep }
+  - { id: marinate, durationMin: 120, type: passive }
+  - { id: skewer, durationMin: 10, type: active, phase: prep }
+  - { id: grill, durationMin: 20, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The seasoned pork keeps, covered and refrigerated, for up to a day. Skewer and grill it just before serving.
+  freezable: true
+  freezeInstructions: Freeze the seasoned pork in a sealed bag. Thaw it fully in the refrigerator before skewering and grilling.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: skewer
+      text: The skewers rest across the fire on two sides with no grate, so the meat cooks in the heat of the embers rather than on a grid. Long, flat skewers keep the pieces steady while they are turned.
+  commonPitfalls:
+    - stepId: grill
+      text: A fire that is too hot scorches the outside of the pork before its centre is cooked. Wait until the embers have settled and the heat drops enough to hold a hand over them for a few seconds.
+---
+
+<Step id="season">
+  Put the <Qty ref="pork"/> in a wide bowl with the <Qty ref="onion"/>, <Qty ref="thyme"/>,
+  <Qty ref="pepper"/> and <Qty ref="salt"/>. Turn the pieces by hand for
+  <Dur step="season"/>, until every cube is coated.
+</Step>
+
+<Step id="marinate">
+  Cover the bowl and leave the pork in the refrigerator for <Dur step="marinate"/>.
+</Step>
+
+<Step id="skewer">
+  Thread the cubes onto long, flat metal skewers, leaving a small gap between pieces so
+  the heat reaches each side. Work for <Dur step="skewer"/> in total.
+</Step>
+
+<Step id="grill">
+  Build a bed of hot embers, about <Temp c={250}/>–<Temp c={300}/> at the surface. Lay the
+  skewers across the fire on two sides with no grate between the meat and the embers, and
+  turn them often for <Dur step="grill"/>. Cook until the outside is well charred and the
+  pork reaches <Temp c={70}/> at the centre.
+</Step>

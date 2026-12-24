@@ -1,0 +1,63 @@
+{
+  "id": "lobster",
+  "name": "Lobster",
+  "proseName": "lobster",
+  "category": "shellfish",
+  "animalOrigin": "shellfish",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [
+    "shellfish"
+  ],
+  "forms": [
+    {
+      "id": "cooked",
+      "label": "Cooked meat, northern",
+      "proseQualifier": "cooked",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174209",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174209/nutrients",
+      "sourceNote": "USDA's record for northern lobster meat, cooked by moist heat. The meat is taken from the tail and claws, so the figures describe edible flesh only and no shell is weighed.",
+      "nutritionPer100g": {
+        "kcal": 89,
+        "protein": 19,
+        "fat": 0.86,
+        "carbs": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 96,
+        "iron": 0.29,
+        "magnesium": 43,
+        "phosphorus": 185,
+        "potassium": 230,
+        "sodium": 486,
+        "zinc": 4.05,
+        "copper": 1.55,
+        "manganese": 0.065,
+        "seleniumMcg": 73.1,
+        "vitaminC": 0,
+        "thiamin": 0.023,
+        "riboflavin": 0.017,
+        "niacin": 1.83,
+        "vitaminB6": 0.119,
+        "folateMcg": 11,
+        "choline": 80.9,
+        "vitaminB12Mcg": 1.43,
+        "vitaminAMcg": 1,
+        "vitaminE": 1,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 0,
+        "saturatedFat": 0.208,
+        "monounsaturatedFat": 0.253,
+        "polyunsaturatedFat": 0.34,
+        "transFat": 0.013,
+        "cholesterol": 146
+      },
+      "density": {
+        "gPerCup": 145,
+        "densitySource": "measured"
+      }
+    }
+  ],
+  "image": "images/ingredients/lobster-thumb.webp"
+}

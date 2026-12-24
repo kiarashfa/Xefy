@@ -1,0 +1,114 @@
+---
+title: Sosatie
+subtitle: Cubes of mutton marinated in a curry, vinegar and apricot sauce, threaded with dried apricot and onion, then grilled over coals.
+description: "Sosatie made the Cape Malay way: mutton with some fat left on, marinated overnight in a sauce of curry powder, turmeric, vinegar, brown sugar, apricot jam and bay leaf, then threaded onto skewers with dried apricot and quartered onion and grilled over coals. Two skewers is one serving."
+label: Cape Malay, apricot and curry
+defaultServings: 3
+difficulty: Easy
+tags:
+  cuisine: [south-african]
+  course: [main-course]
+  method: [grilling]
+names:
+  searchOnly: ["sosaties", "sosatie kebab"]
+  notToBeConfusedWith:
+    - name: Satay
+      note: The Southeast Asian skewered meat that the name is thought to derive from. Satay is served with a peanut sauce, where a sosatie is marinated in a sweet and sour curry sauce and threaded with dried apricot.
+      slugRef: satay
+ingredients:
+  - id: mutton
+    ingredientRef: mutton
+    form: shoulder
+    amount: 500
+    unit: g
+    note: cubed, leaving some fat on
+  - id: apricot
+    ingredientRef: dried-apricot
+    form: sulfured
+    amount: 120
+    unit: g
+    note: soaked in warm water, then threaded between the meat
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: quartered and blanched
+  - id: curry
+    ingredientRef: curry-powder
+    form: ground
+    amount: 5
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 1
+    unit: g
+  - id: vinegar
+    ingredientRef: white-vinegar
+    form: distilled
+    amount: 120
+    unit: ml
+  - id: sugar
+    ingredientRef: brown-sugar
+    form: light-soft
+    amount: 15
+    unit: g
+  - id: jam
+    ingredientRef: jam
+    form: apricot
+    amount: 40
+    unit: g
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 1
+    unit: g
+    note: whole leaves
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+steps:
+  - { id: make-sauce, durationMin: 10, type: active, phase: prep }
+  - { id: marinate, durationMin: 240, type: passive }
+  - { id: skewer, durationMin: 12, type: active, phase: prep }
+  - { id: grill, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The marinated mutton keeps, covered and refrigerated, for up to a day. Skewer and grill it just before serving.
+  freezable: true
+  freezeInstructions: Freeze the marinated mutton in its sauce in a sealed bag. Thaw it fully in the refrigerator before skewering and grilling.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: make-sauce
+      text: The sauce is cooked before it goes on the meat so that the curry powder and turmeric lose their raw taste, and the sugar and jam dissolve into the vinegar. It must be cooled before it touches the raw meat.
+  commonPitfalls:
+    - stepId: skewer
+      text: Apricot pieces left whole slip off the skewer as they soften. Thread them between the cubes of meat in the same way as the onion, pushing each piece firmly onto the blade.
+---
+
+<Step id="make-sauce">
+  Gently heat the <Qty ref="vinegar"/>, <Qty ref="sugar"/>, <Qty ref="jam"/>, <Qty ref="curry"/>,
+  <Qty ref="turmeric"/>, <Qty ref="bay"/> and <Qty ref="salt"/> in a small pan, stirring until the
+  sugar and jam have dissolved. Simmer for <Dur step="make-sauce"/>, then leave it to cool
+  completely.
+</Step>
+
+<Step id="marinate">
+  Pour the cooled sauce over the <Qty ref="mutton"/> in a bowl, turning the cubes to coat them.
+  Cover and leave in the refrigerator for <Dur step="marinate"/>.
+</Step>
+
+<Step id="skewer">
+  Soak the <Qty ref="apricot"/> in warm water until soft, and drain. Thread the mutton onto flat
+  metal skewers, alternating the cubes with the drained <Qty ref="apricot"/> and the
+  <Qty ref="onion"/> quarters. Work for <Dur step="skewer"/> in total.
+</Step>
+
+<Step id="grill">
+  Grill the skewers over hot coals, with the grate at about <Temp c={250}/>–<Temp c={280}/>,
+  turning them often for <Dur step="grill"/>. Cook until the edges are browned and the centre of
+  the mutton reaches <Temp c={63}/>.
+</Step>

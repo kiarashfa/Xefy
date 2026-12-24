@@ -1,0 +1,84 @@
+---
+title: Rice Pudding
+subtitle: Short-grain rice baked slowly in sweetened milk until it is soft and creamy under a golden skin; a serving is one quarter of the dish.
+label: Baked in milk
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [british]
+  course: [dessert]
+  method: [baking]
+ingredients:
+  - id: rice
+    ingredientRef: rice
+    form: sushi
+    amount: 100
+    unit: g
+    note: pudding rice, a short-grain rice
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 1000
+    unit: ml
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 50
+    unit: g
+  - id: vanilla
+    ingredientRef: vanilla-extract
+    form: pure
+    amount: 3
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 20
+    unit: g
+    note: cut into small pieces
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 1
+    unit: g
+    note: for grating over the top
+steps:
+  - { id: rinse-rice, durationMin: 3, type: active, phase: prep }
+  - { id: combine, durationMin: 4, type: active, phase: prep }
+  - { id: bake-pudding, durationMin: 120, type: passive }
+  - { id: rest, durationMin: 10, type: passive }
+makeAhead:
+  aheadInstructions: The pudding can be baked a day ahead and kept covered in the refrigerator. It thickens as it cools, so loosen it with a splash of warm milk when reheating.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat portions gently in a covered pan or microwave with a splash of milk, stirring until hot through.
+notes:
+  techniqueRationale:
+    - stepId: bake-pudding
+      text: The slow, low bake lets the rice swell and the milk reduce by evaporation, so the starch thickens the liquid into a creamy set rather than leaving soup around hard grains. A skin forms on top as it cooks, which is part of the dish.
+  commonPitfalls:
+    - stepId: bake-pudding
+      text: A hot oven scorches the milk on the base and leaves the rice tough. Keep the temperature low, and do not stir it once the skin has formed, or the rice sinks and the skin breaks.
+---
+
+<Step id="rinse-rice">
+  Rinse the <Qty ref="rice"/> under cold water until the water runs clear, then drain it well. This takes
+  <Dur step="rinse-rice"/>.
+</Step>
+
+<Step id="combine">
+  Put the rice in a buttered ovenproof dish with the <Qty ref="sugar"/>, the <Qty ref="vanilla"/> and the
+  <Qty ref="milk"/>, and stir to dissolve the sugar. Dot the surface with the <Qty ref="butter"/>. This takes
+  <Dur step="combine"/>.
+</Step>
+
+<Step id="bake-pudding">
+  Bake at <Temp c={150}/> for <Dur step="bake-pudding"/>. Stir once or twice during the first hour, pushing the
+  rice back under the liquid, then leave it undisturbed so that a golden skin forms. The pudding is ready when the
+  rice is tender and the liquid has thickened to a creamy consistency.
+</Step>
+
+<Step id="rest">
+  Grate the <Qty ref="nutmeg"/> over the top, and leave the pudding to rest for <Dur step="rest"/> before serving
+  warm.
+</Step>

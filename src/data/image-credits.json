@@ -1679,6 +1679,29 @@
     }
   },
   {
+    "slug": "broad-beans",
+    "kind": "ingredient",
+    "alt": "A heap of skinned bright green broad beans",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWindsorBroadBeans.JPG",
+    "title": "File:WindsorBroadBeans.JPG",
+    "author": "Simon Speed",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2430,
+    "originalHeight": 2271,
+    "files": {
+      "hero": "images/ingredients/broad-beans.webp",
+      "card": "images/ingredients/broad-beans-card.webp",
+      "thumb": "images/ingredients/broad-beans-thumb.webp"
+    }
+  },
+  {
     "slug": "brown-sugar",
     "kind": "ingredient",
     "alt": "Dark muscovado above light soft brown sugar, both damp and finely crystalline",
@@ -3012,6 +3035,29 @@
     }
   },
   {
+    "slug": "corned-beef",
+    "kind": "ingredient",
+    "alt": "A pile of thin pink slices of corned beef on white paper",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACorned_beef_sliced.jpg",
+    "title": "File:Corned beef sliced.jpg",
+    "author": "stu_spivack",
+    "credit": "https://www.flickr.com/photos/stuart_spivack/3700792667/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3008,
+    "originalHeight": 2000,
+    "files": {
+      "hero": "images/ingredients/corned-beef.webp",
+      "card": "images/ingredients/corned-beef-card.webp",
+      "thumb": "images/ingredients/corned-beef-thumb.webp"
+    }
+  },
+  {
     "slug": "cornflour",
     "kind": "ingredient",
     "alt": "A spoonful of white cornflour being added to water",
@@ -3123,6 +3169,29 @@
       "hero": "images/ingredients/crab.webp",
       "card": "images/ingredients/crab-card.webp",
       "thumb": "images/ingredients/crab-thumb.webp"
+    }
+  },
+  {
+    "slug": "crawfish",
+    "kind": "ingredient",
+    "alt": "A tray heaped with boiled red crawfish",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACrawfish_boil_in_New_Orleans_-_2015.jpg",
+    "title": "File:Crawfish boil in New Orleans - 2015.jpg",
+    "author": "Robbie Mendelson",
+    "credit": "https://www.flickr.com/photos/robbiesaurus/17283016808/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3264,
+    "originalHeight": 2448,
+    "files": {
+      "hero": "images/ingredients/crawfish.webp",
+      "card": "images/ingredients/crawfish-card.webp",
+      "thumb": "images/ingredients/crawfish-thumb.webp"
     }
   },
   {
@@ -3261,6 +3330,29 @@
       "hero": "images/ingredients/cumin.webp",
       "card": "images/ingredients/cumin-card.webp",
       "thumb": "images/ingredients/cumin-thumb.webp"
+    }
+  },
+  {
+    "slug": "currants",
+    "kind": "ingredient",
+    "alt": "Small dark dried currants beside a ruler, with larger raisins at the left",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGrape_Rasins_plus_Zante_Currants.jpg",
+    "title": "File:Grape Rasins plus Zante Currants.jpg",
+    "author": "Marc Kupper",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1708,
+    "originalHeight": 1204,
+    "files": {
+      "hero": "images/ingredients/currants.webp",
+      "card": "images/ingredients/currants-card.webp",
+      "thumb": "images/ingredients/currants-thumb.webp"
     }
   },
   {
@@ -3469,6 +3561,29 @@
     }
   },
   {
+    "slug": "digestive-biscuits",
+    "kind": "ingredient",
+    "alt": "A round digestive biscuit, pricked with holes and stamped with the maker's name, on a wooden surface",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMcVitie's_digestive_biscuit_-_01.jpg",
+    "title": "File:McVitie's digestive biscuit - 01.jpg",
+    "author": "Quercus acuta",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3968,
+    "originalHeight": 2232,
+    "files": {
+      "hero": "images/ingredients/digestive-biscuits.webp",
+      "card": "images/ingredients/digestive-biscuits-card.webp",
+      "thumb": "images/ingredients/digestive-biscuits-thumb.webp"
+    }
+  },
+  {
     "slug": "dill",
     "kind": "ingredient",
     "alt": "Feathery dill fronds on the growing plant",
@@ -3584,6 +3699,29 @@
     }
   },
   {
+    "slug": "dried-apricot",
+    "kind": "ingredient",
+    "alt": "Close view of glossy orange dried apricots",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAb_food_04.jpg",
+    "title": "File:Ab food 04.jpg",
+    "author": "Andrey Butko",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2048,
+    "originalHeight": 1536,
+    "files": {
+      "hero": "images/ingredients/dried-apricot.webp",
+      "card": "images/ingredients/dried-apricot-card.webp",
+      "thumb": "images/ingredients/dried-apricot-thumb.webp"
+    }
+  },
+  {
     "slug": "dried-broad-beans",
     "kind": "ingredient",
     "alt": "A plate of dried broad beans",
@@ -3673,6 +3811,29 @@
       "hero": "images/ingredients/dried-lime.webp",
       "card": "images/ingredients/dried-lime-card.webp",
       "thumb": "images/ingredients/dried-lime-thumb.webp"
+    }
+  },
+  {
+    "slug": "dried-plum",
+    "kind": "ingredient",
+    "alt": "A heap of dark, wrinkled prunes in a bag lined with blue plastic",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARosales_-_Dried_Prunus_domestica_d.jpg",
+    "title": "File:Rosales - Dried Prunus domestica d.jpg",
+    "author": "Emőke Dénes",
+    "credit": "kindly granted by the author",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2048,
+    "originalHeight": 1536,
+    "files": {
+      "hero": "images/ingredients/dried-plum.webp",
+      "card": "images/ingredients/dried-plum-card.webp",
+      "thumb": "images/ingredients/dried-plum-thumb.webp"
     }
   },
   {
@@ -4476,6 +4637,29 @@
       "hero": "images/ingredients/ginseng.webp",
       "card": "images/ingredients/ginseng-card.webp",
       "thumb": "images/ingredients/ginseng-thumb.webp"
+    }
+  },
+  {
+    "slug": "glace-cherries",
+    "kind": "ingredient",
+    "alt": "Glass bowls of shiny red candied cherries and other glazed fruit on a market stall",
+    "source": "Openverse",
+    "provider": "rawpixel",
+    "sourceUrl": "https://www.rawpixel.com/image/6068554/free-public-domain-cc0-photo",
+    "title": "d8a2d16b-c63f-438b-a273-d7b554abb0b5",
+    "credit": "This work is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3888,
+    "originalHeight": 2592,
+    "files": {
+      "hero": "images/ingredients/glace-cherries.webp",
+      "card": "images/ingredients/glace-cherries-card.webp",
+      "thumb": "images/ingredients/glace-cherries-thumb.webp"
     }
   },
   {
@@ -6038,6 +6222,53 @@
     }
   },
   {
+    "slug": "liquid-smoke",
+    "kind": "ingredient",
+    "alt": "A spoonful of clear amber brown liquid smoke",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALiquid_Smoke_Spoonful.jpg",
+    "title": "File:Liquid Smoke Spoonful.jpg",
+    "author": "Ll1324",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2347,
+    "originalHeight": 1305,
+    "files": {
+      "hero": "images/ingredients/liquid-smoke.webp",
+      "card": "images/ingredients/liquid-smoke-card.webp",
+      "thumb": "images/ingredients/liquid-smoke-thumb.webp"
+    }
+  },
+  {
+    "slug": "lobster",
+    "kind": "ingredient",
+    "alt": "A cooked red lobster with large claws on weathered wooden boards",
+    "source": "Openverse",
+    "provider": "stocksnap",
+    "sourceUrl": "https://stocksnap.io/photo/cooked-lobster-MLXLQEEKIO",
+    "title": "Cooked Lobster",
+    "author": "Tim Sullivan",
+    "credit": "\"Cooked Lobster\" by Tim Sullivan is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3264,
+    "originalHeight": 4928,
+    "files": {
+      "hero": "images/ingredients/lobster.webp",
+      "card": "images/ingredients/lobster-card.webp",
+      "thumb": "images/ingredients/lobster-thumb.webp"
+    }
+  },
+  {
     "slug": "long-beans",
     "kind": "ingredient",
     "alt": "Bundles of fresh green yardlong beans tied with rubber bands at a market",
@@ -6496,6 +6727,29 @@
     }
   },
   {
+    "slug": "milk-chocolate",
+    "kind": "ingredient",
+    "alt": "A pile of round milk chocolate buttons, some stamped with the maker's name",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACadbury-Buttons.jpg",
+    "title": "File:Cadbury-Buttons.jpg",
+    "author": "Evan-Amos",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2660,
+    "originalHeight": 1340,
+    "files": {
+      "hero": "images/ingredients/milk-chocolate.webp",
+      "card": "images/ingredients/milk-chocolate-card.webp",
+      "thumb": "images/ingredients/milk-chocolate-thumb.webp"
+    }
+  },
+  {
     "slug": "milk-powder",
     "kind": "ingredient",
     "alt": "Close view of fine cream-coloured milk powder with a white plastic scoop pressed into it",
@@ -6608,6 +6862,29 @@
       "hero": "images/ingredients/miso.webp",
       "card": "images/ingredients/miso-card.webp",
       "thumb": "images/ingredients/miso-thumb.webp"
+    }
+  },
+  {
+    "slug": "mixed-peel",
+    "kind": "ingredient",
+    "alt": "Small diced pieces of pale yellow candied peel in a white bowl",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACandied_mixed_peel.jpg",
+    "title": "File:Candied mixed peel.jpg",
+    "author": "ElinorD",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1942,
+    "originalHeight": 1944,
+    "files": {
+      "hero": "images/ingredients/mixed-peel.webp",
+      "card": "images/ingredients/mixed-peel-card.webp",
+      "thumb": "images/ingredients/mixed-peel-thumb.webp"
     }
   },
   {
@@ -9738,6 +10015,29 @@
     }
   },
   {
+    "slug": "sherry",
+    "kind": "ingredient",
+    "alt": "A glass of amber sherry with its bottle standing behind",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADel_Duque_Amontillado_Sherry.jpg",
+    "title": "File:Del Duque Amontillado Sherry.jpg",
+    "author": "Matt Saunders",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1798,
+    "originalHeight": 2946,
+    "files": {
+      "hero": "images/ingredients/sherry.webp",
+      "card": "images/ingredients/sherry-card.webp",
+      "thumb": "images/ingredients/sherry-thumb.webp"
+    }
+  },
+  {
     "slug": "sherry-vinegar",
     "kind": "ingredient",
     "alt": "A cork-stoppered bottle of sherry vinegar labelled Solera 77 Reserve, beside a small white bowl of the amber-brown vinegar",
@@ -9850,6 +10150,28 @@
       "hero": "images/ingredients/sichuan-pepper.webp",
       "card": "images/ingredients/sichuan-pepper-card.webp",
       "thumb": "images/ingredients/sichuan-pepper-thumb.webp"
+    }
+  },
+  {
+    "slug": "sirene",
+    "kind": "ingredient",
+    "alt": "A block of crumbly white brined cheese on a wooden board with tomatoes, cucumber, onions and a knife",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AZa_shopska_salata.JPG",
+    "title": "File:Za shopska salata.JPG",
+    "author": "Biso",
+    "credit": "Own work",
+    "license": "Public domain",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1632,
+    "originalHeight": 1224,
+    "files": {
+      "hero": "images/ingredients/sirene.webp",
+      "card": "images/ingredients/sirene-card.webp",
+      "thumb": "images/ingredients/sirene-thumb.webp"
     }
   },
   {
@@ -10285,6 +10607,28 @@
       "hero": "images/ingredients/sulguni.webp",
       "card": "images/ingredients/sulguni-card.webp",
       "thumb": "images/ingredients/sulguni-thumb.webp"
+    }
+  },
+  {
+    "slug": "sultanas",
+    "kind": "ingredient",
+    "alt": "Plump brown sultanas in a purple plastic box",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASultanas2.JPG",
+    "title": "File:Sultanas2.JPG",
+    "author": "Vicki Nunn",
+    "credit": "Own work",
+    "license": "Public domain",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2805,
+    "originalHeight": 2140,
+    "files": {
+      "hero": "images/ingredients/sultanas.webp",
+      "card": "images/ingredients/sultanas-card.webp",
+      "thumb": "images/ingredients/sultanas-thumb.webp"
     }
   },
   {
@@ -11070,6 +11414,29 @@
     }
   },
   {
+    "slug": "vine-leaves",
+    "kind": "ingredient",
+    "alt": "A bowl heaped with preserved vine leaves",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACrimean_Tatar_Cuisine_Workshop_photo_by_Alina_Shevchenko_005.jpg",
+    "title": "File:Crimean Tatar Cuisine Workshop photo by Alina Shevchenko 005.jpg",
+    "author": "Alina Shevchenko",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4000,
+    "originalHeight": 6000,
+    "files": {
+      "hero": "images/ingredients/vine-leaves.webp",
+      "card": "images/ingredients/vine-leaves-card.webp",
+      "thumb": "images/ingredients/vine-leaves-thumb.webp"
+    }
+  },
+  {
     "slug": "wakame",
     "kind": "ingredient",
     "alt": "Dark fronds of wakame hanging to dry",
@@ -11413,6 +11780,29 @@
     }
   },
   {
+    "slug": "wonton-wrappers",
+    "kind": "ingredient",
+    "alt": "A tumbled pile of floured thin wonton wrappers",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMini_wonton_skin.jpg",
+    "title": "File:Mini wonton skin.jpg",
+    "author": "Fumikas Sagisavas",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3000,
+    "originalHeight": 3000,
+    "files": {
+      "hero": "images/ingredients/wonton-wrappers.webp",
+      "card": "images/ingredients/wonton-wrappers-card.webp",
+      "thumb": "images/ingredients/wonton-wrappers-thumb.webp"
+    }
+  },
+  {
     "slug": "wood-ear",
     "kind": "ingredient",
     "alt": "A grey-brown wood ear mushroom with a fine hairy rim, growing on a branch, with two folded lobes",
@@ -11528,6 +11918,29 @@
     }
   },
   {
+    "slug": "ziti",
+    "kind": "ingredient",
+    "alt": "Short smooth tubes of cooked ziti draining in a sieve over a pot",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARecipeoftheMonthNov_SJ_(10807432016).jpg",
+    "title": "File:RecipeoftheMonthNov SJ (10807432016).jpg",
+    "author": "vastateparksstaff",
+    "credit": "https://www.flickr.com/photos/vastateparksstaff/10807432016/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 6016,
+    "originalHeight": 4000,
+    "files": {
+      "hero": "images/ingredients/ziti.webp",
+      "card": "images/ingredients/ziti-card.webp",
+      "thumb": "images/ingredients/ziti-thumb.webp"
+    }
+  },
+  {
     "slug": "acaraje",
     "kind": "recipe",
     "alt": "A tray of deep-fried acarajé fritters at a Bahian street stall, with bowls of accompaniments beside them",
@@ -11617,6 +12030,29 @@
       "hero": "images/recipes/adobo.webp",
       "card": "images/recipes/adobo-card.webp",
       "thumb": "images/recipes/adobo-thumb.webp"
+    }
+  },
+  {
+    "slug": "afghan-mantu",
+    "kind": "recipe",
+    "alt": "Steamed dumplings on a white plate under tomato sauce and spoonfuls of white yoghurt, sprinkled with dried herbs and red pepper",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFOOD_Mantu.jpg",
+    "title": "File:FOOD Mantu.jpg",
+    "author": "Grueslayer",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3968,
+    "originalHeight": 2976,
+    "files": {
+      "hero": "images/recipes/afghan-mantu.webp",
+      "card": "images/recipes/afghan-mantu-card.webp",
+      "thumb": "images/recipes/afghan-mantu-thumb.webp"
     }
   },
   {
@@ -12217,6 +12653,29 @@
     }
   },
   {
+    "slug": "baghali-polo",
+    "kind": "recipe",
+    "alt": "Basmati rice with dill and broad beans on a white platter, with a braised lamb shank at one side and a piece of crisp rice crust",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABaghala_polo.jpg",
+    "title": "File:Baghala polo.jpg",
+    "author": "مانفی",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3563,
+    "originalHeight": 2508,
+    "files": {
+      "hero": "images/recipes/baghali-polo.webp",
+      "card": "images/recipes/baghali-polo-card.webp",
+      "thumb": "images/recipes/baghali-polo-thumb.webp"
+    }
+  },
+  {
     "slug": "baguette",
     "kind": "recipe",
     "alt": "A baguette cut across, showing the open, irregular crumb and thin golden crust",
@@ -12260,6 +12719,52 @@
       "hero": "images/recipes/bak-kut-teh.webp",
       "card": "images/recipes/bak-kut-teh-card.webp",
       "thumb": "images/recipes/bak-kut-teh-thumb.webp"
+    }
+  },
+  {
+    "slug": "baked-ziti",
+    "kind": "recipe",
+    "alt": "A tray of baked pasta with a browned cheese top scattered with chopped parsley, resting on a stove",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABakedZiti_2025-12-04.jpg",
+    "title": "File:BakedZiti 2025-12-04.jpg",
+    "author": "SpencerWMartin",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4032,
+    "originalHeight": 3024,
+    "files": {
+      "hero": "images/recipes/baked-ziti.webp",
+      "card": "images/recipes/baked-ziti-card.webp",
+      "thumb": "images/recipes/baked-ziti-thumb.webp"
+    }
+  },
+  {
+    "slug": "bakewell-tart",
+    "kind": "recipe",
+    "alt": "A slice of Bakewell tart with flaked almonds and icing sugar, showing a layer of jam under the almond filling, on a blue and white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABakewell_tart_on_a_plate.jpg",
+    "title": "File:Bakewell tart on a plate.jpg",
+    "author": "Brynn",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3296,
+    "originalHeight": 2083,
+    "files": {
+      "hero": "images/recipes/bakewell-tart.webp",
+      "card": "images/recipes/bakewell-tart-card.webp",
+      "thumb": "images/recipes/bakewell-tart-thumb.webp"
     }
   },
   {
@@ -12424,6 +12929,52 @@
     }
   },
   {
+    "slug": "banitsa",
+    "kind": "recipe",
+    "alt": "Cut pieces of cheese filled pastry pie on a plate beside a tall glass of a white yoghurt drink",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABanitsa_and_yogurt.jpg",
+    "title": "File:Banitsa and yogurt.jpg",
+    "author": "Biso",
+    "credit": "Own work",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4330,
+    "originalHeight": 2754,
+    "files": {
+      "hero": "images/recipes/banitsa.webp",
+      "card": "images/recipes/banitsa-card.webp",
+      "thumb": "images/recipes/banitsa-thumb.webp"
+    }
+  },
+  {
+    "slug": "banoffee-pie",
+    "kind": "recipe",
+    "alt": "A banoffee pie topped with whipped cream, banana slices and chopped chocolate, with toffee and a biscuit crust showing at the edge",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABanoffee_pie_with_chocolate_dusting%2C_January_2009.jpg",
+    "title": "File:Banoffee pie with chocolate dusting, January 2009.jpg",
+    "author": "Sarah",
+    "credit": "originally posted to Flickr as Banoffee Pie!",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1296,
+    "originalHeight": 1600,
+    "files": {
+      "hero": "images/recipes/banoffee-pie.webp",
+      "card": "images/recipes/banoffee-pie-card.webp",
+      "thumb": "images/recipes/banoffee-pie-thumb.webp"
+    }
+  },
+  {
     "slug": "baozi",
     "kind": "recipe",
     "alt": "A close-up pile of pleated white steamed baozi buns with hints of filling visible through the twisted tops",
@@ -12490,6 +13041,29 @@
       "hero": "images/recipes/barbecue-sauce.webp",
       "card": "images/recipes/barbecue-sauce-card.webp",
       "thumb": "images/recipes/barbecue-sauce-thumb.webp"
+    }
+  },
+  {
+    "slug": "bariis-iskukaris",
+    "kind": "recipe",
+    "alt": "Yellow spiced rice with pieces of meat on the bone on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASomalicamelmeat.jpg",
+    "title": "File:Somalicamelmeat.jpg",
+    "author": "Richard Faulder",
+    "credit": "Flickr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2592,
+    "originalHeight": 1936,
+    "files": {
+      "hero": "images/recipes/bariis-iskukaris.webp",
+      "card": "images/recipes/bariis-iskukaris-card.webp",
+      "thumb": "images/recipes/bariis-iskukaris-thumb.webp"
     }
   },
   {
@@ -12654,6 +13228,52 @@
     }
   },
   {
+    "slug": "bife-de-chorizo",
+    "kind": "recipe",
+    "alt": "A thick seared strip steak, cut to show a pink middle, on a wooden board with green leaves and tomato",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABife_de_chorizo_a_punto_01.jpg",
+    "title": "File:Bife de chorizo a punto 01.jpg",
+    "author": "Patricio Calvo",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3177,
+    "originalHeight": 2121,
+    "files": {
+      "hero": "images/recipes/bife-de-chorizo.webp",
+      "card": "images/recipes/bife-de-chorizo-card.webp",
+      "thumb": "images/recipes/bife-de-chorizo-thumb.webp"
+    }
+  },
+  {
+    "slug": "bihari-kebab",
+    "kind": "recipe",
+    "alt": "Four skewers of dark grilled meat strips on a white plate with tomato slices, onion rings and lemon",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABihari_Kabab.JPG",
+    "title": "File:Bihari Kabab.JPG",
+    "author": "Miansari66",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2816,
+    "originalHeight": 2112,
+    "files": {
+      "hero": "images/recipes/bihari-kebab.webp",
+      "card": "images/recipes/bihari-kebab-card.webp",
+      "thumb": "images/recipes/bihari-kebab-thumb.webp"
+    }
+  },
+  {
     "slug": "biltong",
     "kind": "recipe",
     "alt": "Thin slices of dried, spice-crusted biltong piled on a white plate",
@@ -12815,6 +13435,52 @@
     }
   },
   {
+    "slug": "bolani",
+    "kind": "recipe",
+    "alt": "Wedges of griddled filled flatbread showing a green and yellow filling, with bowls of cooked greens, white yoghurt and a green sauce",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAfghan_Bolani.jpg",
+    "title": "File:Afghan Bolani.jpg",
+    "author": "Miansari66",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4409,
+    "originalHeight": 3248,
+    "files": {
+      "hero": "images/recipes/bolani.webp",
+      "card": "images/recipes/bolani-card.webp",
+      "thumb": "images/recipes/bolani-thumb.webp"
+    }
+  },
+  {
+    "slug": "borek",
+    "kind": "recipe",
+    "alt": "Two squares of layered cheese borek with cucumber and tomato slices on a white plate, beside a glass of black tea",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASu_b%C3%B6re%C4%9Fi_and_tea.jpg",
+    "title": "File:Su böreği and tea.jpg",
+    "author": "E4024",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
+    "files": {
+      "hero": "images/recipes/borek.webp",
+      "card": "images/recipes/borek-card.webp",
+      "thumb": "images/recipes/borek-thumb.webp"
+    }
+  },
+  {
     "slug": "borscht",
     "kind": "recipe",
     "alt": "Deep red beetroot soup in a white bowl, topped with a spoonful of soured cream and a sprig of parsley",
@@ -12858,6 +13524,29 @@
       "hero": "images/recipes/bouillabaisse.webp",
       "card": "images/recipes/bouillabaisse-card.webp",
       "thumb": "images/recipes/bouillabaisse-thumb.webp"
+    }
+  },
+  {
+    "slug": "bourekas",
+    "kind": "recipe",
+    "alt": "Two triangular sesame topped pastries on a white plate with quartered boiled eggs and a fruit and leaf salad",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALiat_Portal_for_Foodie_Disorder_-_Cheese_burekas_Israeli_breakfast.jpg",
+    "title": "File:Liat Portal for Foodie Disorder - Cheese burekas Israeli breakfast.jpg",
+    "author": "HaJunkiyada",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3024,
+    "originalHeight": 4032,
+    "files": {
+      "hero": "images/recipes/bourekas.webp",
+      "card": "images/recipes/bourekas-card.webp",
+      "thumb": "images/recipes/bourekas-thumb.webp"
     }
   },
   {
@@ -13689,6 +14378,28 @@
     }
   },
   {
+    "slug": "chapli-kebab",
+    "kind": "recipe",
+    "alt": "Four flat fried meat patties on a floral plate around a heap of chopped spring onion",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChapli_Kabab.JPG",
+    "title": "File:Chapli Kabab.JPG",
+    "author": "Miansari66",
+    "credit": "Own work",
+    "license": "Public domain",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2816,
+    "originalHeight": 2112,
+    "files": {
+      "hero": "images/recipes/chapli-kebab.webp",
+      "card": "images/recipes/chapli-kebab-card.webp",
+      "thumb": "images/recipes/chapli-kebab-thumb.webp"
+    }
+  },
+  {
     "slug": "char-kway-teow",
     "kind": "recipe",
     "alt": "Char kway teow on a banana leaf over a wooden plate: stir-fried flat rice noodles with prawns, chicken, bean sprouts and chives, topped with herbs and sliced red chilli",
@@ -13896,6 +14607,29 @@
     }
   },
   {
+    "slug": "chicken-fried-steak",
+    "kind": "recipe",
+    "alt": "A breaded fried steak covered in pale cream gravy and parsley, with carrot and courgette slices and a small dish of macaroni",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFlickr_wordridden_3397801155--Chicken_fried_steak.jpg",
+    "title": "File:Flickr wordridden 3397801155--Chicken fried steak.jpg",
+    "author": "Jessica from Hove, United Kingdom",
+    "credit": "Flickr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
+    "files": {
+      "hero": "images/recipes/chicken-fried-steak.webp",
+      "card": "images/recipes/chicken-fried-steak-card.webp",
+      "thumb": "images/recipes/chicken-fried-steak-thumb.webp"
+    }
+  },
+  {
     "slug": "chicken-inasal",
     "kind": "recipe",
     "alt": "Grilled annatto-glazed chicken inasal leg quarter served with two mounds of steamed rice and a small bowl of dipping sauce",
@@ -13985,6 +14719,29 @@
       "hero": "images/recipes/chicken-parmesan.webp",
       "card": "images/recipes/chicken-parmesan-card.webp",
       "thumb": "images/recipes/chicken-parmesan-thumb.webp"
+    }
+  },
+  {
+    "slug": "chicken-pot-pie",
+    "kind": "recipe",
+    "alt": "A pie dish of chicken, carrot and peas in a creamy sauce under a golden pastry lid, partly served",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChicken_Pot_Pie.jpg",
+    "title": "File:Chicken Pot Pie.jpg",
+    "author": "@joefoodie",
+    "credit": "https://www.flickr.com/photos/montage_man/2008185234/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1600,
+    "originalHeight": 1200,
+    "files": {
+      "hero": "images/recipes/chicken-pot-pie.webp",
+      "card": "images/recipes/chicken-pot-pie-card.webp",
+      "thumb": "images/recipes/chicken-pot-pie-thumb.webp"
     }
   },
   {
@@ -14307,6 +15064,29 @@
       "hero": "images/recipes/chow-mein.webp",
       "card": "images/recipes/chow-mein-card.webp",
       "thumb": "images/recipes/chow-mein-thumb.webp"
+    }
+  },
+  {
+    "slug": "christmas-pudding",
+    "kind": "recipe",
+    "alt": "A dark, fruit filled steamed pudding turned out on a white plate, with a teacup behind",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChristmas_pudding_(11927643275).jpg",
+    "title": "File:Christmas pudding (11927643275).jpg",
+    "author": "James Petts from London, England",
+    "credit": "Christmas pudding",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4608,
+    "originalHeight": 3456,
+    "files": {
+      "hero": "images/recipes/christmas-pudding.webp",
+      "card": "images/recipes/christmas-pudding-card.webp",
+      "thumb": "images/recipes/christmas-pudding-thumb.webp"
     }
   },
   {
@@ -14655,6 +15435,29 @@
     }
   },
   {
+    "slug": "crawfish-etouffee",
+    "kind": "recipe",
+    "alt": "A mound of white rice surrounded by a golden brown sauce of crawfish tails and vegetables on a yellow plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACrawfish_etouffee.jpg",
+    "title": "File:Crawfish etouffee.jpg",
+    "author": "jeffreyw",
+    "credit": "Mmm... crawfish etouffee Uploaded by Fæ",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4928,
+    "originalHeight": 3264,
+    "files": {
+      "hero": "images/recipes/crawfish-etouffee.webp",
+      "card": "images/recipes/crawfish-etouffee-card.webp",
+      "thumb": "images/recipes/crawfish-etouffee-thumb.webp"
+    }
+  },
+  {
     "slug": "creme-brulee",
     "kind": "recipe",
     "alt": "A crème brûlée in a white fluted ramekin with a caramelised amber sugar crust, on a small glazed plate with a spoon",
@@ -14744,6 +15547,27 @@
       "hero": "images/recipes/croque-monsieur.webp",
       "card": "images/recipes/croque-monsieur-card.webp",
       "thumb": "images/recipes/croque-monsieur-thumb.webp"
+    }
+  },
+  {
+    "slug": "crumpets",
+    "kind": "recipe",
+    "alt": "A crumpet with melting butter on a blue plate with a butter knife",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AButtered_crumpet.jpg",
+    "title": "File:Buttered crumpet.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2048,
+    "originalHeight": 1536,
+    "files": {
+      "hero": "images/recipes/crumpets.webp",
+      "card": "images/recipes/crumpets-card.webp",
+      "thumb": "images/recipes/crumpets-thumb.webp"
     }
   },
   {
@@ -14931,6 +15755,29 @@
     }
   },
   {
+    "slug": "danbauk",
+    "kind": "recipe",
+    "alt": "A plate of golden rice with shredded chicken being served with spoons, with side dishes behind",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKyet_Shar_Soon_biryani.jpg",
+    "title": "File:Kyet Shar Soon biryani.jpg",
+    "author": "onourownpath.com",
+    "credit": "https://www.flickr.com/photos/bessieandkyle/5554604683/in/photostream/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3872,
+    "originalHeight": 2592,
+    "files": {
+      "hero": "images/recipes/danbauk.webp",
+      "card": "images/recipes/danbauk-card.webp",
+      "thumb": "images/recipes/danbauk-thumb.webp"
+    }
+  },
+  {
     "slug": "danish-pastry",
     "kind": "recipe",
     "alt": "A laminated Danish pastry with a golden, flaky folded rim, filled in the centre with custard and topped with blueberries, raspberry and kiwi",
@@ -14951,6 +15798,29 @@
       "hero": "images/recipes/danish-pastry.webp",
       "card": "images/recipes/danish-pastry-card.webp",
       "thumb": "images/recipes/danish-pastry-thumb.webp"
+    }
+  },
+  {
+    "slug": "detroit-style-pizza",
+    "kind": "recipe",
+    "alt": "Two rectangles of pan pizza with dark, crisp cheese edges and stripes of tomato sauce on top, in a box lined with checked paper",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAcre_Pizza_-_April_2022_-_Sarah_Stierch_09.jpg",
+    "title": "File:Acre Pizza - April 2022 - Sarah Stierch 09.jpg",
+    "author": "Missvain",
+    "credit": "Own work",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3024,
+    "originalHeight": 4032,
+    "files": {
+      "hero": "images/recipes/detroit-style-pizza.webp",
+      "card": "images/recipes/detroit-style-pizza-card.webp",
+      "thumb": "images/recipes/detroit-style-pizza-thumb.webp"
     }
   },
   {
@@ -15020,6 +15890,29 @@
       "hero": "images/recipes/doenjang-jjigae.webp",
       "card": "images/recipes/doenjang-jjigae-card.webp",
       "thumb": "images/recipes/doenjang-jjigae-thumb.webp"
+    }
+  },
+  {
+    "slug": "dolmades",
+    "kind": "recipe",
+    "alt": "Stuffed vine leaves arranged on a white plate around a spoonful of tzatziki and an olive, with tomato and cucumber slices",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVorspeise_mit_Dolma_und_Tzatziki.jpg",
+    "title": "File:Vorspeise mit Dolma und Tzatziki.jpg",
+    "author": "Kritzolina",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3648,
+    "originalHeight": 2736,
+    "files": {
+      "hero": "images/recipes/dolmades.webp",
+      "card": "images/recipes/dolmades-card.webp",
+      "thumb": "images/recipes/dolmades-thumb.webp"
     }
   },
   {
@@ -15207,6 +16100,29 @@
     }
   },
   {
+    "slug": "egyptian-mahshi",
+    "kind": "recipe",
+    "alt": "Several slim cabbage rolls filled with herbed rice on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMahshi_koromb.jpg",
+    "title": "File:Mahshi koromb.jpg",
+    "author": "Lockesdonkey",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2016,
+    "originalHeight": 1512,
+    "files": {
+      "hero": "images/recipes/egyptian-mahshi.webp",
+      "card": "images/recipes/egyptian-mahshi-card.webp",
+      "thumb": "images/recipes/egyptian-mahshi-thumb.webp"
+    }
+  },
+  {
     "slug": "elote",
     "kind": "recipe",
     "alt": "A hand holding a corn cob on a stick, coated in white cheese and red chilli powder, with a blurred street behind",
@@ -15345,6 +16261,29 @@
     }
   },
   {
+    "slug": "eton-mess",
+    "kind": "recipe",
+    "alt": "A glass bowl of whipped cream and broken meringue topped with chopped strawberries",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEton_Mess.jpeg",
+    "title": "File:Eton Mess.jpeg",
+    "author": "Jennifer Lyons",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1936,
+    "originalHeight": 2144,
+    "files": {
+      "hero": "images/recipes/eton-mess.webp",
+      "card": "images/recipes/eton-mess-card.webp",
+      "thumb": "images/recipes/eton-mess-thumb.webp"
+    }
+  },
+  {
     "slug": "fajitas",
     "kind": "recipe",
     "alt": "Sizzling skillet of chicken fajita strips with charred bell peppers and onions",
@@ -15411,6 +16350,29 @@
       "hero": "images/recipes/farofa.webp",
       "card": "images/recipes/farofa-card.webp",
       "thumb": "images/recipes/farofa-thumb.webp"
+    }
+  },
+  {
+    "slug": "fatayer",
+    "kind": "recipe",
+    "alt": "Folded triangular pastries on a white plate, garnished with lemon slices, green pepper rings and mint",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFtayerbelefet.JPG",
+    "title": "File:Ftayerbelefet.JPG",
+    "author": "Deed89 at English Wikipedia",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3072,
+    "originalHeight": 2304,
+    "files": {
+      "hero": "images/recipes/fatayer.webp",
+      "card": "images/recipes/fatayer-card.webp",
+      "thumb": "images/recipes/fatayer-thumb.webp"
     }
   },
   {
@@ -15874,6 +16836,29 @@
     }
   },
   {
+    "slug": "galouti-kebab",
+    "kind": "recipe",
+    "alt": "Many small round meat kebabs browning on a flat iron pan",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGalouti_Kebabs_cooked_on_a_tava.jpg",
+    "title": "File:Galouti Kebabs cooked on a tava.jpg",
+    "author": "Cakeoverlord",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 5712,
+    "originalHeight": 4284,
+    "files": {
+      "hero": "images/recipes/galouti-kebab.webp",
+      "card": "images/recipes/galouti-kebab-card.webp",
+      "thumb": "images/recipes/galouti-kebab-thumb.webp"
+    }
+  },
+  {
     "slug": "gazpacho",
     "kind": "recipe",
     "alt": "Smooth orange-red gazpacho in a glazed terracotta bowl on a saucer, over a green gingham tablecloth",
@@ -15917,6 +16902,29 @@
       "hero": "images/recipes/gelato.webp",
       "card": "images/recipes/gelato-card.webp",
       "thumb": "images/recipes/gelato-thumb.webp"
+    }
+  },
+  {
+    "slug": "gemista",
+    "kind": "recipe",
+    "alt": "A stuffed tomato and green pepper, filled with rice, on a white plate with roast potato wedges",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGemista.jpg",
+    "title": "File:Gemista.jpg",
+    "author": "Photo and cooking: Badseed",
+    "credit": "Self-photographed",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3264,
+    "originalHeight": 2448,
+    "files": {
+      "hero": "images/recipes/gemista.webp",
+      "card": "images/recipes/gemista-card.webp",
+      "thumb": "images/recipes/gemista-thumb.webp"
     }
   },
   {
@@ -16608,6 +17616,29 @@
     }
   },
   {
+    "slug": "hongyou-chaoshou",
+    "kind": "recipe",
+    "alt": "Boiled wontons on a white plate in dark red chilli dressing, topped with spring onion",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARed_Oil_Wontons_(%E7%BA%A2%E6%B2%B9%E6%8A%84%E6%89%8B).jpg",
+    "title": "File:Red Oil Wontons (红油抄手).jpg",
+    "author": "NeoBatfreak",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2038,
+    "originalHeight": 1440,
+    "files": {
+      "hero": "images/recipes/hongyou-chaoshou.webp",
+      "card": "images/recipes/hongyou-chaoshou-card.webp",
+      "thumb": "images/recipes/hongyou-chaoshou-thumb.webp"
+    }
+  },
+  {
     "slug": "hoppers",
     "kind": "recipe",
     "alt": "A bowl-shaped fermented rice-flour and coconut-milk hopper with lacy crisp edges, plated upside down",
@@ -16697,6 +17728,28 @@
       "hero": "images/recipes/hot-and-sour-soup.webp",
       "card": "images/recipes/hot-and-sour-soup-card.webp",
       "thumb": "images/recipes/hot-and-sour-soup-thumb.webp"
+    }
+  },
+  {
+    "slug": "hot-cross-buns",
+    "kind": "recipe",
+    "alt": "A stack of glossy brown fruit buns, each marked with a pale cross",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHot_cross_bun.jpg",
+    "title": "File:Hot cross bun.jpg",
+    "author": "Lausanne Morgan, U.S. Air Force",
+    "credit": "http://www.lakenheath.af.mil/; gallery; exact source",
+    "license": "Public domain",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4288,
+    "originalHeight": 2848,
+    "files": {
+      "hero": "images/recipes/hot-cross-buns.webp",
+      "card": "images/recipes/hot-cross-buns-card.webp",
+      "thumb": "images/recipes/hot-cross-buns-thumb.webp"
     }
   },
   {
@@ -16815,6 +17868,29 @@
     }
   },
   {
+    "slug": "imam-bayildi",
+    "kind": "recipe",
+    "alt": "Split aubergines filled with sliced onion and tomato, lying in a baking dish with their cooking juices",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABir_tepsi_imambayildi.jpg",
+    "title": "File:Bir tepsi imambayildi.jpg",
+    "author": "E4024",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
+    "files": {
+      "hero": "images/recipes/imam-bayildi.webp",
+      "card": "images/recipes/imam-bayildi-card.webp",
+      "thumb": "images/recipes/imam-bayildi-thumb.webp"
+    }
+  },
+  {
     "slug": "injera",
     "kind": "recipe",
     "alt": "Folded rounds of teff injera flatbread showing their bubbled, spongy surface, resting on a woven mesob basket",
@@ -16835,6 +17911,29 @@
       "hero": "images/recipes/injera.webp",
       "card": "images/recipes/injera-card.webp",
       "thumb": "images/recipes/injera-thumb.webp"
+    }
+  },
+  {
+    "slug": "iraqi-dolma",
+    "kind": "recipe",
+    "alt": "A plate of dolma, stuffed vine leaves beside stuffed onions, peppers and small courgettes, scattered with sliced garlic",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIraqi_Dolma-Mosul_04.jpg",
+    "title": "File:Iraqi Dolma-Mosul 04.jpg",
+    "author": "Abdulsalam Al Dabbagh",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4039,
+    "originalHeight": 2925,
+    "files": {
+      "hero": "images/recipes/iraqi-dolma.webp",
+      "card": "images/recipes/iraqi-dolma-card.webp",
+      "thumb": "images/recipes/iraqi-dolma-thumb.webp"
     }
   },
   {
@@ -16881,6 +17980,29 @@
       "hero": "images/recipes/irish-stew.webp",
       "card": "images/recipes/irish-stew-card.webp",
       "thumb": "images/recipes/irish-stew-thumb.webp"
+    }
+  },
+  {
+    "slug": "iskender-kebab",
+    "kind": "recipe",
+    "alt": "Shaved doner meat in sauce with a mound of thick yoghurt, tomato slices and a green pepper",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIskender_kebab_on_plate.jpg",
+    "title": "File:Iskender kebab on plate.jpg",
+    "author": "Scott Dexter",
+    "credit": "https://www.flickr.com/photos/ampersandyslexia/7269221048",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3776,
+    "originalHeight": 2520,
+    "files": {
+      "hero": "images/recipes/iskender-kebab.webp",
+      "card": "images/recipes/iskender-kebab-card.webp",
+      "thumb": "images/recipes/iskender-kebab-thumb.webp"
     }
   },
   {
@@ -17135,6 +18257,29 @@
     }
   },
   {
+    "slug": "joojeh-kabab",
+    "kind": "recipe",
+    "alt": "Skewers of saffron yellow chicken beside skewers of tomatoes over a charcoal grill",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJoojeh-kabab.JPG",
+    "title": "File:Joojeh-kabab.JPG",
+    "author": "Nasser-sadeghi",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2540,
+    "originalHeight": 1848,
+    "files": {
+      "hero": "images/recipes/joojeh-kabab.webp",
+      "card": "images/recipes/joojeh-kabab-card.webp",
+      "thumb": "images/recipes/joojeh-kabab-thumb.webp"
+    }
+  },
+  {
     "slug": "kabsa",
     "kind": "recipe",
     "alt": "Platter of spiced kabsa rice with meat pieces, roasted vegetables and orange wedge garnish",
@@ -17227,6 +18372,29 @@
     }
   },
   {
+    "slug": "kalua-pig",
+    "kind": "recipe",
+    "alt": "Shredded roast pork in a foil lined tray with two forks",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHomemade_Kalua_Pig.jpg",
+    "title": "File:Homemade Kalua Pig.jpg",
+    "author": "Pacamah",
+    "credit": "Own work",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3024,
+    "originalHeight": 4032,
+    "files": {
+      "hero": "images/recipes/kalua-pig.webp",
+      "card": "images/recipes/kalua-pig-card.webp",
+      "thumb": "images/recipes/kalua-pig-thumb.webp"
+    }
+  },
+  {
     "slug": "kanelbullar",
     "kind": "recipe",
     "alt": "A twisted, knotted Swedish cinnamon bun glazed and scattered with pearl sugar, on a white plate",
@@ -17293,6 +18461,29 @@
       "hero": "images/recipes/kare-kare.webp",
       "card": "images/recipes/kare-kare-card.webp",
       "thumb": "images/recipes/kare-kare-thumb.webp"
+    }
+  },
+  {
+    "slug": "karniyarik",
+    "kind": "recipe",
+    "alt": "A split aubergine filled with a tomato rich stuffing, topped with tomato, green pepper and parsley, with rice and yoghurt behind",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMeal_in_Turkey.jpg",
+    "title": "File:Meal in Turkey.jpg",
+    "author": "E4024",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
+    "files": {
+      "hero": "images/recipes/karniyarik.webp",
+      "card": "images/recipes/karniyarik-card.webp",
+      "thumb": "images/recipes/karniyarik-thumb.webp"
     }
   },
   {
@@ -17548,6 +18739,29 @@
     }
   },
   {
+    "slug": "khorovats",
+    "kind": "recipe",
+    "alt": "Rows of pork cuts on long metal skewers held directly over grey charcoal embers",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AArmenian_Cool_Ass_Khorovats.JPG",
+    "title": "File:Armenian Cool Ass Khorovats.JPG",
+    "author": "Narek75",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1600,
+    "originalHeight": 1200,
+    "files": {
+      "hero": "images/recipes/khorovats.webp",
+      "card": "images/recipes/khorovats-card.webp",
+      "thumb": "images/recipes/khorovats-thumb.webp"
+    }
+  },
+  {
     "slug": "kibbeh",
     "kind": "recipe",
     "alt": "Two baked bulgur kibbeh pieces on a white plate with roasted potato wedges, beside a small pot of tahini sauce and a bowl of diced salad",
@@ -17660,6 +18874,29 @@
       "hero": "images/recipes/knafeh.webp",
       "card": "images/recipes/knafeh-card.webp",
       "thumb": "images/recipes/knafeh-thumb.webp"
+    }
+  },
+  {
+    "slug": "kolkata-biryani",
+    "kind": "recipe",
+    "alt": "A plate of pale yellow biryani rice with a whole potato, a boiled egg and pieces of meat",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKolkata_mutton_biryani.jpg",
+    "title": "File:Kolkata mutton biryani.jpg",
+    "author": "DeepanjanGhosh",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 6604,
+    "originalHeight": 4403,
+    "files": {
+      "hero": "images/recipes/kolkata-biryani.webp",
+      "card": "images/recipes/kolkata-biryani-card.webp",
+      "thumb": "images/recipes/kolkata-biryani-thumb.webp"
     }
   },
   {
@@ -18100,6 +19337,29 @@
     }
   },
   {
+    "slug": "lemon-drizzle-cake",
+    "kind": "recipe",
+    "alt": "A slice of loaf cake with a glossy golden sugared top on a white plate, with a knife and fork behind",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALemon_Drizzle_Slice_-_Caf%C3%A9_W_2025-12-26.jpg",
+    "title": "File:Lemon Drizzle Slice - Café W 2025-12-26.jpg",
+    "author": "Andy Li",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 8160,
+    "originalHeight": 6144,
+    "files": {
+      "hero": "images/recipes/lemon-drizzle-cake.webp",
+      "card": "images/recipes/lemon-drizzle-cake-card.webp",
+      "thumb": "images/recipes/lemon-drizzle-cake-thumb.webp"
+    }
+  },
+  {
     "slug": "lemonade",
     "kind": "recipe",
     "alt": "A mason jar filled with iced lemonade and a clear straw",
@@ -18120,6 +19380,52 @@
       "hero": "images/recipes/lemonade.webp",
       "card": "images/recipes/lemonade-card.webp",
       "thumb": "images/recipes/lemonade-thumb.webp"
+    }
+  },
+  {
+    "slug": "lobster-roll",
+    "kind": "recipe",
+    "alt": "A hand holding a split top bun filled with lobster and celery salad",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALobster_roll.jpg",
+    "title": "File:Lobster roll.jpg",
+    "author": "Ehedaya (talk)Ehedaya (Transfered by Diádoco/Original uploaded by Ehedaya)",
+    "credit": "self-made Transferred from en.wikipedia to Commons.",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1600,
+    "originalHeight": 1200,
+    "files": {
+      "hero": "images/recipes/lobster-roll.webp",
+      "card": "images/recipes/lobster-roll-card.webp",
+      "thumb": "images/recipes/lobster-roll-thumb.webp"
+    }
+  },
+  {
+    "slug": "loco-moco",
+    "kind": "recipe",
+    "alt": "Two fried eggs with spring onion on a beef patty over rice and brown gravy in a takeaway tray",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALoco_Moco_at_Ethel's_Grill%2C_Honolulu%2C_Hawaii.jpg",
+    "title": "File:Loco Moco at Ethel's Grill, Honolulu, Hawaii.jpg",
+    "author": "Zheng Zhou",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3769,
+    "originalHeight": 2827,
+    "files": {
+      "hero": "images/recipes/loco-moco.webp",
+      "card": "images/recipes/loco-moco-card.webp",
+      "thumb": "images/recipes/loco-moco-thumb.webp"
     }
   },
   {
@@ -18281,6 +19587,29 @@
       "hero": "images/recipes/macaron.webp",
       "card": "images/recipes/macaron-card.webp",
       "thumb": "images/recipes/macaron-thumb.webp"
+    }
+  },
+  {
+    "slug": "machboos",
+    "kind": "recipe",
+    "alt": "Spiced brown rice topped with pieces of chicken, dried limes, nuts and a green chilli on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMachboos_(cropped).JPG",
+    "title": "File:Machboos (cropped).JPG",
+    "author": "Miansari66",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1838,
+    "originalHeight": 1838,
+    "files": {
+      "hero": "images/recipes/machboos.webp",
+      "card": "images/recipes/machboos-card.webp",
+      "thumb": "images/recipes/machboos-thumb.webp"
     }
   },
   {
@@ -18652,6 +19981,28 @@
     }
   },
   {
+    "slug": "meatloaf",
+    "kind": "recipe",
+    "alt": "A meatloaf with a red tomato topping on an oval platter, partly sliced, with a sprig of parsley",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMeatloafWithSauce.jpg",
+    "title": "File:MeatloafWithSauce.jpg",
+    "author": "Renee Comet (photographer)",
+    "credit": "This image was released by the National Cancer Institute, an agency part of the National Institutes of Health, with the ID 2666 (image) (next).",
+    "license": "Public domain",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2700,
+    "originalHeight": 1800,
+    "files": {
+      "hero": "images/recipes/meatloaf.webp",
+      "card": "images/recipes/meatloaf-card.webp",
+      "thumb": "images/recipes/meatloaf-thumb.webp"
+    }
+  },
+  {
     "slug": "medu-vada",
     "kind": "recipe",
     "alt": "Stacked doughnut-shaped medu vada fritters with sambar and chutneys",
@@ -18764,6 +20115,52 @@
       "hero": "images/recipes/milanesa.webp",
       "card": "images/recipes/milanesa-card.webp",
       "thumb": "images/recipes/milanesa-thumb.webp"
+    }
+  },
+  {
+    "slug": "millionaires-shortbread",
+    "kind": "recipe",
+    "alt": "A bar with a shortbread base, a thick layer of caramel and dark chocolate on top, on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAussie_caramel_slice_(cropped).jpg",
+    "title": "File:Aussie caramel slice (cropped).jpg",
+    "author": "Finbar.concaig",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2636,
+    "originalHeight": 2022,
+    "files": {
+      "hero": "images/recipes/millionaires-shortbread.webp",
+      "card": "images/recipes/millionaires-shortbread-card.webp",
+      "thumb": "images/recipes/millionaires-shortbread-thumb.webp"
+    }
+  },
+  {
+    "slug": "mince-pies",
+    "kind": "recipe",
+    "alt": "Small lidded pies dusted with icing sugar, baked in red paper cases",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHomemade_Mince_Pies_With_Brandy_Infused_Filling_(184013075).jpeg",
+    "title": "File:Homemade Mince Pies With Brandy Infused Filling (184013075).jpeg",
+    "author": "Rad Dougall",
+    "credit": "Imported from 500px (archived version) by the Archive Team. (detail page)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2048,
+    "originalHeight": 1536,
+    "files": {
+      "hero": "images/recipes/mince-pies.webp",
+      "card": "images/recipes/mince-pies-card.webp",
+      "thumb": "images/recipes/mince-pies-thumb.webp"
     }
   },
   {
@@ -19064,6 +20461,29 @@
     }
   },
   {
+    "slug": "morog-polao",
+    "kind": "recipe",
+    "alt": "Pale polao rice with pieces of chicken, a fried egg, two brown cutlets and fried onion on a patterned plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%A6%AC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%B0_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A7%8B%E0%A6%B0%E0%A6%97_%E0%A6%AA%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%93.jpg",
+    "title": "File:বিয়ে বাড়ির শাহী মোরগ পোলাও.jpg",
+    "author": "Amana Hossain",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4080,
+    "originalHeight": 2296,
+    "files": {
+      "hero": "images/recipes/morog-polao.webp",
+      "card": "images/recipes/morog-polao-card.webp",
+      "thumb": "images/recipes/morog-polao-thumb.webp"
+    }
+  },
+  {
     "slug": "moros-y-cristianos",
     "kind": "recipe",
     "alt": "A plate of moros y cristianos, dark rice and black beans, beside fried plantain and a bowl of shredded ropa vieja",
@@ -19156,6 +20576,29 @@
     }
   },
   {
+    "slug": "mtsvadi",
+    "kind": "recipe",
+    "alt": "Close view of pork cubes browning on skewers over a grill",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGrilled_shashlik.jpg",
+    "title": "File:Grilled shashlik.jpg",
+    "author": "Alandislands",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 5184,
+    "originalHeight": 3456,
+    "files": {
+      "hero": "images/recipes/mtsvadi.webp",
+      "card": "images/recipes/mtsvadi-card.webp",
+      "thumb": "images/recipes/mtsvadi-thumb.webp"
+    }
+  },
+  {
     "slug": "mujaddara",
     "kind": "recipe",
     "alt": "An oval plate of rice and brown lentils covered with a thick layer of deeply caramelised onions",
@@ -19202,6 +20645,29 @@
     }
   },
   {
+    "slug": "murtabak",
+    "kind": "recipe",
+    "alt": "Square pieces of fried filled flatbread showing an egg and green herb filling, with lemon wedges and green chillies",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMurtabak.jpg",
+    "title": "File:Murtabak.jpg",
+    "author": "Mojackjutaily",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3264,
+    "originalHeight": 2448,
+    "files": {
+      "hero": "images/recipes/murtabak.webp",
+      "card": "images/recipes/murtabak-card.webp",
+      "thumb": "images/recipes/murtabak-thumb.webp"
+    }
+  },
+  {
     "slug": "musakhan",
     "kind": "recipe",
     "alt": "Rounds of flatbread each topped with sumac-dark softened onions, a roast chicken leg and toasted pine nuts",
@@ -19222,6 +20688,29 @@
       "hero": "images/recipes/musakhan.webp",
       "card": "images/recipes/musakhan-card.webp",
       "thumb": "images/recipes/musakhan-thumb.webp"
+    }
+  },
+  {
+    "slug": "mutton-pulao",
+    "kind": "recipe",
+    "alt": "Long grain pulao rice with pieces of mutton on the bone on a floral plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APunjabi_Yakhni_Pulao.jpg",
+    "title": "File:Punjabi Yakhni Pulao.jpg",
+    "author": "Miansari66",
+    "credit": "Own work",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shareAlike": false,
+    "attributionRequired": false,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4038,
+    "originalHeight": 2974,
+    "files": {
+      "hero": "images/recipes/mutton-pulao.webp",
+      "card": "images/recipes/mutton-pulao-card.webp",
+      "thumb": "images/recipes/mutton-pulao-thumb.webp"
     }
   },
   {
@@ -19636,6 +21125,29 @@
       "hero": "images/recipes/onigiri.webp",
       "card": "images/recipes/onigiri-card.webp",
       "thumb": "images/recipes/onigiri-thumb.webp"
+    }
+  },
+  {
+    "slug": "orange-chicken",
+    "kind": "recipe",
+    "alt": "Glazed fried chicken pieces in a white bowl with dried chillies, spring onion and orange slices",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFlickr_preppybyday_4786746354--Orange_chicken.jpg",
+    "title": "File:Flickr preppybyday 4786746354--Orange chicken.jpg",
+    "author": "Evan Joshua Swigart (TheCulinaryGeek) from Chicago, Illinois, USA; hometown of Ames, Iowa, USA",
+    "credit": "Flickr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2033,
+    "originalHeight": 3060,
+    "files": {
+      "hero": "images/recipes/orange-chicken.webp",
+      "card": "images/recipes/orange-chicken-card.webp",
+      "thumb": "images/recipes/orange-chicken-thumb.webp"
     }
   },
   {
@@ -20581,6 +22093,29 @@
     }
   },
   {
+    "slug": "pljeskavica",
+    "kind": "recipe",
+    "alt": "A wide grilled meat patty on a metal plate beside flatbread in a basket",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APljeskavica_(Sarajevo).JPG",
+    "title": "File:Pljeskavica (Sarajevo).JPG",
+    "author": "BiHVolim",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3456,
+    "originalHeight": 2592,
+    "files": {
+      "hero": "images/recipes/pljeskavica.webp",
+      "card": "images/recipes/pljeskavica-card.webp",
+      "thumb": "images/recipes/pljeskavica-thumb.webp"
+    }
+  },
+  {
     "slug": "plov",
     "kind": "recipe",
     "alt": "Uzbek plov of yellow rice with shredded carrot, topped with pieces of meat, on a traditional patterned plate",
@@ -20601,6 +22136,29 @@
       "hero": "images/recipes/plov.webp",
       "card": "images/recipes/plov-card.webp",
       "thumb": "images/recipes/plov-thumb.webp"
+    }
+  },
+  {
+    "slug": "po-boy",
+    "kind": "recipe",
+    "alt": "A split French bread roll filled with fried shrimp, shredded lettuce and tomato on white paper",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AShrimp_Po-boy_Parkway_NOLA.JPG",
+    "title": "File:Shrimp Po-boy Parkway NOLA.JPG",
+    "author": "Infrogmation of New Orleans",
+    "credit": "Photo by Infrogmation",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3799,
+    "originalHeight": 2158,
+    "files": {
+      "hero": "images/recipes/po-boy.webp",
+      "card": "images/recipes/po-boy-card.webp",
+      "thumb": "images/recipes/po-boy-thumb.webp"
     }
   },
   {
@@ -21223,6 +22781,29 @@
     }
   },
   {
+    "slug": "reuben-sandwich",
+    "kind": "recipe",
+    "alt": "Two halves of a grilled sandwich filled with sliced corned beef, sauerkraut and melted cheese",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AReubenSandwichHalves.jpg",
+    "title": "File:ReubenSandwichHalves.jpg",
+    "author": "Spencer Hooks at https://www.flickr.com/photos/shooks/",
+    "credit": "https://www.flickr.com/photos/shooks/2457106251/",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2359,
+    "originalHeight": 1705,
+    "files": {
+      "hero": "images/recipes/reuben-sandwich.webp",
+      "card": "images/recipes/reuben-sandwich-card.webp",
+      "thumb": "images/recipes/reuben-sandwich-thumb.webp"
+    }
+  },
+  {
     "slug": "risotto-alla-milanese",
     "kind": "recipe",
     "alt": "A plate of saffron-yellow risotto, glossy and creamy, on a white plate with a blue and yellow rim",
@@ -21775,6 +23356,29 @@
     }
   },
   {
+    "slug": "sarma-balkan",
+    "kind": "recipe",
+    "alt": "A heap of cabbage rolls glazed with a red orange sauce, on lettuce leaves",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%D0%A1%D0%B0%D1%80%D0%BC%D0%B0_%D0%BE%D0%B4_%D1%84%D0%B5%D1%80%D0%BC%D0%B5%D0%BD%D1%82%D0%B8%D1%80%D0%B0%D0%BD%D0%B0_%D0%B7%D0%B5%D0%BB%D0%BA%D0%B0.jpg",
+    "title": "File:Сарма од ферментирана зелка.jpg",
+    "author": "Gordana Adzieva",
+    "credit": "Own work",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4032,
+    "originalHeight": 3024,
+    "files": {
+      "hero": "images/recipes/sarma-balkan.webp",
+      "card": "images/recipes/sarma-balkan-card.webp",
+      "thumb": "images/recipes/sarma-balkan-thumb.webp"
+    }
+  },
+  {
     "slug": "sarmale",
     "kind": "recipe",
     "alt": "Three Romanian sarmale, cabbage leaves rolled around a meat filling, topped with dollops of sour cream",
@@ -21982,6 +23586,29 @@
     }
   },
   {
+    "slug": "shengjianbao",
+    "kind": "recipe",
+    "alt": "Pan fried white buns with browned bases, scattered with chopped chives and piled on a plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AShengjianmantou_by_galaxyharrylion_in_shanghai.jpg",
+    "title": "File:Shengjianmantou by galaxyharrylion in shanghai.jpg",
+    "author": "galaxyharrylion",
+    "credit": "自己拍摄",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 1440,
+    "originalHeight": 2560,
+    "files": {
+      "hero": "images/recipes/shengjianbao.webp",
+      "card": "images/recipes/shengjianbao-card.webp",
+      "thumb": "images/recipes/shengjianbao-thumb.webp"
+    }
+  },
+  {
     "slug": "shepherds-pie",
     "kind": "recipe",
     "alt": "A slice of shepherd's pie, minced lamb and vegetables under a ridged layer of golden baked mashed potato, served with salad",
@@ -22025,6 +23652,29 @@
       "hero": "images/recipes/shiro.webp",
       "card": "images/recipes/shiro-card.webp",
       "thumb": "images/recipes/shiro-thumb.webp"
+    }
+  },
+  {
+    "slug": "shish-taouk",
+    "kind": "recipe",
+    "alt": "Three skewers of charred chicken pieces on a plate with grilled tomatoes and green peppers",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATavuk_%C5%9Fi%C5%9F_or_%C5%9Ei%C5%9F_tavuk.jpg",
+    "title": "File:Tavuk şiş or Şiş tavuk.jpg",
+    "author": "E4024",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
+    "files": {
+      "hero": "images/recipes/shish-taouk.webp",
+      "card": "images/recipes/shish-taouk-card.webp",
+      "thumb": "images/recipes/shish-taouk-thumb.webp"
     }
   },
   {
@@ -22143,6 +23793,29 @@
     }
   },
   {
+    "slug": "sigara-boregi",
+    "kind": "recipe",
+    "alt": "A stack of crisp fried rolled pastry cigars on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASigara_B%C3%B6re%C4%9Fi.JPG",
+    "title": "File:Sigara Böreği.JPG",
+    "author": "CMoi",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2816,
+    "originalHeight": 1880,
+    "files": {
+      "hero": "images/recipes/sigara-boregi.webp",
+      "card": "images/recipes/sigara-boregi-card.webp",
+      "thumb": "images/recipes/sigara-boregi-thumb.webp"
+    }
+  },
+  {
     "slug": "simit",
     "kind": "recipe",
     "alt": "Two twisted sesame-crusted simit bread rings stacked on paper, the crust deep brown and the twisted dough showing pale crumb",
@@ -22184,6 +23857,29 @@
       "hero": "images/recipes/sinigang.webp",
       "card": "images/recipes/sinigang-card.webp",
       "thumb": "images/recipes/sinigang-thumb.webp"
+    }
+  },
+  {
+    "slug": "sis-kebab",
+    "kind": "recipe",
+    "alt": "Five thin skewers of grilled lamb cubes on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKuzu_%C3%A7%C3%B6p_%C5%9Fi%C5%9F_kebap.jpg",
+    "title": "File:Kuzu çöp şiş kebap.jpg",
+    "author": "E4024",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
+    "files": {
+      "hero": "images/recipes/sis-kebab.webp",
+      "card": "images/recipes/sis-kebab-card.webp",
+      "thumb": "images/recipes/sis-kebab-thumb.webp"
     }
   },
   {
@@ -22946,6 +24642,29 @@
     }
   },
   {
+    "slug": "tehari",
+    "kind": "recipe",
+    "alt": "A mound of pale rice with pieces of meat, served with cucumber slices and dates",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATehari_(2).jpg",
+    "title": "File:Tehari (2).jpg",
+    "author": "Al Riaz Uddin",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 4080,
+    "originalHeight": 2296,
+    "files": {
+      "hero": "images/recipes/tehari.webp",
+      "card": "images/recipes/tehari-card.webp",
+      "thumb": "images/recipes/tehari-thumb.webp"
+    }
+  },
+  {
     "slug": "tempura",
     "kind": "recipe",
     "alt": "Prawn, aubergine and green pepper tempura in a crisp golden batter on a small white plate",
@@ -23153,6 +24872,52 @@
     }
   },
   {
+    "slug": "tiropita",
+    "kind": "recipe",
+    "alt": "A cut filo pie with a soft white cheese filling on a green glass dish with basil",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATiropita_Greek_dish.jpg",
+    "title": "File:Tiropita Greek dish.jpg",
+    "author": "Tanya Bakogiannis",
+    "credit": "Own work",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "shareAlike": false,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3433,
+    "originalHeight": 2298,
+    "files": {
+      "hero": "images/recipes/tiropita.webp",
+      "card": "images/recipes/tiropita-card.webp",
+      "thumb": "images/recipes/tiropita-thumb.webp"
+    }
+  },
+  {
+    "slug": "tolma",
+    "kind": "recipe",
+    "alt": "Small stuffed vine leaves packed in concentric rings in a round pan with a vine leaf in the middle",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AArmenian_Dolma_with_grape_leaves.jpg",
+    "title": "File:Armenian Dolma with grape leaves.jpg",
+    "author": "Beko",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3897,
+    "originalHeight": 3897,
+    "files": {
+      "hero": "images/recipes/tolma.webp",
+      "card": "images/recipes/tolma-card.webp",
+      "thumb": "images/recipes/tolma-thumb.webp"
+    }
+  },
+  {
     "slug": "tom-kha-gai",
     "kind": "recipe",
     "alt": "Tom kha gai in a white bowl: pale coconut broth with shredded chicken, straw mushrooms, galangal, red chilli and coriander leaves",
@@ -23337,6 +25102,29 @@
     }
   },
   {
+    "slug": "trifle",
+    "kind": "recipe",
+    "alt": "A small glass of trifle with strawberries, blueberries, cream and an almond biscuit on top",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APeach_melba_trifle_from_MOHK.jpg",
+    "title": "File:Peach melba trifle from MOHK.jpg",
+    "author": "Peachyeung316",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3888,
+    "originalHeight": 5184,
+    "files": {
+      "hero": "images/recipes/trifle.webp",
+      "card": "images/recipes/trifle-card.webp",
+      "thumb": "images/recipes/trifle-thumb.webp"
+    }
+  },
+  {
     "slug": "trinidad-roti",
     "kind": "recipe",
     "alt": "A folded dhalpurie roti flatbread beside dark curry goat and mashed orange curried pumpkin",
@@ -23406,6 +25194,29 @@
     }
   },
   {
+    "slug": "turkish-pilav",
+    "kind": "recipe",
+    "alt": "A moulded round of white rice flecked with toasted vermicelli on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%C5%9Eehriyeli_pilav.jpg",
+    "title": "File:Şehriyeli pilav.jpg",
+    "author": "E4024",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
+    "files": {
+      "hero": "images/recipes/turkish-pilav.webp",
+      "card": "images/recipes/turkish-pilav-card.webp",
+      "thumb": "images/recipes/turkish-pilav-thumb.webp"
+    }
+  },
+  {
     "slug": "tzatziki",
     "kind": "recipe",
     "alt": "A white dish of tzatziki, creamy yoghurt flecked with grated cucumber, topped with a black olive and mint leaves and finished with olive oil, with sliced bread and an oil bottle behind",
@@ -23449,6 +25260,29 @@
       "hero": "images/recipes/ugali.webp",
       "card": "images/recipes/ugali-card.webp",
       "thumb": "images/recipes/ugali-thumb.webp"
+    }
+  },
+  {
+    "slug": "uzbek-manti",
+    "kind": "recipe",
+    "alt": "Four large folded steamed dumplings on a blue and white Uzbek plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUzbek_Manti.jpg",
+    "title": "File:Uzbek Manti.jpg",
+    "author": "Ramón from Llanera, España",
+    "credit": "Mantı",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3456,
+    "originalHeight": 2304,
+    "files": {
+      "hero": "images/recipes/uzbek-manti.webp",
+      "card": "images/recipes/uzbek-manti-card.webp",
+      "thumb": "images/recipes/uzbek-manti-thumb.webp"
     }
   },
   {
@@ -23498,6 +25332,52 @@
     }
   },
   {
+    "slug": "varenyky",
+    "kind": "recipe",
+    "alt": "Half moon dumplings on a brown clay plate with a small glass bowl of sour cream",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVarenyky_with_Potatoes_-_2026_-03.jpg",
+    "title": "File:Varenyky with Potatoes - 2026 -03.jpg",
+    "author": "DemieK07",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "files": {
+      "hero": "images/recipes/varenyky.webp",
+      "card": "images/recipes/varenyky-card.webp",
+      "thumb": "images/recipes/varenyky-thumb.webp"
+    }
+  },
+  {
+    "slug": "veg-pulao",
+    "kind": "recipe",
+    "alt": "Close view of white basmati pulao with carrot, green beans, potato, onion, green chilli and a bay leaf",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg",
+    "title": "File:VEGETABLE PULAO ~ An Indian cuisine made from fried rice mixed with fried vegetables.jpg",
+    "author": "Jagisnowjughead",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3072,
+    "originalHeight": 2048,
+    "files": {
+      "hero": "images/recipes/veg-pulao.webp",
+      "card": "images/recipes/veg-pulao-card.webp",
+      "thumb": "images/recipes/veg-pulao-thumb.webp"
+    }
+  },
+  {
     "slug": "victoria-sponge",
     "kind": "recipe",
     "alt": "A Victoria sponge cake, two golden sponge layers sandwiched with raspberry jam and whipped cream",
@@ -23541,6 +25421,29 @@
       "hero": "images/recipes/vindaloo.webp",
       "card": "images/recipes/vindaloo-card.webp",
       "thumb": "images/recipes/vindaloo-thumb.webp"
+    }
+  },
+  {
+    "slug": "warak-enab",
+    "kind": "recipe",
+    "alt": "Thin rolled vine leaves piled on a plate with a pink rose border",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASarma.jpg",
+    "title": "File:Sarma.jpg",
+    "author": "Noumenon",
+    "credit": "Own work",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2648,
+    "originalHeight": 1552,
+    "files": {
+      "hero": "images/recipes/warak-enab.webp",
+      "card": "images/recipes/warak-enab-card.webp",
+      "thumb": "images/recipes/warak-enab-thumb.webp"
     }
   },
   {
@@ -23659,6 +25562,29 @@
     }
   },
   {
+    "slug": "yangrou-chuan",
+    "kind": "recipe",
+    "alt": "Skewers of spiced lamb cooking over glowing charcoal, with cooked skewers resting on a rack above",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%EC%96%91%EA%BC%AC%EC%B9%98.jpg",
+    "title": "File:양꼬치.jpg",
+    "author": "악미",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 3024,
+    "originalHeight": 4032,
+    "files": {
+      "hero": "images/recipes/yangrou-chuan.webp",
+      "card": "images/recipes/yangrou-chuan-card.webp",
+      "thumb": "images/recipes/yangrou-chuan-thumb.webp"
+    }
+  },
+  {
     "slug": "yangzhou-fried-rice",
     "kind": "recipe",
     "alt": "A plate of Yangzhou fried rice with visible shrimp, diced ham, scrambled egg, and scallion mixed through the grains",
@@ -23679,6 +25605,29 @@
       "hero": "images/recipes/yangzhou-fried-rice.webp",
       "card": "images/recipes/yangzhou-fried-rice-card.webp",
       "thumb": "images/recipes/yangzhou-fried-rice-thumb.webp"
+    }
+  },
+  {
+    "slug": "yaprak-sarma",
+    "kind": "recipe",
+    "alt": "Thin vine leaf rolls arranged like spokes around a lemon wedge on a white plate",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AZeytinya%C4%9Fl%C4%B1_yaprak_sarma_ve_limon.jpg",
+    "title": "File:Zeytinyağlı yaprak sarma ve limon.jpg",
+    "author": "E4024",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shareAlike": true,
+    "attributionRequired": true,
+    "modified": "Cropped and colour-adjusted for this site.",
+    "retrieved": "2026-12-23",
+    "originalWidth": 2560,
+    "originalHeight": 1920,
+    "files": {
+      "hero": "images/recipes/yaprak-sarma.webp",
+      "card": "images/recipes/yaprak-sarma-card.webp",
+      "thumb": "images/recipes/yaprak-sarma-thumb.webp"
     }
   },
   {

@@ -1,0 +1,182 @@
+---
+title: Baghali Polo ba Mahiche
+subtitle: Basmati steamed with fresh broad beans and dill under a saffron crust, served beside braised lamb shank.
+label: Persian
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [persian]
+  course: [main-course]
+  method: [steaming, braising]
+image:
+  src: images/recipes/baghali-polo.webp
+  alt: "Basmati rice with dill and broad beans on a white platter, with a braised lamb shank at one side and a piece of crisp rice crust"
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-shank
+    form: raw
+    amount: 800
+    unit: g
+    note: two bone-in shanks, cut through the joint
+    consumedFraction: 0.6
+    consumedFractionNote: Bone-in shank loses roughly two-fifths of its raw weight to bone and sinew once the meat is eaten.
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: thinly sliced
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 100
+    unit: g
+    portions:
+      - { id: butter-lamb, amount: 15, note: to brown the shanks }
+      - { id: butter-tahdig, amount: 25, note: for the crust }
+      - { id: butter-rice, amount: 60, note: to finish the rice }
+  - id: broad-beans
+    ingredientRef: broad-beans
+    form: fresh
+    amount: 400
+    unit: g
+    note: shelled weight
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 100
+    unit: g
+    note: chopped, fine stems included
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: boil-salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 20
+    unit: g
+    portions:
+      - { id: salt-lamb, amount: 6 }
+      - { id: salt-rice, amount: 14 }
+    consumedFraction: 0.5
+    consumedFractionNote: Blended across two uses. The seasoning in the braise is eaten, but the rice-soaking portion is only partly absorbed by the grains; most of it drains away with the water.
+  - id: braise-water
+    ingredientRef: water
+    form: tap
+    amount: 500
+    unit: ml
+    note: for the braise
+    consumedFraction: 1
+    consumedFractionNote: The braising liquid reduces into the sauce served over the shanks, so all of it is eaten.
+  - id: boil-water
+    ingredientRef: water
+    form: tap
+    amount: 2500
+    unit: ml
+    note: for soaking and parboiling the rice
+    consumedFraction: 0.03
+    consumedFractionNote: Almost all of the parboiling water is drained off and discarded; only what clings to the rinsed grains is eaten.
+  - id: saffron-water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: to bloom the saffron
+    consumedFraction: 1
+    consumedFractionNote: A small volume fully absorbed into the rice.
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.4
+    unit: g
+steps:
+  - { id: brown-lamb, durationMin: 10, type: active, phase: cook }
+  - { id: braise-lamb, durationMin: 120, type: passive }
+  - { id: blanch-beans, durationMin: 4, type: "parallel-with:braise-lamb", phase: prep }
+  - { id: soak-rice, durationMin: 60, type: "parallel-with:braise-lamb", phase: rest }
+  - { id: bloom-saffron, durationMin: 5, type: "parallel-with:soak-rice", phase: prep }
+  - { id: parboil-rice, durationMin: 8, type: active, phase: cook }
+  - { id: layer-rice, durationMin: 8, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 45, type: passive }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The lamb can be braised a day ahead and reheated gently in its sauce. Blanch and skin the beans on the day, since they discolour once cold.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: steam-rice
+      text: Butter in the base of the pot, with the rice steamed over a low heat under a cloth, is what makes the saffron crust (tahdig) release whole. Without the butter the base sticks rather than crisps.
+  commonPitfalls:
+    - stepId: blanch-beans
+      text: The grey outer skin of a broad bean is bitter and tough. Blanching briefly and slipping each bean out of its skin takes time, but leaving the skins on puts a bitter edge through the whole pot.
+---
+
+<Step id="brown-lamb">
+  Melt the <Qty ref="butter-lamb"/> in a heavy pot over a medium-high heat and brown
+  the <Qty ref="lamb"/> on all sides. Lift out the shanks, add the <Qty ref="onion"/>
+  to the fat and cook, stirring, until soft and lightly golden. Return the shanks, add
+  the <Qty ref="turmeric"/>, <Qty ref="black-pepper"/>, the <Qty ref="salt-lamb"/> and
+  the <Qty ref="braise-water"/>, and bring to a simmer. This takes
+  <Dur step="brown-lamb"/>.
+</Step>
+
+<Step id="braise-lamb">
+  Cover the pot and simmer over a low heat for <Dur step="braise-lamb"/>, turning the
+  shanks once, until the meat is tender and pulls back from the bone. Add a little
+  water if the pot dries before then. Keep the shanks warm in their sauce.
+</Step>
+
+<Step id="blanch-beans">
+  Boil the <Qty ref="broad-beans"/> for <Dur step="blanch-beans"/>, then drain and
+  slip each bean out of its grey outer skin, keeping the bright green inner bean.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in several changes of cold water until it runs clear.
+  Cover it with the <Qty ref="boil-water"/> and the <Qty ref="salt-rice"/> and leave it
+  to soak for <Dur step="soak-rice"/>.
+</Step>
+
+<Step id="bloom-saffron">
+  Grind the <Qty ref="saffron"/> and stir it into the hot <Qty ref="saffron-water"/>,
+  setting it aside to steep for <Dur step="bloom-saffron"/>.
+</Step>
+
+<Step id="parboil-rice">
+  Bring the rice in its soaking water to the boil, add the skinned beans, and cook for
+  <Dur step="parboil-rice"/>, until the grains have softened at the edge but are still
+  firm at the core. Drain in a fine sieve.
+</Step>
+
+<Step id="layer-rice">
+  Melt the <Qty ref="butter-tahdig"/> in the base of a heavy, non-stick pot. Fold the
+  <Qty ref="dill"/> through the drained rice and beans, then mound it over the butter.
+  Drizzle the bloomed <Qty ref="saffron-water"/> over the top and dot with the
+  <Qty ref="butter-rice"/>. This takes <Dur step="layer-rice"/>.
+</Step>
+
+<Step id="steam-rice">
+  Wrap the pot lid in a clean cloth so that the steam is kept inside, then steam over a
+  low heat for <Dur step="steam-rice"/>, undisturbed, until the rice is tender and the
+  base has turned golden and crisp.
+</Step>
+
+<Step id="assemble">
+  Lift the crust out of the pot in large pieces and set them aside. Spoon the rice onto
+  a platter and arrange the crust on top or alongside. Serve with the braised shanks
+  and their sauce spooned over the meat. This takes <Dur step="assemble"/>.
+</Step>

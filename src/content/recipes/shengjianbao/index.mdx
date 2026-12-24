@@ -1,0 +1,197 @@
+---
+title: Shengjianbao
+subtitle: Pan-fried pork buns from Shanghai, with set stock folded into the filling so that it melts into soup as the bun cooks. One serving is one bun.
+label: Shanghainese
+defaultServings: 12
+difficulty: Hard
+tags:
+  cuisine: [chinese]
+  course: [starter]
+  method: [pan-frying, steaming]
+names:
+  alsoKnownAs:
+    - { name: Shengjian mantou, region: China, lang: en }
+  notToBeConfusedWith:
+    - name: Xiaolongbao
+      note: The steamed soup dumpling of the same city, with a thin unleavened wrapper pleated closed around a spoonful of aspic. Xiaolongbao is steamed in a basket; shengjianbao has a thicker, semi-fermented base that is fried in a flat pan and then covered until the water in the pan is gone.
+      slugRef: xiaolongbao
+image:
+  src: images/recipes/shengjianbao.webp
+  alt: "Pan fried white buns with browned bases, scattered with chopped chives and piled on a plate"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 250
+    unit: g
+    portions:
+      - { id: flour-dough, amount: 230 }
+      - { id: flour-bench, amount: 20, note: for shaping }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 210
+    unit: ml
+    portions:
+      - { id: water-dough, amount: 150 }
+      - { id: water-pan, amount: 60, note: poured into the pan for steaming }
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 3
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 6
+    unit: g
+    portions:
+      - { id: dough-sugar, amount: 3 }
+      - { id: filling-sugar, amount: 3 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+    portions:
+      - { id: dough-salt, amount: 2 }
+      - { id: filling-salt, amount: 2 }
+  - id: pork
+    ingredientRef: pork-mince
+    form: raw
+    amount: 300
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 300
+    unit: ml
+    note: well-flavoured, strained
+  - id: gelatine
+    ingredientRef: gelatine
+    form: powdered
+    amount: 4
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 10
+    unit: g
+    note: grated
+  - id: spring-onion
+    ingredientRef: spring-onion
+    form: fresh
+    amount: 40
+    unit: g
+    note: white and green parts, finely chopped
+  - id: soy-sauce
+    ingredientRef: soy-sauce
+    form: light
+    amount: 10
+    unit: ml
+  - id: shaoxing
+    ingredientRef: shaoxing-wine
+    form: standard
+    amount: 10
+    unit: ml
+  - id: sesame-oil
+    ingredientRef: sesame-oil
+    form: toasted
+    amount: 5
+    unit: ml
+  - id: white-pepper
+    ingredientRef: white-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: "Editorial estimate. Most of the oil stays in the pan, and a small share is absorbed into the bases of the buns."
+steps:
+  - { id: make-dough, durationMin: 8, type: active, phase: prep }
+  - { id: proof-dough, durationMin: 60, type: "parallel-with:set-aspic", phase: rest }
+  - { id: dissolve-gelatine, durationMin: 5, type: active, phase: prep }
+  - { id: set-aspic, durationMin: 120, type: passive }
+  - { id: make-filling, durationMin: 10, type: "parallel-with:set-aspic", phase: prep }
+  - { id: dice-aspic, durationMin: 5, type: active, phase: prep }
+  - { id: fill-buns, durationMin: 40, type: active, phase: prep }
+  - { id: fry-buns, durationMin: 4, type: active, phase: cook }
+  - { id: steam-buns, durationMin: 8, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: "The stock can be set a day ahead and kept covered in the fridge until it is diced. Shape the buns close to cooking, since the filling softens at room temperature and the bases will not hold their pleats for long."
+  freezable: true
+  freezeInstructions: Freeze the shaped, uncooked buns on a floured tray until firm, then bag them. Fry from frozen over a gentle heat and allow a few minutes more under the lid before the water goes.
+  reheatInstructions: Reheat leftover buns in a dry, hot pan with a splash of water under a lid, then uncover to recrisp the bases. A microwave leaves the bases soft.
+notes:
+  techniqueRationale:
+    - stepId: set-aspic
+      text: The stock is set and diced rather than added as liquid, because a raw filling cannot hold liquid without leaking through the wrapper while it is pleated. Once the buns are in the pan, the heat melts the diced aspic into soup inside the bun.
+    - stepId: steam-buns
+      text: The water goes in after the bases have browned, not before. The browned base is what the bun is judged by, and the covered pan steams the tops through without softening the crust.
+  commonPitfalls:
+    - stepId: fill-buns
+      text: A filling that is too wet to pleat will weep through the dough. Keep the aspic cold and cut it small, and handle the buns quickly so the cubes stay firm.
+    - stepId: steam-buns
+      text: Uncovering the pan too early lets the water boil off before the filling has turned to soup, leaving a dry, dense bun.
+---
+
+<Step id="make-dough">
+  Combine the <Qty ref="flour-dough"/>, <Qty ref="water-dough"/>, <Qty ref="yeast"/>,
+  <Qty ref="dough-sugar"/> and <Qty ref="dough-salt"/> in a bowl and bring together into a
+  soft dough. Knead for <Dur step="make-dough"/> until smooth, then cover the bowl.
+</Step>
+
+<Step id="proof-dough">
+  Leave the dough covered in a warm place for <Dur step="proof-dough"/>. It should rise a
+  little but not double: a semi-fermented dough stays dense, and it rises again in the pan.
+</Step>
+
+<Step id="dissolve-gelatine">
+  Warm the <Qty ref="stock"/> in a small pan without letting it boil. Whisk in the
+  <Qty ref="gelatine"/> and keep stirring for <Dur step="dissolve-gelatine"/>, until no
+  grains remain.
+</Step>
+
+<Step id="set-aspic">
+  Pour the stock into a shallow dish and chill it for <Dur step="set-aspic"/>, until it is
+  firm all the way through and wobbles only when the dish is moved.
+</Step>
+
+<Step id="make-filling">
+  Combine the <Qty ref="pork"/>, <Qty ref="ginger"/>, <Qty ref="spring-onion"/>,
+  <Qty ref="soy-sauce"/>, <Qty ref="shaoxing"/>, <Qty ref="sesame-oil"/>,
+  <Qty ref="filling-sugar"/>, <Qty ref="white-pepper"/> and <Qty ref="filling-salt"/> in a
+  bowl. Stir in one direction for <Dur step="make-filling"/>, until the mixture turns
+  sticky and holds together on a spoon.
+</Step>
+
+<Step id="dice-aspic">
+  Cut the set aspic into small cubes and fold them into the filling for
+  <Dur step="dice-aspic"/>, keeping the cubes intact so they stay firm until the bun is in
+  the pan.
+</Step>
+
+<Step id="fill-buns">
+  Dust the bench with the <Qty ref="flour-bench"/>, then divide the dough into equal pieces, one for each bun, and roll each piece to a round with
+  a slightly thicker centre, since that is the base that will be fried. Set a spoonful of
+  filling in the middle, then gather and pleat the edges over it to close the bun, twisting
+  the top into a small knot. Set the buns on a floured tray, knot upward, as you go. Allow
+  <Dur step="fill-buns"/> for the whole batch.
+</Step>
+
+<Step id="fry-buns">
+  Brush a wide, flat, lidded pan with the <Qty ref="frying-oil"/> and set it over a medium
+  heat. Lay the buns in the pan, knot side up, leaving a small gap between them, and fry for
+  <Dur step="fry-buns"/>, until the bases are golden.
+</Step>
+
+<Step id="steam-buns">
+  Pour the <Qty ref="water-pan"/> into the pan around the buns, keeping the browned bases
+  flat on the pan, and cover at once. Cook for <Dur step="steam-buns"/>, until the water is
+  absorbed and the filling has melted into soup. Uncover the pan and let the bases crisp
+  again until the pan is dry, then serve at once.
+</Step>

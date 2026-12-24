@@ -1,0 +1,158 @@
+---
+title: Hot Cross Buns
+subtitle: A soft enriched dough of spiced dried fruit, marked with a flour-and-water cross before baking and glazed with apricot jam; a serving is one bun from a batch of twelve.
+label: Spiced fruit, glazed
+defaultServings: 12
+difficulty: Medium
+tags:
+  cuisine: [british]
+  course: [bread]
+  method: [baking]
+image:
+  src: images/recipes/hot-cross-buns.webp
+  alt: "A stack of glossy brown fruit buns, each marked with a pale cross"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: bread
+    amount: 500
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    form: whole
+    amount: 280
+    unit: ml
+    note: warmed until just hand-hot
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 7
+    unit: g
+  - id: sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 60
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+  - id: mixed-spice
+    ingredientRef: mixed-spice
+    form: ground
+    amount: 6
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+    note: softened
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 60
+    unit: g
+    note: beaten
+  - id: sultanas
+    ingredientRef: sultanas
+    form: dried
+    amount: 100
+    unit: g
+  - id: currants
+    ingredientRef: currants
+    form: dried
+    amount: 80
+    unit: g
+  - id: mixed-peel
+    ingredientRef: mixed-peel
+    form: candied
+    amount: 40
+    unit: g
+    note: finely chopped
+  - id: cross-flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 50
+    unit: g
+    note: for the crosses
+  - id: cross-water
+    ingredientRef: water
+    form: tap
+    amount: 50
+    unit: ml
+    note: for the crosses
+  - id: glaze
+    ingredientRef: jam
+    form: apricot
+    amount: 60
+    unit: g
+    note: warmed with a splash of water and sieved
+steps:
+  - { id: warm-milk, durationMin: 3, type: active, phase: prep }
+  - { id: mix-dough, durationMin: 10, type: active, phase: prep }
+  - { id: first-prove, durationMin: 60, type: passive }
+  - { id: add-fruit, durationMin: 8, type: active, phase: prep }
+  - { id: shape-buns, durationMin: 8, type: active, phase: prep }
+  - { id: second-prove, durationMin: 45, type: passive }
+  - { id: pipe-crosses, durationMin: 4, type: active, phase: prep }
+  - { id: bake-buns, durationMin: 18, type: passive }
+  - { id: glaze-buns, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The buns are best eaten on the day they are baked. The shaped and crossed buns can be left to rise slowly in the refrigerator overnight and baked from cold, allowing a longer rise before baking.
+  freezable: true
+  freezeInstructions: Freeze the cooled, glazed buns in an airtight container for up to two months; thaw at room temperature and refresh briefly in a warm oven.
+  reheatInstructions: Split and toast the buns, or warm them briefly in a low oven.
+notes:
+  techniqueRationale:
+    - stepId: first-prove
+      text: The first rise develops the flavour and lets the enriched dough, with its butter, egg and sugar, become light enough that the fruit can be worked through without tearing it.
+  commonPitfalls:
+    - stepId: pipe-crosses
+      text: A flour-and-water paste that is too thick will not pipe, and one that is too thin runs and blurs the cross on the bun. It should hold its shape on the spoon and still flow from the bag.
+---
+
+<Step id="warm-milk">
+  Warm the <Qty ref="milk"/> until it is just hand-hot, then whisk in the <Qty ref="yeast"/> and a spoonful of the
+  <Qty ref="sugar"/>. Leave for a few minutes until frothy. This takes <Dur step="warm-milk"/>.
+</Step>
+
+<Step id="mix-dough">
+  Put the <Qty ref="flour"/>, the <Qty ref="salt"/> and the <Qty ref="mixed-spice"/> in a large bowl and rub in the
+  <Qty ref="butter"/>. Add the remaining <Qty ref="sugar"/>, the <Qty ref="egg"/> and the yeasted milk, and mix to a
+  soft dough. Knead for <Dur step="mix-dough"/>, until smooth and elastic.
+</Step>
+
+<Step id="first-prove">
+  Cover the dough and leave it in a warm place for <Dur step="first-prove"/>, until doubled in size.
+</Step>
+
+<Step id="add-fruit">
+  Knock the dough back, then knead in the <Qty ref="sultanas"/>, the <Qty ref="currants"/> and the
+  <Qty ref="mixed-peel"/> until evenly distributed. This takes <Dur step="add-fruit"/>.
+</Step>
+
+<Step id="shape-buns">
+  Divide the dough into equal pieces, roll each into a smooth ball, and set them close together in a lined tin
+  so that they just touch. This takes <Dur step="shape-buns"/>.
+</Step>
+
+<Step id="second-prove">
+  Cover the tin and leave the buns to rise for <Dur step="second-prove"/>, until they have joined together and are
+  puffy.
+</Step>
+
+<Step id="pipe-crosses">
+  Mix the <Qty ref="cross-flour"/> with the <Qty ref="cross-water"/> to a smooth paste. Pipe a cross over each bun.
+  This takes <Dur step="pipe-crosses"/>.
+</Step>
+
+<Step id="bake-buns">
+  Bake at <Temp c={200}/> for <Dur step="bake-buns"/>, until golden and sounding hollow when tapped underneath.
+</Step>
+
+<Step id="glaze-buns">
+  Brush the warm buns with the <Qty ref="glaze"/> as soon as they come out of the oven. This takes
+  <Dur step="glaze-buns"/>.
+</Step>

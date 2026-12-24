@@ -1,0 +1,175 @@
+---
+title: Shrimp Po' Boy
+subtitle: Buttermilk-soaked shrimp in a cornmeal and flour crust, fried and piled into French bread with lettuce, tomato, pickle and a hot mayonnaise.
+label: Fried shrimp
+defaultServings: 4
+difficulty: Medium
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [deep-frying]
+names:
+  alsoKnownAs:
+    - { name: "Poor boy", region: Louisiana, lang: en, note: "The spelling used when the sandwich was named in the early 1930s, before the shortened po-boy became the usual form." }
+  searchOnly: ["po boy", "poboy", "shrimp poboy"]
+image:
+  src: images/recipes/po-boy.webp
+  alt: "A split French bread roll filled with fried shrimp, shredded lettuce and tomato on white paper"
+ingredients:
+  - id: shrimp
+    ingredientRef: shrimp
+    form: raw
+    amount: 450
+    unit: g
+    note: peeled and deveined
+  - id: buttermilk
+    ingredientRef: buttermilk
+    form: cultured
+    amount: 200
+    unit: ml
+    consumedFraction: 0.15
+    consumedFractionNote: Most of the buttermilk is drained off the shrimp before dredging; only the thin film clinging to them is eaten.
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 50
+    unit: g
+    note: beaten into the buttermilk
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 100
+    unit: g
+    consumedFraction: 0.6
+    consumedFractionNote: A shallow dredge sheds a good part of the seasoned flour back into the bowl; what clings on becomes the crust.
+  - id: cornmeal
+    ingredientRef: maize-meal
+    form: yellow
+    amount: 60
+    unit: g
+    consumedFraction: 0.6
+    consumedFractionNote: Shed in the same way as the flour dredge, so it is eaten at the same rate.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+    consumedFraction: 0.6
+    consumedFractionNote: Mixed into the dredge, so it is lost at the same rate the flour itself is.
+  - id: cayenne
+    ingredientRef: cayenne-pepper
+    form: ground
+    amount: 2
+    unit: g
+    consumedFraction: 0.6
+    consumedFractionNote: Mixed into the dredge, so it is lost at the same rate the flour itself is.
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+    consumedFraction: 0.6
+    consumedFractionNote: Mixed into the dredge, so it is lost at the same rate the flour itself is.
+  - id: frying-oil
+    ingredientRef: peanut-oil
+    form: refined
+    amount: 600
+    unit: ml
+    consumedFraction: 0.12
+    consumedFractionNote: "Most of the frying oil stays in the pot. Only the small amount the crust absorbs is eaten. Editorial estimate."
+  - id: mayonnaise
+    ingredientRef: mayonnaise
+    form: regular
+    amount: 60
+    unit: g
+  - id: hot-sauce
+    ingredientRef: hot-sauce
+    form: bottled
+    amount: 15
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: ml
+  - id: bread
+    ingredientRef: baguette
+    form: french
+    amount: 300
+    unit: g
+    note: a French loaf, cut into sandwich lengths and split
+  - id: lettuce
+    ingredientRef: romaine-lettuce
+    form: raw
+    amount: 80
+    unit: g
+    note: shredded
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: sliced
+  - id: pickles
+    ingredientRef: pickles
+    form: dill
+    amount: 40
+    unit: g
+    note: sliced
+steps:
+  - { id: soak-shrimp, durationMin: 30, type: passive }
+  - { id: mix-dredge, durationMin: 5, type: "parallel-with:soak-shrimp", phase: prep }
+  - { id: heat-oil, durationMin: 10, type: "parallel-with:soak-shrimp", phase: rest }
+  - { id: dredge-shrimp, durationMin: 8, type: active, phase: prep }
+  - { id: fry-shrimp, durationMin: 6, type: active, phase: cook }
+  - { id: make-dressing, durationMin: 4, type: "parallel-with:fry-shrimp", phase: cook }
+  - { id: assemble-sandwiches, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The mayonnaise dressing can be made a day ahead and kept covered in the refrigerator. Fry the shrimp and assemble the sandwiches just before serving.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: soak-shrimp
+      text: Soaking the shrimp in buttermilk tenderises them and gives the dredge something to cling to. The shrimp are drained before they are coated, so the flour sticks rather than turning to paste.
+  commonPitfalls:
+    - stepId: fry-shrimp
+      text: Shrimp fried in an overcrowded pot cool the oil and come out greasy. Fry in small batches and let the oil come back up to heat between them.
+---
+
+<Step id="soak-shrimp">
+  Beat the <Qty ref="egg"/> into the <Qty ref="buttermilk"/> and soak the <Qty ref="shrimp"/> in it for
+  <Dur step="soak-shrimp"/>. Lift them out and let the excess drip away.
+</Step>
+
+<Step id="mix-dredge">
+  Mix the <Qty ref="flour"/>, the <Qty ref="cornmeal"/>, the <Qty ref="salt"/>, the <Qty ref="cayenne"/>
+  and the <Qty ref="pepper"/> on a wide plate. This takes <Dur step="mix-dredge"/>.
+</Step>
+
+<Step id="heat-oil">
+  Heat the <Qty ref="frying-oil"/> in a deep, heavy pot to <Temp c={180}/> while the shrimp soak. This takes
+  <Dur step="heat-oil"/>.
+</Step>
+
+<Step id="dredge-shrimp">
+  Toss the drained shrimp in the seasoned dredge, pressing it on so the coating is even, and set them on a
+  rack. This takes <Dur step="dredge-shrimp"/>.
+</Step>
+
+<Step id="fry-shrimp">
+  Fry the shrimp in batches for <Dur step="fry-shrimp"/>, until the coating is crisp and golden and the
+  shrimp are opaque. Drain each batch on a rack.
+</Step>
+
+<Step id="make-dressing">
+  Stir the <Qty ref="mayonnaise"/>, the <Qty ref="hot-sauce"/> and the <Qty ref="lemon"/> together in a small
+  bowl. This takes <Dur step="make-dressing"/>.
+</Step>
+
+<Step id="assemble-sandwiches">
+  Spread the dressing inside the <Qty ref="bread"/>. Pile on the <Qty ref="lettuce"/>, the <Qty ref="tomato"/>
+  and the <Qty ref="pickles"/>, then the hot shrimp, and close the sandwiches. Serve at once, while the
+  shrimp are still crisp. This takes <Dur step="assemble-sandwiches"/>.
+</Step>

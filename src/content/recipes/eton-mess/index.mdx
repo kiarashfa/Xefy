@@ -1,0 +1,89 @@
+---
+title: Eton Mess
+subtitle: Crushed baked meringue folded into strawberries and whipped cream and assembled just before serving; a serving is one sixth of the bowl.
+label: Strawberry and cream
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [british]
+  course: [dessert]
+  method: [baking, no-cook]
+image:
+  src: images/recipes/eton-mess.webp
+  alt: "A glass bowl of whipped cream and broken meringue topped with chopped strawberries"
+ingredients:
+  - id: egg-white
+    ingredientRef: egg
+    form: white
+    amount: 120
+    unit: g
+  - id: meringue-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 240
+    unit: g
+  - id: strawberries
+    ingredientRef: strawberries
+    form: raw
+    amount: 500
+    unit: g
+    note: hulled and halved
+  - id: cream
+    ingredientRef: double-cream
+    form: heavy
+    amount: 400
+    unit: ml
+  - id: cream-sugar
+    ingredientRef: caster-sugar
+    form: white
+    amount: 30
+    unit: g
+steps:
+  - { id: whisk-meringue, durationMin: 10, type: active, phase: prep }
+  - { id: bake-meringue, durationMin: 90, type: passive }
+  - { id: cool-meringue, durationMin: 60, type: passive }
+  - { id: prepare-strawberries, durationMin: 8, type: "parallel-with:bake-meringue", phase: prep }
+  - { id: whip-cream, durationMin: 5, type: "parallel-with:cool-meringue", phase: prep }
+  - { id: assemble, durationMin: 6, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The meringue can be baked up to three days ahead and kept in an airtight tin. Hull and halve the strawberries and sweeten them a few hours ahead. Whip the cream and assemble just before serving, as the meringue softens once it meets the cream.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: bake-meringue
+      text: A low, slow bake dries the meringue right through rather than colouring it, so the pieces stay crisp with a soft, marshmallowy centre once they meet the cream.
+  commonPitfalls:
+    - stepId: assemble
+      text: Folding the meringue into the cream too early lets it soften into a wet, sticky mass. Break it up and fold it in only just before the dish goes to the table.
+---
+
+<Step id="whisk-meringue">
+  Whisk the <Qty ref="egg-white"/> until they hold soft peaks, then add the <Qty ref="meringue-sugar"/> a spoonful
+  at a time, whisking until the mixture is glossy and stiff. This takes <Dur step="whisk-meringue"/>.
+</Step>
+
+<Step id="bake-meringue">
+  Spoon the meringue onto a lined tray in rough rounds, leaving gaps between them. Bake at <Temp c={120}/> for
+  <Dur step="bake-meringue"/>, until crisp and dry to the touch.
+</Step>
+
+<Step id="cool-meringue">
+  Turn the oven off, prop the door ajar, and leave the meringues inside to cool completely for
+  <Dur step="cool-meringue"/>.
+</Step>
+
+<Step id="prepare-strawberries">
+  Put the <Qty ref="strawberries"/> in a bowl and sprinkle over the <Qty ref="cream-sugar"/> so they start to
+  release their juice. This takes <Dur step="prepare-strawberries"/>.
+</Step>
+
+<Step id="whip-cream">
+  Whip the <Qty ref="cream"/> to soft peaks. This takes <Dur step="whip-cream"/>.
+</Step>
+
+<Step id="assemble">
+  Break the cooled meringue into rough pieces, and fold them gently into the cream along with the strawberries
+  and their juice. Spoon into bowls and serve straight away. This takes <Dur step="assemble"/>.
+</Step>

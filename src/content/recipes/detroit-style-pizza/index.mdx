@@ -1,0 +1,147 @@
+---
+title: Detroit Style Pizza
+subtitle: A thick, oiled dough baked in a rectangular steel pan, with brick cheese caramelised against the sides and tomato sauce spooned on top after the bake.
+label: Brick cheese
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [baking]
+names:
+  notToBeConfusedWith:
+    - name: Chicago deep-dish
+      note: Chicago deep-dish is baked in a round pan with the cheese laid under the sauce. Detroit style is baked in a rectangular steel pan, with the cheese spread out to the edges and the sauce added in stripes after the bake.
+      slugRef: chicago-deep-dish
+image:
+  src: images/recipes/detroit-style-pizza.webp
+  alt: "Two rectangles of pan pizza with dark, crisp cheese edges and stripes of tomato sauce on top, in a box lined with checked paper"
+ingredients:
+  - id: flour
+    ingredientRef: wheat-flour
+    form: bread
+    amount: 500
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 340
+    unit: ml
+    note: lukewarm
+  - id: yeast
+    ingredientRef: dried-yeast
+    form: active-dry
+    amount: 7
+    unit: g
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 20
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 13
+    unit: g
+    portions:
+      - { id: salt-dough, amount: 10 }
+      - { id: salt-sauce, amount: 3 }
+  - id: pan-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 40
+    unit: ml
+    consumedFraction: 0.1
+    consumedFractionNote: Most of the oil stays in the pan under the crust. Only the small amount the base absorbs is eaten, an editorial estimate.
+  - id: brick
+    ingredientRef: brick-cheese
+    form: brick
+    amount: 300
+    unit: g
+    note: cut into thick slabs
+  - id: parmesan
+    ingredientRef: parmigiano-reggiano
+    form: aged
+    amount: 20
+    unit: g
+    note: finely grated
+  - id: passata
+    ingredientRef: tomato-puree
+    form: passata
+    amount: 350
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 5
+    unit: g
+    note: minced
+  - id: oregano
+    ingredientRef: oregano
+    form: dried
+    amount: 2
+    unit: g
+steps:
+  - { id: mix-dough, durationMin: 10, type: active, phase: prep }
+  - { id: prove-dough, durationMin: 90, type: passive }
+  - { id: make-sauce, durationMin: 15, type: "parallel-with:prove-dough", phase: prep }
+  - { id: press-dough, durationMin: 10, type: active, phase: prep }
+  - { id: rest-dough, durationMin: 45, type: passive }
+  - { id: top-pizza, durationMin: 5, type: active, phase: cook }
+  - { id: bake-pizza, durationMin: 18, type: passive }
+  - { id: finish-pizza, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The sauce can be made two days ahead and kept covered in the refrigerator. The dough can be mixed and given its first rise the day before, then pressed into the pan on the day.
+  freezable: true
+  freezeInstructions: Freeze the sauce in a sealed container. The baked pizza does not freeze well, since the crisp edges soften.
+  reheatInstructions: Reheat the sauce gently over a low heat. A baked pizza can be warmed in a hot oven on a tray, not in a microwave, so the cheese at the edges crisps again.
+notes:
+  techniqueRationale:
+    - stepId: top-pizza
+      text: Taking the cheese right out to the edges of the pan is what makes the crust crisp. The cheese fries against the steel and turns the rim dark, which is the defining feature of the style.
+  commonPitfalls:
+    - stepId: finish-pizza
+      text: Spooning the sauce on before the bake soaks the dough and steams the cheese. It is added to the baked pizza, in stripes, so that it sits on top.
+---
+
+<Step id="mix-dough">
+  Mix the <Qty ref="flour"/>, the <Qty ref="yeast"/> and the <Qty ref="salt-dough"/> in a large bowl. Add
+  the <Qty ref="water"/> and the <Qty ref="olive-oil"/>, and knead for <Dur step="mix-dough"/>, until the
+  dough is smooth and elastic.
+</Step>
+
+<Step id="prove-dough">
+  Cover the bowl and leave the dough in a warm place for <Dur step="prove-dough"/>, until it has doubled
+  in size.
+</Step>
+
+<Step id="make-sauce">
+  Warm the <Qty ref="passata"/> in a small pan with the <Qty ref="garlic"/>, the <Qty ref="oregano"/> and the
+  <Qty ref="salt-sauce"/>. Simmer gently for <Dur step="make-sauce"/>, stirring now and then, until it has
+  thickened slightly and tastes of garlic.
+</Step>
+
+<Step id="press-dough">
+  Pour the <Qty ref="pan-oil"/> into a rectangular steel pan and spread it to the edges. Press the dough
+  into the pan, stretching it into the corners, and turn it once so both sides are oiled. This takes
+  <Dur step="press-dough"/>.
+</Step>
+
+<Step id="rest-dough">
+  Cover the pan and leave the dough for <Dur step="rest-dough"/>, until it is puffy and fills the corners.
+</Step>
+
+<Step id="top-pizza">
+  Lay the <Qty ref="brick"/> over the dough in slabs, right out to the edges of the pan, and scatter the
+  <Qty ref="parmesan"/> over the top.
+</Step>
+
+<Step id="bake-pizza">
+  Bake on the lowest shelf of an oven heated to <Temp c={260}/> for <Dur step="bake-pizza"/>, until the
+  cheese at the edges is dark and crisp and the base is golden underneath.
+</Step>
+
+<Step id="finish-pizza">
+  Lift the pizza out of the pan onto a board. Spoon the sauce across the top in stripes, then cut into
+  squares and serve.
+</Step>

@@ -1,0 +1,50 @@
+{
+  "id": "lamb-shank",
+  "name": "Lamb Shank",
+  "proseName": "lamb shank",
+  "category": "meat",
+  "animalOrigin": "meat",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "pantryStaple": false,
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, shank half, trimmed to 1/8 in fat",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "174374",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174374/nutrients",
+      "sourceNote": "USDA's record for the shank half of the lamb leg, choice grade, separable lean and fat, trimmed to 1/8 inch of external fat. The shank is the lower leg, so this is the closest cut USDA publishes. The figures are for the meat without the bone; recipes weighing it on the bone need a consumedFraction.",
+      "nutritionPer100g": {
+        "kcal": 185,
+        "protein": 18.99,
+        "fat": 11.5,
+        "carbs": 0,
+        "fiber": 0,
+        "calcium": 10,
+        "iron": 1.6,
+        "magnesium": 22,
+        "phosphorus": 161,
+        "potassium": 230,
+        "sodium": 58,
+        "zinc": 3.2,
+        "copper": 0.11,
+        "manganese": 0.018,
+        "seleniumMcg": 19.6,
+        "vitaminC": 0,
+        "thiamin": 0.13,
+        "riboflavin": 0.23,
+        "niacin": 6.3,
+        "vitaminB6": 0.14,
+        "folateMcg": 19,
+        "vitaminB12Mcg": 2.5,
+        "vitaminAMcg": 0,
+        "saturatedFat": 4.9,
+        "monounsaturatedFat": 4.8,
+        "polyunsaturatedFat": 0.8,
+        "cholesterol": 66
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+---
+title: Lobster Roll
+subtitle: Chunks of cooked lobster folded into mayonnaise with celery and chives, served cold in a split-top bun.
+label: Maine
+defaultServings: 4
+difficulty: Easy
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [no-cook]
+image:
+  src: images/recipes/lobster-roll.webp
+  alt: "A hand holding a split top bun filled with lobster and celery salad"
+ingredients:
+  - id: lobster
+    ingredientRef: lobster
+    form: cooked
+    amount: 450
+    unit: g
+    note: picked meat, from the tail and claws
+  - id: mayonnaise
+    ingredientRef: mayonnaise
+    form: regular
+    amount: 90
+    unit: g
+  - id: celery
+    ingredientRef: celery
+    form: raw
+    amount: 40
+    unit: g
+    note: finely diced
+  - id: lemon
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 10
+    unit: ml
+  - id: chives
+    ingredientRef: chives
+    form: fresh
+    amount: 5
+    unit: g
+    note: snipped
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 1
+    unit: g
+  - id: buns
+    ingredientRef: hot-dog-buns
+    form: plain
+    amount: 170
+    unit: g
+    note: split-top buns
+  - id: butter-for-buns
+    ingredientRef: butter
+    form: unsalted
+    amount: 20
+    unit: g
+    note: for toasting the buns
+steps:
+  - { id: prep-garnish, durationMin: 5, type: active, phase: prep }
+  - { id: dress-lobster, durationMin: 5, type: active, phase: prep }
+  - { id: chill-lobster, durationMin: 30, type: passive }
+  - { id: toast-buns, durationMin: 5, type: "parallel-with:chill-lobster", phase: cook }
+  - { id: fill-rolls, durationMin: 3, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The lobster salad can be dressed a few hours ahead and kept cold. Fill the buns just before serving, since the bread softens if it stands.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: chill-lobster
+      text: Chilling the salad before it goes in the bun firms the mayonnaise, so it holds its shape instead of running into the bread.
+  commonPitfalls:
+    - stepId: dress-lobster
+      text: Working the lobster too hard breaks the chunks into threads. Fold the dressing in gently and leave the pieces large.
+---
+
+<Step id="prep-garnish">
+  Finely dice the <Qty ref="celery"/> and snip the <Qty ref="chives"/>.
+  This takes <Dur step="prep-garnish"/>.
+</Step>
+
+<Step id="dress-lobster">
+  Cut the <Qty ref="lobster"/> into bite-sized chunks, leaving some pieces larger. Fold in the
+  <Qty ref="mayonnaise"/>, the <Qty ref="lemon"/>, the celery, the chives and the <Qty ref="salt"/>. This
+  takes <Dur step="dress-lobster"/>.
+</Step>
+
+<Step id="chill-lobster">
+  Cover the lobster salad and chill it for <Dur step="chill-lobster"/>, until it is cold and firm.
+</Step>
+
+<Step id="toast-buns">
+  Split the <Qty ref="buns"/> along the top without cutting through the sides. Melt the
+  <Qty ref="butter-for-buns"/> in a frying pan over a medium heat, and toast the buns cut side down in it for
+  <Dur step="toast-buns"/>, until golden.
+</Step>
+
+<Step id="fill-rolls">
+  Spoon the cold lobster salad into the buns, pile it generously, and serve.
+</Step>

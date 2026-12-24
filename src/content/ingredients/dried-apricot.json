@@ -1,0 +1,62 @@
+{
+  "id": "dried-apricot",
+  "name": "Dried Apricot",
+  "proseName": "dried apricot",
+  "category": "fruit",
+  "animalOrigin": "none",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "sulfured",
+      "label": "Sulfured, dried",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "173941",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173941/nutrients",
+      "sourceNote": "USDA's record for dried apricots, sulfured, uncooked. Sulfured fruit is the usual shop-bought dried apricot, and the record is the whole dried fruit.",
+      "allergenTags": [
+        "sulphites"
+      ],
+      "density": {
+        "gPerCup": 130,
+        "densitySource": "measured"
+      },
+      "nutritionPer100g": {
+        "kcal": 241,
+        "protein": 3.39,
+        "fat": 0.51,
+        "carbs": 62.64,
+        "fiber": 7.3,
+        "sugars": 53.44,
+        "calcium": 55,
+        "iron": 2.66,
+        "magnesium": 32,
+        "phosphorus": 71,
+        "potassium": 1162,
+        "sodium": 10,
+        "zinc": 0.39,
+        "copper": 0.343,
+        "manganese": 0.235,
+        "seleniumMcg": 2.2,
+        "vitaminC": 1,
+        "thiamin": 0.015,
+        "riboflavin": 0.074,
+        "niacin": 2.589,
+        "vitaminB6": 0.143,
+        "folateMcg": 10,
+        "choline": 13.9,
+        "vitaminB12Mcg": 0,
+        "vitaminAMcg": 180,
+        "vitaminE": 4.33,
+        "vitaminDMcg": 0,
+        "vitaminKMcg": 3.1,
+        "saturatedFat": 0.017,
+        "monounsaturatedFat": 0.074,
+        "polyunsaturatedFat": 0.074,
+        "cholesterol": 0
+      }
+    }
+  ],
+  "image": "images/ingredients/dried-apricot-thumb.webp"
+}

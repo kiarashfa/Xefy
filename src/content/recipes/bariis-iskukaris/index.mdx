@@ -1,0 +1,218 @@
+---
+title: Bariis Iskukaris
+subtitle: Basmati cooked in one pan with lamb, tomato and a Somali spice blend of xawaash, finished with saffron and fried sultanas, the rice of Somali weddings and Eid.
+label: Somali
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [east-african]
+  course: [main-course]
+  method: [simmering, steaming]
+image:
+  src: images/recipes/bariis-iskukaris.webp
+  alt: "Yellow spiced rice with pieces of meat on the bone on a white plate"
+ingredients:
+  - id: lamb
+    ingredientRef: lamb-leg
+    form: raw
+    amount: 500
+    unit: g
+    note: boneless, cut into large cubes
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: thinly sliced
+    portions:
+      - { id: onion-base, amount: 120, note: fried, for the pan }
+      - { id: onion-garnish, amount: 80, note: fried, for the top }
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 60
+    unit: g
+    portions:
+      - { id: ghee-pan, amount: 30, note: to fry the onion and brown the lamb }
+      - { id: ghee-garnish, amount: 15, note: to fry the sultanas }
+      - { id: ghee-rice, amount: 15, note: to finish the rice }
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 10
+    unit: g
+    note: crushed
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 150
+    unit: g
+    note: chopped
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pan.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pan.
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 2
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 3
+    unit: g
+  - id: black-pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 0.5
+    unit: g
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: stock
+    ingredientRef: stock
+    form: chicken
+    amount: 900
+    unit: ml
+    portions:
+      - { id: stock-pan, amount: 300, note: for the pan }
+      - { id: stock-rice, amount: 600, note: for cooking the rice }
+  - id: sultanas
+    ingredientRef: sultanas
+    form: dried
+    amount: 50
+    unit: g
+    note: rinsed
+  - id: saffron
+    ingredientRef: saffron
+    form: threads
+    amount: 0.2
+    unit: g
+  - id: saffron-water
+    ingredientRef: water
+    form: tap
+    amount: 30
+    unit: ml
+    note: warm, to bloom the saffron
+    consumedFraction: 1
+    consumedFractionNote: A small volume fully absorbed into the rice.
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 12
+    unit: g
+    portions:
+      - { id: salt-pan, amount: 6 }
+      - { id: salt-rice, amount: 6 }
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 15
+    unit: g
+    note: leaves, chopped, to finish
+steps:
+  - { id: fry-onions, durationMin: 15, type: active, phase: prep }
+  - { id: brown-lamb, durationMin: 10, type: active, phase: cook }
+  - { id: simmer-lamb, durationMin: 40, type: passive }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:simmer-lamb", phase: rest }
+  - { id: bloom-saffron, durationMin: 5, type: "parallel-with:soak-rice", phase: prep }
+  - { id: fry-sultanas, durationMin: 5, type: active, phase: prep }
+  - { id: steam-rice, durationMin: 25, type: passive }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The lamb and its gravy can be cooked a day ahead and reheated gently. Cook the rice on the day, in the reheated pan.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: brown-lamb
+      text: The spices go into the hot ghee with the browned lamb rather than into the stock, so that the cumin, coriander and cinnamon toast slightly and the whole pan smells of them before any liquid goes in.
+  commonPitfalls:
+    - stepId: steam-rice
+      text: Stirring the rice once the stock is in breaks the grains and makes the pan sticky. Let the liquid draw up, then leave the lid on.
+---
+
+<Step id="fry-onions">
+  Melt the <Qty ref="ghee-pan"/> in a wide, heavy pan and fry the <Qty ref="onion-base"/>
+  over a medium heat, stirring often, for <Dur step="fry-onions"/>, until golden brown.
+  Lift out the <Qty ref="onion-garnish"/> to a plate, keeping it apart.
+</Step>
+
+<Step id="brown-lamb">
+  Add the <Qty ref="lamb"/> to the pan with the <Qty ref="garlic"/>, the <Qty ref="cardamom"/>,
+  <Qty ref="cloves"/>, <Qty ref="cinnamon"/>, <Qty ref="cumin"/>,
+  <Qty ref="coriander-seed"/>, <Qty ref="black-pepper"/>, <Qty ref="turmeric"/>,
+  <Qty ref="nutmeg"/> and the <Qty ref="salt-pan"/>. Brown the meat on all sides, then add the
+  <Qty ref="tomato"/>, and cook until it breaks down. This takes <Dur step="brown-lamb"/>.
+</Step>
+
+<Step id="simmer-lamb">
+  Pour in the <Qty ref="stock-pan"/>, cover and simmer over a low heat for
+  <Dur step="simmer-lamb"/>, until the lamb is tender and the gravy is well reduced and
+  fragrant.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear, then
+  soak it in cold water for <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="bloom-saffron">
+  Stir the <Qty ref="saffron"/> into the warm <Qty ref="saffron-water"/> and set aside to
+  steep for <Dur step="bloom-saffron"/>.
+</Step>
+
+<Step id="fry-sultanas">
+  Melt the <Qty ref="ghee-garnish"/> in a small pan and fry the <Qty ref="sultanas"/> until they
+  plump and turn glossy. Lift out. This takes <Dur step="fry-sultanas"/>.
+</Step>
+
+<Step id="steam-rice">
+  Add the drained <Qty ref="rice"/> to the pan with the <Qty ref="ghee-rice"/>, stirring it
+  gently through the meat, then pour in the <Qty ref="stock-rice"/>, the
+  <Qty ref="saffron-water"/> and the <Qty ref="salt-rice"/>. Bring to the boil, cover
+  tightly and cook over the lowest heat for <Dur step="steam-rice"/>, until the liquid is
+  absorbed and the rice is tender.
+</Step>
+
+<Step id="assemble">
+  Turn the rice and lamb out onto a platter. Scatter over the fried <Qty ref="sultanas"/>, the
+  <Qty ref="onion-garnish"/> and the <Qty ref="coriander"/>. This takes <Dur step="assemble"/>.
+</Step>

@@ -1,0 +1,155 @@
+---
+title: Christmas Pudding
+subtitle: A dense steamed pudding of dried fruit, beef suet, spice and brandy, steamed for hours and reheated to serve; a serving is one eighth of the basin.
+label: Traditional, beef suet
+defaultServings: 8
+difficulty: Medium
+tags:
+  cuisine: [british]
+  course: [dessert]
+  method: [steaming]
+image:
+  src: images/recipes/christmas-pudding.webp
+  alt: "A dark, fruit filled steamed pudding turned out on a white plate, with a teacup behind"
+ingredients:
+  - id: raisins
+    ingredientRef: raisins
+    form: dried
+    amount: 200
+    unit: g
+  - id: currants
+    ingredientRef: currants
+    form: dried
+    amount: 200
+    unit: g
+  - id: sultanas
+    ingredientRef: sultanas
+    form: dried
+    amount: 150
+    unit: g
+  - id: mixed-peel
+    ingredientRef: mixed-peel
+    form: candied
+    amount: 60
+    unit: g
+    note: finely chopped
+  - id: glace-cherries
+    ingredientRef: glace-cherries
+    form: standard
+    amount: 60
+    unit: g
+    note: quartered
+  - id: apple
+    ingredientRef: apple
+    form: raw
+    amount: 100
+    unit: g
+    note: peeled and grated
+  - id: orange
+    ingredientRef: orange
+    form: raw
+    amount: 130
+    unit: g
+    note: finely grated zest and juice
+  - id: suet
+    ingredientRef: suet
+    form: beef
+    amount: 150
+    unit: g
+  - id: sugar
+    ingredientRef: demerara-sugar
+    form: raw
+    amount: 150
+    unit: g
+  - id: flour
+    ingredientRef: wheat-flour
+    form: plain
+    amount: 75
+    unit: g
+  - id: breadcrumbs
+    ingredientRef: breadcrumbs
+    form: dried-plain
+    amount: 75
+    unit: g
+  - id: mixed-spice
+    ingredientRef: mixed-spice
+    form: ground
+    amount: 5
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    form: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 1
+    unit: g
+  - id: egg
+    ingredientRef: egg
+    form: whole
+    amount: 150
+    unit: g
+    note: beaten
+  - id: brandy
+    ingredientRef: cognac
+    form: brandy
+    amount: 60
+    unit: ml
+    portions:
+      - { id: brandy-soak, amount: 50 }
+      - { id: brandy-finish, amount: 10, note: warmed, to pour over }
+steps:
+  - { id: soak-fruit, durationMin: 480, type: passive }
+  - { id: prepare-fruit, durationMin: 15, type: active, phase: prep }
+  - { id: mix-pudding, durationMin: 10, type: active, phase: prep }
+  - { id: steam, durationMin: 360, type: passive }
+  - { id: cool-pudding, durationMin: 60, type: passive }
+  - { id: reheat, durationMin: 120, type: passive }
+makeAhead:
+  aheadInstructions: The fruit can be soaked and the mixture made a week ahead and kept covered in a cool place. The steamed pudding keeps for several weeks wrapped in baking paper and foil in a cool, dark place.
+  freezable: true
+  freezeInstructions: Freeze the cooled, steamed pudding wrapped in baking paper and foil for up to three months.
+  reheatInstructions: Steam again in a covered basin until hot through, then turn out and serve with warmed brandy poured over.
+notes:
+  techniqueRationale:
+    - stepId: steam
+      text: Steaming in a covered basin keeps the pudding moist over a long cooking time; the dried fruit and crumbs plump and the suet melts into the mixture rather than running out of it.
+  commonPitfalls:
+    - stepId: steam
+      text: A pan of water that boils dry lets the basin scorch and the pudding dry out and split. Keep the water topped up with boiling water throughout, so the basin stays part-submerged for the whole steam.
+---
+
+<Step id="soak-fruit">
+  Put the <Qty ref="raisins"/>, the <Qty ref="currants"/>, the <Qty ref="sultanas"/>, the <Qty ref="mixed-peel"/>
+  and the <Qty ref="glace-cherries"/> in a bowl, pour over the <Qty ref="brandy-soak"/>, cover, and leave the fruit to
+  soak for <Dur step="soak-fruit"/>.
+</Step>
+
+<Step id="prepare-fruit">
+  Peel and grate the <Qty ref="apple"/>, and grate the zest of the <Qty ref="orange"/>, then squeeze in its juice.
+  Stir these into the soaked fruit with the <Qty ref="suet"/>. This takes <Dur step="prepare-fruit"/>.
+</Step>
+
+<Step id="mix-pudding">
+  Stir the <Qty ref="sugar"/>, the <Qty ref="flour"/>, the <Qty ref="breadcrumbs"/>, the <Qty ref="mixed-spice"/>,
+  the <Qty ref="nutmeg"/> and the <Qty ref="salt"/> into the fruit. Add the <Qty ref="egg"/> and mix until
+  evenly combined and soft enough to drop from a spoon. This takes <Dur step="mix-pudding"/>.
+</Step>
+
+<Step id="steam">
+  Pack the mixture into a greased pudding basin, cover with a pleat of baking paper and foil tied securely
+  under the rim, and steam in a pan of water for <Dur step="steam"/>. Keep the water topped up with boiling
+  water throughout.
+</Step>
+
+<Step id="cool-pudding">
+  Lift the basin out, remove the covers, and leave the pudding to cool for <Dur step="cool-pudding"/> before
+  turning it out and wrapping it.
+</Step>
+
+<Step id="reheat">
+  To serve, steam the pudding again in its basin for <Dur step="reheat"/>, until hot through. Turn it out
+  onto a warmed plate and pour over the <Qty ref="brandy-finish"/> to serve.
+</Step>

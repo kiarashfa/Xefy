@@ -1,0 +1,264 @@
+---
+title: Sindhi Biryani
+subtitle: Chicken and potatoes in a sour-sweet gravy of dried plums and tomato, layered under parboiled basmati and finished in one sealed pot, with no rose or kewra in the rice.
+label: Karachi
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [pakistani]
+  course: [main-course]
+  method: [braising, steaming]
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-thigh
+    form: raw
+    amount: 700
+    unit: g
+    note: boneless, skinless, cut into large pieces
+  - id: potato
+    ingredientRef: potato
+    form: raw
+    amount: 300
+    unit: g
+    note: peeled and halved
+  - id: frying-oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 120
+    unit: ml
+    consumedFraction: 0.15
+    consumedFractionNote: Most of the oil the potatoes are fried in stays in the pan and is discarded; a small share is absorbed into the potato surface.
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 200
+    unit: g
+    note: thinly sliced
+    portions:
+      - { id: onion-gravy, amount: 120, note: fried, for the gravy }
+      - { id: onion-garnish, amount: 80, note: fried, for the top }
+  - id: dried-plums
+    ingredientRef: dried-plum
+    form: dried
+    amount: 60
+    unit: g
+    note: stoned
+  - id: plum-soak-water
+    ingredientRef: water
+    form: tap
+    amount: 150
+    unit: ml
+    note: to soak the plums, then added to the gravy
+  - id: tomato
+    ingredientRef: tomato
+    form: fresh
+    amount: 350
+    unit: g
+    note: chopped
+  - id: yoghurt
+    ingredientRef: yoghurt
+    form: whole-milk
+    amount: 150
+    unit: g
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 15
+    unit: ml
+    note: to sour the yoghurt
+  - id: ginger
+    ingredientRef: ginger
+    form: root
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 15
+    unit: g
+    note: crushed to a paste
+  - id: green-chilli
+    ingredientRef: bird-eye-chilli
+    form: green
+    amount: 8
+    unit: g
+    note: slit lengthways
+  - id: kashmiri-chilli
+    ingredientRef: kashmiri-chilli
+    form: ground
+    amount: 4
+    unit: g
+  - id: turmeric
+    ingredientRef: turmeric
+    form: ground
+    amount: 2
+    unit: g
+  - id: coriander-seed
+    ingredientRef: coriander-seed
+    form: ground
+    amount: 3
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 3
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: stick
+    amount: 5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: cardamom
+    ingredientRef: cardamom
+    form: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: cloves
+    ingredientRef: cloves
+    form: whole
+    amount: 1
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: bay-leaf
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.5
+    unit: g
+    consumedFraction: 0.1
+    consumedFractionNote: Picked out rather than eaten, the same as the other whole spices in the pot.
+  - id: rice
+    ingredientRef: rice
+    form: basmati
+    amount: 400
+    unit: g
+  - id: ghee
+    ingredientRef: ghee
+    form: clarified
+    amount: 40
+    unit: g
+    note: to finish the rice
+  - id: coriander
+    ingredientRef: coriander
+    form: fresh
+    amount: 20
+    unit: g
+    note: leaves, chopped, to finish
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 15
+    unit: g
+    portions:
+      - { id: salt-gravy, amount: 8 }
+      - { id: salt-rice, amount: 7 }
+  - id: boil-water
+    ingredientRef: water
+    form: tap
+    amount: 2000
+    unit: ml
+    note: for parboiling the rice
+    consumedFraction: 0.03
+    consumedFractionNote: Almost all of the parboiling water is drained off and discarded; only what clings to the rinsed grains is eaten.
+  - id: rinse-water
+    ingredientRef: water
+    form: tap
+    amount: 1000
+    unit: ml
+    note: for rinsing and soaking the rice
+    consumedFraction: 0.02
+    consumedFractionNote: Rinsing and soaking water is drained away; only what clings to the grains is eaten.
+steps:
+  - { componentRef: garam-masala, multiplier: 0.3 }
+  - { id: fry-onions, durationMin: 15, type: active, phase: prep }
+  - { id: fry-potatoes, durationMin: 10, type: "parallel-with:fry-onions", phase: prep }
+  - { id: marinate-chicken, durationMin: 60, type: passive }
+  - { id: soak-plums, durationMin: 20, type: "parallel-with:marinate-chicken", phase: rest }
+  - { id: cook-gravy, durationMin: 35, type: active, phase: cook }
+  - { id: soak-rice, durationMin: 30, type: "parallel-with:cook-gravy", phase: rest }
+  - { id: parboil-rice, durationMin: 8, type: active, phase: cook }
+  - { id: layer-rice, durationMin: 10, type: active, phase: cook }
+  - { id: steam-rice, durationMin: 30, type: passive }
+  - { id: assemble, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The chicken gravy with its potatoes and plums can be cooked a day ahead and reheated gently before layering with freshly parboiled rice.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: cook-gravy
+      text: The dried plums are soaked and cooked into the gravy rather than added at the end, so their tartness spreads through the sauce and balances the sour yoghurt. Added late, they stay as separate sweet-sour pieces.
+  commonPitfalls:
+    - stepId: parboil-rice
+      text: Rice cooked fully here turns mushy under the steam that follows over the gravy. Cook it only until it is still firm at the core.
+---
+
+<Step id="fry-onions">
+  Heat the <Qty ref="frying-oil"/> in a heavy pan and fry the <Qty ref="onion-gravy"/> and
+  <Qty ref="onion-garnish"/> together over a medium heat, stirring often, for
+  <Dur step="fry-onions"/>, until deep golden brown. Lift out and drain, keeping the two
+  portions apart.
+</Step>
+
+<Step id="fry-potatoes">
+  Fry the <Qty ref="potato"/> in the same oil over a medium heat, turning them, until golden
+  on the outside and just tender at the centre. Lift out and drain. This takes
+  <Dur step="fry-potatoes"/>.
+</Step>
+
+<Step id="marinate-chicken">
+  Combine the <Qty ref="chicken"/> with the <Qty ref="yoghurt"/> and the
+  <Qty ref="lemon-juice"/>, then add the <Qty ref="ginger"/>, <Qty ref="garlic"/>,
+  <Qty ref="turmeric"/>, <Qty ref="kashmiri-chilli"/>, <Qty ref="coriander-seed"/>,
+  <Qty ref="cumin"/> and the <Qty ref="salt-gravy"/>. Cover and leave in the refrigerator
+  for <Dur step="marinate-chicken"/>.
+</Step>
+
+<Step id="soak-plums">
+  Cover the <Qty ref="dried-plums"/> with the <Qty ref="plum-soak-water"/> and leave them
+  to plump for <Dur step="soak-plums"/>. Keep the soaking liquid with the plums.
+</Step>
+
+<Step id="cook-gravy">
+  Heat a spoonful of the oil in a heavy pot and add the <Qty ref="cinnamon"/>,
+  <Qty ref="cardamom"/>, <Qty ref="cloves"/> and <Qty ref="bay-leaf"/>. Add the marinated
+  chicken with the <Qty ref="onion-gravy"/>, the <Qty ref="tomato"/> and the <Qty ref="green-chilli"/>.
+  Cook over a medium heat until the tomato has softened into the sauce, then add the
+  plums with their soaking liquid, and the fried potatoes. Cover and simmer over a low heat for
+  <Dur step="cook-gravy"/>, until the chicken is tender and the gravy is thick and sour-sweet.
+</Step>
+
+<Step id="soak-rice">
+  Rinse the <Qty ref="rice"/> in the <Qty ref="rinse-water"/> until the water runs clear,
+  then soak it in clean cold water for <Dur step="soak-rice"/>. Drain.
+</Step>
+
+<Step id="parboil-rice">
+  Bring the <Qty ref="boil-water"/> to the boil with the <Qty ref="salt-rice"/>. Add the
+  drained rice and boil for <Dur step="parboil-rice"/>, until the grains are still firm at
+  the core. Drain.
+</Step>
+
+<Step id="layer-rice">
+  Spread the chicken, potatoes and gravy across the base of a heavy, wide pot. Mound the
+  drained rice over the top and scatter over the <Qty ref="onion-garnish"/> and the
+  <Qty ref="coriander"/>. Dot the rice with the <Qty ref="ghee"/>, then seal the lid tightly.
+  This takes <Dur step="layer-rice"/>.
+</Step>
+
+<Step id="steam-rice">
+  Set the sealed pot over the lowest heat and leave it undisturbed for
+  <Dur step="steam-rice"/>, so that the rice finishes in the steam of the gravy.
+</Step>
+
+<Step id="assemble">
+  Break the seal away from the heat and let the biryani rest briefly. Turn it out from the
+  bottom up, so that each portion holds chicken, potato, plum and rice together. This takes
+  <Dur step="assemble"/>.
+</Step>

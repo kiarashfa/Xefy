@@ -1,0 +1,119 @@
+---
+title: Shish Taouk
+subtitle: Chicken breast cubes marinated in garlic, yoghurt, lemon and tomato paste, threaded onto metal skewers and grilled hot over charcoal.
+description: "Shish taouk made the Lebanese way: chicken breast cut into cubes and marinated in strained yoghurt, garlic, lemon juice, olive oil and tomato paste, with paprika, cinnamon and cumin, then threaded onto metal skewers and grilled. Two skewers is one serving."
+label: Lebanese, charcoal-grilled
+defaultServings: 2
+difficulty: Easy
+tags:
+  cuisine: [levantine]
+  course: [main-course]
+  method: [grilling]
+names:
+  alsoKnownAs:
+    - { name: "Shish tawook", region: Lebanon, lang: en }
+  notToBeConfusedWith:
+    - name: Shawarma
+      note: Also a Levantine chicken or lamb dish built on a marinade, but the meat is stacked on a vertical spit and shaved off, not cut into cubes and threaded onto skewers.
+      slugRef: shawarma
+image:
+  src: images/recipes/shish-taouk.webp
+  alt: "Three skewers of charred chicken pieces on a plate with grilled tomatoes and green peppers"
+ingredients:
+  - id: chicken
+    ingredientRef: chicken-breast
+    form: raw
+    amount: 500
+    unit: g
+    note: cut into large cubes
+  - id: yoghurt
+    ingredientRef: greek-yoghurt
+    form: strained
+    amount: 100
+    unit: g
+  - id: garlic
+    ingredientRef: garlic
+    form: crushed
+    amount: 15
+    unit: g
+  - id: lemon
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 30
+    unit: ml
+  - id: oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 30
+    unit: ml
+  - id: tomato-puree
+    ingredientRef: tomato-puree
+    form: concentrated
+    amount: 15
+    unit: g
+  - id: paprika
+    ingredientRef: paprika
+    form: sweet
+    amount: 3
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    form: ground
+    amount: 2
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    form: ground
+    amount: 1
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 6
+    unit: g
+steps:
+  - { id: marinate-mix, durationMin: 10, type: active, phase: prep }
+  - { id: marinate, durationMin: 240, type: passive }
+  - { id: skewer, durationMin: 8, type: active, phase: prep }
+  - { id: grill, durationMin: 12, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: The marinated chicken keeps, covered and refrigerated, for up to a day. Skewer and grill it just before serving.
+  freezable: true
+  freezeInstructions: Freeze the marinated chicken in a sealed bag. Thaw it fully in the refrigerator before skewering and grilling.
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: marinate-mix
+      text: The yoghurt and lemon tenderise the chicken and give it tang, and the tomato paste colours it. Chicken breast is lean, so the marinade is what keeps the cubes moist over the heat.
+  commonPitfalls:
+    - stepId: grill
+      text: Breast meat dries out quickly over a fierce fire. Turn the skewers often and take them off as soon as the centre reaches the safe temperature, rather than leaving them to char.
+---
+
+<Step id="marinate-mix">
+  Mix the <Qty ref="yoghurt"/>, <Qty ref="garlic"/>, <Qty ref="lemon"/>, <Qty ref="oil"/>,
+  <Qty ref="tomato-puree"/>, <Qty ref="paprika"/>, <Qty ref="cumin"/>, <Qty ref="cinnamon"/>,
+  <Qty ref="pepper"/> and <Qty ref="salt"/> in a wide bowl until smooth. Add the
+  <Qty ref="chicken"/> and turn it in the marinade for <Dur step="marinate-mix"/>, until
+  every cube is coated.
+</Step>
+
+<Step id="marinate">
+  Cover the bowl and leave the chicken in the refrigerator for <Dur step="marinate"/>.
+</Step>
+
+<Step id="skewer">
+  Thread the cubes onto metal skewers, leaving a small gap between pieces so the heat
+  reaches each side. Work for <Dur step="skewer"/> in total.
+</Step>
+
+<Step id="grill">
+  Grill the skewers over a hot charcoal fire, with the grate at about
+  <Temp c={250}/>–<Temp c={280}/>, turning them often for <Dur step="grill"/>. Cook until
+  the edges are charred in places and the chicken reaches <Temp c={74}/> at the centre.
+</Step>

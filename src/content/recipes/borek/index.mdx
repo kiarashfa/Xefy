@@ -1,0 +1,123 @@
+---
+title: Su Böreği
+subtitle: Thin yufka sheets softened briefly in boiling salted water, layered with crumbled white cheese and parsley, and baked in butter until the top is golden. One serving is one slice.
+label: White cheese and parsley
+defaultServings: 6
+difficulty: Medium
+tags:
+  cuisine: [turkish]
+  course: [main-course]
+  method: [baking]
+names:
+  alsoKnownAs:
+    - { name: Water börek, region: Turkey, lang: en }
+  notToBeConfusedWith:
+    - name: Burek
+      note: The Bosnian and Balkan coiled filo pie, usually filled with minced beef. Su böreği is a Turkish layered pie of sheets softened in water, with a cheese and parsley filling, and it is not rolled or coiled.
+      slugRef: burek
+    - name: Börek
+      note: The general Turkish name for a family of filled pastries, many of them fried or baked dry. Su böreği is one of these and is the water-softened, layered form, not a crisp or fried pastry.
+image:
+  src: images/recipes/borek.webp
+  alt: "Two squares of layered cheese borek with cucumber and tomato slices on a white plate, beside a glass of black tea"
+ingredients:
+  - id: yufka
+    ingredientRef: yufka
+    form: sheet
+    amount: 400
+    unit: g
+    note: trimmed to fit the tin
+  - id: cheese
+    ingredientRef: feta
+    form: brined
+    amount: 300
+    unit: g
+    note: crumbled; Turkish white cheese, beyaz peynir, or feta
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 30
+    unit: g
+    note: finely chopped
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 4
+    unit: g
+    portions:
+      - { id: water-salt, amount: 2 }
+      - { id: filling-salt, amount: 2 }
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1500
+    unit: ml
+    consumedFraction: 0.05
+    consumedFractionNote: "Editorial estimate. The boiling water is poured away; a small amount of flour and salt goes with it, and the rest is discarded."
+    note: for boiling the sheets
+  - id: oil
+    ingredientRef: vegetable-oil
+    form: refined
+    amount: 30
+    unit: ml
+    note: for layering
+  - id: butter
+    ingredientRef: butter
+    form: unsalted
+    amount: 60
+    unit: g
+    note: melted, for the top and the tin
+steps:
+  - { id: boil-sheets, durationMin: 15, type: active, phase: cook }
+  - { id: make-filling, durationMin: 6, type: "parallel-with:boil-sheets", phase: prep }
+  - { id: layer, durationMin: 20, type: active, phase: prep }
+  - { id: bake, durationMin: 35, type: active, phase: cook }
+  - { id: rest, durationMin: 5, type: passive }
+makeAhead:
+  aheadInstructions: The filling can be made a day ahead and kept covered in the fridge. The layered pie is best baked on the day, since the softened sheets go soggy if they wait long.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: Reheat slices in a hot oven for a few minutes, uncovered, to crisp the top again.
+notes:
+  techniqueRationale:
+    - stepId: boil-sheets
+      text: The sheets are softened in boiling water before they are layered, so they bake into soft, tender layers rather than the crisp, separate sheets of a dry börek.
+  commonPitfalls:
+    - stepId: layer
+      text: A sheet that is still wet from the water sticks to the one above and tears when it is lifted. Drain each sheet well, and lay them on a dry cloth before they go into the tin.
+---
+
+<Step id="boil-sheets">
+  Bring the <Qty ref="water"/> to a boil with the <Qty ref="water-salt"/> in a wide pan. Dip
+  the <Qty ref="yufka"/> sheets into the water one at a time for <Dur step="boil-sheets"/>
+  in total, until each is softened and pliable, then lift them out and lay them flat on a dry
+  cloth to drain.
+</Step>
+
+<Step id="make-filling">
+  Mix the <Qty ref="cheese"/>, <Qty ref="parsley"/>, <Qty ref="pepper"/> and
+  <Qty ref="filling-salt"/> in a bowl for <Dur step="make-filling"/>, until the parsley is
+  evenly distributed through the cheese.
+</Step>
+
+<Step id="layer">
+  Brush a wide, shallow tin with some of the <Qty ref="butter"/>. Lay a softened sheet in the
+  tin, brush it lightly with the <Qty ref="oil"/>, and repeat, building up layers. Scatter a
+  thin layer of the filling over every second or third sheet, and finish with sheets brushed
+  with the remaining butter. Allow <Dur step="layer"/> for the layering.
+</Step>
+
+<Step id="bake">
+  Bake in an oven heated to <Temp c={200}/>–<Temp c={220}/> for <Dur step="bake"/>, until the
+  top is golden and crisp at the edges and the filling has set through.
+</Step>
+
+<Step id="rest">
+  Leave the pie to rest in the tin for <Dur step="rest"/>, then cut it into portions and serve
+  warm.
+</Step>

@@ -1,0 +1,52 @@
+{
+  "id": "beef-strip-loin",
+  "name": "Beef Strip Loin",
+  "proseName": "beef strip loin",
+  "category": "meat",
+  "animalOrigin": "meat",
+  "containsGluten": false,
+  "containsDairy": false,
+  "allergenTags": [],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, top loin steak, trimmed to 1/8\" fat",
+      "sourceDataset": "USDA FDC SR Legacy",
+      "sourceId": "169538",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169538/nutrients",
+      "sourceNote": "USDA's record for top loin steak, the strip, trimmed to 1/8 inch of external fat, all grades. It is a different cut from the top sirloin in the beef record. The Foundation record for a New York strip steak carries no fibre or fat breakdown, so it is not used.",
+      "nutritionPer100g": {
+        "kcal": 228,
+        "protein": 20.61,
+        "fat": 15.49,
+        "carbs": 0,
+        "fiber": 0,
+        "sugars": 0,
+        "calcium": 24,
+        "iron": 1.47,
+        "magnesium": 21,
+        "phosphorus": 186,
+        "potassium": 313,
+        "sodium": 52,
+        "zinc": 3.53,
+        "copper": 0.069,
+        "manganese": 0.011,
+        "seleniumMcg": 22.8,
+        "vitaminC": 0,
+        "thiamin": 0.064,
+        "riboflavin": 0.1,
+        "niacin": 6.077,
+        "vitaminB6": 0.562,
+        "choline": 86.1,
+        "vitaminB12Mcg": 1.06,
+        "vitaminAMcg": 0,
+        "vitaminE": 0.39,
+        "vitaminKMcg": 1.5,
+        "saturatedFat": 6.251,
+        "monounsaturatedFat": 6.633,
+        "polyunsaturatedFat": 0.589,
+        "cholesterol": 81
+      }
+    }
+  ]
+}

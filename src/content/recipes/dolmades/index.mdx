@@ -1,0 +1,156 @@
+---
+title: Dolmades
+subtitle: Vine leaves rolled around rice, onion and herbs, then simmered in olive oil and lemon and eaten at room temperature; a serving is one portion of the batch, not a single roll.
+label: Meatless
+defaultServings: 6
+difficulty: Hard
+tags:
+  cuisine: [greek]
+  course: [starter]
+  method: [simmering]
+names:
+  alsoKnownAs:
+    - { name: Dolmadakia, region: Greece, lang: el }
+  notToBeConfusedWith:
+    - name: Yaprak sarma
+      note: The Turkish vine-leaf roll, with its own fillings and finish and the same Ottoman root. Dolmades is the Greek dish; the two are close relatives, not one recipe under two names.
+      slugRef: yaprak-sarma
+    - name: Warak enab
+      note: The Levantine vine-leaf roll, rolled much thinner and often cooked with lamb or with lemon. Greek dolmades are usually olive-oil based and cooked in a shallow pot.
+      slugRef: warak-enab
+    - name: Tolma
+      note: The Armenian stuffed dish, usually a meat and rice roll cooked in a butter and tomato broth. Dolmades are the Greek vine-leaf roll, cooked in olive oil and lemon and served cold.
+      slugRef: tolma
+    - name: Gemista
+      note: The Greek stuffed tomatoes and peppers, filled with the same rice and herb mixture. Gemista hollow out the vegetable and fill it; dolmades wrap the filling in a leaf.
+      slugRef: gemista
+  searchOnly: ["dolmadakia", "dolmades", "ntolmades", "dolmathes"]
+image:
+  src: images/recipes/dolmades.webp
+  alt: "Stuffed vine leaves arranged on a white plate around a spoonful of tzatziki and an olive, with tomato and cucumber slices"
+ingredients:
+  - id: vine-leaves
+    ingredientRef: vine-leaves
+    form: brined
+    amount: 250
+    unit: g
+    note: drained, rinsed and any hard stem ends removed
+  - id: onion
+    ingredientRef: onion
+    form: yellow
+    amount: 150
+    unit: g
+    note: finely chopped
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 200
+    unit: g
+    note: rinsed
+  - id: olive-oil
+    ingredientRef: olive-oil
+    form: extra-virgin
+    amount: 180
+    unit: ml
+    portions:
+      - { id: oil-filling, amount: 60 }
+      - { id: oil-cooking, amount: 120 }
+  - id: pine-nuts
+    ingredientRef: pine-nuts
+    form: shelled
+    amount: 30
+    unit: g
+  - id: parsley
+    ingredientRef: parsley
+    form: flat-leaf
+    amount: 30
+    unit: g
+    note: finely chopped
+  - id: dill
+    ingredientRef: dill
+    form: fresh
+    amount: 20
+    unit: g
+    note: chopped
+  - id: mint
+    ingredientRef: mint
+    form: fresh
+    amount: 10
+    unit: g
+    note: chopped
+  - id: lemon-juice
+    ingredientRef: lemon-juice
+    form: fresh
+    amount: 120
+    unit: ml
+    portions:
+      - { id: lemon-filling, amount: 30 }
+      - { id: lemon-cooking, amount: 90 }
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 400
+    unit: ml
+    note: for the pot
+steps:
+  - { id: rinse-leaves, durationMin: 15, type: active, phase: prep }
+  - { id: make-filling, durationMin: 12, type: "parallel-with:rinse-leaves", phase: prep }
+  - { id: roll-dolmades, durationMin: 60, type: active, phase: prep }
+  - { id: simmer-dolmades, durationMin: 50, type: passive }
+  - { id: cool-dolmades, durationMin: 60, type: passive }
+makeAhead:
+  aheadInstructions: Dolmades are better made a day ahead. Keep them in their cooking liquid in the refrigerator, and bring them back to room temperature before serving so the oil loosens.
+  freezable: false
+  freezeInstructions: null
+  reheatInstructions: null
+notes:
+  techniqueRationale:
+    - stepId: simmer-dolmades
+      text: The rolls simmer in a shallow layer of oil, lemon and water rather than a rolling boil. The rice swells slowly inside the leaf and the leaf softens without bursting.
+  commonPitfalls:
+    - stepId: roll-dolmades
+      text: An overfilled leaf splits as the rice swells, and a loose roll opens in the pot. Keep each spoonful small and roll firmly.
+---
+
+<Step id="rinse-leaves">
+  Rinse the <Qty ref="vine-leaves"/> under running water to take off the brine, then
+  soak them in warm water for a few minutes until they loosen. Trim away the hard stem
+  end and separate the leaves.
+</Step>
+
+<Step id="make-filling">
+  Warm the <Qty ref="oil-filling"/> in a wide pan, add the <Qty ref="onion"/> and cook
+  gently until soft and pale. Stir in the <Qty ref="rice"/> and the <Qty ref="pine-nuts"/>
+  for a minute, then take the pan off the heat and fold in the <Qty ref="parsley"/>,
+  the <Qty ref="dill"/>, the <Qty ref="mint"/>, the <Qty ref="lemon-filling"/>, the
+  <Qty ref="salt"/> and the <Qty ref="pepper"/>.
+</Step>
+
+<Step id="roll-dolmades">
+  Lay a leaf flat, veined side up, and place a small spoonful of filling near the stem
+  end. Fold in the sides, then roll tightly into a neat cigar, pressing as you go so the
+  rice cannot push out. Pack the rolls seam side down.
+</Step>
+
+<Step id="simmer-dolmades">
+  Line the base of a wide, heavy pot with the spare leaves and pack in the rolls in tight
+  layers. Pour over the <Qty ref="oil-cooking"/>, the <Qty ref="lemon-cooking"/> and the
+  <Qty ref="water"/>, lay a plate on top to hold them down, cover and simmer gently for
+  <Dur step="simmer-dolmades"/>, until the rice is tender.
+</Step>
+
+<Step id="cool-dolmades">
+  Take the pot off the heat and leave the rolls to cool in their liquid for
+  <Dur step="cool-dolmades"/>. Serve at room temperature, spooning the cooking liquid
+  over them.
+</Step>

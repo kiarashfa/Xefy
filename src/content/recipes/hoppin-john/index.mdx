@@ -1,0 +1,135 @@
+---
+title: Hoppin' John
+subtitle: Dried black-eyed peas and rice cooked together in one pot with bacon, onion and thyme.
+label: Lowcountry
+defaultServings: 6
+difficulty: Easy
+tags:
+  cuisine: [american]
+  course: [main-course]
+  method: [simmering]
+names:
+  notToBeConfusedWith:
+    - name: Red beans and rice
+      note: Red beans and rice cooks its beans separately and serves them spooned over rice. Hoppin' John cooks its peas and rice together in one pot, so the rice takes up the cooking liquid.
+      slugRef: red-beans-and-rice
+  searchOnly: ["hopping john", "hoppin john"]
+ingredients:
+  - id: peas
+    ingredientRef: black-eyed-peas
+    form: dried
+    amount: 250
+    unit: g
+    note: soaked overnight in cold water, then drained
+  - id: bacon
+    ingredientRef: streaky-bacon
+    form: raw
+    amount: 150
+    unit: g
+    note: cut into short lardons
+  - id: onion
+    ingredientRef: onion
+    form: white
+    amount: 150
+    unit: g
+    note: diced
+  - id: garlic
+    ingredientRef: garlic
+    form: raw
+    amount: 8
+    unit: g
+    note: minced
+  - id: water
+    ingredientRef: water
+    form: tap
+    amount: 1200
+    unit: ml
+  - id: bay
+    ingredientRef: bay-leaf
+    form: dried
+    amount: 0.4
+    unit: g
+    note: two leaves
+  - id: thyme
+    ingredientRef: thyme
+    form: fresh
+    amount: 3
+    unit: g
+    note: picked from the stalks
+  - id: rice
+    ingredientRef: rice
+    form: raw
+    amount: 300
+    unit: g
+    note: long-grain white
+  - id: rice-water
+    ingredientRef: water
+    form: tap
+    amount: 600
+    unit: ml
+  - id: salt
+    ingredientRef: fine-sea-salt
+    form: fine
+    amount: 5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    form: ground
+    amount: 2
+    unit: g
+  - id: cayenne
+    ingredientRef: cayenne-pepper
+    form: ground
+    amount: 1
+    unit: g
+steps:
+  - { id: soak-peas, durationMin: 480, type: passive }
+  - { id: render-bacon, durationMin: 8, type: active, phase: prep }
+  - { id: cook-aromatics, durationMin: 8, type: active, phase: cook }
+  - { id: simmer-peas, durationMin: 50, type: passive }
+  - { id: add-rice, durationMin: 20, type: passive }
+  - { id: finish-hoppin, durationMin: 5, type: active, phase: cook }
+makeAhead:
+  aheadInstructions: Hoppin' John is at its best made on the day, but the peas can be cooked a day ahead and the rice added when reheating.
+  freezable: true
+  freezeInstructions: Freeze the cooked dish in a sealed container, without any extra liquid. Thaw it in the refrigerator.
+  reheatInstructions: Reheat gently in a covered pan over a low heat, with a splash of water, stirring until hot through.
+notes:
+  techniqueRationale:
+    - stepId: add-rice
+      text: Cooking the rice in the peas' own liquid, rather than in a separate pan, is what gives the dish its cohesion. The rice takes up the flavour of the bacon and the stock as it cooks.
+  commonPitfalls:
+    - stepId: simmer-peas
+      text: Season at the end, once the peas are tender. Salt added while they are still hard can slow their softening, and the peas then take longer than the method allows.
+---
+
+<Step id="soak-peas">
+  Cover the <Qty ref="peas"/> with cold water and leave them to soak overnight, for <Dur step="soak-peas"/>,
+  then drain them.
+</Step>
+
+<Step id="render-bacon">
+  Cook the <Qty ref="bacon"/> in a heavy pot over a medium heat for <Dur step="render-bacon"/>, until the fat
+  has run and the pieces are crisp at the edges.
+</Step>
+
+<Step id="cook-aromatics">
+  Add the <Qty ref="onion"/> and the <Qty ref="garlic"/> to the fat and soften them for
+  <Dur step="cook-aromatics"/>, without colouring.
+</Step>
+
+<Step id="simmer-peas">
+  Add the drained <Qty ref="peas"/>, the <Qty ref="water"/>, the <Qty ref="bay"/> and the <Qty ref="thyme"/>.
+  Bring to a simmer and cook for <Dur step="simmer-peas"/>, until the peas are tender but still hold their
+  shape.
+</Step>
+
+<Step id="add-rice">
+  Stir in the <Qty ref="rice"/> and the <Qty ref="rice-water"/>, cover, and simmer gently for
+  <Dur step="add-rice"/>, until the rice is tender and the liquid has been absorbed.
+</Step>
+
+<Step id="finish-hoppin">
+  Lift out the bay leaves. Season with the <Qty ref="salt"/>, the <Qty ref="pepper"/> and the
+  <Qty ref="cayenne"/>, and fold through gently with a fork so the rice does not break.
+</Step>
