@@ -45,19 +45,18 @@
     text-decoration: none;
   }
 
-  /* The mark carries the accent, and so does the X of the wordmark; the rest of
-     the word stays ink, so the pair still reads as one lockup. */
   .logo-mark {
-    width: 26px;
-    height: 26px;
+    width: 28px;
+    height: 28px;
     flex: none;
-    color: var(--accent);
   }
 
+  /* The X of the wordmark takes the orange of the hat, not the accent; the rest
+     of the word stays ink, so the pair reads as one lockup. */
   .logo b,
   .site-foot .foot-brand b {
     font-weight: inherit;
-    color: var(--accent);
+    color: var(--brand-mark);
   }
 
   /*

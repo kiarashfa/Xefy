@@ -8,13 +8,13 @@ import type { BrandConfig } from './brand.ts';
 export default {
   name: 'Xefy',
   // The wordmark as HTML. The families are the ones listed in `fonts`; an accent letter is a coloured span.
-  wordmark: `<span style="font-family:Fraunces;font-weight:500;letter-spacing:-.02em"><span style="color:#e2795f">X</span>efy</span>`,
+  wordmark: `<span style="font-family:Fraunces;font-weight:500;letter-spacing:-.02em"><span style="color:#f07a24">X</span>efy</span>`,
   wordmarkSize: 150,
   // One short creative line, specific to this project.
   line: 'Recipes that do their own maths.',
   background: '#16110f',
   // Accent: rules, diamonds, first glow and most lights. Secondary: second glow and some lights.
-  primary: '#e2795f',
+  primary: '#f07a24',
   secondary: '#a02f3a',
   // The icon tile shown on the card.
   icon: 'public/icon-512.png',
